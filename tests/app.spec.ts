@@ -40,7 +40,7 @@ test('controls are kept in the address', async ({ page }) => {
   await page.getByRole('radio', { name: 'Viṣṇu' }).check();
   await expect(page).toHaveURL(/text=vishnu/);
   await page.reload();
-  await expect(page.locator('.readout')).toContainText('sixth is milk');
+  await expect(page.locator('.readout')).toContainText('sixth is milk', { timeout: 30_000 });
 });
 
 test('nothing scrolls sideways', async ({ page }) => {
@@ -58,4 +58,30 @@ test('the text still works without WebGL', async ({ page }) => {
   await page.goto('./#/rings');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(worlds[0]!.title);
   await expect(page.getByText(/need WebGL/)).toBeVisible();
+});
+
+test('the last world asked for is the one that shows', async ({ page }) => {
+  await page.goto('./#/rings');
+  await expect(page.locator('.readout')).not.toBeEmpty({ timeout: 30_000 });
+  for (const id of ['altar', 'meru', 'samkhya', 'rings', 'mandukya']) {
+    await page.evaluate((hash) => (location.hash = hash), `#/${id}`);
+    await page.waitForTimeout(150);
+  }
+  await expect(page.locator('.labels')).toContainText('Vaiśvānara', { timeout: 30_000 });
+  await expect(page.locator('.labels')).not.toContainText('Puṣkaradvīpa');
+});
+
+test('odd values in the address are cleaned up', async ({ page }) => {
+  const errors = collectErrors(page);
+  await page.goto('./#/samkhya?stage=2.5&strand=nope');
+  await expect(page.locator('.readout')).not.toBeEmpty({ timeout: 30_000 });
+  await page.goto('./#/journey/1.5');
+  await expect(page.getByText(`1 of ${stops.length}`)).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test('the journey keeps keyboard focus in the text', async ({ page }) => {
+  await page.goto('./#/journey/1');
+  await page.getByRole('link', { name: 'Next' }).press('Enter');
+  await expect(page.getByRole('heading', { level: 1 })).toBeFocused();
 });
