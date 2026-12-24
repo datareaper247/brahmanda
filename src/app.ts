@@ -324,7 +324,7 @@ export class App {
       el(
         'p',
         {},
-        'Every scene is built from named passages. To draw a thing in 3D you also have to decide a great deal the passages leave open, so each world lists what the text says, what follows from it, and what we chose. “Hide the guesswork” takes out most of what we chose, and each world says what stays.',
+        'Every scene is built from named passages. To draw a thing in 3D you also have to decide a great deal the passages leave open, so each world lists what the text says, what follows from it, and what we chose. “Hide the guesswork” takes out most of what we chose.',
       ),
       el(
         'p',
