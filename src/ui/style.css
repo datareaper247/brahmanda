@@ -232,6 +232,12 @@ main {
   color: var(--shell-dim);
   font-size: 0.9375rem;
   pointer-events: none;
+  animation: leave 1.5s 9s forwards;
+}
+@keyframes leave {
+  to {
+    opacity: 0;
+  }
 }
 body:not([data-page='world']) .hint,
 .note:not([hidden]) ~ .hint {

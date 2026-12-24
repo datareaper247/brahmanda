@@ -240,6 +240,7 @@ export class Stage {
     const taken: { x: number; y: number; half: number }[] = [];
     // Labels stay clear of the text panel and of the screen's edges.
     const left = this.inset.left;
+    const bottom = h - Math.max(56, this.inset.bottom);
     for (const [label, node] of this.labelNodes) {
       if (node.textContent !== label.text) node.textContent = label.text;
       label.anchor.getWorldPosition(this.projected).project(this.camera);
@@ -248,7 +249,7 @@ export class Stage {
       const at = ((x + 1) / 2) * w;
       const px = clamp(at, half, w - half);
       const py = ((1 - y) / 2) * h;
-      const inView = z < 1 && Math.abs(x) < 1 && at > left && py > 64 && py < h - 56;
+      const inView = z < 1 && Math.abs(x) < 1 && at > left && py > 64 && py < bottom;
       const clash = taken.some(
         (t) => Math.abs(t.y - py) < 20 && Math.abs(t.x - px) < t.half + half,
       );
