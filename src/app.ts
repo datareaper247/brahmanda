@@ -85,6 +85,8 @@ export class App {
     } catch {
       // No WebGL. The text, sources and journey still work.
       document.body.classList.add('no-webgl');
+      this.readout.textContent =
+        'The 3D scenes need WebGL, which isn’t available in this browser. The text and sources are all here.';
     }
 
     addEventListener('resize', () => this.frame());
@@ -268,6 +270,7 @@ export class App {
   }
 
   private showReadout() {
+    if (!this.stage) return;
     this.readout.textContent = this.scene?.readout() ?? '';
   }
 

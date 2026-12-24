@@ -1,0 +1,14 @@
+name: Bug
+description: Something doesn't work or looks broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
