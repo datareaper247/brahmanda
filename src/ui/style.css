@@ -81,9 +81,9 @@ a {
   pointer-events: none;
   background: linear-gradient(
     90deg,
-    rgb(11 10 16 / 0.82),
-    rgb(11 10 16 / 0.4) 26rem,
-    transparent 40rem
+    rgb(11 10 16 / 0.9),
+    rgb(11 10 16 / 0.72) 23rem,
+    transparent 38rem
   );
 }
 
@@ -125,7 +125,8 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1.1rem var(--edge);
+  padding: 1.1rem var(--edge) 2rem;
+  background: linear-gradient(rgb(11 10 16 / 0.85), transparent);
   pointer-events: none;
 }
 header > * {

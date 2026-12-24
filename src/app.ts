@@ -40,6 +40,8 @@ export class App {
   private scene: WorldScene | null = null;
   private values: Record<string, ControlValue> = {};
   private guesswork = false;
+  /** The camera the current world last asked for, given its settings. */
+  private framing: { shot: Shot } = { shot: homeShot };
   /** Goes up on every navigation, so a slow load can tell it has been overtaken. */
   private visit = 0;
 
@@ -91,12 +93,22 @@ export class App {
     }
 
     addEventListener('resize', () => this.frame());
-    addEventListener('hashchange', () => void this.go(parse(location.hash)));
+    addEventListener('hashchange', this.navigate);
     addEventListener('keydown', (e) => {
       if (e.key === 'Escape') this.showNote(null);
     });
-    void this.go(parse(location.hash));
+    this.navigate();
   }
+
+  private readonly navigate = () => {
+    this.go(parse(location.hash)).catch((error) => {
+      console.error(error);
+      this.showNote({
+        name: 'This world didn’t load',
+        detail: 'Check your connection and reload the page.',
+      });
+    });
+  };
 
   private async go(route: Route) {
     const visit = ++this.visit;
@@ -128,17 +140,17 @@ export class App {
     if (route.page === 'home') this.renderHome();
     else this.renderWorld(world, values);
     this.mark(route.page === 'home' ? null : world.id);
-    const shot = route.page === 'home' ? homeShot : world.shot;
+    const shot = route.page === 'home' ? homeShot : null;
     await this.open(world, values, shot, visit);
-    // Same world, different page: only the camera moves.
-    if (visit === this.visit && this.world === world) this.stage?.flyTo(shot);
+    // The world may have been on stage already, for another page.
+    if (visit === this.visit) this.stage?.flyTo(shot ?? this.framing.shot);
   }
 
   /** Bring a world on stage, or just update it if it's already there. */
   private async open(
     world: World,
     values: Record<string, ControlValue>,
-    shot: Shot,
+    shot: Shot | null,
     visit: number,
   ) {
     document.title =
@@ -148,20 +160,23 @@ export class App {
     if (!this.stage) return;
     if (this.world !== world) {
       const stage = this.stage;
+      const framing = { shot: world.shot };
       const scene = await world.load({
         reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches,
         detail: stage.detail,
-        flyTo: (shot, seconds) => {
-          if (this.scene === scene) stage.flyTo(shot, seconds);
+        flyTo: (next, seconds) => {
+          framing.shot = next;
+          if (this.scene === scene) stage.flyTo(next, seconds);
         },
       });
       if (visit !== this.visit) return scene.dispose();
       this.world = world;
+      this.framing = framing;
       for (const [id, value] of Object.entries(this.values)) scene.set(id, value);
       scene.setGuesswork(this.guesswork);
       this.scene = scene;
       this.showReadout();
-      await stage.show(scene, shot, {
+      await stage.show(scene, shot ?? framing.shot, {
         min: world.minDistance,
         max: world.maxDistance,
       });
