@@ -466,7 +466,7 @@ export function createMeru(ctx: SceneContext): WorldScene {
       return {
         object,
         name: mountain,
-        detail: `Props up Meru from the ${side}. 10,000 yojanas high, with a ${name} tree 1,100 yojanas tall on it.`,
+        detail: `Props up Meru from the ${side}. 10,000 yojanas high, with a ${name} tree on it, 1,100 yojanas in extent.`,
       };
     }),
     ...rangeMeshes.map((object, i) => ({
