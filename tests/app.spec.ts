@@ -37,7 +37,7 @@ for (const world of worlds) {
 
 test('controls are kept in the address', async ({ page }) => {
   await page.goto('./#/rings');
-  await page.getByText('Viṣṇu', { exact: true }).click();
+  await page.getByRole('radio', { name: 'Viṣṇu' }).check();
   await expect(page).toHaveURL(/text=vishnu/);
   await page.reload();
   await expect(page.locator('.readout')).toContainText('sixth is milk');
@@ -57,5 +57,5 @@ test('the text still works without WebGL', async ({ page }) => {
   });
   await page.goto('./#/rings');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(worlds[0]!.title);
-  await expect(page.getByText(/needs WebGL/)).toBeVisible();
+  await expect(page.getByText(/need WebGL/)).toBeVisible();
 });
