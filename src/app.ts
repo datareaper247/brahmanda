@@ -1,5 +1,6 @@
 import { fromParam, toParam } from './controls';
 import { stops } from './journey/stops';
+import type { Stop } from './journey/stops';
 import { format, parse } from './router';
 import type { Route } from './router';
 import { Tanpura } from './sound/tanpura';
@@ -255,7 +256,7 @@ export class App {
         last
           ? el('a', { href: '#/rings', className: 'button' }, 'Explore on your own')
           : el('a', { href: `#/journey/${index + 2}`, className: 'button' }, 'Next'),
-        !last && el('a', { href: `#/${stop.world}`, className: 'link' }, 'Stay and explore'),
+        !last && el('a', { href: worldLink(stop), className: 'link' }, 'Stay and explore'),
       ),
     );
   }
@@ -325,4 +326,9 @@ export class App {
       el('p', {}, link(REPO, 'Source code on GitHub')),
     );
   }
+}
+
+function worldLink({ world, set = {} }: Stop) {
+  const params = Object.fromEntries(Object.entries(set).map(([id, v]) => [id, toParam(v)]));
+  return format({ page: 'world', id: world, params });
 }
