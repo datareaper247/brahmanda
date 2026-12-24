@@ -1,0 +1,35 @@
+{
+  "name": "brahmanda",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An interactive 3D atlas of classical Indian cosmology",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource/mukta": "^5.3.1",
+    "@fontsource/tiro-devanagari-sanskrit": "^5.3.1",
+    "astronomy-engine": "^2.1.19",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/three": "^0.188.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
