@@ -2,6 +2,7 @@ import {
   ACESFilmicToneMapping,
   Group,
   HalfFloatType,
+  InstancedMesh,
   PerspectiveCamera,
   Raycaster,
   Scene,
@@ -55,6 +56,8 @@ export class Stage {
   private ratio: number;
   private slowFrames = 0;
   private hoverPending = false;
+  /** Goes up with every call to `show`, so the latest one wins. */
+  private turn = 0;
   private inset = { left: 0, bottom: 0 };
 
   constructor(
@@ -116,9 +119,16 @@ export class Stage {
 
   /** Fade out, swap worlds, fade in from a little further away. */
   async show(world: WorldScene, shot: Shot, limits: { min: number; max: number }) {
+    const turn = ++this.turn;
     if (this.world) {
       this.exposure.aim(0, this.reducedMotion);
       await this.settled(this.exposure);
+      if (turn !== this.turn) {
+        // Someone moved on while the lights were down.
+        world.dispose();
+        disposeTree(world.root);
+        return;
+      }
     }
     this.clear();
     this.world = world;
@@ -264,12 +274,13 @@ export class Stage {
   private pick(): Pickable | null {
     if (!this.world) return null;
     this.raycaster.setFromCamera(this.pointer, this.camera);
+    const pickables = this.world.pickables.filter((p) => isShown(p.object));
     const hits = this.raycaster.intersectObjects(
-      this.world.pickables.map((p) => p.object),
+      pickables.map((p) => p.object),
       true,
     );
     for (const hit of hits) {
-      const found = this.world.pickables.find((p) => isWithin(hit.object, p.object));
+      const found = pickables.find((p) => isWithin(hit.object, p.object));
       if (found) return found;
     }
     return null;
@@ -306,7 +317,7 @@ export class Stage {
       '-': [0, 0, 1.14],
     };
     const move = turn[e.key];
-    if (!move) return;
+    if (!move || e.ctrlKey || e.metaKey || e.altKey) return;
     e.preventDefault();
     this.flight = null;
     const offset = this.camera.position.clone().sub(this.orbit.target);
@@ -321,6 +332,12 @@ export class Stage {
   };
 }
 
+/** Raycasts hit hidden objects too, so check the whole chain. */
+export function isShown(object: Object3D) {
+  for (let o: Object3D | null = object; o; o = o.parent) if (!o.visible) return false;
+  return true;
+}
+
 function isWithin(object: Object3D, ancestor: Object3D) {
   for (let o: Object3D | null = object; o; o = o.parent) if (o === ancestor) return true;
   return false;
@@ -328,6 +345,7 @@ function isWithin(object: Object3D, ancestor: Object3D) {
 
 function disposeTree(root: Object3D) {
   root.traverse((object) => {
+    if (object instanceof InstancedMesh) object.dispose();
     const mesh = object as Partial<Mesh>;
     mesh.geometry?.dispose();
     const materials = mesh.material ? [mesh.material].flat() : [];

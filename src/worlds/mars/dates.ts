@@ -1,4 +1,4 @@
-import { formatDay } from '../sky/clock';
+import { formatDay } from '../shared/clock';
 
 /** Day 0 of the slider: the date Mars stands opposite the Sun. */
 const OPPOSITION_DAY = Date.UTC(2027, 1, 19);

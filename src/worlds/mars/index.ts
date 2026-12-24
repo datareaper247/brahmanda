@@ -8,7 +8,7 @@ export const mars: World = {
   native: 'वक्रगतिः',
   question: 'Why does Mars stop, go backwards, and then carry on?',
   intro:
-    'Most nights Mars creeps eastward against the stars. About every 26 months it slows, stops, runs west for nine to twelve weeks, then turns again. The Sanskrit word for this is vakra, crooked. Mars itself never reverses. Earth is on the faster, inner track, and as we overtake, our line of sight swings back. The next time is from 10 January to 1 April 2027. Move the date and watch where the line from Earth through Mars lands.',
+    'Most nights Mars creeps eastward against the stars. About every 26 months it slows, stops, runs west for nine to twelve weeks, then turns again. The Sanskrit word for this is vakra, crooked. Mars itself never reverses. Earth is on the faster, inner track, and as we overtake, our line of sight swings back. The loop shown here runs from 10 January to 1 April 2027. Move the date and watch where the line from Earth through Mars lands.',
   sources: [
     {
       id: 'ss-2.12',

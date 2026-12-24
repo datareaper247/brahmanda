@@ -334,12 +334,12 @@ export function createRings(ctx: SceneContext): WorldScene {
         ctx.flyTo({ position: [...position], target: [...target] }, 3);
       }
     },
-    setGuesswork(shown) {
-      ghosting.aim(shown ? 1 : 0, ctx.reducedMotion);
+    hideGuesswork(hidden) {
+      ghosting.aim(hidden ? 1 : 0, ctx.reducedMotion);
       ghost.value = ghosting.value;
-      for (const p of plantings) p.mesh.visible = !shown;
-      halo.visible = !shown;
-      gold.wireframe = shown;
+      for (const p of plantings) p.mesh.visible = !hidden;
+      halo.visible = !hidden;
+      gold.wireframe = hidden;
     },
     readout() {
       const [fifth, sixth] = tradition === 'bhagavata' ? ['milk', 'curds'] : ['curds', 'milk'];

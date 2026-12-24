@@ -316,9 +316,9 @@ export function createSamkhya(ctx: SceneContext): WorldScene {
       if (id === 'many') many.aim(value ? 1 : 0, ctx.reducedMotion);
       apply();
     },
-    setGuesswork(shown) {
-      ghosting.aim(shown ? 1 : 0, ctx.reducedMotion);
-      bud.visible = !shown;
+    hideGuesswork(hidden) {
+      ghosting.aim(hidden ? 1 : 0, ctx.reducedMotion);
+      bud.visible = !hidden;
       apply();
     },
     readout() {

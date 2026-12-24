@@ -2,13 +2,13 @@ import { Group, Mesh, MeshBasicMaterial, Object3D, SphereGeometry, Vector3 } fro
 import type { Vector3Tuple } from 'three';
 import { Glide, lerp } from '../../stage/tween';
 import type { Label, Pickable, SceneContext, Shot, WorldScene } from '../types';
-import { globe, paintedSun } from '../sky/bodies';
-import { formatDay } from '../sky/clock';
-import { cellTargets, enamelRing, ringPoint } from '../sky/enamel';
-import type { Profile } from '../sky/enamel';
+import { globe, paintedSun } from '../shared/bodies';
+import { formatDay } from '../shared/clock';
+import { cellTargets, enamelRing, ringPoint } from '../shared/enamel';
+import type { Profile } from '../shared/enamel';
 import { division, NAKSHATRA, nakshatras } from '../sky/model';
-import { hairlines, reshape, strand, uniformsOf } from '../sky/strand';
-import type { StrandPoint } from '../sky/strand';
+import { hairlines, reshape, strand, uniformsOf } from '../shared/strand';
+import type { StrandPoint } from '../shared/strand';
 import { dateOf, FIRST_DAY, formatDate, LAST_DAY } from './dates';
 import {
   drift,
@@ -424,8 +424,8 @@ export function createMars(ctx: SceneContext): WorldScene {
         cells.place(held.value);
       }
     },
-    setGuesswork(shown) {
-      ghosting.aim(shown ? 1 : 0, ctx.reducedMotion);
+    hideGuesswork(hidden) {
+      ghosting.aim(hidden ? 1 : 0, ctx.reducedMotion);
       ghost.value = ghosting.value;
       dim(ghosting.value);
     },

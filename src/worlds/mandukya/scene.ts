@@ -246,8 +246,8 @@ export function createMandukya(ctx: SceneContext): WorldScene {
       if (state === 'fourth') ctx.flyTo(shore, 5);
       else if (leaving === 'fourth') ctx.flyTo(above, 4);
     },
-    setGuesswork(shown) {
-      ghosting.aim(shown ? 1 : 0, ctx.reducedMotion);
+    hideGuesswork(hidden) {
+      ghosting.aim(hidden ? 1 : 0, ctx.reducedMotion);
       shared.uGhost.value = ghosting.value;
     },
     readout: () => readouts[state],

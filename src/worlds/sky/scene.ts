@@ -15,10 +15,10 @@ import {
 import { pigment } from '../../stage/palette';
 import { Glide, lerp } from '../../stage/tween';
 import type { Label, Pickable, SceneContext, Shot, WorldScene } from '../types';
-import { globe, paintedSun } from './bodies';
-import { daysFromNow, formatMoment } from './clock';
-import { cellTargets, enamelRing, onCircle, ringPoint } from './enamel';
-import type { Profile } from './enamel';
+import { globe, paintedSun } from '../shared/bodies';
+import { daysFromNow, formatMoment } from '../shared/clock';
+import { cellTargets, enamelRing, onCircle, ringPoint } from '../shared/enamel';
+import type { Profile } from '../shared/enamel';
 import {
   ayanamsha,
   division,
@@ -31,7 +31,7 @@ import {
   wrap,
 } from './model';
 import type { Moment, Zero } from './model';
-import { strand } from './strand';
+import { strand } from '../shared/strand';
 
 type View = 'above' | 'inside';
 
@@ -409,12 +409,12 @@ export function createSky(ctx: SceneContext): WorldScene {
       }
       captions();
     },
-    setGuesswork(shown) {
-      ghosting.aim(shown ? 1 : 0, ctx.reducedMotion);
+    hideGuesswork(hidden) {
+      ghosting.aim(hidden ? 1 : 0, ctx.reducedMotion);
       ghost.value = ghosting.value;
-      buds.visible = !shown;
+      buds.visible = !hidden;
       colored.forEach((line, i) => {
-        line.material.uniforms.uStrength!.value = strengths[i]! * (shown ? 0.7 : 1);
+        line.material.uniforms.uStrength!.value = strengths[i]! * (hidden ? 0.7 : 1);
       });
     },
     readout() {

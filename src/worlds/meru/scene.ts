@@ -529,8 +529,8 @@ export function createMeru(ctx: SceneContext): WorldScene {
         frameUp();
       }
     },
-    setGuesswork(shown) {
-      ghosting.aim(shown ? 1 : 0, ctx.reducedMotion);
+    hideGuesswork(hidden) {
+      ghosting.aim(hidden ? 1 : 0, ctx.reducedMotion);
       showGuesswork();
     },
     readout() {

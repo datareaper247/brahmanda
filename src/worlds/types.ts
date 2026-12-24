@@ -69,7 +69,7 @@ export interface Pickable {
 /** What a scene gets from the app. */
 export interface SceneContext {
   reducedMotion: boolean;
-  /** 1 on desktop, lower on small or slow devices. Scale instance and segment counts by it. */
+  /** 1 on desktop, lower on small screens. Scale instance and segment counts by it. */
   detail: number;
   /** Move the camera. Scenes call this when a control changes the scale of things. */
   flyTo(shot: Shot, seconds?: number): void;
@@ -81,7 +81,7 @@ export interface WorldScene {
   pickables: Pickable[];
   set(id: string, value: ControlValue): void;
   /** Ghost everything that is our choice, and leave what the text states. */
-  setGuesswork(shown: boolean): void;
+  hideGuesswork(hidden: boolean): void;
   /** One or two plain sentences describing the current state. Also read by screen readers. */
   readout(): string;
   update(dt: number, elapsed: number): void;

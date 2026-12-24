@@ -1,5 +1,5 @@
 import type { World } from '../types';
-import { daysFromNow, formatMoment } from './clock';
+import { daysFromNow, formatMoment } from '../shared/clock';
 
 export const sky: World = {
   id: 'sky',

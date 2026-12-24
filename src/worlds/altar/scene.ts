@@ -425,7 +425,7 @@ export function createAltar(ctx: SceneContext): WorldScene {
     uGhost.value = ghosting.value;
     uShow.value = 1 - ghosting.value;
     atmosphere.visible = earth.visible = dusk.visible = plain.visible = ghosting.value < 0.999;
-    grass.visible = hearth.visible = ghosting.value < 0.5;
+    grass.visible = hearth.visible = fireTarget.visible = ghosting.value < 0.5;
   }
 
   placePiece();
@@ -450,8 +450,8 @@ export function createAltar(ctx: SceneContext): WorldScene {
         showCord();
       }
     },
-    setGuesswork(shown) {
-      ghosting.aim(shown ? 1 : 0, ctx.reducedMotion);
+    hideGuesswork(hidden) {
+      ghosting.aim(hidden ? 1 : 0, ctx.reducedMotion);
       showGuesswork();
     },
     readout() {
