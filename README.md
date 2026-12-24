@@ -16,6 +16,10 @@ called **Hide the guesswork**. Turn it on and most of what I had to
 make up drops away: colours, scenery, relative sizes. Every world also lists its sources line by
 line.
 
+| As drawn                                                                  | Guesswork hidden                                                 |
+| ------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| ![A lotus of coloured petals over a woven cloth](docs/images/samkhya.jpg) | ![The same lotus as bare outlines](docs/images/samkhya-bare.jpg) |
+
 ## The worlds
 
 | World       | What it shows                                                                               |
@@ -29,6 +33,8 @@ line.
 | **Om**      | Waking, dreaming and deep sleep as the sounds of one syllable, and a fourth with no sound.  |
 
 There's also a short guided journey through all seven.
+
+![Inside the Moon's wheel, facing the Moon](docs/images/sky.jpg)
 
 ## Running it
 
