@@ -12,21 +12,32 @@ export class Tanpura {
   private timer = 0;
   private step = 0;
 
+  /** Between the click and the first note. */
+  private starting = false;
+
   get playing() {
     return this.timer !== 0;
   }
 
   async start() {
-    if (this.playing) return;
+    if (this.playing || this.starting) return;
+    this.starting = true;
     if (!this.context) {
       this.context = new AudioContext();
       this.output = this.context.createGain();
       this.output.gain.value = 0;
       this.output.connect(this.context.destination);
-      this.notes = strings.map((f) => pluck(this.context!, f));
+      const made = new Map<number, AudioBuffer>();
+      for (const f of new Set(strings)) {
+        made.set(f, pluck(this.context, f));
+        // Let the page breathe between strings.
+        await new Promise((resolve) => setTimeout(resolve));
+      }
+      this.notes = strings.map((f) => made.get(f)!);
     }
     await this.context.resume();
     this.output!.gain.setTargetAtTime(0.16, this.context.currentTime, 1.2);
+    this.starting = false;
     this.next();
     this.timer = window.setInterval(() => this.next(), 1350);
   }
@@ -47,7 +58,7 @@ export class Tanpura {
 
 function pluck(context: AudioContext, frequency: number) {
   const seconds = 7;
-  const rate = context.sampleRate;
+  const rate = 22_050; // nothing here goes above 6 kHz
   const buffer = context.createBuffer(1, seconds * rate, rate);
   const data = buffer.getChannelData(0);
   const partials = Math.min(26, Math.floor(6000 / frequency));

@@ -10,7 +10,10 @@ export function fromParam(control: Control, raw: string | undefined): ControlVal
       return raw === '1' ? true : raw === '0' ? false : control.initial;
     case 'range': {
       const n = raw.trim() === '' ? NaN : Number(raw);
-      return Number.isFinite(n) ? Math.min(control.max, Math.max(control.min, n)) : control.initial;
+      if (!Number.isFinite(n)) return control.initial;
+      const { min, max, step } = control;
+      const snapped = min + Math.round((n - min) / step) * step;
+      return Number(Math.min(max, Math.max(min, snapped)).toFixed(6));
     }
   }
 }

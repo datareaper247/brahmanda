@@ -10,6 +10,7 @@ describe('router', () => {
   it('treats an empty or broken hash as something sensible', () => {
     expect(parse('')).toEqual({ page: 'home' });
     expect(parse('#/journey/abc')).toEqual({ page: 'journey', stop: 1 });
+    expect(parse('#/journey/2.7')).toEqual({ page: 'journey', stop: 2 });
     expect(parse('#/journey/-4')).toEqual({ page: 'journey', stop: 1 });
   });
 });

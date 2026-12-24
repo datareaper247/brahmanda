@@ -4,7 +4,7 @@ import type { Stop } from './journey/stops';
 import { format, parse } from './router';
 import type { Route } from './router';
 import { Tanpura } from './sound/tanpura';
-import { Stage } from './stage/stage';
+import { isShown, Stage } from './stage/stage';
 import { el } from './ui/dom';
 import { renderControl, renderSources } from './ui/panel';
 import { worlds } from './worlds';
@@ -44,6 +44,7 @@ export class App {
   private framing: { shot: Shot } = { shot: homeShot };
   /** Goes up on every navigation, so a slow load can tell it has been overtaken. */
   private visit = 0;
+  private saving = 0;
 
   constructor(private readonly root: HTMLElement) {}
 
@@ -113,6 +114,8 @@ export class App {
 
   private async go(route: Route) {
     const visit = ++this.visit;
+    clearTimeout(this.saving);
+    const first = visit === 1;
     if (this.drawer.open) this.drawer.close();
     this.showNote(null);
     document.body.dataset.page = route.page;
@@ -124,6 +127,7 @@ export class App {
       const world = worlds.find((w) => w.id === stop.world)!;
       this.renderStop(index);
       this.mark(null);
+      if (!first) this.focusHeading();
       await this.open(world, stop.set ?? {}, stop.shot ?? world.shot, visit);
       if (visit === this.visit) this.stage?.flyTo(stop.shot ?? world.shot, 3);
       return;
@@ -135,12 +139,14 @@ export class App {
       return;
     }
     const params = route.page === 'world' ? route.params : {};
+    if (params.bare) this.guesswork = params.bare === '1';
     const values = Object.fromEntries(
       world.controls.map((c) => [c.id, fromParam(c, params[c.id])]),
     );
     if (route.page === 'home') this.renderHome();
     else this.renderWorld(world, values);
     this.mark(route.page === 'home' ? null : world.id);
+    if (!first) this.focusHeading();
     const shot = route.page === 'home' ? homeShot : null;
     await this.open(world, values, shot, visit);
     // The world may have been on stage already, for another page.
@@ -160,6 +166,10 @@ export class App {
     this.values = { ...defaults, ...values };
     if (!this.stage) return;
     if (this.world !== world) {
+      // Controls must not reach the old scene while the new one loads.
+      this.world = null;
+      this.scene = null;
+      this.showReadout();
       const stage = this.stage;
       const framing = { shot: world.shot };
       const scene = await world.load({
@@ -171,10 +181,10 @@ export class App {
         },
       });
       if (visit !== this.visit) return scene.dispose();
+      for (const [id, value] of Object.entries(this.values)) scene.set(id, value);
+      scene.hideGuesswork(this.guesswork);
       this.world = world;
       this.framing = framing;
-      for (const [id, value] of Object.entries(this.values)) scene.set(id, value);
-      scene.setGuesswork(this.guesswork);
       this.scene = scene;
       this.showReadout();
       await stage.show(scene, shot ?? framing.shot, {
@@ -195,6 +205,14 @@ export class App {
       portrait ? 0 : home ? innerWidth * 0.24 : Math.min(440, innerWidth * 0.36),
       portrait ? innerHeight * 0.48 : 0,
     );
+  }
+
+  /** Following a link inside the panel removes it, which would drop focus back to the top. */
+  private focusHeading() {
+    if (document.activeElement !== document.body) return;
+    const heading = this.panel.querySelector('h1');
+    heading?.setAttribute('tabindex', '-1');
+    heading?.focus({ preventScroll: true });
   }
 
   private mark(id: string | null) {
@@ -238,7 +256,8 @@ export class App {
       this.guesswork,
       (value) => {
         this.guesswork = Boolean(value);
-        this.scene?.setGuesswork(this.guesswork);
+        this.scene?.hideGuesswork(this.guesswork);
+        this.remember(world);
       },
     );
     const sources = el('button', { type: 'button', className: 'link' }, 'Where this comes from');
@@ -250,10 +269,31 @@ export class App {
       el('p', { className: 'question' }, world.question),
       el('div', { className: 'controls' }, ...controls),
       this.readout,
-      el('details', {}, el('summary', {}, 'More about this world'), el('p', {}, world.intro)),
+      this.renderMore(world),
       el('div', { className: 'evidence-row' }, guess, sources),
     );
     this.panel.scrollTop = 0;
+  }
+
+  /** The introduction, and in words everything that can be tapped in the scene. */
+  private renderMore(world: World) {
+    const parts = el('dl', {});
+    const more = el(
+      'details',
+      {},
+      el('summary', {}, 'More about this world'),
+      el('p', {}, world.intro),
+      parts,
+    );
+    more.addEventListener('toggle', () => {
+      const shown = more.open ? (this.scene?.pickables ?? []) : [];
+      parts.replaceChildren(
+        ...shown
+          .filter((p) => isShown(p.object))
+          .flatMap((p) => [el('dt', {}, p.name), el('dd', {}, p.detail)]),
+      );
+    });
+    return more;
   }
 
   private renderStop(index: number) {
@@ -261,7 +301,7 @@ export class App {
     const last = index === stops.length - 1;
     this.panel.replaceChildren(
       el('p', { className: 'progress' }, `${index + 1} of ${stops.length}`),
-      el('h1', { tabIndex: -1 }, stop.title),
+      el('h1', {}, stop.title),
       el('p', { className: 'telling' }, stop.text),
       ...(stop.locus ? [el('p', { className: 'locus' }, stop.locus)] : []),
       el(
@@ -283,7 +323,12 @@ export class App {
     for (const c of world.controls) {
       if (this.values[c.id] !== c.initial) params[c.id] = toParam(this.values[c.id]!);
     }
-    history.replaceState(null, '', format({ page: 'world', id: world.id, params }));
+    if (this.guesswork) params.bare = '1';
+    // Safari limits how often the address may change, and sliders fire a lot.
+    clearTimeout(this.saving);
+    this.saving = window.setTimeout(() => {
+      history.replaceState(null, '', format({ page: 'world', id: world.id, params }));
+    }, 200);
   }
 
   private showReadout() {

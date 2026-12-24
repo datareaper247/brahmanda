@@ -67,7 +67,7 @@ export const stops: Stop[] = [
     set: { day: 0, view: 'sun' },
     shot: { position: [0, 7.2, 9.4], target: [0, 0.6, -2.3] },
     title: 'A planet that turns back',
-    text: 'In January 2027 Mars will stop against the stars and run backwards until April. Sanskrit astronomers called this vakra, crooked. The view from outside shows why: Earth is overtaking.',
+    text: 'In January 2027 Mars stops against the stars, then runs backwards until April. Sanskrit astronomers called this vakra, crooked. The view from outside shows why: Earth is overtaking.',
     locus: 'Sūrya Siddhānta 2.12–13. The Sun-centred view is modern.',
   },
   {

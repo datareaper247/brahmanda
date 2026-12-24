@@ -254,6 +254,15 @@ body:not([data-page='world']) .hint,
   border-top: 1px solid var(--line);
 }
 
+.panel dl {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+.panel dd {
+  margin: 0 0 0.5rem;
+  color: var(--shell-dim);
+}
+
 [data-page='home'] main {
   width: min(34rem, 100vw - 2 * var(--edge));
 }

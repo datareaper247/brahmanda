@@ -16,6 +16,7 @@ const choice: Control = {
 
 it('clamps numbers and ignores junk', () => {
   expect(fromParam(range, '99')).toBe(10);
+  expect(fromParam(range, '2.6')).toBe(3);
   expect(fromParam(range, '')).toBe(4);
   expect(fromParam(range, 'NaN')).toBe(4);
   expect(fromParam(range, undefined)).toBe(4);
