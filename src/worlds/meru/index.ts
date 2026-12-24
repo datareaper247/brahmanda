@@ -92,12 +92,12 @@ export const meru: World = {
     },
     {
       evidence: 'derived',
-      text: 'The land adds up. From Meru’s axis south to the shore is 8,000 of mountain, four regions of 9,000 and three ranges of 2,000. That makes 50,000, exactly half of 100,000.',
+      text: 'The land adds up. From Meru’s axis south to the shore is 8,000 of mountain, four regions of 9,000 and three ranges of 2,000. That makes 50,000, exactly half of 100,000. It counts Meru at its stated 16,000. With straight sides it would be a little wider at the ground.',
       sources: ['vp-land', 'vp-jambu'],
     },
     {
-      evidence: 'derived',
-      text: 'A cone of the same height with ordinary slopes of 30 degrees would be about 291,000 yojanas wide at the ground, nearly three times the width of the continent.',
+      evidence: 'choice',
+      text: 'The comparison is a cone of the same height with slopes of 30 degrees. We picked the angle. It comes to about 291,000 yojanas wide at the ground, nearly three times the width of the continent.',
     },
     {
       evidence: 'choice',
@@ -105,7 +105,7 @@ export const meru: World = {
     },
     {
       evidence: 'choice',
-      text: 'Everything with a stated size is drawn to one scale. The text gives no width for the four propping mountains, doesn’t say whether the trees’ 1,100 is height or spread, no height for the cities and no width for the rivers, so those are guesses. The ranges are cut off at the shore.',
+      text: 'Everything with a stated size is drawn to one scale. The text gives no width for the four propping mountains, doesn’t say whether the trees’ 1,100 is height or spread, no height for the cities and no width for the rivers, so those are guesses. The ranges are given as 100,000, 90,000 and 80,000 long. That doesn’t fit inside a round continent, so here they stop at the shore.',
     },
   ],
   controls: [

@@ -4,10 +4,10 @@ export const rings: World = {
   id: 'rings',
   title: 'Seven continents, seven oceans',
   short: 'Rings',
-  native: 'सप्तद्वीपाः',
-  question: 'What if the world were a set of rings, each twice as wide as the last?',
+  native: 'सप्त द्वीपाः',
+  question: 'What if the world were a set of rings, each continent twice as wide as the last?',
   intro:
-    'The Purāṇas describe a flat, circular earth. Mount Meru stands at the centre. Around it lie seven ring-shaped continents, and between them oceans of salt water, sugarcane juice, liquor, ghee, milk, curds and fresh water. Two of the texts disagree about the order. Switch between them and watch the fifth and sixth oceans.',
+    'The Purāṇas describe a flat, circular earth. Mount Meru stands at the centre of a round continent, and six more continents lie around that one as rings. Each has its own ocean: salt water, sugarcane juice, liquor, ghee, milk, curds and fresh water. Two of the texts disagree about the order. Switch between them and watch the fifth and sixth oceans.',
   sources: [
     {
       id: 'bhp-5.20',
@@ -35,7 +35,7 @@ export const rings: World = {
     {
       evidence: 'text',
       text: 'Seven continents surround Meru, each enclosed by an ocean of its own breadth.',
-      sources: ['bhp-5.20', 'vp-2.2'],
+      sources: ['bhp-5.20', 'vp-2.2', 'vp-2.4'],
     },
     {
       evidence: 'text',

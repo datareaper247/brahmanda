@@ -58,7 +58,7 @@ export const sky: World = {
     },
     {
       evidence: 'choice',
-      text: 'The starry zero point is the Lahiri value, taken as 23.853° at the start of 2000 and moved with precession. That is good to about a hundredth of a degree. Other traditions use other values, and near a boundary the nakṣatra can differ.',
+      text: 'The starry zero point is the Lahiri value, taken as 23.857° at the start of 2000 and moved with precession. That is good to about a hundredth of a degree. Other traditions use other values, and near a boundary the nakṣatra can differ.',
     },
     {
       evidence: 'choice',

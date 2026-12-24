@@ -13,7 +13,7 @@ export const mandukya: World = {
   native: 'माण्डूक्योपनिषद्',
   question: 'What do waking, dreaming and deep sleep have in common with three letters?',
   intro:
-    'The Māṇḍūkya Upaniṣad is twelve short passages long. It takes the sound Om apart into A, U and M, and matches each with a state everyone knows: waking, dreaming, deep sleep. Then it speaks of a fourth, which has no letter, and says only what it is not. The shapes here are pictures of an idea. They don’t show sound waves, brains or anything measured.',
+    'The Māṇḍūkya Upaniṣad is twelve short passages long. It takes the sound Om apart into A, U and M, and matches each with a state everyone knows: waking, dreaming, deep sleep. Then it speaks of a fourth, which has no letter. It says mostly what the fourth is not, then calls it peaceful, auspicious and nondual, and says that it is the Self. The shapes here are pictures of an idea. They don’t show sound waves, brains or anything measured.',
   sources: [
     { ...gretil, id: 'mu-1', locus: '1–2, 8' },
     { ...gretil, id: 'mu-waking', locus: '3 and 9' },
@@ -51,12 +51,12 @@ export const mandukya: World = {
     },
     {
       evidence: 'text',
-      text: 'The fourth does not know inward, outward or both. It is unseen, ungraspable, unthinkable and has no marks. It has no letter.',
+      text: 'The fourth does not know inward, outward or both. It is unseen, ungraspable and unthinkable. It is peaceful, auspicious and nondual. It is the Self, and it is to be known. It has no letter.',
       sources: ['mu-fourth', 'ross'],
     },
     {
-      evidence: 'text',
-      text: 'The verses don’t list the nineteen mouths. Commentators count five senses, five organs of action, five vital breaths and four inner faculties.',
+      evidence: 'derived',
+      text: 'The verses don’t list the nineteen mouths. A common explanation counts five senses, five organs of action, five vital breaths and four inner faculties.',
       sources: ['ross'],
     },
     {

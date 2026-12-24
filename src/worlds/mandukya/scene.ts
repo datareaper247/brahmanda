@@ -60,7 +60,10 @@ const fieldNotes: Record<StateId, [name: string, detail: string]> = {
   waking: ['Waking', 'Verse 3. Awareness turned outward. The self here is called Vaiśvānara.'],
   dreaming: ['Dreaming', 'Verse 4. Awareness turned inward. The self here is called Taijasa.'],
   sleep: ['Deep sleep', 'Verse 5. All of it one, undivided. The self here is called Prājña.'],
-  fourth: ['The fourth', 'Verse 7 gives it no name, only a number.'],
+  fourth: [
+    'The fourth',
+    'Verse 7 says it is peaceful, auspicious and nondual, and that it is the Self.',
+  ],
 };
 
 /** A disc or ring as (cos, across, sin). The vertex shaders give it its real shape. */
@@ -268,6 +271,6 @@ export function createMandukya(ctx: SceneContext): WorldScene {
 const letterDetail: Record<StateId, string> = {
   waking: 'Verse 9 matches it with waking. It is the first sound, as waking is the first quarter.',
   dreaming: 'Verse 10 matches it with dreaming. It stands between the other two.',
-  sleep: 'Verse 11 matches it with deep sleep. The sound closes and the others merge into it.',
+  sleep: 'Verse 11 matches it with deep sleep. It explains the link by measuring and by merging.',
   fourth: '',
 };

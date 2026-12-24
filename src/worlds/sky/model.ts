@@ -67,7 +67,7 @@ const CENTURY = 36_525 * 86_400_000;
  */
 export function ayanamsha(date: Date) {
   const t = (date.getTime() - J2000) / CENTURY;
-  return 23.853 + (5028.796195 * t + 1.1054348 * t * t) / 3600;
+  return 23.857 + (5028.796195 * t + 1.1054348 * t * t) / 3600;
 }
 
 export interface Moment {

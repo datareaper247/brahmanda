@@ -16,7 +16,7 @@ export const samkhya: World = {
   native: 'साङ्ख्यम्',
   question: 'If you took experience apart, how many pieces would there be?',
   intro:
-    'The Sāṃkhyakārikā answers twenty-five. One is unmanifest nature, prakṛti. Intellect comes out of it, then the sense of “I”, then the mind, the senses, the capacities of action, and the elements. The last is puruṣa, a witness that takes no part. This is an argument about what experience is made of, so the flower here is a diagram of it. It doesn’t map a body or a physical universe.',
+    'The Sāṃkhyakārikā answers twenty-five. One is unmanifest nature, prakṛti. Intellect comes out of it, then the sense of “I”, then the mind, the senses, the capacities of action, and the elements. The last is puruṣa, a witness that takes no part. The text begins with suffering and how to end it, and offers this list as what there is to know. Reading the list as the parts of experience is a modern emphasis. The flower is a diagram. It isn’t a picture of a body.',
   sources: [
     karika('sk-3', 'kārikā 3'),
     karika('sk-gunas', 'kārikās 12–13, 16'),

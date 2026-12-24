@@ -48,7 +48,7 @@ export const altar: World = {
     },
     {
       evidence: 'derived',
-      text: 'The corner is square because the two parts of the stretched cord are 15 and 39, and 15² + 36² = 39².',
+      text: 'The west side is square to the centre line because the two parts of the stretched cord are 15 and 39, and 15² + 36² = 39².',
       sources: ['ap-5.2'],
     },
     {
@@ -74,7 +74,7 @@ export const altar: World = {
     {
       kind: 'toggle',
       id: 'cord',
-      label: 'Stretch the cord that squares the corner',
+      label: 'Stretch the cord that finds the corner',
       initial: false,
     },
   ],

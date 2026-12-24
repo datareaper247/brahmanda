@@ -7,7 +7,7 @@ export interface Quarter {
   id: StateId;
   /** The part of Om it is matched with. The fourth is matched with none. */
   letter: 'A' | 'U' | 'M' | null;
-  /** What the text calls the self in this state. The fourth is given no name. */
+  /** What the text calls the self in this state. The fourth gets no such title. */
   self: string | null;
   /** Verse on the state, and verse on its part of Om. */
   verses: [state: number, sound: number];

@@ -212,7 +212,7 @@ export class App {
       el(
         'p',
         { className: 'lede' },
-        'The universe as Sanskrit texts describe it. Mountains wider at the top than the base, oceans of milk, a sky counted by the Moon.',
+        'The universe as Sanskrit texts describe it. A mountain wider at the top than the base, oceans of milk, a sky counted by the Moon.',
       ),
       el(
         'div',
@@ -324,7 +324,7 @@ export class App {
       el(
         'p',
         {},
-        'Every scene is built from named passages. To draw a thing in 3D you also have to decide a great deal the passages leave open, so each world lists what the text says, what follows from it, and what we chose. “Hide the guesswork” strips the scene back to the first two.',
+        'Every scene is built from named passages. To draw a thing in 3D you also have to decide a great deal the passages leave open, so each world lists what the text says, what follows from it, and what we chose. “Hide the guesswork” takes out most of what we chose, and each world says what stays.',
       ),
       el(
         'p',

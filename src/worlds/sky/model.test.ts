@@ -68,7 +68,7 @@ describe('the Moon’s calendar', () => {
   it('drifts the starry zero by a degree in about 72 years', () => {
     const start = ayanamsha(new Date(Date.UTC(2000, 0, 1, 12)));
     const later = ayanamsha(new Date(Date.UTC(2071, 7, 1)));
-    expect(start).toBeCloseTo(23.853, 6);
+    expect(start).toBeCloseTo(23.857, 6);
     expect(later - start).toBeCloseTo(1, 2);
   });
 

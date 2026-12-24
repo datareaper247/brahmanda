@@ -22,7 +22,7 @@ export const stops: Stop[] = [
     world: 'rings',
     shot: { position: [0, 7.6, 12.6], target: [0, 0, 0] },
     title: 'Seven lands, seven seas',
-    text: 'Past the salt sea is another continent, bent into a ring. Past that, a sea of sugarcane juice. It goes on like this seven times, through liquor, ghee, milk and curds, and ends in fresh water.',
+    text: 'Past the salt sea is another continent, bent into a ring. Past that, a sea of sugarcane juice. There are six rings of land in all, with liquor, ghee, milk and curds between them and fresh water outside.',
     locus: 'Bhāgavata Purāṇa 5.20',
   },
   {
@@ -30,8 +30,8 @@ export const stops: Stop[] = [
     set: { scale: 'doubling' },
     shot: { position: [0, 13, 9.5], target: [0, 0, 0] },
     title: 'Now at full size',
-    text: 'Each ring is twice as wide as the one before. Drawn that way, the whole of our continent, India included, is the speck in the middle.',
-    locus: 'Bhāgavata Purāṇa 5.20',
+    text: 'Each continent is twice as wide as the one before, and its ocean is as wide as it is. Drawn that way, the whole of our continent, India included, is the speck in the middle.',
+    locus: 'Bhāgavata Purāṇa 5.16 and 5.20',
   },
   {
     world: 'meru',
@@ -97,7 +97,7 @@ export const stops: Stop[] = [
     set: { stage: 1 },
     shot: { position: [0, 0.6, 9.5], target: [0, -3.4, 0] },
     title: 'Turn around',
-    text: 'So far we’ve looked outward. The Sāṃkhya philosophers asked what experience itself is made of. They start with prakṛti, nature before anything has appeared in it, woven from three strands.',
+    text: 'So far we’ve looked outward. The Sāṃkhya philosophers asked what a person and a world are made of, and how suffering ends. They start with prakṛti, nature before anything has appeared in it, woven from three strands.',
     locus: 'Sāṃkhyakārikā 3 and 12–16',
   },
   {
@@ -113,8 +113,8 @@ export const stops: Stop[] = [
     set: { state: 'waking' },
     shot: { position: [0, 12.6, 8.8], target: [0, -0.3, 0] },
     title: 'One syllable',
-    text: 'The Māṇḍūkya Upaniṣad finds all of this in the word Om. The A is waking, when attention points outward.',
-    locus: 'Māṇḍūkya Upaniṣad 3 and 9',
+    text: 'The Māṇḍūkya Upaniṣad says that Om is everything. The A is waking, when attention points outward.',
+    locus: 'Māṇḍūkya Upaniṣad 1, 3 and 9',
   },
   {
     world: 'mandukya',
@@ -137,7 +137,7 @@ export const stops: Stop[] = [
     set: { state: 'fourth' },
     shot: { position: [0, 1.5, 15], target: [0, 1.7, 0] },
     title: 'And then',
-    text: 'The text says there is a fourth. It has no letter.',
+    text: 'The text says there is a fourth. It has no letter. It is peaceful, and it is the Self.',
     locus: 'Māṇḍūkya Upaniṣad 7 and 12',
   },
 ];

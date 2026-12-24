@@ -464,7 +464,7 @@ export function createAltar(ctx: SceneContext): WorldScene {
             ? `The two parts now make a rectangle, 36 by 27. Its area is ${kept + cut}, the same as before.`
             : `The piece in the air is ${cut}. What is left on the ground is ${kept}. Together they are still ${kept + cut}.`;
       return cordShown
-        ? `${sum} The blue cord, pulled tight at its 15 mark, sets the south-west corner at a right angle.`
+        ? `${sum} The blue cord, pulled tight at its 15 mark, finds the south-west corner. The right angle is at the west peg.`
         : sum;
     },
     update(dt, elapsed) {
