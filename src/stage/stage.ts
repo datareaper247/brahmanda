@@ -18,7 +18,7 @@ import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
 import type { Label, Pickable, Shot, WorldScene } from '../worlds/types';
 import { createBackdrop } from './backdrop';
-import { ease, Glide } from './tween';
+import { clamp, ease, Glide } from './tween';
 
 interface Flight {
   fromPosition: Vector3;
@@ -238,14 +238,17 @@ export class Stage {
   private placeLabels() {
     const { clientWidth: w, clientHeight: h } = this.canvas;
     const taken: { x: number; y: number; half: number }[] = [];
+    // Labels stay clear of the text panel and of the screen's edges.
+    const left = this.inset.left;
     for (const [label, node] of this.labelNodes) {
       if (node.textContent !== label.text) node.textContent = label.text;
       label.anchor.getWorldPosition(this.projected).project(this.camera);
       const { x, y, z } = this.projected;
-      const px = ((x + 1) / 2) * w;
+      const half = node.offsetWidth / 2 + 6;
+      const at = ((x + 1) / 2) * w;
+      const px = clamp(at, half, w - half);
       const py = ((1 - y) / 2) * h;
-      const half = node.offsetWidth / 2 + 4;
-      const inView = z < 1 && Math.abs(x) < 1 && Math.abs(y) < 0.97;
+      const inView = z < 1 && Math.abs(x) < 1 && at > left && py > 64 && py < h - 56;
       const clash = taken.some(
         (t) => Math.abs(t.y - py) < 20 && Math.abs(t.x - px) < t.half + half,
       );

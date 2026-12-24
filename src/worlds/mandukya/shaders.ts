@@ -294,7 +294,7 @@ export const waterFragment = /* glsl */ `
     // Reflections in still water stretch a little towards the viewer.
     float star = bright * (1.0 - smoothstep(0.2, 1.1, length(d * vec2(1.0, 0.7)) / w));
     float graze = pow(max(0.0, 1.0 - up.y), 9.0);
-    vec3 col = vec3(0.003, 0.004, 0.009) + graze * vec3(0.017, 0.021, 0.052) + star * vec3(0.55, 0.64, 0.82) * 0.6;
+    vec3 col = vec3(0.003, 0.004, 0.009) + graze * vec3(0.03, 0.04, 0.095) + star * vec3(0.55, 0.64, 0.82) * 0.6;
     float far = smoothstep(58.0, 14.0, length(vWorld.xz));
     gl_FragColor = vec4(col, far * uState.w * uState.w * (1.0 - uGhost));
   }`;

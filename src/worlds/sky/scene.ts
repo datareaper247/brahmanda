@@ -281,7 +281,7 @@ export function createSky(ctx: SceneContext): WorldScene {
   function captions() {
     const nakshatra = division(settled.moon, NAKSHATRA, starZero());
     const rashi = division(settled.moon, RASHI, starZero());
-    const { tithi } = reckon(settled.elongation);
+    const { tithi, day, paksha } = reckon(settled.elongation);
     nakshatraRing.material.uniforms.uActive!.value = nakshatra;
     rashiRing.material.uniforms.uActive!.value = rashi;
 
@@ -296,7 +296,7 @@ export function createSky(ctx: SceneContext): WorldScene {
     });
     names.rashi.text = rashis[rashi]![0];
     names.rashi.anchor.position.set(...onCircle((rashi + 0.5) * RASHI, 4.2, 0.12));
-    names.tithi.text = `Tithi ${tithi}`;
+    names.tithi.text = `${paksha === 'śukla' ? 'Bright' : 'Dark'} half, tithi ${day}`;
     names.tithi.anchor.position.set(...onCircle((tithi - 0.5) * 12, 2.7, 0.15));
   }
 

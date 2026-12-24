@@ -69,7 +69,7 @@ export const mars: World = {
       min: FIRST_DAY,
       max: LAST_DAY,
       step: 1,
-      initial: 62,
+      initial: 0,
       format: formatDate,
     },
     {
@@ -77,7 +77,7 @@ export const mars: World = {
       id: 'view',
       label: 'What stands still',
       options: [
-        { value: 'sun', label: 'The Sun, from above' },
+        { value: 'sun', label: 'The Sun' },
         { value: 'earth', label: 'The Earth' },
       ],
       initial: 'sun',

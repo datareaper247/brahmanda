@@ -71,6 +71,7 @@ export class App {
       ),
       this.main,
       this.note,
+      el('p', { className: 'hint' }, 'Drag to turn. Tap something to see what it is.'),
       this.nav,
       this.drawer,
     );

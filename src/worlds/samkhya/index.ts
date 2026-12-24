@@ -101,7 +101,7 @@ export const samkhya: World = {
     {
       kind: 'choice',
       id: 'strand',
-      label: 'Follow one guṇa',
+      label: 'Follow one strand (guṇa)',
       options: [
         { value: 'all', label: 'All' },
         { value: 'sattva', label: 'Sattva' },

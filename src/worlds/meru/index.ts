@@ -44,7 +44,7 @@ export const meru: World = {
     {
       id: 'vp-wilson',
       work: 'Viṣṇu Purāṇa',
-      locus: '2.2',
+      locus: '2.2 (Wilson)',
       edition: 'H. H. Wilson’s English translation, 1840',
       url: 'https://sacred-texts.com/hin/vp/vp059.htm',
     },

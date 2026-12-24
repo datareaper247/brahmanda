@@ -98,10 +98,9 @@ a {
   white-space: nowrap;
   font-size: 0.9375rem;
   line-height: 1.2;
-  text-shadow:
-    0 0 4px var(--lampblack),
-    0 0 10px var(--lampblack),
-    0 0 2px var(--lampblack);
+  padding: 0.05rem 0.4rem;
+  border-radius: 4px;
+  background: rgb(11 10 16 / 0.58);
   transition: opacity 0.25s;
 }
 .label-minor {
@@ -224,6 +223,19 @@ main {
 }
 .panel details p {
   padding-bottom: 0.75rem;
+}
+.hint {
+  position: fixed;
+  z-index: 1;
+  right: var(--edge);
+  bottom: 4.2rem;
+  color: var(--shell-dim);
+  font-size: 0.9375rem;
+  pointer-events: none;
+}
+body:not([data-page='world']) .hint,
+.note:not([hidden]) ~ .hint {
+  display: none;
 }
 .evidence-row {
   display: flex;
@@ -491,6 +503,9 @@ input[type='range'] {
   font-size: 0.9375rem;
 }
 
+.no-webgl .hint {
+  display: none;
+}
 .no-webgl .stage {
   background: radial-gradient(circle at 70% 45%, #2b2140, var(--lampblack) 60%);
 }
@@ -535,9 +550,51 @@ input[type='range'] {
     min-height: 0;
     margin-top: 0.8rem;
   }
+  /* The two buttons that explain a scene stay in reach while the rest scrolls. */
+  .evidence-row {
+    position: sticky;
+    bottom: 0;
+    flex-wrap: nowrap;
+    gap: 0.75rem;
+    font-size: 0.9375rem;
+    background: #0c0b11;
+  }
+  .hint {
+    inset: 4.2rem auto auto var(--edge);
+  }
+  .worlds {
+    gap: 0;
+  }
+  .worlds a {
+    padding-inline: 0.55rem;
+  }
   .note {
     inset: 4.5rem var(--edge) auto;
     max-width: none;
+  }
+}
+
+/* Laptops, where the longest panels would otherwise scroll */
+@media (min-height: 481px) and (max-height: 800px) and (min-aspect-ratio: 85/100) {
+  main {
+    inset-block: 4.25rem 4rem;
+  }
+  body:not([data-page='home']) .panel h1 {
+    font-size: 2rem;
+  }
+  .controls {
+    gap: 0.4rem;
+    margin-top: 0.9rem;
+  }
+  .readout {
+    min-height: 3em;
+    margin-top: 0.6rem;
+  }
+  .panel summary {
+    padding: 0.3rem 0;
+  }
+  input[type='range'] {
+    height: 32px;
   }
 }
 
@@ -545,9 +602,14 @@ input[type='range'] {
 @media (max-height: 480px) and (min-aspect-ratio: 85/100) {
   main {
     inset-block: 3.6rem 3.4rem;
+    width: min(20rem, 44vw);
+  }
+  .native,
+  .question {
+    display: none;
   }
   .panel h1 {
-    font-size: 1.5rem;
+    font-size: 1.375rem;
   }
   [data-page='home'] .panel h1 {
     font-size: 3rem;
@@ -555,6 +617,23 @@ input[type='range'] {
   .lede {
     margin-top: 0.5rem;
     font-size: 1rem;
+  }
+  .telling {
+    margin-top: 0.4rem;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  .locus {
+    margin-top: 0.3rem;
+    font-size: 0.8125rem;
+  }
+  .controls {
+    gap: 0.4rem;
+    margin-top: 0.5rem;
+  }
+  .readout {
+    min-height: 0;
+    margin-top: 0.4rem;
   }
   .actions {
     margin-top: 0.75rem;

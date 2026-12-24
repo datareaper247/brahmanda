@@ -169,7 +169,7 @@ export function createRings(ctx: SceneContext): WorldScene {
       map: glowTexture(),
       blending: AdditiveBlending,
       depthWrite: false,
-      opacity: 0.75,
+      opacity: 0.5,
     }),
   );
   halo.scale.setScalar(4.6);
@@ -264,6 +264,8 @@ export function createRings(ctx: SceneContext): WorldScene {
     }
     lamp.scale.setScalar(lerp(1, 0.16, spread.value));
     light.intensity = lerp(26, 3, spread.value);
+    // At true widths the inner rings crowd under the lamp and would burn out.
+    for (const ring of rings) ring.material.uniforms.uGlow!.value = lerp(1, 0.45, spread.value);
   }
 
   function refreshTargets() {
