@@ -1,6 +1,7 @@
 import { expect, test } from '@playwright/test';
 import type { Page } from '@playwright/test';
 import { entries, entry, sayings, threads, works } from '../src/atlas';
+import { steps } from '../src/circle/steps';
 import { stops } from '../src/journey/stops';
 import { worlds } from '../src/worlds';
 
@@ -36,6 +37,50 @@ for (const world of worlds) {
   });
 }
 
+test('the Great Circle is stepped through by keyboard and left again', async ({ page }) => {
+  const errors = collectErrors(page);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('./');
+  await page.getByRole('link', { name: 'Enter the Great Circle' }).click();
+  const heading = page.getByRole('heading', { level: 1 });
+  await expect(heading).toHaveText(steps[0]!.title);
+  // With reduced motion it waits to be asked.
+  await expect(page.getByRole('button', { name: 'Play' })).toBeVisible();
+  await expect(page.locator('.worlds')).toBeHidden();
+  for (let i = 1; i < steps.length; i++) {
+    await page.keyboard.press('ArrowRight');
+    await expect(heading).toHaveText(steps[i]!.title);
+  }
+  await page.keyboard.press('ArrowLeft');
+  await expect(heading).toHaveText(steps.at(-2)!.title);
+  await expect(page).toHaveURL(new RegExp(`circle/${steps.length - 1}$`));
+  await expect(page.locator('.labels')).toContainText('Lightning', { timeout: 30_000 });
+  await page.getByRole('checkbox', { name: 'Hide the guesswork' }).check();
+  await page.keyboard.press('Escape');
+  await expect(heading).toHaveText('Brahmāṇḍa');
+  await page.goto('./#/rings');
+  await expect(page.locator('.readout')).not.toBeEmpty({ timeout: 30_000 });
+  await expect(page.getByRole('checkbox', { name: 'Hide the guesswork' })).toBeChecked();
+  expect(errors).toEqual([]);
+});
+
+test('the Great Circle flies on by itself and can be paused', async ({ page }) => {
+  await page.goto('./#/circle');
+  const heading = page.getByRole('heading', { level: 1 });
+  await expect(heading).toHaveText(steps[1]!.title, { timeout: 45_000 });
+  await page.getByRole('button', { name: 'Pause' }).click();
+  await expect(page.getByRole('button', { name: 'Play' })).toBeVisible();
+});
+
+test('the Great Circle can be read without WebGL', async ({ page }) => {
+  await page.addInitScript(() => {
+    HTMLCanvasElement.prototype.getContext = () => null;
+  });
+  await page.goto('./#/circle/13');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(steps[12]!.title);
+  await expect(page.getByRole('link', { name: steps[12]!.passage!.locus })).toBeVisible();
+});
+
 test('controls are kept in the address', async ({ page }) => {
   await page.goto('./#/rings');
   await page.getByRole('radio', { name: 'Viṣṇu' }).check();
@@ -54,6 +99,7 @@ test('nothing scrolls sideways', async ({ page }) => {
     '#/thread',
     '#/sayings',
     '#/library',
+    '#/circle/13',
   ]) {
     await page.goto(`./${hash}`);
     const spill = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);

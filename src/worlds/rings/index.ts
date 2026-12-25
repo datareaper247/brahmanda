@@ -17,6 +17,13 @@ export const rings: World = {
       url: 'https://vedabase.io/en/library/sb/5/20/',
     },
     {
+      id: 'bhp-5.16',
+      work: 'Bhāgavata Purāṇa',
+      locus: '5.16.5–7',
+      edition: 'Sanskrit with the Bhaktivedanta Book Trust translation',
+      url: 'https://vedabase.io/en/library/sb/5/16/7/',
+    },
+    {
       id: 'vp-2.2',
       work: 'Viṣṇu Purāṇa',
       locus: '2.2',
@@ -39,8 +46,8 @@ export const rings: World = {
     },
     {
       evidence: 'text',
-      text: 'Each continent is twice as broad as the one inside it. Jambūdvīpa, the innermost, is 100,000 yojanas across.',
-      sources: ['bhp-5.20', 'vp-2.4'],
+      text: 'Each continent is twice as broad as the one inside it. Jambūdvīpa, the innermost, is 100,000 yojanas across. The Bhaktivedanta translation says so at 5.16.7, though at 5.16.5 it says a million.',
+      sources: ['bhp-5.16', 'bhp-5.20', 'vp-2.4'],
     },
     {
       evidence: 'text',

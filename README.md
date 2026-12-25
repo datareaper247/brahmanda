@@ -14,7 +14,7 @@ the Vedas to the Tamil and Kannada poets, with Buddhist, Jain and materialist th
 Hindu ones. Each entry says what the thing is, what people disagree about, and where to read more.
 Many quote a passage and link to it. Ten threads walk through the net, each following one question.
 
-**The worlds** are fourteen scenes you can walk around. Texts describe the universe in surprising
+**The worlds** are sixteen scenes you can walk around. Texts describe the universe in surprising
 detail: how wide the continents are, which ocean is made of milk, how many blinks make a day.
 Drawing that in 3D forces a lot of decisions the text never made. So every world has a switch called
 **Hide the guesswork**. Turn it on and most of what I had to make up drops away: colours, scenery,
@@ -26,26 +26,30 @@ relative sizes.
 
 ## The worlds
 
-| World          | What it shows                                                                                    |
-| -------------- | ------------------------------------------------------------------------------------------------ |
-| **Rings**      | Seven continents and seven oceans. Two Purāṇas disagree about the order, so you can switch.      |
-| **Meru**       | A mountain twice as wide at the summit as at its base, with a sixth of it underground.           |
-| **Sky**        | The Moon's 27 stations and the lunar day, worked out for the date you choose.                    |
-| **Mars**       | Why it seems to turn back, using its real positions around the 2027 opposition.                  |
-| **Time**       | Wheels within wheels, from one blink of an eye to the life of Brahmā.                            |
-| **Two clocks** | Stories where a moment in one place is an age in another, with the sums where a text gives them. |
-| **Ocean**      | Viṣṇu asleep on the serpent, the lotus, and universes passing through the pores of his body.     |
-| **Pillar**     | The column of fire whose top and root Brahmā and Viṣṇu could not find.                           |
-| **Altar**      | The area of a ritual ground, found by cutting off a piece and turning it over.                   |
-| **Sound**      | The alphabet laid out by where the mouth makes each sound, and again as Pāṇini ordered it.       |
-| **Metre**      | Every pattern of light and heavy syllables, and the triangle that counts them.                   |
-| **Reason**     | The five steps of a Nyāya argument. Pick a bad reason and watch it break.                        |
-| **Sāṃkhya**    | How a world of experience unfolds into 24 parts, and the witness that isn't one of them.         |
-| **Om**         | Waking, dreaming and deep sleep as the sounds of one syllable, and a fourth with no sound.       |
+| World          | What it shows                                                                                                               |
+| -------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| **Rings**      | Seven continents and seven oceans. Two Purāṇas disagree about the order, so you can switch.                                 |
+| **Meru**       | A mountain twice as wide at the summit as at its base, with a sixth of it underground.                                      |
+| **Sky**        | The Moon's 27 stations and the lunar day, worked out for the date you choose.                                               |
+| **Mars**       | Why it seems to turn back, using its real positions around the 2027 opposition.                                             |
+| **Time**       | Wheels within wheels, from one blink of an eye to the life of Brahmā.                                                       |
+| **Two clocks** | Stories where a moment in one place is an age in another, with the sums where a text gives them.                            |
+| **Ocean**      | Viṣṇu asleep on the serpent, the lotus, and universes passing through the pores of his body.                                |
+| **Pillar**     | The column of fire whose top and root Brahmā and Viṣṇu could not find.                                                      |
+| **Altar**      | The area of a ritual ground, found by cutting off a piece and turning it over.                                              |
+| **Temple**     | A temple that grows from the grid ruled on its ground, by the proportions of the Bṛhat Saṃhitā, and that you can walk into. |
+| **Heart**      | The small space within the heart, where the Chāndogya Upaniṣad says heaven and earth are held.                              |
+| **Sound**      | The alphabet laid out by where the mouth makes each sound, and again as Pāṇini ordered it.                                  |
+| **Metre**      | Every pattern of light and heavy syllables, and the triangle that counts them.                                              |
+| **Reason**     | The five steps of a Nyāya argument. Pick a bad reason and watch it break.                                                   |
+| **Sāṃkhya**    | How a world of experience unfolds into 24 parts, and the witness that isn't one of them.                                    |
+| **Om**         | Waking, dreaming and deep sleep as the sounds of one syllable, and a fourth with no sound.                                  |
 
-A guided journey goes through all of them in 29 stops.
+A guided journey goes through all of them in 31 stops.
 
 ![Jewelled wheels of time, each driving a larger one](docs/images/time.jpg)
+
+**The Great Circle** is one unbroken flight from the universes on Mahā-Viṣṇu's breath down to a seated person and into the heart, where the sky opens again.
 
 ## Also here
 

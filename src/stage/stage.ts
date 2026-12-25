@@ -11,7 +11,7 @@ import {
   WebGLRenderer,
   WebGLRenderTarget,
 } from 'three';
-import type { Material, Mesh, Object3D } from 'three';
+import type { Material, Mesh, Object3D, Vector3Tuple } from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
@@ -19,6 +19,7 @@ import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
 import type { Label, Pickable, Shot, WorldScene } from '../worlds/types';
 import { createBackdrop } from './backdrop';
+import { createFall } from './fall';
 import { clamp, ease, Glide } from './tween';
 
 interface Flight {
@@ -61,6 +62,9 @@ export class Stage {
   private opening: Shot | null = null;
   private turn = 0;
   private inset = { left: 0, bottom: 0, top: 0 };
+  /** How fast the camera creeps in while nothing else moves it, per second. */
+  drift = 0;
+  private readonly fall = createFall();
 
   constructor(
     private readonly canvas: HTMLCanvasElement,
@@ -123,6 +127,60 @@ export class Stage {
     return { position, target };
   }
 
+  /**
+   * Fall through a point of the world on stage and come out in the next one. The old
+   * picture grows around that point while the new one opens inside it.
+   */
+  dive(
+    world: WorldScene,
+    shot: Shot,
+    limits: { min: number; max: number },
+    through: Vector3Tuple,
+    seconds = 3.6,
+  ) {
+    if (!this.world || this.reducedMotion) return void this.show(world, shot, limits);
+    this.turn++;
+    this.opening = null;
+    const at = this.projected.set(...through).project(this.camera);
+    const from = new Vector2(clamp((at.x + 1) / 2, 0.08, 0.92), clamp((at.y + 1) / 2, 0.08, 0.92));
+    this.composer.render();
+    this.mountWorld(world, limits);
+    const { position: end, target } = this.fit(shot);
+    this.camera.position.copy(end).sub(target).multiplyScalar(2.6).add(target);
+    this.orbit.target.copy(target);
+    // The snapshot is what is on the canvas now, so it must be taken before the next frame.
+    const { clientWidth: w, clientHeight: h } = this.canvas.parentElement!;
+    const centre = new Vector2(
+      0.5 + this.inset.left / 2 / w,
+      0.5 + (this.inset.bottom - this.inset.top) / 2 / h,
+    );
+    this.fall.start(this.renderer, from, centre, seconds);
+    this.flyTo(shot, seconds * 1.25);
+    this.exposure.aim(1, true);
+  }
+
+  private mountWorld(world: WorldScene, limits: { min: number; max: number }) {
+    this.clear();
+    this.world = world;
+    this.mount.add(world.root);
+    this.orbit.minDistance = limits.min;
+    this.orbit.maxDistance = limits.max;
+    for (const label of world.labels) {
+      const node = document.createElement('span');
+      node.className = label.minor ? 'label label-minor is-hidden' : 'label is-hidden';
+      node.textContent = label.text;
+      this.labelLayer.append(node);
+      this.labelNodes.set(label, node);
+    }
+  }
+
+  /** Throw away a world that was loaded ahead of time and never shown. */
+  discard(world: WorldScene) {
+    if (world === this.world) return;
+    world.dispose();
+    disposeTree(world.root);
+  }
+
   /** Fade out, swap worlds, fade in from a little further away. */
   async show(world: WorldScene, shot: Shot, limits: { min: number; max: number }) {
     const turn = ++this.turn;
@@ -140,18 +198,8 @@ export class Stage {
     // It may have been changed by flyTo during the fade.
     shot = this.opening;
     this.opening = null;
-    this.clear();
-    this.world = world;
-    this.mount.add(world.root);
-    this.orbit.minDistance = limits.min;
-    this.orbit.maxDistance = limits.max;
-    for (const label of world.labels) {
-      const node = document.createElement('span');
-      node.className = label.minor ? 'label label-minor' : 'label';
-      node.textContent = label.text;
-      this.labelLayer.append(node);
-      this.labelNodes.set(label, node);
-    }
+    this.fall.stop();
+    this.mountWorld(world, limits);
 
     const { position: end, target } = this.fit(shot);
     this.camera.position.copy(end).sub(target).multiplyScalar(1.5).add(target);
@@ -230,7 +278,7 @@ export class Stage {
 
     this.exposure.step(dt);
     this.renderer.toneMappingExposure = this.exposure.value * 1.05;
-    this.labelLayer.style.opacity = String(this.exposure.value);
+    this.labelLayer.style.opacity = String(this.exposure.value * this.fall.clear);
 
     if (this.flight) {
       const f = this.flight;
@@ -239,6 +287,9 @@ export class Stage {
       this.camera.position.lerpVectors(f.fromPosition, f.toPosition, k);
       this.orbit.target.lerpVectors(f.fromTarget, f.toTarget, k);
       if (f.t === 1) this.flight = null;
+    } else if (this.drift && !this.reducedMotion) {
+      const offset = this.camera.position.sub(this.orbit.target);
+      offset.multiplyScalar(1 - this.drift * dt).add(this.orbit.target);
     }
     this.orbit.update();
     this.backdrop.group.position.copy(this.camera.position);
@@ -249,6 +300,7 @@ export class Stage {
       this.canvas.style.cursor = this.pick() ? 'pointer' : 'grab';
     }
     this.composer.render();
+    this.fall.render(this.renderer, dt);
     this.placeLabels();
   };
 

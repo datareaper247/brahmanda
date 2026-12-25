@@ -31,7 +31,7 @@ If a statement could go in two groups, it goes in the weaker one.
   translation. Sāṃkhya follows Colebrooke and Wilson's translation and hasn't been compared with the
   Sanskrit. The Māṇḍūkya was compared with both.
   Time follows Wilson's Viṣṇu Purāṇa. Reason uses the Nyāyasūtra in Vidyabhusana's translation and the
-  Tarkasaṃgraha in Sanskrit. Sound and Metre list their passages in the app. Ocean, Pillar and Two clocks lean on the Vedabase editions of the Bhāgavata, Brahma-saṃhitā and Caitanya-caritāmṛta, Wilson's Viṣṇu Purāṇa, the Liṅga and Śiva Purāṇas (one account at a time) and Mitra's Yoga Vāsiṣṭha. Those passages were read through a page summariser, so verse wording and numbers still want a human spot-check.
+  Tarkasaṃgraha in Sanskrit. Sound and Metre list their passages in the app. Temple follows the Bṛhat Saṃhitā in Iyer's 1884 translation, chapters 53 and 56. Heart follows Chāndogya 8.1. Ocean, Pillar and Two clocks lean on the Vedabase editions of the Bhāgavata, Brahma-saṃhitā and Caitanya-caritāmṛta, Wilson's Viṣṇu Purāṇa, the Liṅga and Śiva Purāṇas (one account at a time) and Mitra's Yoga Vāsiṣṭha. Those passages were read through a page summariser, so verse wording and numbers still want a human spot-check.
 - **One text at a time.** The Purāṇas don't agree with each other, so scenes follow one named
   account or let you switch. They don't blend accounts into a single cosmology.
 - **Yojanas stay yojanas.** Proposed conversions differ by a factor of two or more, so no distance

@@ -168,6 +168,21 @@ export const stops: Stop[] = [
     locus: 'Āpastamba Śulbasūtra 5.7',
   },
   {
+    world: 'temple',
+    set: { build: 1.9, grid: '81' },
+    shot: { position: [6.8, 10.4, 10.2], target: [0.4, 0, 0] },
+    title: 'Every square has its god',
+    text: 'Before a house goes up its ground is ruled into squares. In the plan of eighty-one, Brahmā holds the nine in the middle.',
+    locus: 'Bṛhat Saṃhitā 53',
+  },
+  {
+    world: 'temple',
+    set: { build: 4 },
+    title: 'Twice as high as broad',
+    text: 'Then it rises by proportion. Varāhamihira asks for a temple whose height is twice its width.',
+    locus: 'Bṛhat Saṃhitā 56',
+  },
+  {
     world: 'sound',
     shot: { position: [0, 1.4, 17.2], target: [0, 2.05, 0] },
     title: 'The first instrument',
