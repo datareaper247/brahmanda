@@ -118,7 +118,7 @@ export const steps: Step[] = [
     shot: { position: [-5.5, 8.5, 12.5], target: [0.4, 0, 0] },
     through: [0.6, 0, 0],
     title: 'A piece of ground',
-    line: 'In that land someone stretches a cord and drives pegs, to lay out the ground for a soma sacrifice.',
+    line: 'In that land someone measures out, in paces, the ground for a soma sacrifice.',
     measure: 'West 30 paces, long 36, east 24',
     turn: 'No longer a map of worlds: a manual for measuring a sacrificial ground.',
     passage: { locus: 'Āpastamba Śulbasūtra 5.1', url: apastamba },
