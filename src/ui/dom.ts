@@ -15,3 +15,7 @@ export function el<K extends keyof HTMLElementTagNameMap>(
   node.append(...children.filter((c): c is Node | string => Boolean(c)));
   return node;
 }
+
+/** A link that leaves the site. */
+export const outside = (href: string, text: string) =>
+  el('a', { href, target: '_blank', rel: 'noopener' }, text);

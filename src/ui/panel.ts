@@ -45,6 +45,16 @@ export function renderControl(
       input,
     );
   }
+  if (control.options.length > 5) {
+    const select = el(
+      'select',
+      { id },
+      ...control.options.map((o) => el('option', { value: o.value }, o.label)),
+    );
+    select.value = String(value);
+    select.addEventListener('change', () => onChange(select.value));
+    return el('div', { className: 'control' }, el('label', { htmlFor: id }, control.label), select);
+  }
   const group = el('div', { className: 'segments' });
   for (const option of control.options) {
     const input = el('input', {

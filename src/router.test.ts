@@ -2,10 +2,17 @@ import { describe, expect, it } from 'vitest';
 import { format, parse } from './router';
 
 describe('router', () => {
-  it.each(['#/', '#/journey/3', '#/rings', '#/rings?text=vishnu&scale=doubling'])(
-    'round-trips %s',
-    (hash) => expect(format(parse(hash))).toBe(hash),
-  );
+  it.each([
+    '#/',
+    '#/journey/3',
+    '#/rings',
+    '#/rings?text=vishnu&scale=doubling',
+    '#/e/zero',
+    '#/thread',
+    '#/thread/counting/2',
+    '#/sayings',
+    '#/library',
+  ])('round-trips %s', (hash) => expect(format(parse(hash))).toBe(hash));
 
   it('treats an empty or broken hash as something sensible', () => {
     expect(parse('')).toEqual({ page: 'home' });

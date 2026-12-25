@@ -5,12 +5,23 @@ import { format, parse } from './router';
 import type { Route } from './router';
 import { Tanpura } from './sound/tanpura';
 import { isShown, Stage } from './stage/stage';
-import { el } from './ui/dom';
+import { el, outside } from './ui/dom';
+import { createFinder } from './ui/finder';
 import { renderControl, renderSources } from './ui/panel';
 import { worlds } from './worlds';
+import { net } from './worlds/net';
 import type { ControlValue, Shot, World, WorldScene } from './worlds/types';
 
 const REPO = 'https://github.com/datareaper247/brahmanda';
+
+type Values = Record<string, ControlValue>;
+
+interface Opening {
+  values?: Values;
+  shot?: Shot;
+  /** Entries to light in the net. */
+  focus?: string[];
+}
 
 /** Low over the outer oceans, looking in towards Meru. */
 const homeShot: Shot = { position: [3.4, 2.5, 9.6], target: [0, 0.5, 0] };
@@ -34,6 +45,7 @@ export class App {
   });
   private readonly main = el('main', {}, this.panel);
 
+  private readonly finder = createFinder();
   private readonly tanpura = new Tanpura();
   private stage: Stage | null = null;
   private world: World | null = null;
@@ -52,13 +64,15 @@ export class App {
     const sound = el(
       'button',
       { type: 'button', className: 'quiet', attrs: { 'aria-pressed': 'false' } },
-      'Sound',
+      'Tanpura',
     );
     sound.addEventListener('click', async () => {
       if (this.tanpura.playing) this.tanpura.stop();
       else await this.tanpura.start();
       sound.setAttribute('aria-pressed', String(this.tanpura.playing));
     });
+    const find = el('button', { type: 'button', className: 'quiet' }, 'Search');
+    find.addEventListener('click', this.finder.open);
     const about = el('button', { type: 'button', className: 'quiet' }, 'About');
     about.addEventListener('click', () => this.openAbout());
 
@@ -68,16 +82,23 @@ export class App {
         'header',
         {},
         el('a', { href: '#/', className: 'wordmark' }, 'Brahmāṇḍa'),
-        el('div', { className: 'tools' }, sound, about),
+        el('div', { className: 'tools' }, find, sound, about),
       ),
       this.main,
       this.note,
       el('p', { className: 'hint' }, 'Drag to turn. Tap something to see what it is.'),
       this.nav,
       this.drawer,
+      this.finder.dialog,
     );
     this.nav.append(
-      ...worlds.map((w) => el('a', { href: `#/${w.id}`, attrs: { 'data-world': w.id } }, w.short)),
+      ...[
+        [net.id, 'Net'],
+        ['thread', 'Threads'],
+        ['sayings', 'Sayings'],
+        ['library', 'Library'],
+        ...worlds.filter((w) => w !== net).map((w) => [w.id, w.short]),
+      ].map(([id, name]) => el('a', { href: `#/${id}`, attrs: { 'data-page': id! } }, name!)),
     );
     this.drawer.addEventListener('click', (e) => {
       if (e.target === this.drawer) this.drawer.close();
@@ -86,7 +107,10 @@ export class App {
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     try {
       this.stage = new Stage(this.canvas, this.labels, reduced);
-      this.stage.onPick = (hit) => this.showNote(hit && { name: hit.name, detail: hit.detail });
+      this.stage.onPick = (hit) => {
+        if (hit?.href) location.hash = hit.href;
+        else this.showNote(hit && { name: hit.name, detail: hit.detail });
+      };
     } catch {
       // No WebGL. The text, sources and journey still work.
       document.body.classList.add('no-webgl');
@@ -106,7 +130,7 @@ export class App {
     this.go(parse(location.hash)).catch((error) => {
       console.error(error);
       this.showNote({
-        name: 'This world didn’t load',
+        name: 'This page didn’t load',
         detail: 'Check your connection and reload the page.',
       });
     });
@@ -117,6 +141,7 @@ export class App {
     clearTimeout(this.saving);
     const first = visit === 1;
     if (this.drawer.open) this.drawer.close();
+    this.finder.dialog.close();
     this.showNote(null);
     document.body.dataset.page = route.page;
     this.frame();
@@ -128,10 +153,12 @@ export class App {
       this.renderStop(index);
       this.mark(null);
       if (!first) this.focusHeading();
-      await this.open(world, stop.set ?? {}, stop.shot ?? world.shot, visit);
+      await this.open(world, visit, { values: stop.set, shot: stop.shot ?? world.shot });
       if (visit === this.visit) this.stage?.flyTo(stop.shot ?? world.shot, 3);
       return;
     }
+
+    if (route.page !== 'home' && route.page !== 'world') return this.goAtlas(route, visit, first);
 
     const world = route.page === 'home' ? worlds[0]! : worlds.find((w) => w.id === route.id);
     if (!world) {
@@ -147,19 +174,75 @@ export class App {
     else this.renderWorld(world, values);
     this.mark(route.page === 'home' ? null : world.id);
     if (!first) this.focusHeading();
-    const shot = route.page === 'home' ? homeShot : null;
-    await this.open(world, values, shot, visit);
+    const shot = route.page === 'home' ? homeShot : undefined;
+    await this.open(world, visit, { values, shot });
     // The world may have been on stage already, for another page.
     if (visit === this.visit) this.stage?.flyTo(shot ?? this.framing.shot);
   }
 
-  /** Bring a world on stage, or just update it if it's already there. */
-  private async open(
-    world: World,
-    values: Record<string, ControlValue>,
-    shot: Shot | null,
+  /** Pages made from the atlas's entries. The net stands behind all of them. */
+  private async goAtlas(
+    route: Exclude<Route, { page: 'home' | 'world' | 'journey' }>,
     visit: number,
+    first: boolean,
   ) {
+    const atlas = await import('./atlas');
+    if (visit !== this.visit) return;
+    const content = await this.atlasPage(route, atlas);
+    if (visit !== this.visit) return;
+    if (!content) {
+      location.replace('#/net');
+      return;
+    }
+    this.panel.replaceChildren(...content.body);
+    this.panel.scrollTop = 0;
+    this.mark(content.nav);
+    if (!first) this.focusHeading();
+    await this.open(net, visit, { focus: content.focus });
+    document.title = `${content.title} · Brahmāṇḍa`;
+    if (visit === this.visit) this.stage?.flyTo(this.framing.shot);
+  }
+
+  private async atlasPage(
+    route: Exclude<Route, { page: 'home' | 'world' | 'journey' }>,
+    atlas: typeof import('./atlas'),
+  ): Promise<{ title: string; nav: string; body: HTMLElement[]; focus?: string[] } | null> {
+    switch (route.page) {
+      case 'entry': {
+        const entry = atlas.entry(route.id);
+        if (!entry) return null;
+        const { renderEntry } = await import('./pages/entry');
+        return { title: entry.name, nav: net.id, body: renderEntry(entry), focus: [entry.id] };
+      }
+      case 'thread': {
+        const thread = atlas.threads.find((t) => t.id === route.id);
+        if (!thread) return null;
+        const { renderStep } = await import('./pages/threads');
+        const at = Math.min(thread.steps.length, route.step) - 1;
+        return {
+          title: thread.title,
+          nav: 'thread',
+          body: renderStep(thread, at),
+          focus: thread.steps.slice(0, at + 1).map((s) => s.entry),
+        };
+      }
+      case 'threads': {
+        const { renderThreadList } = await import('./pages/threads');
+        return { title: 'Threads', nav: 'thread', body: renderThreadList() };
+      }
+      case 'sayings': {
+        const { renderSayings } = await import('./pages/sayings');
+        return { title: 'Did they really say that?', nav: 'sayings', body: renderSayings() };
+      }
+      case 'library': {
+        const { renderLibrary } = await import('./pages/library');
+        return { title: 'The library', nav: 'library', body: renderLibrary() };
+      }
+    }
+  }
+
+  /** Bring a world on stage, or just update it if it's already there. */
+  private async open(world: World, visit: number, { values, shot, focus }: Opening) {
     document.title =
       document.body.dataset.page === 'home' ? 'Brahmāṇḍa' : `${world.title} · Brahmāṇḍa`;
     const defaults = Object.fromEntries(world.controls.map((c) => [c.id, c.initial]));
@@ -182,6 +265,7 @@ export class App {
       });
       if (visit !== this.visit) return scene.dispose();
       for (const [id, value] of Object.entries(this.values)) scene.set(id, value);
+      scene.focus?.(focus ?? null);
       scene.hideGuesswork(this.guesswork);
       this.world = world;
       this.framing = framing;
@@ -193,6 +277,7 @@ export class App {
       });
     } else {
       for (const [id, value] of Object.entries(this.values)) this.scene?.set(id, value);
+      this.scene?.focus?.(focus ?? null);
       this.showReadout();
     }
   }
@@ -217,29 +302,47 @@ export class App {
 
   private mark(id: string | null) {
     for (const link of this.nav.querySelectorAll('a')) {
-      if (link.dataset.world === id) {
+      if (link.dataset.page === id) {
         link.setAttribute('aria-current', 'page');
         link.scrollIntoView({ block: 'nearest', inline: 'center' });
       } else link.removeAttribute('aria-current');
     }
   }
 
+  /** The lunar day at this moment. Civil calendars count it from the local sunrise instead. */
+  private async tellMoon(line: HTMLElement) {
+    const { ayanamsha, division, momentAt, NAKSHATRA, nakshatras, reckon } =
+      await import('./worlds/sky/model');
+    const now = new Date();
+    const moment = momentAt(now);
+    const { day, paksha, lit } = reckon(moment.elongation);
+    const half = paksha === 'śukla' ? 'bright' : 'dark';
+    const mansion = nakshatras[division(moment.moon, NAKSHATRA, ayanamsha(now))];
+    line.replaceChildren(
+      `Right now it is tithi ${day} of the ${half} half. The Moon is ${Math.round(lit * 100)}% lit and stands in ${mansion}. `,
+      el('a', { href: '#/sky' }, 'See it'),
+    );
+  }
+
   private renderHome() {
+    const moon = el('p', { className: 'tonight' });
     this.panel.replaceChildren(
       el('h1', {}, 'Brahmāṇḍa'),
       el('p', { className: 'native', lang: 'sa' }, 'ब्रह्माण्ड'),
       el(
         'p',
         { className: 'lede' },
-        'The universe as Sanskrit texts describe it. A mountain wider at the top than the base, oceans of milk, a sky counted by the Moon.',
+        'What ancient India thought about the sky, the self, sound, number and proof. Walk through it in 3D, then read where each idea is written down.',
       ),
       el(
         'div',
         { className: 'actions' },
         el('a', { href: '#/journey/1', className: 'button' }, 'Take the journey'),
-        el('a', { href: '#/rings', className: 'button button-plain' }, 'Explore the worlds'),
+        el('a', { href: '#/net', className: 'button button-plain' }, 'Enter the net'),
       ),
+      moon,
     );
+    void this.tellMoon(moon);
   }
 
   private renderWorld(world: World, values: Record<string, ControlValue>) {
@@ -358,33 +461,37 @@ export class App {
   }
 
   private openAbout() {
-    const link = (href: string, text: string) =>
-      el('a', { href, target: '_blank', rel: 'noopener' }, text);
     this.openDrawer(
       'About',
       el(
         'p',
         {},
-        'Brahmāṇḍa means “the egg of Brahmā”, which is to say, the universe. This is an atlas of some of the ways Sanskrit texts have pictured it.',
+        'Brahmāṇḍa means “the egg of Brahmā”, which is to say, the universe. This is an atlas of what people in ancient India thought about it, and about themselves.',
       ),
       el(
         'p',
         {},
-        'Every scene is built from named passages. To draw a thing in 3D you also have to decide a great deal the passages leave open, so each world lists what the text says, what follows from it, and what we chose. “Hide the guesswork” takes out most of what we chose.',
+        'Every 3D world is built from named passages. To draw a thing in 3D you also have to decide a great deal the passages leave open, so each world lists what the text says, what follows from it, and what we chose. “Hide the guesswork” takes out most of what we chose.',
       ),
       el(
         'p',
         {},
-        'These are religious and philosophical works, and living ones. The atlas shows what they say. It doesn’t treat them as failed physics or as physics in disguise.',
+        'The net joins short entries on texts, people and ideas. The line at the head of each is ours. The rest leans on editions and studies by other people, and links to them. It is a selection, and much is missing.',
+      ),
+      el(
+        'p',
+        {},
+        'Many of these are religious and philosophical works, and living ones. The atlas shows what they say. It doesn’t treat them as failed physics or as physics in disguise.',
       ),
       el(
         'p',
         {},
         'No Sanskritist has reviewed it yet. If you find a mistake, please ',
-        link(`${REPO}/issues/new/choose`, 'report it'),
+        outside(`${REPO}/issues/new/choose`, 'report it'),
         '.',
       ),
-      el('p', {}, link(REPO, 'Source code on GitHub')),
+      el('p', {}, el('a', { href: './read/index.html' }, 'All entries as plain pages')),
+      el('p', {}, outside(REPO, 'Source code on GitHub')),
     );
   }
 }

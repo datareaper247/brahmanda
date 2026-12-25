@@ -64,6 +64,8 @@ export interface Pickable {
   object: Object3D;
   name: string;
   detail: string;
+  /** Tapping it opens this page instead of a note. */
+  href?: string;
 }
 
 /** What a scene gets from the app. */
@@ -84,6 +86,8 @@ export interface WorldScene {
   hideGuesswork(hidden: boolean): void;
   /** One or two plain sentences describing the current state. Also read by screen readers. */
   readout(): string;
+  /** Only the net has this: light these entries, the last one brightest. */
+  focus?(entries: string[] | null): void;
   update(dt: number, elapsed: number): void;
   dispose(): void;
 }
