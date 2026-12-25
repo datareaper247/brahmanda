@@ -6,7 +6,8 @@ export type Route =
   | { page: 'threads' }
   | { page: 'thread'; id: string; step: number }
   | { page: 'sayings' }
-  | { page: 'library' };
+  | { page: 'library' }
+  | { page: 'circle'; step: number };
 
 const count = (raw: string | undefined) => Math.max(1, Math.floor(Number(raw)) || 1);
 
@@ -19,6 +20,8 @@ export function parse(hash: string): Route {
       return { page: 'home' };
     case 'journey':
       return { page: 'journey', stop: count(tail) };
+    case 'circle':
+      return { page: 'circle', step: count(tail) };
     case 'e':
       return { page: 'entry', id: tail ?? '' };
     case 'thread':
@@ -48,6 +51,8 @@ export function format(route: Route): string {
       return '#/sayings';
     case 'library':
       return '#/library';
+    case 'circle':
+      return route.step === 1 ? '#/circle' : `#/circle/${route.step}`;
     case 'world': {
       const query = new URLSearchParams(route.params).toString();
       return `#/${route.id}${query ? `?${query}` : ''}`;

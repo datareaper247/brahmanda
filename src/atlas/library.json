@@ -262,5 +262,45 @@
     "shelf": "Manuscripts",
     "holds": "Dominik Wujastyk’s catalogue of the Wellcome library’s Sanskrit and Prakrit manuscripts.",
     "licence": "CC BY 4.0"
+  },
+  {
+    "id": "yoga-vasishtha-gutenberg",
+    "name": "Yoga Vāsiṣṭha at Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/46531",
+    "shelf": "Read the texts",
+    "holds": "Vihari Lal Mitra’s complete English Yoga Vāsiṣṭha of the 1890s, volume by volume. This link is volume 3, part 2.",
+    "licence": "Public domain in the USA"
+  },
+  {
+    "id": "moksopaya-project",
+    "name": "The Mokṣopāya project",
+    "url": "https://www.uni-marburg.de/de/fb10/iksl/faecher/indologie/arbeitsstelle-akademie-mainz/moksopaya",
+    "shelf": "Read the texts",
+    "holds": "Marburg’s page on the critical edition and study of the early Kashmirian form of the Yoga Vāsiṣṭha, with a bibliography.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "vidyut",
+    "name": "Vidyut",
+    "url": "https://github.com/ambuda-org/vidyut",
+    "shelf": "Words and grammar",
+    "holds": "Ambuda’s toolkit for programmers: word forms, lookup, sandhi, splitting, metre and transliteration.",
+    "licence": "MIT"
+  },
+  {
+    "id": "byt5-sanskrit",
+    "name": "ByT5-Sanskrit analyzers",
+    "url": "https://github.com/dharmamitra/byt5-sanskrit-analyzers",
+    "shelf": "Words and grammar",
+    "holds": "Code for running a language model that splits and parses Sanskrit, trained with data from the Digital Corpus of Sanskrit.",
+    "licence": "No licence file seen on the page we read"
+  },
+  {
+    "id": "indictrans2",
+    "name": "IndicTrans2",
+    "url": "https://github.com/AI4Bharat/IndicTrans2",
+    "shelf": "Words and grammar",
+    "holds": "AI4Bharat’s machine translation for the 22 scheduled languages of India, Sanskrit among them. Check its output against a reader who knows the text.",
+    "licence": "MIT for code and models; data under CC0, CC BY 4.0 and others"
   }
 ]

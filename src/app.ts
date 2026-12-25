@@ -1,3 +1,4 @@
+import type { createCircle } from './circle/player';
 import { fromParam, toParam } from './controls';
 import { stops } from './journey/stops';
 import type { Stop } from './journey/stops';
@@ -58,13 +59,14 @@ export class App {
   /** Goes up on every navigation, so a slow load can tell it has been overtaken. */
   private visit = 0;
   private saving = 0;
+  private circle: ReturnType<typeof createCircle> | null = null;
 
   constructor(private readonly root: HTMLElement) {}
 
   start() {
     const sound = el(
       'button',
-      { type: 'button', className: 'quiet', attrs: { 'aria-pressed': 'false' } },
+      { type: 'button', className: 'quiet tanpura', attrs: { 'aria-pressed': 'false' } },
       'Tanpura',
     );
     sound.addEventListener('click', async () => {
@@ -101,6 +103,7 @@ export class App {
         ...worlds.filter((w) => w !== net).map((w) => [w.id, w.short]),
       ].map(([id, name]) => el('a', { href: `#/${id}`, attrs: { 'data-page': id! } }, name!)),
     );
+    this.addNavArrows();
     this.drawer.addEventListener('click', (e) => {
       if (e.target === this.drawer) this.drawer.close();
     });
@@ -109,6 +112,8 @@ export class App {
     try {
       this.stage = new Stage(this.canvas, this.labels, reduced);
       this.stage.onPick = (hit) => {
+        // A touch on the sky must not end the flight.
+        if (document.body.dataset.page === 'circle') return;
         if (hit?.href) location.hash = hit.href;
         else this.showNote(hit && { name: hit.name, detail: hit.detail });
       };
@@ -125,6 +130,34 @@ export class App {
       if (e.key === 'Escape') this.showNote(null);
     });
     this.navigate();
+  }
+
+  /** The row of worlds is wider than most screens, so say so and offer a way along it. */
+  private addNavArrows() {
+    const arrow = (side: 'back' | 'on', label: string, text: string) => {
+      const node = el(
+        'button',
+        { type: 'button', className: `nav-arrow nav-${side}`, attrs: { 'aria-label': label } },
+        text,
+      );
+      node.addEventListener('click', () =>
+        this.nav.scrollBy({ left: (side === 'on' ? 0.7 : -0.7) * this.nav.clientWidth }),
+      );
+      return node;
+    };
+    const back = arrow('back', 'Earlier in the list', '‹');
+    const on = arrow('on', 'More in the list', '›');
+    this.nav.prepend(back);
+    this.nav.append(on);
+    const update = () => {
+      back.classList.toggle('spent', this.nav.scrollLeft < 2);
+      on.classList.toggle(
+        'spent',
+        this.nav.scrollLeft > this.nav.scrollWidth - this.nav.clientWidth - 2,
+      );
+    };
+    this.nav.addEventListener('scroll', update, { passive: true });
+    new ResizeObserver(update).observe(this.nav);
   }
 
   private readonly navigate = () => {
@@ -145,6 +178,9 @@ export class App {
     this.finder.dialog.close();
     this.showNote(null);
     document.body.dataset.page = route.page;
+    if (route.page === 'circle') return this.goCircle(route.step, visit);
+    this.circle?.stop();
+    this.circle?.root.remove();
     this.frame();
 
     if (route.page === 'journey') {
@@ -154,8 +190,8 @@ export class App {
       this.renderStop(index);
       this.mark(null);
       if (!first) this.focusHeading();
-      await this.open(world, visit, { values: stop.set, shot: stop.shot ?? world.shot });
-      if (visit === this.visit) this.stage?.flyTo(stop.shot ?? world.shot, 3);
+      await this.open(world, visit, { values: stop.set, shot: stop.shot });
+      if (visit === this.visit) this.stage?.flyTo(stop.shot ?? this.framing.shot, 3);
       return;
     }
 
@@ -181,9 +217,29 @@ export class App {
     if (visit === this.visit) this.stage?.flyTo(shot ?? this.framing.shot);
   }
 
+  /** One unbroken flight. It has the stage to itself until the visitor leaves. */
+  private async goCircle(step: number, visit: number) {
+    const { createCircle } = await import('./circle/player');
+    if (visit !== this.visit) return;
+    document.title = 'The Great Circle · Brahmāṇḍa';
+    // Whatever was on stage is the circle's to replace, and must be loaded again afterwards.
+    this.world = null;
+    this.scene = null;
+    this.circle ??= createCircle({
+      stage: this.stage,
+      reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches,
+      guesswork: () => this.guesswork,
+      setGuesswork: (hidden) => (this.guesswork = hidden),
+      leave: () => (location.hash = '#/'),
+    });
+    if (!this.circle.root.isConnected) this.root.append(this.circle.root);
+    this.frame();
+    this.circle.start(step - 1);
+  }
+
   /** Pages made from the atlas's entries. The net stands behind all of them. */
   private async goAtlas(
-    route: Exclude<Route, { page: 'home' | 'world' | 'journey' }>,
+    route: Exclude<Route, { page: 'home' | 'world' | 'journey' | 'circle' }>,
     visit: number,
     first: boolean,
   ) {
@@ -204,7 +260,7 @@ export class App {
   }
 
   private async atlasPage(
-    route: Exclude<Route, { page: 'home' | 'world' | 'journey' }>,
+    route: Exclude<Route, { page: 'home' | 'world' | 'journey' | 'circle' }>,
     atlas: typeof import('./atlas'),
   ): Promise<{ title: string; nav: string; body: HTMLElement[]; focus?: string[] } | null> {
     switch (route.page) {
@@ -278,6 +334,7 @@ export class App {
     } else {
       for (const [id, value] of Object.entries(this.values)) this.scene?.set(id, value);
       this.scene?.focus?.(focus ?? null);
+      this.scene?.hideGuesswork(this.guesswork);
       this.showReadout();
     }
   }
@@ -285,11 +342,20 @@ export class App {
   /** Tell the stage which part of the screen the text covers. */
   private frame() {
     const portrait = innerWidth / innerHeight < 0.85;
+    if (document.body.dataset.page === 'circle') {
+      // The words lie along the bottom; the sky above them is all the scene's.
+      const bottom = portrait ? (innerHeight < 700 ? 0.38 : 0.3) : 0.29;
+      this.stage?.setInset(0, innerHeight * bottom, portrait ? 36 : 12);
+      return;
+    }
     const home = document.body.dataset.page === 'home';
     const words = this.panel.parentElement!.getBoundingClientRect().right;
     this.stage?.setInset(
       portrait ? 0 : home ? innerWidth * 0.24 : Math.min(words + 8, innerWidth * 0.46),
-      portrait ? innerHeight * 0.48 : 0,
+      // A short phone's words reach higher up the screen than a tall one's.
+      portrait ? innerHeight * (innerHeight < 700 && !home ? 0.56 : 0.48) : 0,
+      // Keeps tall scenes out from under the header on a phone.
+      portrait && !home ? 40 : 0,
     );
   }
 
@@ -338,8 +404,17 @@ export class App {
       el(
         'div',
         { className: 'actions' },
-        el('a', { href: '#/journey/1', className: 'button' }, 'Take the journey'),
+        el('a', { href: '#/circle', className: 'button button-circle' }, 'Enter the Great Circle'),
+        el('a', { href: '#/journey/1', className: 'button button-plain' }, 'Take the journey'),
         el('a', { href: '#/net', className: 'button button-plain' }, 'Enter the net'),
+      ),
+      el(
+        'p',
+        { className: 'stories' },
+        'Or begin with a story: ',
+        el('a', { href: '#/ocean' }, 'The sleeper on the waters'),
+        el('a', { href: '#/pillar' }, 'The pillar with no end'),
+        el('a', { href: '#/moments' }, 'Two clocks'),
       ),
       moon,
     );

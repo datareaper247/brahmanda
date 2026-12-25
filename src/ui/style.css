@@ -82,7 +82,7 @@ a {
   background: linear-gradient(
     90deg,
     rgb(11 10 16 / 0.9),
-    rgb(11 10 16 / 0.72) 23rem,
+    rgb(11 10 16 / 0.8) 23rem,
     transparent 38rem
   );
 }
@@ -214,6 +214,15 @@ main {
   min-height: 4.5em;
   margin-top: 1.1rem;
 }
+/* Some scenes are bright right up to the words. */
+.panel h1,
+.question,
+.control,
+.readout {
+  text-shadow:
+    0 0 4px var(--lampblack),
+    0 0 12px var(--lampblack);
+}
 .panel details {
   margin-top: 0.5rem;
 }
@@ -282,6 +291,19 @@ body:not([data-page='world']) .hint,
   max-width: 27rem;
   margin-top: 1.25rem;
   font-size: 1.25rem;
+}
+.stories {
+  max-width: 27rem;
+  margin-top: 1.25rem;
+  color: var(--shell-dim);
+}
+.stories a {
+  display: inline-block;
+  padding: 0.2rem 0;
+  margin-right: 1rem;
+  color: var(--shell);
+  text-decoration-color: var(--orpiment);
+  text-underline-offset: 0.3em;
 }
 .tonight {
   max-width: 27rem;
@@ -380,6 +402,7 @@ body:not([data-page='world']) .hint,
   color: var(--shell);
 }
 .segments input:checked + span {
+  text-shadow: none;
   background: var(--shell);
   color: #17131a;
   font-weight: 600;
@@ -414,18 +437,45 @@ input[type='range'] {
   z-index: 2;
   inset: auto 0 0;
   display: flex;
-  gap: 0.25rem;
   padding: 0 calc(var(--edge) - 0.9rem) max(0.5rem, env(safe-area-inset-bottom));
   overflow-x: auto;
   scrollbar-width: none;
+  scroll-behavior: smooth;
   background: linear-gradient(transparent, rgb(11 10 16 / 0.92) 30%);
+}
+/* Arrows at the ends of the row, there only while something lies beyond them. */
+.nav-arrow {
+  position: sticky;
+  z-index: 1;
+  flex: none;
+  width: 2.75rem;
+  min-height: 52px;
+  border: 0;
+  padding: 0;
+  font-size: 1.5rem;
+  color: var(--orpiment);
+  cursor: pointer;
+}
+.nav-back {
+  left: calc(0.9rem - var(--edge));
+  margin-right: -2.75rem;
+  background: linear-gradient(90deg, rgb(11 10 16) 55%, transparent);
+}
+.nav-on {
+  right: calc(0.9rem - var(--edge));
+  margin-left: -2.75rem;
+  background: linear-gradient(270deg, rgb(11 10 16) 55%, transparent);
+}
+.nav-arrow.spent {
+  visibility: hidden;
 }
 .worlds a {
   position: relative;
+  scroll-margin-inline: 3rem;
   display: grid;
   place-items: center;
   min-height: 52px;
-  padding: 0 0.9rem;
+  padding: 0 0.55rem;
   color: var(--shell-dim);
   white-space: nowrap;
   text-decoration: none;
@@ -843,12 +893,6 @@ input[type='search']::placeholder {
   .quiet {
     padding-inline: 0.55rem;
   }
-  .worlds {
-    gap: 0;
-  }
-  .worlds a {
-    padding-inline: 0.55rem;
-  }
   .note {
     inset: 4.5rem var(--edge) auto;
     max-width: none;
@@ -927,6 +971,36 @@ input[type='search']::placeholder {
   }
 }
 
+/* Small phones: the way in must be on the first screen. */
+@media (max-height: 700px) and (max-aspect-ratio: 85/100) {
+  [data-page='home'] .panel h1 {
+    font-size: 3rem;
+  }
+  [data-page='home'] .native {
+    margin-top: 0;
+    font-size: 1.25rem;
+  }
+  [data-page='home'] .lede {
+    margin-top: 0.4rem;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  [data-page='home'] .actions {
+    margin-top: 0.75rem;
+    gap: 0.5rem;
+  }
+  [data-page='home'] .button {
+    padding-inline: 0.9rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .evidence-row {
+    font-size: 0.875rem;
+    white-space: nowrap;
+  }
+}
+
 @media (max-width: 350px) {
   .wordmark {
     font-size: 1.125rem;
@@ -939,5 +1013,251 @@ input[type='search']::placeholder {
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;
+  }
+  .worlds {
+    scroll-behavior: auto;
+  }
+  .circle-words.arrive > * {
+    animation: none !important;
+  }
+}
+
+/* The Great Circle: nothing but the flight, a line of words and a few controls. */
+.button-circle {
+  box-shadow:
+    0 0 0 4px rgb(242 182 50 / 0.16),
+    0 0 34px rgb(242 182 50 / 0.45);
+}
+[data-page='circle'] :is(main, .worlds, .hint, .note, .wordmark) {
+  display: none;
+}
+[data-page='circle'] .tools > :not(.tanpura) {
+  display: none;
+}
+[data-page='circle'] header {
+  left: auto;
+  padding-right: calc(var(--edge) + 5.5rem);
+  background: none;
+}
+[data-page='circle'] .label-minor {
+  display: none;
+}
+[data-page='circle'] .stage::after {
+  background:
+    linear-gradient(transparent 56%, rgb(11 10 16 / 0.7) 72%, rgb(11 10 16 / 0.96) 92%),
+    radial-gradient(ellipse at 50% 40%, transparent 55%, rgb(5 5 10 / 0.55));
+}
+.circle {
+  position: fixed;
+  z-index: 1;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 var(--edge) max(1rem, env(safe-area-inset-bottom));
+  text-align: center;
+  pointer-events: none;
+}
+.circle-top {
+  position: absolute;
+  top: 0.9rem;
+  left: var(--edge);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+.circle-ring {
+  width: 52px;
+  height: 52px;
+}
+.circle-ring .thread {
+  fill: none;
+  stroke: var(--line);
+}
+.circle-ring .bead {
+  fill: #6d6760;
+}
+.circle-ring .bead.seen {
+  fill: var(--shell-dim);
+}
+.circle-ring .bead.here {
+  fill: var(--orpiment);
+}
+.circle-count {
+  color: var(--shell-dim);
+  font-size: 0.9375rem;
+}
+.circle-words {
+  width: min(48rem, 100%);
+  max-height: 46dvh;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  pointer-events: auto;
+  text-shadow:
+    0 0 4px var(--lampblack),
+    0 0 14px var(--lampblack),
+    0 0 28px var(--lampblack);
+}
+.circle-words.arrive > * {
+  animation: arrive 1.4s both;
+}
+.circle-words.arrive > :nth-child(2) {
+  animation-delay: 0.35s;
+}
+.circle-words.arrive > :nth-child(n + 3) {
+  animation-delay: 0.9s;
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    translate: 0 0.6rem;
+  }
+}
+.circle h1 {
+  font: 400 1rem/1.4 var(--serif);
+  letter-spacing: 0.04em;
+  color: var(--orpiment);
+  outline: none;
+}
+.circle-line {
+  margin-top: 0.3rem;
+  font: 400 clamp(1.15rem, 1.85vw, 1.5rem) / 1.4 var(--serif);
+  text-wrap: balance;
+}
+.circle-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  column-gap: 1.5rem;
+  margin-top: 0.2rem;
+}
+.circle-measure {
+  color: var(--verdigris);
+}
+.circle-turn {
+  margin-top: 0.25rem;
+  color: var(--shell-dim);
+  font-size: 0.9375rem;
+  font-style: italic;
+}
+.circle-passage {
+  font-size: 0.9375rem;
+}
+.circle-passage a {
+  display: inline-block;
+  padding: 0.25rem 0;
+  text-decoration-color: var(--orpiment);
+  text-underline-offset: 0.3em;
+}
+.circle-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.7rem;
+  pointer-events: auto;
+}
+.circle-bar .switch {
+  margin-left: 0.8rem;
+  color: var(--shell-dim);
+  font-size: 0.9375rem;
+}
+.circle-button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid rgb(241 233 218 / 0.3);
+  border-radius: 999px;
+  background: rgb(11 10 16 / 0.55);
+  line-height: 1;
+}
+.circle-button:hover:not(:disabled) {
+  border-color: var(--orpiment);
+}
+.circle-button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.circle-leave {
+  position: absolute;
+  top: 1.1rem;
+  right: var(--edge);
+  padding: 0 1rem;
+  pointer-events: auto;
+}
+.circle-progress {
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--orpiment));
+  transform-origin: left;
+  transform: scaleX(0);
+}
+
+@media (max-aspect-ratio: 85/100) {
+  [data-page='circle'] .stage::after {
+    background: linear-gradient(
+      transparent 48%,
+      rgb(11 10 16 / 0.82) 63%,
+      rgb(11 10 16 / 0.97) 80%
+    );
+  }
+  .circle-count {
+    display: none;
+  }
+  .circle-line {
+    font-size: 1.125rem;
+  }
+  .circle-turn,
+  .circle-passage,
+  .circle-measure {
+    font-size: 0.875rem;
+  }
+  .circle-bar {
+    margin-top: 0.4rem;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-height: 480px) and (min-aspect-ratio: 85/100) {
+  .circle-line {
+    font-size: 1rem;
+  }
+  .circle-turn {
+    font-size: 0.8125rem;
+  }
+}
+
+.no-webgl .circle {
+  justify-content: center;
+}
+
+/* The third button adds a row on a phone, so the home panel is given more of the screen. */
+@media (max-aspect-ratio: 85/100) {
+  [data-page='home'] main,
+  [data-page='home'] .panel {
+    max-height: 56dvh;
+  }
+}
+
+/* Short phones: the longest lines must still leave the scene some sky. */
+@media (max-height: 700px) and (max-aspect-ratio: 85/100) {
+  .circle-line {
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+  /* What is said of the sources stays, however small the screen. */
+  .circle-turn {
+    font-size: 0.8125rem;
+    line-height: 1.35;
+  }
+  .circle-bar .switch {
+    margin-left: 0;
+    font-size: 0.8125rem;
+  }
+  .circle h1 {
+    font-size: 0.875rem;
   }
 }
