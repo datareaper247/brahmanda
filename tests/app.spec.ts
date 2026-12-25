@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test';
 import type { Page } from '@playwright/test';
+import { entries, entry, sayings, threads, works } from '../src/atlas';
 import { stops } from '../src/journey/stops';
 import { worlds } from '../src/worlds';
 
@@ -15,7 +16,7 @@ function collectErrors(page: Page) {
 test('home leads to the journey and to the worlds', async ({ page }) => {
   await page.goto('./');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Brahmāṇḍa');
-  await expect(page.getByRole('link', { name: 'Explore the worlds' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Enter the net' })).toBeVisible();
   await page.getByRole('link', { name: 'Take the journey' }).click();
   await expect(page.getByText(`1 of ${stops.length}`)).toBeVisible();
 });
@@ -44,7 +45,16 @@ test('controls are kept in the address', async ({ page }) => {
 });
 
 test('nothing scrolls sideways', async ({ page }) => {
-  for (const hash of ['#/', '#/rings', '#/journey/1']) {
+  for (const hash of [
+    '#/',
+    '#/rings',
+    '#/journey/1',
+    '#/net',
+    '#/e/rasa',
+    '#/thread',
+    '#/sayings',
+    '#/library',
+  ]) {
     await page.goto(`./${hash}`);
     const spill = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
     expect(spill).toBeLessThanOrEqual(0);
@@ -84,4 +94,51 @@ test('the journey keeps keyboard focus in the text', async ({ page }) => {
   await page.goto('./#/journey/1');
   await page.getByRole('link', { name: 'Next' }).press('Enter');
   await expect(page.getByRole('heading', { level: 1 })).toBeFocused();
+});
+
+test('an entry leads on to the next one', async ({ page }) => {
+  const errors = collectErrors(page);
+  await page.goto('./#/e/zero');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(entry('zero')!.name);
+  await expect(page.getByText('Our own line, not a quotation')).toBeVisible();
+  const next = page.locator('.ties a').first();
+  const name = await next.innerText();
+  await next.click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(name);
+  expect(errors).toEqual([]);
+});
+
+test('search finds an entry without its diacritics', async ({ page }) => {
+  await page.goto('./#/net');
+  await page.keyboard.press('/');
+  await page.getByRole('searchbox').fill('aryabhatiya');
+  await page.getByRole('dialog').getByRole('link').first().click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Āryabhaṭīya');
+});
+
+test('a thread can be walked to its end', async ({ page }) => {
+  const thread = threads[0]!;
+  await page.goto('./#/thread');
+  await page.getByRole('link', { name: thread.title }).click();
+  for (let i = 1; i < thread.steps.length; i++) {
+    await page.getByRole('link', { name: 'Next' }).click();
+    await expect(page).toHaveURL(new RegExp(`/${i + 1}$`));
+  }
+});
+
+test('sayings and the library list everything', async ({ page }) => {
+  await page.goto('./#/sayings');
+  await expect(page.locator('.saying')).toHaveCount(sayings.length);
+  await page.goto('./#/library');
+  await expect(page.locator('.shelves li')).toHaveCount(works.length);
+});
+
+test.describe('without JavaScript', () => {
+  test.use({ javaScriptEnabled: false });
+  test('entries can be read as plain pages', async ({ page }) => {
+    await page.goto('./read/index.html');
+    await expect(page.locator('li')).toHaveCount(entries.length);
+    await page.getByRole('link', { name: entry('zero')!.name, exact: true }).click();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(entry('zero')!.name);
+  });
 });

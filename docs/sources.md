@@ -10,6 +10,17 @@
 
 If a statement could go in two groups, it goes in the weaker one.
 
+## How entries in the net work
+
+- The line at the head of each entry was written for this atlas. It isn't a quotation and says so.
+- A passage gives its place in the text and a link. “Our translation” means nobody has published that
+  wording. Older translations are used only where they're out of copyright.
+- Devanagari was often produced by script from a transliterated e-text, then checked against it.
+- Disagreements about dates, authorship and meaning are written into the entry.
+- Some entries rest on an encyclopaedia and nothing better. The links show which.
+- A relation says that two things are tied and how. It doesn't claim one caused the other unless its
+  note does.
+
 ## Things to keep in mind
 
 - **Translations.** Most passages were read in published English translations beside a Sanskrit
@@ -19,6 +30,8 @@ If a statement could go in two groups, it goes in the weaker one.
   translation behind its English wording. Meru uses the same kind of e-text beside Wilson's 1840
   translation. Sāṃkhya follows Colebrooke and Wilson's translation and hasn't been compared with the
   Sanskrit. The Māṇḍūkya was compared with both.
+  Time follows Wilson's Viṣṇu Purāṇa. Reason uses the Nyāyasūtra in Vidyabhusana's translation and the
+  Tarkasaṃgraha in Sanskrit. Sound and Metre list their passages in the app.
 - **One text at a time.** The Purāṇas don't agree with each other, so scenes follow one named
   account or let you switch. They don't blend accounts into a single cosmology.
 - **Yojanas stay yojanas.** Proposed conversions differ by a factor of two or more, so no distance
@@ -33,6 +46,10 @@ If a statement could go in two groups, it goes in the weaker one.
 ## Known gaps
 
 - No specialist review yet.
-- The atlas covers Hindu Sanskrit sources only. Jain and Buddhist cosmologies share some of this
-  geography and differ in important ways. They need their own worlds.
-- Regional and vernacular traditions aren't represented.
+- The 3D worlds draw on Hindu Sanskrit sources, apart from the grammar, metre and logic. Jain and
+  Buddhist cosmologies share some of this geography and differ in important ways. They have entries in
+  the net and still need worlds.
+- The net leans towards Sanskrit. Tamil, Kannada, Pali, Marathi, Hindi and Kashmiri are here, and much
+  else isn't: Telugu, Malayalam, Bengali, Assamese and Odia literature, and oral and Adivasi
+  traditions.
+- It's a selection. Leaving something out isn't a judgement on it.

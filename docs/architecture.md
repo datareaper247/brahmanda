@@ -14,9 +14,13 @@ src/
       index.ts    title, text, claims, sources, controls
       model.ts    the numbers, with no Three.js
       scene.ts    the 3D scene
+  atlas/          the net's data: entries, relations, threads, sayings, library, search
+  pages/          the pages that show it
   journey/        the guided route: an ordered list of worlds, settings and shots
   sound/          the synthesised tanpura
-  ui/             DOM helpers, the panel, styles
+  ui/             DOM helpers, the panel, search, styles
+build/
+  pages.ts        writes a plain HTML page per entry, atlas.json and the sitemap
 ```
 
 ## Decisions
@@ -46,6 +50,11 @@ covers it, and text always goes in as text nodes.
 **Everything is drawn by code.** No textures, models or audio files. It keeps the download small and
 means there's no asset with unclear rights.
 
+**The net's data is plain JSON.** Entries sit in `src/atlas/entries`, one file per group of
+subjects, and relations in one list. Tests check that ids resolve, that every entry has a source and
+at least one relation, and that text stays within its length. The build reads the same files to write
+the plain pages, so there is only one copy of the words.
+
 ## Performance
 
 The stage watches frame times. If a device can't hold about 34 fps it lowers the pixel ratio in
@@ -61,3 +70,10 @@ the text, sources and journey still work.
 2. Sort every statement into `text`, `derived` or `choice`, and cite the passages.
 3. Make `hideGuesswork(true)` remove everything you marked as a choice.
 4. Add it to `src/worlds/index.ts`. The unit and browser tests pick it up from there.
+
+## Adding an entry
+
+1. Add it to the right file in `src/atlas/entries`, following `Entry` in `src/atlas/types.ts`. The
+   `sutra` line is ours, so don't use a quotation there.
+2. Give it at least one source you have read, and a passage if there's a short clear one.
+3. Join it to something in `relations.json`, with a note saying what the tie is.
