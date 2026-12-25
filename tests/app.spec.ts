@@ -61,6 +61,25 @@ test('nothing scrolls sideways', async ({ page }) => {
   }
 });
 
+test('every header button fits on a small phone', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.goto('./#/net');
+  const about = await page.getByRole('button', { name: 'About' }).boundingBox();
+  expect(about!.x + about!.width).toBeLessThanOrEqual(320);
+});
+
+test('moving on quickly still ends at the right place', async ({ page }) => {
+  await page.goto('./#/rings');
+  await expect(page.locator('.readout')).not.toBeEmpty({ timeout: 30_000 });
+  await page.evaluate(() => (location.hash = '#/e/zero'));
+  await page.waitForTimeout(600);
+  await page.evaluate(() => (location.hash = '#/e/panini'));
+  await expect(page.locator('.label:not(.is-hidden)', { hasText: 'Pāṇini' })).toBeVisible({
+    timeout: 30_000,
+  });
+  await expect(page).toHaveTitle(/Pāṇini/);
+});
+
 test('the text still works without WebGL', async ({ page }) => {
   await page.addInitScript(() => {
     HTMLCanvasElement.prototype.getContext = () => null;

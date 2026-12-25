@@ -187,6 +187,7 @@ main {
 .panel {
   max-height: 100%;
   overflow-y: auto;
+  scroll-padding-bottom: 4rem;
   scrollbar-width: thin;
   scrollbar-color: var(--line) transparent;
   pointer-events: auto;
@@ -417,7 +418,7 @@ input[type='range'] {
   padding: 0 calc(var(--edge) - 0.9rem) max(0.5rem, env(safe-area-inset-bottom));
   overflow-x: auto;
   scrollbar-width: none;
-  background: linear-gradient(transparent, rgb(11 10 16 / 0.85));
+  background: linear-gradient(transparent, rgb(11 10 16 / 0.92) 30%);
 }
 .worlds a {
   position: relative;
@@ -836,6 +837,12 @@ input[type='search']::placeholder {
   .hint {
     display: none;
   }
+  .tools {
+    gap: 0;
+  }
+  .quiet {
+    padding-inline: 0.55rem;
+  }
   .worlds {
     gap: 0;
   }
@@ -911,6 +918,21 @@ input[type='search']::placeholder {
   }
   .actions {
     margin-top: 0.75rem;
+  }
+  .evidence-row {
+    position: static;
+  }
+  .hint {
+    display: none;
+  }
+}
+
+@media (max-width: 350px) {
+  .wordmark {
+    font-size: 1.125rem;
+  }
+  .quiet {
+    padding-inline: 0.35rem;
   }
 }
 

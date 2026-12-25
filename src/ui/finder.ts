@@ -53,6 +53,8 @@ export function createFinder() {
   });
   dialog.addEventListener('click', (e) => {
     if (e.target === dialog || (e.target as Element).closest('a')) dialog.close();
+    // Closing hands focus back to the Search button. After a result it belongs to the new page.
+    if ((e.target as Element).closest('a')) (document.activeElement as HTMLElement).blur();
   });
 
   const open = () => {

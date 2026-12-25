@@ -57,6 +57,8 @@ export class Stage {
   private slowFrames = 0;
   private hoverPending = false;
   /** Goes up with every call to `show`, so the latest one wins. */
+  /** The shot a world will open on, while the last one fades out. */
+  private opening: Shot | null = null;
   private turn = 0;
   private inset = { left: 0, bottom: 0 };
 
@@ -120,6 +122,7 @@ export class Stage {
   /** Fade out, swap worlds, fade in from a little further away. */
   async show(world: WorldScene, shot: Shot, limits: { min: number; max: number }) {
     const turn = ++this.turn;
+    this.opening = shot;
     if (this.world) {
       this.exposure.aim(0, this.reducedMotion);
       await this.settled(this.exposure);
@@ -130,6 +133,9 @@ export class Stage {
         return;
       }
     }
+    // It may have been changed by flyTo during the fade.
+    shot = this.opening;
+    this.opening = null;
     this.clear();
     this.world = world;
     this.mount.add(world.root);
@@ -151,6 +157,10 @@ export class Stage {
   }
 
   flyTo = (shot: Shot, seconds = 2.4) => {
+    if (this.opening) {
+      this.opening = shot;
+      return;
+    }
     const { position: toPosition, target: toTarget } = this.fit(shot);
     if (this.reducedMotion) {
       this.camera.position.copy(toPosition);

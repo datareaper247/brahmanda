@@ -21,6 +21,7 @@ interface Opening {
   shot?: Shot;
   /** Entries to light in the net. */
   focus?: string[];
+  title?: string;
 }
 
 /** Low over the outer oceans, looking in towards Meru. */
@@ -198,8 +199,7 @@ export class App {
     this.panel.scrollTop = 0;
     this.mark(content.nav);
     if (!first) this.focusHeading();
-    await this.open(net, visit, { focus: content.focus });
-    document.title = `${content.title} · Brahmāṇḍa`;
+    await this.open(net, visit, { focus: content.focus, title: content.title });
     if (visit === this.visit) this.stage?.flyTo(this.framing.shot);
   }
 
@@ -242,9 +242,9 @@ export class App {
   }
 
   /** Bring a world on stage, or just update it if it's already there. */
-  private async open(world: World, visit: number, { values, shot, focus }: Opening) {
+  private async open(world: World, visit: number, { values, shot, focus, title }: Opening) {
     document.title =
-      document.body.dataset.page === 'home' ? 'Brahmāṇḍa' : `${world.title} · Brahmāṇḍa`;
+      document.body.dataset.page === 'home' ? 'Brahmāṇḍa' : `${title ?? world.title} · Brahmāṇḍa`;
     const defaults = Object.fromEntries(world.controls.map((c) => [c.id, c.initial]));
     this.values = { ...defaults, ...values };
     if (!this.stage) return;
@@ -286,8 +286,9 @@ export class App {
   private frame() {
     const portrait = innerWidth / innerHeight < 0.85;
     const home = document.body.dataset.page === 'home';
+    const words = this.panel.parentElement!.getBoundingClientRect().right;
     this.stage?.setInset(
-      portrait ? 0 : home ? innerWidth * 0.24 : Math.min(440, innerWidth * 0.36),
+      portrait ? 0 : home ? innerWidth * 0.24 : Math.min(words + 8, innerWidth * 0.46),
       portrait ? innerHeight * 0.48 : 0,
     );
   }
@@ -393,7 +394,10 @@ export class App {
       parts.replaceChildren(
         ...shown
           .filter((p) => isShown(p.object))
-          .flatMap((p) => [el('dt', {}, p.name), el('dd', {}, p.detail)]),
+          .flatMap((p) => [
+            el('dt', {}, p.href ? el('a', { href: p.href }, p.name) : p.name),
+            el('dd', {}, p.detail),
+          ]),
       );
     });
     return more;
