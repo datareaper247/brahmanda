@@ -161,3 +161,10 @@ test.describe('without JavaScript', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(entry('zero')!.name);
   });
 });
+
+test('the guesswork switch follows the address on a world already open', async ({ page }) => {
+  await page.goto('./#/ocean');
+  await expect(page.locator('.readout')).not.toBeEmpty({ timeout: 30_000 });
+  await page.goto('./#/ocean?bare=1');
+  await expect(page.getByRole('checkbox', { name: 'Hide the guesswork' })).toBeChecked();
+});

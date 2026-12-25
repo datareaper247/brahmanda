@@ -278,6 +278,7 @@ export class App {
     } else {
       for (const [id, value] of Object.entries(this.values)) this.scene?.set(id, value);
       this.scene?.focus?.(focus ?? null);
+      this.scene?.hideGuesswork(this.guesswork);
       this.showReadout();
     }
   }
@@ -289,7 +290,10 @@ export class App {
     const words = this.panel.parentElement!.getBoundingClientRect().right;
     this.stage?.setInset(
       portrait ? 0 : home ? innerWidth * 0.24 : Math.min(words + 8, innerWidth * 0.46),
-      portrait ? innerHeight * 0.48 : 0,
+      // A short phone's words reach higher up the screen than a tall one's.
+      portrait ? innerHeight * (innerHeight < 700 && !home ? 0.56 : 0.48) : 0,
+      // Keeps tall scenes out from under the header on a phone.
+      portrait && !home ? 40 : 0,
     );
   }
 
@@ -340,6 +344,14 @@ export class App {
         { className: 'actions' },
         el('a', { href: '#/journey/1', className: 'button' }, 'Take the journey'),
         el('a', { href: '#/net', className: 'button button-plain' }, 'Enter the net'),
+      ),
+      el(
+        'p',
+        { className: 'stories' },
+        'Or begin with a story: ',
+        el('a', { href: '#/ocean' }, 'The sleeper on the waters'),
+        el('a', { href: '#/pillar' }, 'The pillar with no end'),
+        el('a', { href: '#/moments' }, 'Two clocks'),
       ),
       moon,
     );

@@ -60,7 +60,7 @@ export class Stage {
   /** The shot a world will open on, while the last one fades out. */
   private opening: Shot | null = null;
   private turn = 0;
-  private inset = { left: 0, bottom: 0 };
+  private inset = { left: 0, bottom: 0, top: 0 };
 
   constructor(
     private readonly canvas: HTMLCanvasElement,
@@ -102,8 +102,8 @@ export class Stage {
   }
 
   /** Screen space covered by text, in pixels. The scene is centred in what's left. */
-  setInset(left: number, bottom: number) {
-    this.inset = { left, bottom };
+  setInset(left: number, bottom: number, top = 0) {
+    this.inset = { left, bottom, top };
     this.resize();
   }
 
@@ -113,7 +113,11 @@ export class Stage {
    */
   private fit(shot: Shot): { position: Vector3; target: Vector3 } {
     const { clientWidth: w, clientHeight: h } = this.canvas.parentElement!;
-    const scale = Math.max(h / (h - this.inset.bottom), (1.2 * h) / (w - this.inset.left), 1);
+    const scale = Math.max(
+      h / (h - this.inset.bottom - this.inset.top),
+      (1.2 * h) / (w - this.inset.left),
+      1,
+    );
     const target = new Vector3(...shot.target);
     const position = new Vector3(...shot.position).sub(target).multiplyScalar(scale).add(target);
     return { position, target };
@@ -203,7 +207,14 @@ export class Stage {
   private readonly resize = () => {
     const { clientWidth: w, clientHeight: h } = this.canvas.parentElement!;
     this.camera.aspect = w / h;
-    this.camera.setViewOffset(w, h, -this.inset.left / 2, this.inset.bottom / 2, w, h);
+    this.camera.setViewOffset(
+      w,
+      h,
+      -this.inset.left / 2,
+      (this.inset.bottom - this.inset.top) / 2,
+      w,
+      h,
+    );
     this.renderer.setPixelRatio(this.ratio);
     this.renderer.setSize(w, h, false);
     this.composer.setPixelRatio(this.ratio);

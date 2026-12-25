@@ -82,7 +82,7 @@ a {
   background: linear-gradient(
     90deg,
     rgb(11 10 16 / 0.9),
-    rgb(11 10 16 / 0.72) 23rem,
+    rgb(11 10 16 / 0.8) 23rem,
     transparent 38rem
   );
 }
@@ -214,6 +214,15 @@ main {
   min-height: 4.5em;
   margin-top: 1.1rem;
 }
+/* Some scenes are bright right up to the words. */
+.panel h1,
+.question,
+.control,
+.readout {
+  text-shadow:
+    0 0 4px var(--lampblack),
+    0 0 12px var(--lampblack);
+}
 .panel details {
   margin-top: 0.5rem;
 }
@@ -282,6 +291,19 @@ body:not([data-page='world']) .hint,
   max-width: 27rem;
   margin-top: 1.25rem;
   font-size: 1.25rem;
+}
+.stories {
+  max-width: 27rem;
+  margin-top: 1.25rem;
+  color: var(--shell-dim);
+}
+.stories a {
+  display: inline-block;
+  padding: 0.2rem 0;
+  margin-right: 1rem;
+  color: var(--shell);
+  text-decoration-color: var(--orpiment);
+  text-underline-offset: 0.3em;
 }
 .tonight {
   max-width: 27rem;
@@ -380,6 +402,7 @@ body:not([data-page='world']) .hint,
   color: var(--shell);
 }
 .segments input:checked + span {
+  text-shadow: none;
   background: var(--shell);
   color: #17131a;
   font-weight: 600;
@@ -414,7 +437,6 @@ input[type='range'] {
   z-index: 2;
   inset: auto 0 0;
   display: flex;
-  gap: 0.25rem;
   padding: 0 calc(var(--edge) - 0.9rem) max(0.5rem, env(safe-area-inset-bottom));
   overflow-x: auto;
   scrollbar-width: none;
@@ -425,7 +447,7 @@ input[type='range'] {
   display: grid;
   place-items: center;
   min-height: 52px;
-  padding: 0 0.9rem;
+  padding: 0 0.55rem;
   color: var(--shell-dim);
   white-space: nowrap;
   text-decoration: none;
@@ -843,12 +865,6 @@ input[type='search']::placeholder {
   .quiet {
     padding-inline: 0.55rem;
   }
-  .worlds {
-    gap: 0;
-  }
-  .worlds a {
-    padding-inline: 0.55rem;
-  }
   .note {
     inset: 4.5rem var(--edge) auto;
     max-width: none;
@@ -924,6 +940,36 @@ input[type='search']::placeholder {
   }
   .hint {
     display: none;
+  }
+}
+
+/* Small phones: the way in must be on the first screen. */
+@media (max-height: 700px) and (max-aspect-ratio: 85/100) {
+  [data-page='home'] .panel h1 {
+    font-size: 3rem;
+  }
+  [data-page='home'] .native {
+    margin-top: 0;
+    font-size: 1.25rem;
+  }
+  [data-page='home'] .lede {
+    margin-top: 0.4rem;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  [data-page='home'] .actions {
+    margin-top: 0.75rem;
+    gap: 0.5rem;
+  }
+  [data-page='home'] .button {
+    padding-inline: 0.9rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .evidence-row {
+    font-size: 0.875rem;
+    white-space: nowrap;
   }
 }
 

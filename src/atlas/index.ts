@@ -4,6 +4,7 @@ import number from './entries/number-sky-body.json' with { type: 'json' };
 import word from './entries/word-and-law.json' with { type: 'json' };
 import story from './entries/story-and-arts.json' with { type: 'json' };
 import tongues from './entries/many-tongues.json' with { type: 'json' };
+import vast from './entries/vast-cosmos.json' with { type: 'json' };
 import realmData from './realms.json' with { type: 'json' };
 import relationData from './relations.json' with { type: 'json' };
 import threadData from './threads.json' with { type: 'json' };
@@ -12,7 +13,15 @@ import workData from './library.json' with { type: 'json' };
 import type { Entry, Realm, Relation, Saying, Thread, Work } from './types';
 
 export const realms = realmData as Realm[];
-export const entries: Entry[] = [veda, philosophy, number, word, story, tongues].flat() as Entry[];
+export const entries: Entry[] = [
+  veda,
+  philosophy,
+  number,
+  word,
+  story,
+  tongues,
+  vast,
+].flat() as Entry[];
 export const relations = relationData as Relation[];
 export const threads = threadData as Thread[];
 export const sayings = sayingData as Saying[];

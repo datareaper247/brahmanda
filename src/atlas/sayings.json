@@ -282,5 +282,165 @@
       }
     ],
     "entries": ["vedanta", "atman-brahman"]
+  },
+  {
+    "id": "revati-relativity",
+    "saying": "The story of Revatī describes relativity and time dilation",
+    "verdict": "a later reading",
+    "answer": [
+      "The story does say the striking thing. Kakudmī waits in Brahmā’s world while one performance ends, and twenty-seven rounds of the four ages pass below. That time runs differently in different worlds is in the text, and it is a bold thought.",
+      "Relativity is something else. It says how much clocks differ, and why: because of relative speed and gravity, by amounts that can be measured. The story names no speed, no mass and no rule. It belongs with other tales, from many countries, of a visit that seemed short."
+    ],
+    "sources": [
+      {
+        "label": "Bhāgavata Purāṇa 9.3.32",
+        "url": "https://vedabase.io/en/library/sb/9/3/32/"
+      },
+      {
+        "label": "Kakudmi, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakudmi"
+      }
+    ],
+    "entries": ["revati", "brahma-vimohana"]
+  },
+  {
+    "id": "ancient-multiverse",
+    "saying": "The Purāṇas teach the multiverse",
+    "verdict": "in part",
+    "answer": [
+      "That there are worlds past counting is plainly said. The Bhāgavata speaks of crores of world-eggs drifting like specks, the Brahma Saṃhitā of their lords born from Viṣṇu’s pores, and Buddhist and Yoga Vāsiṣṭha texts have their own many worlds.",
+      "The multiverse of physics is a set of proposals that follow from particular theories and mathematics, and none is confirmed. The old passages are praise and teaching: they show how small any one ruler is, or how mind makes worlds. They share an imagination with the modern idea, and not a method."
+    ],
+    "sources": [
+      {
+        "label": "Bhāgavata Purāṇa 6.16.37",
+        "url": "https://vedabase.io/en/library/sb/6/16/37/"
+      },
+      {
+        "label": "Brahma Saṃhitā 5.48",
+        "url": "https://vedabase.io/en/library/bs/5/48/"
+      }
+    ],
+    "entries": ["countless-universes", "world-in-a-rock", "buddhist-worlds"]
+  },
+  {
+    "id": "nasadiya-big-bang",
+    "saying": "The Nāsadīya and the lotus of Brahmā describe the Big Bang",
+    "verdict": "a later reading",
+    "answer": [
+      "The Nāsadīya speaks of a time with neither being nor non-being, of heat, and of desire as the first seed. Some have set this beside the Big Bang. The hymn ends by asking whether anyone knows, even the one in the highest heaven, which is not how a theory ends.",
+      "The Purāṇic picture differs in an important way. Its worlds are made and unmade again and again with no first time. The lotus story tells who was born from whom. None of it gives a measurement that could be checked against the sky."
+    ],
+    "sources": [
+      {
+        "label": "Nasadiya Sukta, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasadiya_Sukta"
+      },
+      {
+        "label": "Religious interpretations of the Big Bang theory, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Religious_interpretations_of_the_Big_Bang_theory"
+      }
+    ],
+    "entries": ["nasadiya-sukta", "lotus-birth", "pralaya"]
+  },
+  {
+    "id": "brahma-day-universe-age",
+    "saying": "Hindu time scales match those of modern cosmology",
+    "verdict": "in part",
+    "answer": [
+      "Carl Sagan wrote in Cosmos that these time scales correspond, “no doubt by accident”, to those of modern cosmology, and gave a day and night of Brahmā as 8.64 billion years. The figure is what the texts’ own arithmetic gives. The words “by accident” are often dropped when he is quoted.",
+      "It is not the age of anything science measures. The universe is put at about 13.8 billion years and the Earth at about 4.5 billion, while a single day of Brahmā is 4.32 billion and his whole life about 311 trillion. The likeness is in the scale."
+    ],
+    "sources": [
+      {
+        "label": "Sagan’s words, quoted",
+        "url": "https://astro1.panet.utoledo.edu/~ljc/BhagavaGita.htm"
+      },
+      {
+        "label": "Hindu units of time, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_units_of_time"
+      }
+    ],
+    "entries": ["cosmic-time", "pralaya"]
+  },
+  {
+    "id": "dashavatara-evolution",
+    "saying": "The ten avatāras are a theory of evolution",
+    "verdict": "a later reading",
+    "answer": [
+      "Fish, tortoise, boar, man-lion, dwarf, then men: the order is suggestive, and from the 1870s writers beginning with Bhaktivinoda Ṭhākura read it as a ladder of life.",
+      "The old texts give other reasons for each descent: a flood, a sinking earth, a tyrant with a boon. The lists also differ in who is in them and in what order. None says that one kind of creature came from another."
+    ],
+    "sources": [
+      {
+        "label": "Dashavatara, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dashavatara"
+      }
+    ],
+    "entries": ["dashavatara"]
+  },
+  {
+    "id": "nataraja-particle-physics",
+    "saying": "CERN has a Naṭarāja because physics confirmed that Śiva’s dance is how particles move",
+    "verdict": "a later reading",
+    "answer": [
+      "The statue is there. India gave it in 2004 to mark its long association with the laboratory, and a plaque beside it quotes Fritjof Capra on the dance of subatomic matter.",
+      "Capra offered the dance as a metaphor, first in an article of 1972 and then in The Tao of Physics. A gift and a plaque are not an experimental result. The bronze was made to show a god who makes, keeps, unmakes, veils and frees."
+    ],
+    "sources": [
+      {
+        "label": "Capra, Shiva’s cosmic dance at CERN",
+        "url": "https://www.fritjofcapra.net/shivas-cosmic-dance-at-cern/"
+      },
+      {
+        "label": "Nataraja, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nataraja"
+      }
+    ],
+    "entries": ["nataraja"]
+  },
+  {
+    "id": "chalisa-sun-distance",
+    "saying": "The Hanumān Cālīsā gives the exact distance to the Sun",
+    "verdict": "a later reading",
+    "answer": [
+      "A line says the sun, which the child Hanumān took for a fruit, was a yuga, a thousand, yojanas away. Multiply 12,000 by 1,000 and by eight miles and you get 96 million miles, close to the true 93 million.",
+      "Each step is a choice. A yuga is a length of time, and taking it as 12,000 means using its count in divine years as a bare number. The yojana has no one length: at five miles the same sum gives 60 million. The line is praise of a leap, in a poem of the sixteenth century."
+    ],
+    "sources": [
+      {
+        "label": "The chalisa, Sanskrit Documents",
+        "url": "https://sanskritdocuments.org/doc_hanumaana/hanuman40.html"
+      },
+      {
+        "label": "The claim examined, The Daily Jagran",
+        "url": "https://www.thedailyjagran.com/did-you-know/is-it-true-that-hanuman-chalisa-reveals-the-distance-to-the-sun-10255361"
+      }
+    ],
+    "entries": ["surya-siddhanta"]
+  },
+  {
+    "id": "surya-siddhanta-sun",
+    "saying": "The Sūrya Siddhānta had the Sun’s distance and size right",
+    "verdict": "not found",
+    "answer": [
+      "It does give figures, and it is remarkable that it computes them at all. Its Earth is 1,600 yojanas across, its Sun 6,500, and the Sun’s orbit 4,331,500 round.",
+      "Worked out from these, the Sun is about 690,000 yojanas away, some 430 Earth-widths. The true figure is nearly 11,700. The Sun is about 109 Earth-widths across, not four. The Moon comes out far better."
+    ],
+    "sources": [
+      {
+        "label": "Sūrya Siddhānta, chapter 1",
+        "url": "https://www.swaveda.com/texts/surya-siddhanta/1/"
+      },
+      {
+        "label": "Sūrya Siddhānta, chapter 12",
+        "url": "https://www.swaveda.com/texts/surya-siddhanta/12/"
+      },
+      {
+        "label": "Surya Siddhanta, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Surya_Siddhanta"
+      }
+    ],
+    "entries": ["surya-siddhanta"]
   }
 ]

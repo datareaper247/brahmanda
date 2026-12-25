@@ -1,0 +1,1033 @@
+[
+  {
+    "id": "vishnu",
+    "name": "Viṣṇu",
+    "native": "विष्णुः",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "Three steps in the old hymns, and there was room for everything.",
+    "gloss": [
+      "In the Ṛgveda Viṣṇu is a lesser figure with only a few hymns to himself. He is tied to light and the sun, he helps Indra against Vṛtra, and he takes three wide strides. The first two cover what mortals can see. The third goes where the immortals are.",
+      "For Vaiṣṇavas he is the highest there is, who makes the worlds, keeps them and takes them back. The stories show him asleep on a serpent in an ocean, with a lotus growing from his navel, and coming down into the world when it needs him.",
+      "Some Vaiṣṇava schools put it the other way about and make Kṛṣṇa the source, with Viṣṇu as his form."
+    ],
+    "sources": [
+      {
+        "label": "Vishnu, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vishnu"
+      }
+    ]
+  },
+  {
+    "id": "narayana",
+    "name": "Nārāyaṇa",
+    "native": "नारायणः",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "His name is read as “the one whose resting place is the waters”.",
+    "gloss": [
+      "Nārāyaṇa is the name most used for Viṣṇu as the one who lies on the waters before and after the world.",
+      "The Manusmṛti explains the word. The waters are called nārāḥ, and because they were his first ayana, his dwelling, he is Nārāyaṇa. In that chapter the name belongs to Brahmā, born in a golden egg. Later Vaiṣṇava books give it to Viṣṇu.",
+      "It is one of the names a Vaiṣṇava says most often."
+    ],
+    "dispute": "The etymology from nārāḥ is the old one. Modern proposals differ, among them a Dravidian origin, and none is settled.",
+    "sources": [
+      {
+        "label": "Manusmṛti, chapter 1, at sacred-texts",
+        "url": "https://sacred-texts.com/hin/manu/manu01.htm"
+      },
+      {
+        "label": "Narayana, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narayana"
+      }
+    ],
+    "world": "ocean"
+  },
+  {
+    "id": "ananta-shayana",
+    "name": "The sleeper on the serpent",
+    "native": "अनन्तशयनम्",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "Between one world and the next, someone sleeps.",
+    "gloss": [
+      "Viṣṇu lies on the coils of a great serpent, on an ocean of milk, with Lakṣmī beside him. Sculptors and painters have made this image for many centuries.",
+      "The serpent is Śeṣa, whose name means what is left over. When the worlds are dissolved something remains, and the god rests on it.",
+      "The image holds two things together: complete stillness, and everything about to begin."
+    ],
+    "sources": [
+      {
+        "label": "Vishnu, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vishnu"
+      },
+      {
+        "label": "Shesha, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shesha"
+      }
+    ],
+    "world": "ocean"
+  },
+  {
+    "id": "shesha",
+    "name": "Śeṣa, Ananta",
+    "native": "शेषः",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "His two names mean “remainder” and “without end”.",
+    "gloss": [
+      "Śeṣa is the king of serpents. He is Viṣṇu’s bed, and in the Purāṇas he also bears the worlds on his hoods, which are often a thousand.",
+      "His name comes from a root meaning to remain: he is what is left when a kalpa ends. His other name, Ananta, means endless. In the Gītā, Kṛṣṇa says that among the nāgas he is Ananta.",
+      "Lakṣmaṇa and Balarāma are both said to be Śeṣa come down among people."
+    ],
+    "sources": [
+      {
+        "label": "Shesha, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shesha"
+      }
+    ],
+    "world": "ocean"
+  },
+  {
+    "id": "lotus-birth",
+    "name": "Brahmā’s lotus",
+    "native": "पद्मम्",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "The maker of the world wakes to find that he, too, was born.",
+    "gloss": [
+      "In the Vaiṣṇava Purāṇas a lotus rises from Viṣṇu’s navel, and in its cup sits Brahmā, who will shape the worlds. The maker is not the first. He grows out of someone who is still asleep.",
+      "Other accounts tell it differently. In some, Brahmā comes out of a golden egg floating on the waters and is called self-born.",
+      "So Brahmā is one maker among many makings. Where there are many eggs there are many Brahmās."
+    ],
+    "sources": [
+      {
+        "label": "Brahma, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brahma"
+      },
+      {
+        "label": "Vishnu, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vishnu"
+      }
+    ],
+    "world": "ocean"
+  },
+  {
+    "id": "brahmanda",
+    "name": "Brahmāṇḍa, the egg of Brahmā",
+    "native": "ब्रह्माण्डम्",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "The whole world, pictured as one egg with shells around it.",
+    "gloss": [
+      "This atlas takes its name from an old picture. The world begins in the waters as an egg. In Manu a seed becomes a golden egg as bright as the sun, the maker is born inside it, stays a year, and splits it into heaven and earth.",
+      "The Viṣṇu Purāṇa has the egg swell like a bubble on the water and wraps it in seven coverings, as a coconut is wrapped in shell and husk.",
+      "The Bhāgavata goes further and speaks of such eggs in their crores, drifting like specks."
+    ],
+    "sources": [
+      {
+        "label": "Manusmṛti, chapter 1, at sacred-texts",
+        "url": "https://sacred-texts.com/hin/manu/manu01.htm"
+      },
+      {
+        "label": "Viṣṇu Purāṇa 1.2, Wilson’s translation, at sacred-texts",
+        "url": "https://sacred-texts.com/hin/vp/vp036.htm"
+      },
+      {
+        "label": "Bhāgavata Purāṇa 6.16.37",
+        "url": "https://vedabase.io/en/library/sb/6/16/37/"
+      }
+    ],
+    "world": "ocean"
+  },
+  {
+    "id": "countless-universes",
+    "name": "Universes like dust",
+    "native": "अनन्तकोटिब्रह्माण्डानि",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "One whole world, with all its coverings, is a speck beside what has no end.",
+    "gloss": [
+      "The Bhāgavata takes one universe, wrapped in seven layers each ten times thicker than the last, and calls it a particle. Crores of crores of such eggs wander in the one who has no end.",
+      "The Brahma Saṃhitā says it with breath. The lords of the universes are born from the pores of Mahā-Viṣṇu and live only as long as one of his breaths out. This is the source of the often heard picture of worlds coming from his hair follicles.",
+      "These are hymns of praise. Their point is how small every ruler is before God."
+    ],
+    "dispute": "The Brahma Saṃhitā that has this verse is a single surviving chapter, held very dear in the Gauḍīya Vaiṣṇava line. Its date is not agreed.",
+    "passage": {
+      "translit": "yasyaika-niśvasita-kālam athāvalambya\njīvanti loma-vilajā jagad-aṇḍa-nāthāḥ\nviṣṇur mahān sa iha yasya kalā-viśeṣo\ngovindam ādi-puruṣaṃ tam ahaṃ bhajāmi",
+      "english": "The lords of the world-eggs, born from the pores of his skin, live only as long as one of his breaths out. Great Viṣṇu himself is a portion of him. I worship Govinda, the first person.",
+      "translator": "ours",
+      "locus": "Brahma Saṃhitā 5.48",
+      "url": "https://vedabase.io/en/library/bs/5/48/"
+    },
+    "sources": [
+      {
+        "label": "Bhāgavata Purāṇa 6.16.37",
+        "url": "https://vedabase.io/en/library/sb/6/16/37/"
+      },
+      {
+        "label": "Brahma Saṃhitā 5.48",
+        "url": "https://vedabase.io/en/library/bs/5/48/"
+      }
+    ],
+    "world": "ocean"
+  },
+  {
+    "id": "dashavatara",
+    "name": "The ten avatāras",
+    "native": "दशावताराः",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "He comes down in the shape the trouble asks for.",
+    "gloss": [
+      "An avatāra is a descent. The usual ten are the fish, the tortoise, the boar, the man-lion, the dwarf, Paraśurāma, Rāma, Kṛṣṇa, the Buddha, and Kalki, who has not yet come.",
+      "The list is not one list. Balarāma often takes Kṛṣṇa’s place or the Buddha’s, and some regions put Jagannātha or Viṭhoba among the ten. The earliest inscription naming ten, at Mahabalipuram in the seventh century, has both Balarāma and the Buddha and leaves out Kṛṣṇa."
+    ],
+    "dispute": "Since the later nineteenth century some have read the order as the evolution of species. The old texts do not teach that.",
+    "sources": [
+      {
+        "label": "Dashavatara, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dashavatara"
+      }
+    ]
+  },
+  {
+    "id": "matsya",
+    "name": "Matsya, the fish",
+    "native": "मत्स्यः",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "Save the small fish, and it will save you.",
+    "gloss": [
+      "The oldest telling of India’s great flood is in the Śatapatha Brāhmaṇa. A tiny fish comes into Manu’s hands as he washes and asks to be kept from the big fish. He moves it from pot to pit to sea. It warns him of the flood, and he ties his ship to its horn.",
+      "That telling names no god. The Mahābhārata makes the fish Brahmā and the Matsya Purāṇa makes it Viṣṇu. In the Bhāgavata and other Purāṇas the fish also wins back the stolen Veda."
+    ],
+    "sources": [
+      {
+        "label": "Matsya, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Matsya"
+      }
+    ]
+  },
+  {
+    "id": "varaha",
+    "name": "Varāha, the boar",
+    "native": "वराहः",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "The Earth sinks, and someone goes down after her.",
+    "gloss": [
+      "A boar dives into the deep and brings up the Earth on its tusks. In the Vedic prose books the boar is Prajāpati, who fetches the earth from the waters. In the Purāṇas it is Viṣṇu, who kills the demon Hiraṇyākṣa to get her back.",
+      "A great Gupta relief at Udayagiri shows the boar standing up with the goddess hanging from his tusk, and crowds of onlookers cheering."
+    ],
+    "sources": [
+      {
+        "label": "Varaha, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Varaha"
+      }
+    ]
+  },
+  {
+    "id": "narasimha",
+    "name": "Narasiṃha, the man-lion",
+    "native": "नरसिंहः",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "Neither man nor beast, neither day nor night, neither in nor out.",
+    "gloss": [
+      "Hiraṇyakaśipu has a boon that seems to close every door: no man or animal will kill him, by day or night, indoors or out, on earth or in the sky, by any weapon. His small son Prahlāda keeps saying that Viṣṇu is everywhere. The king strikes a pillar, and out of it comes a being that is part man and part lion.",
+      "It takes him at twilight, on the threshold, across its lap, with its claws. The fullest telling is in the seventh book of the Bhāgavata, and a Tamil poem in the Paripāṭal tells it too."
+    ],
+    "sources": [
+      {
+        "label": "Narasimha, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasimha"
+      }
+    ]
+  },
+  {
+    "id": "samudra-manthana",
+    "name": "Churning the ocean",
+    "native": "समुद्रमन्थनम्",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "Poison comes up first, and someone has to drink it.",
+    "gloss": [
+      "Gods and demons together churn the ocean of milk for the drink of immortality. Mount Mandara is the churning stick, the serpent Vāsuki is the rope, and Viṣṇu as a tortoise holds the mountain up from below.",
+      "Before the nectar there is poison, and Śiva swallows it. Treasures follow, and at last the physician Dhanvantari with the pot. The gods get the drink by a trick. One demon slips in, is beheaded, and goes on chasing the sun and moon as Rāhu."
+    ],
+    "dispute": "The story of drops falling at the four places of the Kumbh Melā is not in the older Purāṇic tellings, and several scholars think the link is recent.",
+    "sources": [
+      {
+        "label": "Samudra Manthana, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samudra_Manthana"
+      }
+    ]
+  },
+  {
+    "id": "vishvarupa",
+    "name": "Arjuna sees the whole form",
+    "native": "विश्वरूपम्",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "He asked to see, and then he asked for it to stop.",
+    "gloss": [
+      "In the eleventh chapter of the Gītā, Arjuna asks to see Kṛṣṇa as he is. He is given other eyes. He sees all the gods and all beings in one body, without beginning, middle or end, and the warriors of both armies rushing into its mouths.",
+      "When he asks who this is, the answer is: I am Time. Shaken, Arjuna begs to have his friend back with the face he knows.",
+      "Sculptors took up the vision. A Gupta image from the Mathura school, of about the fifth century, is among the earliest."
+    ],
+    "passage": {
+      "original": "दिवि सूर्यसहस्रस्य भवेद्युगपदुत्थिता ।\nयदि भाः सदृशी सा स्याद्भासस्तस्य महात्मनः ॥",
+      "translit": "divi sūrya-sahasrasya bhaved yugapad utthitā\nyadi bhāḥ sadṛśī sā syād bhāsas tasya mahātmanaḥ",
+      "english": "If the light of a thousand suns rose in the sky at once, it might be like the light of that great one.",
+      "translator": "ours",
+      "locus": "Bhagavad Gītā 11.12",
+      "url": "https://vedabase.io/en/library/bg/11/12/"
+    },
+    "sources": [
+      {
+        "label": "Bhagavad Gītā 11.12",
+        "url": "https://vedabase.io/en/library/bg/11/12/"
+      },
+      {
+        "label": "Bhagavad Gītā, chapter 11",
+        "url": "https://shlokam.org/bhagavad-gita/chapter-11/"
+      },
+      {
+        "label": "Vishvarupa, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vishvarupa"
+      }
+    ]
+  },
+  {
+    "id": "yashoda-vision",
+    "name": "The universe in the child’s mouth",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "A mother looks for mud and finds the sky.",
+    "gloss": [
+      "Kṛṣṇa’s playmates say he has been eating earth. He denies it, and Yaśodā tells him to open his mouth. She looks in and sees everything: the sky and the quarters, mountains, islands and seas, wind, fire, moon and stars, the mind and senses, the span of lives, and the village of Vraja with herself in it.",
+      "She is frightened and wonders whether it is a dream or her own confusion."
+    ],
+    "passage": {
+      "original": "सा तत्र ददृशे विश्वं जगत्स्थास्नु च खं दिशः",
+      "translit": "sā tatra dadṛśe viśvaṃ jagat sthāsnu ca khaṃ diśaḥ",
+      "english": "There she saw the universe: what moves and what stands still, the sky, the directions.",
+      "translator": "ours",
+      "locus": "Bhāgavata Purāṇa 10.8.37, first line",
+      "url": "https://vedabase.io/en/library/sb/10/8/37-39/"
+    },
+    "sources": [
+      {
+        "label": "Bhāgavata Purāṇa 10.8.37–39",
+        "url": "https://vedabase.io/en/library/sb/10/8/37-39/"
+      },
+      {
+        "label": "Yashoda, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yashoda"
+      }
+    ]
+  },
+  {
+    "id": "brahma-vimohana",
+    "name": "Brahmā hides the calves",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "Brahmā was away a moment, and the village had lived a year.",
+    "gloss": [
+      "To test the cowherd child, Brahmā steals the calves and the boys and hides them. Kṛṣṇa becomes each of them, every calf and boy with his own stick and voice, and takes them home as usual.",
+      "By his own reckoning Brahmā returns after the smallest instant. A human year has gone, and there is Kṛṣṇa playing with the boys and calves as before. Brahmā cannot tell which set is real.",
+      "The story turns on two clocks, the maker’s and the village’s."
+    ],
+    "passage": {
+      "original": "तावदेत्यात्मभूरात्ममानेन त्रुट्यनेहसा ।\nपुरोवदाब्दं क्रीडन्तं ददृशे सकलं हरिम् ॥",
+      "translit": "tāvad etyātmabhūr ātma-mānena truṭy-anehasā\npurovad ābdaṃ krīḍantaṃ dadṛśe sa-kalaṃ harim",
+      "english": "By then the self-born one returned, after what was by his own measure the time of a truṭi, and saw Hari playing with the whole company for a year, just as before.",
+      "translator": "ours",
+      "locus": "Bhāgavata Purāṇa 10.13.40",
+      "url": "https://vedabase.io/en/library/sb/10/13/40/"
+    },
+    "sources": [
+      {
+        "label": "Bhāgavata Purāṇa 10.13.40",
+        "url": "https://vedabase.io/en/library/sb/10/13/40/"
+      }
+    ],
+    "world": "moments"
+  },
+  {
+    "id": "kala",
+    "name": "Kāla, Time",
+    "native": "कालः",
+    "kind": "idea",
+    "realm": "shruti",
+    "sutra": "Time is the horse, and every world is one of its wheels.",
+    "gloss": [
+      "A hymn of the Atharvaveda sees Time as a horse with seven reins and a thousand eyes. Sages mount him, and all the worlds are his wheels. He carries them away, and in the highest heaven they call him Kāla.",
+      "In the Gītā, the form that fills the sky says that it is Time, grown great, come to gather up the people. The word that means time also comes to mean death."
+    ],
+    "passage": {
+      "original": "कालोऽस्मि लोकक्षयकृत्प्रवृद्धो लोकान्समाहर्तुमिह प्रवृत्तः ।\nऋतेऽपि त्वां न भविष्यन्ति सर्वे येऽवस्थिताः प्रत्यनीकेषु योधाः ॥",
+      "translit": "kālo ’smi loka-kṣaya-kṛt pravṛddho lokān samāhartum iha pravṛttaḥ\nṛte ’pi tvāṃ na bhaviṣyanti sarve ye ’vasthitāḥ praty-anīkeṣu yodhāḥ",
+      "english": "I am Time, grown vast, the destroyer of worlds, set out here to draw the worlds in. Even without you, none of the warriors ranged in the facing armies will remain.",
+      "translator": "ours",
+      "locus": "Bhagavad Gītā 11.32",
+      "url": "https://vedabase.io/en/library/bg/11/32/"
+    },
+    "sources": [
+      {
+        "label": "Atharvaveda 19.53, at sacred-texts",
+        "url": "https://sacred-texts.com/hin/av/av19053.htm"
+      },
+      {
+        "label": "Bhagavad Gītā 11.32",
+        "url": "https://vedabase.io/en/library/bg/11/32/"
+      }
+    ]
+  },
+  {
+    "id": "revati",
+    "name": "Kakudmī and Revatī",
+    "native": "रेवती",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "They waited for one song to finish.",
+    "gloss": [
+      "King Kakudmī cannot find a husband good enough for his daughter Revatī, so he takes her to Brahmā’s world to ask. Brahmā is listening to two gandharva singers, and they wait until the performance ends.",
+      "Then Brahmā laughs at the question. Twenty-seven rounds of the four ages have gone by below. Every man the king had in mind is dead, and so are their grandsons, and their clans are not remembered. He is sent to give Revatī to Balarāma.",
+      "They come down to a changed world with smaller people. Balarāma taps his tall bride with his plough to bring her to the height of the age."
+    ],
+    "dispute": "Often retold as time dilation. The story has time passing differently in Brahmā’s world. It says nothing about speed or gravity.",
+    "passage": {
+      "original": "तत्पुत्रपौत्रनप्तृणां गोत्राणि च न शृण्महे ।\nकालोऽभियातस्त्रिणवचतुर्युगविकल्पितः ॥",
+      "translit": "tat putra-pautra-naptṝṇāṃ gotrāṇi ca na śṛṇmahe\nkālo ’bhiyātas tri-ṇava-catur-yuga-vikalpitaḥ",
+      "english": "Of their sons, grandsons and great-grandsons, even the family names are no longer heard. Time has gone by, counted as twenty-seven rounds of the four ages.",
+      "translator": "ours",
+      "locus": "Bhāgavata Purāṇa 9.3.32",
+      "url": "https://vedabase.io/en/library/sb/9/3/32/"
+    },
+    "sources": [
+      {
+        "label": "Bhāgavata Purāṇa 9.3.32",
+        "url": "https://vedabase.io/en/library/sb/9/3/32/"
+      },
+      {
+        "label": "Kakudmi, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakudmi"
+      }
+    ],
+    "world": "moments"
+  },
+  {
+    "id": "mucukunda",
+    "name": "Mucukunda’s sleep",
+    "native": "मुचुकुन्दः",
+    "kind": "idea",
+    "realm": "katha",
+    "when": "Told in the Bhāgavata, book 10, and the Viṣṇu Purāṇa; the Mahābhārata knows the king",
+    "sutra": "He fought for the gods, and when they thanked him his age was over.",
+    "gloss": [
+      "King Mucukunda guards heaven while the gods are hard pressed. When they release him, an age has passed and his family is gone. He asks only to sleep, and that whoever wakes him should burn to ash.",
+      "Long afterwards Kṛṣṇa, chased by the warrior Kālayavana, runs into a cave. The pursuer kicks the sleeper, thinking it is Kṛṣṇa, and is burnt by one look.",
+      "Coming out, Mucukunda finds that creatures have grown small. He understands which age he is in and goes north to practise austerity."
+    ],
+    "sources": [
+      {
+        "label": "Muchukunda, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muchukunda"
+      }
+    ]
+  },
+  {
+    "id": "markandeya-deluge",
+    "name": "Mārkaṇḍeya and the child on the banyan",
+    "native": "मार्कण्डेयः",
+    "kind": "idea",
+    "realm": "katha",
+    "when": "In the Mahābhārata’s forest book, and retold in the Purāṇas",
+    "sutra": "Alone on the flood, he finds a baby on a leaf.",
+    "gloss": [
+      "In the forest the long-lived sage Mārkaṇḍeya tells Yudhiṣṭhira how he drifted alone on the waters after the world had ended. There was a banyan, and on it a shining child.",
+      "He went into the child’s body and saw the whole universe there. He came to know that the child was Viṣṇu.",
+      "When he tried to embrace the child, it vanished, and the spell of māyā lifted."
+    ],
+    "sources": [
+      {
+        "label": "Markandeya, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Markandeya"
+      }
+    ],
+    "world": "ocean"
+  },
+  {
+    "id": "indra-ants",
+    "name": "Indra and the ants",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "Every ant in the line was Indra once.",
+    "gloss": [
+      "Indra has won a great victory and keeps making the divine architect enlarge his palace. A small boy arrives and asks how many Indras he has heard of. Then a column of ants crosses the floor and the boy laughs. Each of them, he says, has been an Indra.",
+      "There are worlds past counting, each with its own Brahmā and Indra, and deeds lift beings up and bring them down. Indra stops building.",
+      "The story is in the Brahmavaivarta Purāṇa. Many know it through Heinrich Zimmer’s retelling of 1946."
+    ],
+    "dispute": "The Brahmavaivarta is a late Purāṇa in its present form. We have read summaries of this episode and not the Sanskrit.",
+    "sources": [
+      {
+        "label": "A summary with chapter and verse, Advaita-L archive",
+        "url": "https://lists.advaita-vedanta.org/archives/advaita-l/2003-June/011832.html"
+      },
+      {
+        "label": "Indra humbled by ants, with its sources",
+        "url": "https://www.hitchhikersguidetoreligion.com/lore/indra-humbled-by-ants/"
+      }
+    ]
+  },
+  {
+    "id": "yoga-vasishtha",
+    "name": "Yoga Vāsiṣṭha",
+    "native": "योगवासिष्ठम्",
+    "kind": "text",
+    "realm": "darshana",
+    "when": "The Mokṣopāya is placed in the tenth century; the Yoga Vāsiṣṭha between the eleventh and fourteenth. Other scholars have argued for earlier dates",
+    "sutra": "A prince is weary of the world, and the cure is story within story.",
+    "gloss": [
+      "The young Rāma has lost heart, and the sage Vasiṣṭha talks with him. The talk runs to some twenty-nine thousand verses in six books, full of tales: a queen who walks between worlds, a king who lives a second life in an hour or two, a crow older than many creations.",
+      "Its teaching is that the world appears in awareness as a dream does, and that freedom comes by one’s own effort of understanding.",
+      "An earlier form made in Kashmir, the Mokṣopāya, is being edited by a German project. There is also a shortened version of about six thousand verses."
+    ],
+    "sources": [
+      {
+        "label": "Yoga Vasistha, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yoga_Vasistha"
+      },
+      {
+        "label": "Mokshopaya, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mokshopaya"
+      },
+      {
+        "label": "The Mokṣopāya project, Marburg",
+        "url": "https://www.uni-marburg.de/de/fb10/iksl/faecher/indologie/arbeitsstelle-akademie-mainz/moksopaya"
+      }
+    ]
+  },
+  {
+    "id": "lila-story",
+    "name": "Līlā and the two worlds",
+    "native": "लीलोपाख्यानम्",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "Her husband’s next life was already going on in the next room.",
+    "gloss": [
+      "Queen Līlā asks the goddess Sarasvatī that her husband’s spirit stay in the house if he dies. When King Padma does die, she goes in meditation and finds him again as another king, grown, with a court and a war.",
+      "She learns that this pair were once a brahmin and his wife, dead only some days, inside whose small house the whole royal life has been unrolling. Seventy years of the new king are like a long dream in less than an hour.",
+      "In the end the second king falls in battle, Padma rises from among the flowers, and there are two Līlās."
+    ],
+    "sources": [
+      {
+        "label": "The story of Līlā, Laghu-Yoga-Vāsiṣṭha (Aiyar, 1896)",
+        "url": "https://www.wisdomlib.org/hinduism/book/laghu-yoga-vasistha/d/doc209653.html"
+      },
+      {
+        "label": "Yoga Vasistha, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yoga_Vasistha"
+      }
+    ],
+    "world": "moments"
+  },
+  {
+    "id": "lavana-story",
+    "name": "King Lavaṇa and the magician",
+    "native": "लवणोपाख्यानम्",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "A conjurer waves his wand, and a king is gone into another life.",
+    "gloss": [
+      "A magician comes to King Lavaṇa’s court and twirls a bunch of peacock feathers. A chieftain’s gift of a horse is brought in. The king gazes and sits motionless on his throne for an hour or two.",
+      "When he comes round he says the horse carried him off into a wilderness, where one night seemed as long as an age of the world, and that he married into an outcaste family and lived among them.",
+      "A later verse says that by this delusion Lavaṇa’s single muhūrta was made into a row of years, and Vasiṣṭha draws the lesson that joy and pain are made in the mind."
+    ],
+    "dispute": "The story treats life among outcastes as the depth of misfortune. That is the prejudice of its age, and it should be read as such.",
+    "sources": [
+      {
+        "label": "Chapter 104, the magician, Mitra’s translation (1891–99)",
+        "url": "https://www.wisdomlib.org/hinduism/book/yoga-vasistha-english/d/doc118162.html"
+      },
+      {
+        "label": "Chapter 106, the king’s account, Mitra’s translation (1891–99)",
+        "url": "https://www.wisdomlib.org/hinduism/book/yoga-vasistha-english/d/doc118164.html"
+      },
+      {
+        "label": "Yoga Vāsiṣṭha 3.113.28, Sanskrit, at Jñānālaya",
+        "url": "https://jnanalaya.kailasa.ai/books/yoga-vasistha-book-3-utpatti-khanda/chapter-113"
+      },
+      {
+        "label": "Chapter 115, the moral, Mitra’s translation (1891–99)",
+        "url": "https://www.wisdomlib.org/hinduism/book/yoga-vasistha-english/d/doc118173.html"
+      }
+    ],
+    "world": "moments"
+  },
+  {
+    "id": "gadhi-story",
+    "name": "Gādhi under the water",
+    "native": "गाधिः",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "He ducked his head, and another whole life went by before he came up.",
+    "gloss": [
+      "The brahmin Gādhi, having won from Viṣṇu a promise to be shown his māyā, dips under the water of a tank. He sees himself die, be born in an outcaste family, raise children, lose them, and later be chosen king by an elephant and rule eight years until his birth is found out.",
+      "He comes up, and only about an hour and a half has passed. Then he travels and finds the places, and people who remember the man. So was it a dream?",
+      "The story leaves the question standing and sends him to a cave to think."
+    ],
+    "sources": [
+      {
+        "label": "The story of Gādhi, Laghu-Yoga-Vāsiṣṭha (Aiyar, 1896)",
+        "url": "https://www.wisdomlib.org/hinduism/book/laghu-yoga-vasistha/d/doc209673.html"
+      }
+    ],
+    "world": "moments"
+  },
+  {
+    "id": "bhushunda",
+    "name": "Bhuśuṇḍa the crow",
+    "native": "भुशुण्डः",
+    "kind": "person",
+    "realm": "katha",
+    "sutra": "A crow has watched the worlds end and begin, and keeps his nest.",
+    "gloss": [
+      "On a wishing tree on Mount Meru lives a crow who is older than the sages. Vasiṣṭha visits him. Bhuśuṇḍa has seen age after age, the Rāmāyaṇa composed again and again, Vasiṣṭha himself born eight times.",
+      "Asked how he has lasted, he speaks of watching the breath going out and in, and of a mind without the sense of “mine”.",
+      "He returns in Tulsīdās’s Rāmcaritmānas as Kākabhuśuṇḍi, who flies from the child Rāma and finds countless universes inside his mouth, each with its own Ayodhyā and its own crow."
+    ],
+    "sources": [
+      {
+        "label": "The story of Bhuśuṇḍa, Laghu-Yoga-Vāsiṣṭha (Aiyar, 1896)",
+        "url": "https://www.wisdomlib.org/hinduism/book/laghu-yoga-vasistha/d/doc209680.html"
+      },
+      {
+        "label": "Kakabhushundi, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakabhushundi"
+      }
+    ]
+  },
+  {
+    "id": "world-in-a-rock",
+    "name": "The world inside a rock",
+    "native": "पाषाणोपाख्यानम्",
+    "kind": "idea",
+    "realm": "katha",
+    "when": "Part of the Yoga Vāsiṣṭha’s closing book",
+    "sutra": "Solid stone, and inside it thousands of worlds.",
+    "gloss": [
+      "Late in the Yoga Vāsiṣṭha, the sage says he will tell Rāma about a stone whose close-packed body holds thousands of worlds, just as the thick mass of awareness holds everything.",
+      "Rāma objects. If every place is crowded with creations, why does empty air show none? Vasiṣṭha answers that what we take for a solid world is itself empty, seen within mind. In the chapter that follows he looks and sees worlds beyond counting, each unaware of the others."
+    ],
+    "sources": [
+      {
+        "label": "Chapter 58 of the last part, Mitra’s translation (1891–99)",
+        "url": "https://www.wisdomlib.org/hinduism/book/yoga-vasistha-english/d/doc228755.html"
+      },
+      {
+        "label": "Chapter 59, Mitra’s translation (1891–99)",
+        "url": "https://www.wisdomlib.org/hinduism/book/yoga-vasistha-english/d/doc228756.html"
+      }
+    ]
+  },
+  {
+    "id": "shiva",
+    "name": "Śiva",
+    "native": "शिवः",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "The wild one of the hymns, and the kind one of his name.",
+    "gloss": [
+      "Śiva means kindly. In the Ṛgveda the word describes, and the god is Rudra, a fierce storm god with few hymns. By the time of the Śvetāśvatara Upaniṣad, Rudra is one without a second and the lord who frees.",
+      "He is the ascetic on the mountain and the husband of Pārvatī, the dancer, the drinker of the poison, and the liṅga, a form without a face.",
+      "Namaḥ śivāya, homage to the kindly one, is said by his devotees across India and beyond."
+    ],
+    "dispute": "How much of Śiva comes from the Vedic Rudra and how much from other peoples’ gods is not settled.",
+    "sources": [
+      {
+        "label": "Shiva, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shiva"
+      },
+      {
+        "label": "Shri Rudram Chamakam, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shri_Rudram_Chamakam"
+      }
+    ]
+  },
+  {
+    "id": "shri-rudram",
+    "name": "Śrī Rudram",
+    "native": "श्रीरुद्रम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "Homage to him in the woods and in the roads, in thieves and in carpenters.",
+    "gloss": [
+      "The Rudram is a long litany in the Yajurveda, much recited in Śaiva homes and temples. It begs the fierce god to turn his gentle face and to put down his arrows.",
+      "It then bows to him under name after name, finding him in every sort of place and person. Its eighth section has the five syllables, na-maḥ śi-vā-ya, at Taittirīya Saṃhitā 4.5.8.1, without the Om that is now said before them.",
+      "A second part, the Camakam, asks for good things one after another."
+    ],
+    "sources": [
+      {
+        "label": "Shri Rudram Chamakam, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shri_Rudram_Chamakam"
+      },
+      {
+        "label": "The Rudram with accents, Sanskrit Documents",
+        "url": "https://sanskritdocuments.org/doc_shiva/rudram.html"
+      }
+    ]
+  },
+  {
+    "id": "lingodbhava",
+    "name": "The pillar with no end",
+    "native": "लिङ्गोद्भवः",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "One flew up and one dug down, and neither found the end.",
+    "gloss": [
+      "Brahmā and Viṣṇu are arguing over which is greater when a column of fire stands up between them. Brahmā goes up as a gander to find the top. Viṣṇu goes down as a boar to find the foot.",
+      "Viṣṇu comes back and admits he failed. Brahmā claims he reached the top, and Śiva punishes the lie.",
+      "The scene is a common one in South Indian temples from Chola times. The Tamil saints Appar and Sambandar sang of it by the seventh century."
+    ],
+    "dispute": "Vaiṣṇava books have their own accounts of who is supreme. This story is Śiva’s.",
+    "sources": [
+      {
+        "label": "Liṅga Purāṇa 1.17",
+        "url": "https://vedapath.app/en/linga-purana/purva-bhaga/17"
+      },
+      {
+        "label": "Śiva Purāṇa, Vidyeśvara-saṃhitā 7",
+        "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc225552.html"
+      },
+      {
+        "label": "Lingodbhava, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lingodbhava"
+      }
+    ],
+    "world": "pillar"
+  },
+  {
+    "id": "nataraja",
+    "name": "Naṭarāja",
+    "native": "नटराजः",
+    "kind": "idea",
+    "realm": "kala",
+    "sutra": "A dancer in a ring of fire, one foot on forgetfulness.",
+    "gloss": [
+      "Śiva as lord of the dance holds a drum in one hand and fire in another. A third says do not fear. The fourth points to his lifted foot. Under the other lies a small figure who stands for ignorance.",
+      "Dancing Śivas are carved by the sixth century. The bronze form most people picture grew up in the Tamil country and reached its height under the Cholas. At Chidambaram the dance is at home, and the temple carries carvings of the 108 poses of the Nāṭyaśāstra."
+    ],
+    "dispute": "The familiar reading of the dance as the motion of subatomic particles is from the twentieth century.",
+    "sources": [
+      {
+        "label": "Nataraja, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nataraja"
+      }
+    ]
+  },
+  {
+    "id": "ardhanarishvara",
+    "name": "Ardhanārīśvara",
+    "native": "अर्धनारीश्वरः",
+    "kind": "idea",
+    "realm": "kala",
+    "sutra": "One body, half of it the goddess.",
+    "gloss": [
+      "The right half is Śiva, with matted hair and the crescent. The left is Pārvatī, with her ornaments and mirror or flower. The line runs straight down the middle of one standing body.",
+      "Among the earliest images is a Kuṣāṇa stele at Mathura from the first century CE. It is read as the joining of consciousness and nature, and as the ascetic and the householder made one."
+    ],
+    "sources": [
+      {
+        "label": "Ardhanarishvara, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ardhanarishvara"
+      }
+    ]
+  },
+  {
+    "id": "devi",
+    "name": "Devī",
+    "native": "देवी",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "The Goddess, as the power by which all the others act.",
+    "gloss": [
+      "Devī means goddess. The Veda has many: Earth, Aditi, Night, and Vāc who is speech. For Śāktas the many are one Great Goddess, who is the highest reality and the mother of the worlds.",
+      "The Devīmāhātmya first tells her deeds at length, and the Devī Bhāgavata makes her the source even of Brahmā, Viṣṇu and Śiva."
+    ],
+    "sources": [
+      {
+        "label": "Devi, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Devi"
+      }
+    ]
+  },
+  {
+    "id": "devi-sukta",
+    "name": "The hymn of Speech",
+    "native": "वागाम्भृणीसूक्तम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "A voice in the Veda says “I” and means everything.",
+    "gloss": [
+      "Ṛgveda 10.125 is spoken in the first person. The speaker moves with the Rudras and the Vasus, holds up the gods, gives wealth, and makes a person a seer. The hymn is given to Vāc Āmbhṛṇī, and Vāc is speech.",
+      "Śāktas recite it as the Goddess speaking of herself, under the name Devī Sūkta."
+    ],
+    "passage": {
+      "original": "अहमेव वात इव प्र वाम्यारभमाणा भुवनानि विश्वा ।\nपरो दिवा पर एना पृथिव्यैतावती महिना सं बभूव ॥",
+      "translit": "aham eva vāta iva pra vāmy ārabhamāṇā bhuvanāni viśvā\nparo divā para enā pṛthivyaitāvatī mahinā saṃ babhūva",
+      "english": "It is I who blow like the wind, taking hold of all the worlds. Beyond the sky and beyond this earth, so great have I become in my might.",
+      "translator": "ours",
+      "locus": "Ṛgveda 10.125.8",
+      "url": "https://rigveda-online.github.io/10/125.html"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda 10.125, text and translation",
+        "url": "https://rigveda-online.github.io/10/125.html"
+      },
+      {
+        "label": "The hymn at Sanskrit Documents",
+        "url": "https://sanskritdocuments.org/doc_veda/deviisuukta.html"
+      },
+      {
+        "label": "Ṛgveda 10.125.1 with its seer, Wisdom Library",
+        "url": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc840042.html"
+      }
+    ]
+  },
+  {
+    "id": "hiranyagarbha",
+    "name": "The golden germ",
+    "native": "हिरण्यगर्भसूक्तम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "To which god shall we offer? The hymn asks nine times.",
+    "gloss": [
+      "Ṛgveda 10.121 begins with a golden germ that arose first and became the one lord of all that is. It holds up earth and sky, rules breathing things, and set the mountains and the sea in place.",
+      "Each verse ends by asking which god should have the offering. The last verse answers with a name, Prajāpati. The question, kasmai devāya, is remembered more than the answer."
+    ],
+    "passage": {
+      "original": "हिरण्यगर्भः समवर्तताग्रे भूतस्य जातः पतिरेकासीत् ।\nस दाधार पृथिवीं द्यामुतेमां कस्मै देवाय हविषा विधेम ॥",
+      "translit": "hiraṇyagarbhaḥ samavartatāgre bhūtasya jātaḥ patir eka āsīt\nsa dādhāra pṛthivīṃ dyām utemāṃ kasmai devāya haviṣā vidhema",
+      "english": "In the beginning the golden germ arose. Once born, he was the one lord of what had come to be. He held up the earth and this sky. Which god shall we worship with the offering?",
+      "translator": "ours",
+      "locus": "Ṛgveda 10.121.1",
+      "url": "https://rigveda-online.github.io/10/121.html"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda 10.121, text and translation",
+        "url": "https://rigveda-online.github.io/10/121.html"
+      }
+    ]
+  },
+  {
+    "id": "pralaya",
+    "name": "Pralaya, the dissolving",
+    "native": "प्रलयः",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "Night falls on the maker, and the worlds are folded up.",
+    "gloss": [
+      "The Purāṇas count several endings. Something dies every moment. When Brahmā’s day of a thousand rounds of ages is over, the worlds are burnt and flooded and he sleeps a night as long. At the end of his life the elements themselves are drawn back into their source. And a single person’s release is counted as an ending too.",
+      "Manu says the creations and endings are numberless, and the lord repeats them again and again."
+    ],
+    "sources": [
+      {
+        "label": "Pralaya, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pralaya"
+      },
+      {
+        "label": "Viṣṇu Purāṇa 6.3, Wilson’s translation and notes, at sacred-texts",
+        "url": "https://sacred-texts.com/hin/vp/vp158.htm"
+      },
+      {
+        "label": "Manusmṛti, chapter 1, at sacred-texts",
+        "url": "https://sacred-texts.com/hin/manu/manu01.htm"
+      }
+    ],
+    "world": "time"
+  },
+  {
+    "id": "truti",
+    "name": "Truṭi and nimeṣa",
+    "native": "त्रुटिः",
+    "kind": "idea",
+    "realm": "ganita",
+    "sutra": "The same books that count in billions of years cut the blink into pieces.",
+    "gloss": [
+      "A nimeṣa is a blink. Below it the Bhāgavata sets a chain: three lavas make a nimeṣa, three vedhas a lava, a hundred truṭis a vedha, and a truṭi is the time of three specks of sunlit dust.",
+      "Other books count otherwise. Manu makes eighteen nimeṣas one kāṣṭhā. In the Sūrya Siddhānta a truṭi works out to about thirty millionths of a second.",
+      "No clock could measure these. They are units built by dividing."
+    ],
+    "dispute": "The names recur across books and the values do not. Quote a truṭi only with its source.",
+    "passage": {
+      "original": "त्रसरेणुत्रिकं भुङ्क्ते यः कालः स त्रुटिः स्मृतः ।\nशतभागस्तु वेधः स्यात्तैस्त्रिभिस्तु लवः स्मृतः ॥",
+      "translit": "trasareṇu-trikaṃ bhuṅkte yaḥ kālaḥ sa truṭiḥ smṛtaḥ\nśata-bhāgas tu vedhaḥ syāt tais tribhis tu lavaḥ smṛtaḥ",
+      "english": "The time that takes in three specks of dust is called a truṭi. A hundred of these are a vedha, and three of those are called a lava.",
+      "translator": "ours",
+      "locus": "Bhāgavata Purāṇa 3.11.6",
+      "url": "https://vedabase.io/en/library/sb/3/11/6/"
+    },
+    "sources": [
+      {
+        "label": "Bhāgavata Purāṇa 3.11",
+        "url": "https://vedabase.io/en/library/sb/3/11/"
+      },
+      {
+        "label": "Manusmṛti, chapter 1, at sacred-texts",
+        "url": "https://sacred-texts.com/hin/manu/manu01.htm"
+      },
+      {
+        "label": "Surya Siddhanta, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Surya_Siddhanta"
+      },
+      {
+        "label": "Hindu units of time, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_units_of_time"
+      }
+    ],
+    "world": "moments"
+  },
+  {
+    "id": "kshana",
+    "name": "Kṣaṇa, the moment",
+    "native": "क्षणः",
+    "kind": "idea",
+    "realm": "darshana",
+    "sutra": "What if nothing lasts long enough to change?",
+    "gloss": [
+      "The Abhidharma schools held that things are momentary: each arises and is gone, and what seems to last is a run of them. For the Vaibhāṣikas a kṣaṇa was the smallest stretch of time, which cannot be cut. Their texts suggest something from a tenth of a millisecond to about a hundredth of a second, with no agreed value.",
+      "The Theravāda commentaries divided each moment again into three: arising, enduring and ceasing.",
+      "The trouble was plain: if a moment has no parts, how can arising and ceasing both fit inside it?"
+    ],
+    "sources": [
+      {
+        "label": "Abhidharma, Stanford Encyclopedia",
+        "url": "https://plato.stanford.edu/entries/abhidharma/"
+      }
+    ]
+  },
+  {
+    "id": "jain-time",
+    "name": "The Jain wheel of time",
+    "native": "कालचक्रम्",
+    "kind": "idea",
+    "realm": "katha",
+    "sutra": "Twelve spokes, six going up and six going down, without a first turn.",
+    "gloss": [
+      "Jain teaching makes time a wheel with no beginning. In the rising half, life, height and goodness grow. In the falling half they shrink. Each half has six ages of very unequal length, and we are in a falling one.",
+      "Ordinary numbers give out, so the longest spans are measured by pictures. A palyopama is the time to empty a vast pit packed with fine hairs, taking one out each century. A sāgaropama, an ocean-measure, is ten crore crores of those."
+    ],
+    "sources": [
+      {
+        "label": "Jain cosmology, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jain_cosmology"
+      }
+    ]
+  },
+  {
+    "id": "kappa-similes",
+    "name": "How long is an aeon?",
+    "native": "कप्पो",
+    "kind": "idea",
+    "realm": "darshana",
+    "sutra": "A city full of mustard seed, one seed a century.",
+    "gloss": [
+      "A monk asks the Buddha how long an aeon is. It cannot well be said in years, he answers, so take a picture. An iron city a league long, wide and high is filled with mustard seeds. Every hundred years a man takes one away. The heap would be gone before the aeon was.",
+      "Then the point: more aeons than that have gone by in wandering, with no first one to be found. That is reason enough to want to be free."
+    ],
+    "passage": {
+      "original": "Tato puriso vassasatassa vassasatassa accayena ekamekaṁ sāsapaṁ uddhareyya.",
+      "lang": "pi",
+      "english": "Then a man would take out one mustard seed at the end of every hundred years.",
+      "translator": "ours",
+      "locus": "Saṃyutta Nikāya 15.6",
+      "url": "https://dhamma.gift/bw/sn/sn15.6.html"
+    },
+    "sources": [
+      {
+        "label": "Saṃyutta Nikāya 15.6, Pali and English",
+        "url": "https://dhamma.gift/bw/sn/sn15.6.html"
+      }
+    ]
+  },
+  {
+    "id": "buddhist-worlds",
+    "name": "A thousand to the third",
+    "native": "त्रिसाहस्रमहासाहस्रलोकधातुः",
+    "kind": "idea",
+    "realm": "darshana",
+    "sutra": "A thousand worlds make a small system, and then do it twice more.",
+    "gloss": [
+      "Buddhist books build upward by thousands. A thousand world-systems make a small chiliocosm. A thousand of those make a middling one, and a thousand of those a great one: a thousand million worlds.",
+      "The early discourses say a Buddha’s voice can reach across such a great system."
+    ],
+    "sources": [
+      {
+        "label": "Buddhist cosmology, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Buddhist_cosmology"
+      }
+    ]
+  },
+  {
+    "id": "avatamsaka",
+    "name": "Avataṃsaka Sūtra",
+    "native": "अवतंसकसूत्रम्",
+    "kind": "text",
+    "realm": "darshana",
+    "when": "Assembled by the late third or fourth century CE, from parts some of which are older",
+    "sutra": "In one mote of dust, all the worlds, and in every mote.",
+    "gloss": [
+      "The Flower Ornament Sūtra is a very large Mahāyāna book put together in stages. It is whole only in Chinese and Tibetan.",
+      "It tells of a scroll as big as the universe folded inside a single particle of dust, and says that what holds for one particle holds for all. Its last part follows the youth Sudhana from teacher to teacher until he sees worlds without end.",
+      "The Huayan school of China built its thought on it."
+    ],
+    "sources": [
+      {
+        "label": "Avatamsaka Sutra, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Avatamsaka_Sutra"
+      }
+    ]
+  },
+  {
+    "id": "indras-net",
+    "name": "Indra’s net",
+    "native": "इन्द्रजालम्",
+    "kind": "idea",
+    "realm": "darshana",
+    "sutra": "Each jewel holds the light of every other.",
+    "gloss": [
+      "The Atharvaveda speaks of Indra’s great net, a snare for his enemies. In the Avataṃsaka tradition it became a picture of how all things bear on one another: a net with a jewel at each knot, every jewel showing all the rest.",
+      "The Chinese Huayan masters, Dushun and then Fazang, made the picture famous. The atlas’s own net of entries borrows the shape, and claims no more than that."
+    ],
+    "sources": [
+      {
+        "label": "Indra’s net, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indra%27s_net"
+      }
+    ]
+  },
+  {
+    "id": "vimalakirti",
+    "name": "Vimalakīrti’s room",
+    "native": "विमलकीर्तिनिर्देशः",
+    "kind": "text",
+    "realm": "darshana",
+    "when": "Perhaps about 100 CE; put into Chinese by Kumārajīva in 406",
+    "sutra": "A layman’s small room takes in thirty-two thousand thrones.",
+    "gloss": [
+      "Vimalakīrti, a householder, takes to his bed, feigning illness so as to teach those who call. The Buddha’s great disciples decline to go, for he has bested each of them. Mañjuśrī goes with a crowd, and the narrow room holds them all.",
+      "He sends for thirty-two thousand enormous lion thrones from another world, and they fit without the room growing. Later the whole of the Buddhas’ offerings is shown in a single pore of skin.",
+      "A Sanskrit copy, long thought lost, turned up in Lhasa in 1999."
+    ],
+    "sources": [
+      {
+        "label": "Vimalakirti Sutra, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vimalakirti_Sutra"
+      }
+    ]
+  }
+]

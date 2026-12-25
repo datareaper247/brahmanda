@@ -2314,5 +2314,428 @@
     "to": "nyaya",
     "type": "argues-against",
     "note": "Doubts that inference can give certainty."
+  },
+  {
+    "from": "vishnu",
+    "to": "puranas",
+    "type": "belongs-to",
+    "note": "The Purāṇas are where his stories are told."
+  },
+  {
+    "from": "narayana",
+    "to": "vishnu",
+    "type": "part-of",
+    "note": "A name of Viṣṇu in the Vaiṣṇava books."
+  },
+  {
+    "from": "narayana",
+    "to": "manusmriti",
+    "type": "builds-on",
+    "note": "Manu gives the explanation of the name, there for Brahmā."
+  },
+  {
+    "from": "ananta-shayana",
+    "to": "vishnu",
+    "type": "part-of"
+  },
+  {
+    "from": "shesha",
+    "to": "ananta-shayana",
+    "type": "part-of",
+    "note": "He is the bed."
+  },
+  {
+    "from": "lotus-birth",
+    "to": "ananta-shayana",
+    "type": "builds-on",
+    "note": "The lotus grows from the sleeper’s navel."
+  },
+  {
+    "from": "brahmanda",
+    "to": "lotus-birth",
+    "type": "explains",
+    "note": "The egg is another picture of how a maker comes to be."
+  },
+  {
+    "from": "brahmanda",
+    "to": "hiranyagarbha",
+    "type": "builds-on",
+    "note": "Later accounts speak of the golden germ as a golden egg."
+  },
+  {
+    "from": "brahmanda",
+    "to": "vishnu-purana",
+    "type": "part-of",
+    "note": "Book 1 describes the egg and its coverings."
+  },
+  {
+    "from": "countless-universes",
+    "to": "brahmanda",
+    "type": "builds-on",
+    "note": "Not one egg but crores of them."
+  },
+  {
+    "from": "countless-universes",
+    "to": "bhagavata-purana",
+    "type": "part-of",
+    "note": "Book 6, chapter 16."
+  },
+  {
+    "from": "dashavatara",
+    "to": "vishnu",
+    "type": "part-of"
+  },
+  {
+    "from": "matsya",
+    "to": "dashavatara",
+    "type": "part-of",
+    "note": "The first of the ten."
+  },
+  {
+    "from": "varaha",
+    "to": "dashavatara",
+    "type": "part-of",
+    "note": "The third of the ten."
+  },
+  {
+    "from": "narasimha",
+    "to": "dashavatara",
+    "type": "part-of",
+    "note": "The fourth of the ten."
+  },
+  {
+    "from": "matsya",
+    "to": "shatapatha-brahmana",
+    "type": "builds-on",
+    "note": "The flood story is told there with no god named."
+  },
+  {
+    "from": "varaha",
+    "to": "shatapatha-brahmana",
+    "type": "builds-on",
+    "note": "There the boar is Prajāpati."
+  },
+  {
+    "from": "narasimha",
+    "to": "bhagavata-purana",
+    "type": "part-of",
+    "note": "Told at length in book 7."
+  },
+  {
+    "from": "samudra-manthana",
+    "to": "vishnu-purana",
+    "type": "part-of"
+  },
+  {
+    "from": "samudra-manthana",
+    "to": "vishnu",
+    "type": "belongs-to",
+    "note": "He is the tortoise under the mountain."
+  },
+  {
+    "from": "vishvarupa",
+    "to": "bhagavad-gita",
+    "type": "part-of",
+    "note": "Chapter 11."
+  },
+  {
+    "from": "vishvarupa",
+    "to": "purusha-sukta",
+    "type": "builds-on",
+    "note": "One being whose body is everything, an older theme."
+  },
+  {
+    "from": "yashoda-vision",
+    "to": "bhagavata-purana",
+    "type": "part-of",
+    "note": "Book 10, chapter 8."
+  },
+  {
+    "from": "yashoda-vision",
+    "to": "vishvarupa",
+    "type": "responds-to",
+    "note": "The same sight, given to a mother in a kitchen yard."
+  },
+  {
+    "from": "brahma-vimohana",
+    "to": "bhagavata-purana",
+    "type": "part-of",
+    "note": "Book 10, chapter 13."
+  },
+  {
+    "from": "brahma-vimohana",
+    "to": "truti",
+    "type": "builds-on",
+    "note": "Brahmā’s absence is measured in a truṭi."
+  },
+  {
+    "from": "kala",
+    "to": "vishvarupa",
+    "type": "speaks-in",
+    "note": "“I am Time.”"
+  },
+  {
+    "from": "kala",
+    "to": "atharvaveda",
+    "type": "part-of",
+    "note": "Hymns 19.53 and after are to Time."
+  },
+  {
+    "from": "revati",
+    "to": "bhagavata-purana",
+    "type": "part-of",
+    "note": "Book 9, chapter 3."
+  },
+  {
+    "from": "revati",
+    "to": "cosmic-time",
+    "type": "builds-on",
+    "note": "The wait is counted in rounds of the four ages."
+  },
+  {
+    "from": "mucukunda",
+    "to": "bhagavata-purana",
+    "type": "part-of",
+    "note": "Told in book 10."
+  },
+  {
+    "from": "mucukunda",
+    "to": "cosmic-time",
+    "type": "builds-on",
+    "note": "He sleeps from one age into another."
+  },
+  {
+    "from": "markandeya-deluge",
+    "to": "mahabharata",
+    "type": "part-of",
+    "note": "Told in the forest book."
+  },
+  {
+    "from": "markandeya-deluge",
+    "to": "pralaya",
+    "type": "explains",
+    "note": "What one witness saw of the flood."
+  },
+  {
+    "from": "indra-ants",
+    "to": "countless-universes",
+    "type": "responds-to",
+    "note": "Many worlds, so many Indras."
+  },
+  {
+    "from": "indra-ants",
+    "to": "puranas",
+    "type": "part-of",
+    "note": "From the Brahmavaivarta Purāṇa."
+  },
+  {
+    "from": "yoga-vasishtha",
+    "to": "upanishads",
+    "type": "builds-on",
+    "note": "It works on the oneness the Upaniṣads taught."
+  },
+  {
+    "from": "lila-story",
+    "to": "yoga-vasishtha",
+    "type": "part-of"
+  },
+  {
+    "from": "lavana-story",
+    "to": "yoga-vasishtha",
+    "type": "part-of"
+  },
+  {
+    "from": "gadhi-story",
+    "to": "yoga-vasishtha",
+    "type": "part-of"
+  },
+  {
+    "from": "bhushunda",
+    "to": "yoga-vasishtha",
+    "type": "part-of"
+  },
+  {
+    "from": "world-in-a-rock",
+    "to": "yoga-vasishtha",
+    "type": "part-of"
+  },
+  {
+    "from": "lila-story",
+    "to": "brahmanda",
+    "type": "builds-on",
+    "note": "Līlā crosses in meditation from one world into another."
+  },
+  {
+    "from": "lavana-story",
+    "to": "gadhi-story",
+    "type": "responds-to",
+    "note": "Both live another life in a short while."
+  },
+  {
+    "from": "bhushunda",
+    "to": "pralaya",
+    "type": "explains",
+    "note": "He has seen many of them."
+  },
+  {
+    "from": "world-in-a-rock",
+    "to": "countless-universes",
+    "type": "responds-to",
+    "note": "Worlds past counting, found inside one thing."
+  },
+  {
+    "from": "shiva",
+    "to": "shvetashvatara-upanishad",
+    "type": "builds-on",
+    "note": "There Rudra is first the highest."
+  },
+  {
+    "from": "shri-rudram",
+    "to": "yajurveda",
+    "type": "part-of",
+    "note": "Taittirīya Saṃhitā 4.5 and 4.7."
+  },
+  {
+    "from": "shri-rudram",
+    "to": "shiva",
+    "type": "explains",
+    "note": "It praises him name by name."
+  },
+  {
+    "from": "lingodbhava",
+    "to": "shiva",
+    "type": "part-of"
+  },
+  {
+    "from": "lingodbhava",
+    "to": "lotus-birth",
+    "type": "argues-against",
+    "note": "Here neither the sleeper nor the lotus-born is highest."
+  },
+  {
+    "from": "nataraja",
+    "to": "shiva",
+    "type": "part-of"
+  },
+  {
+    "from": "nataraja",
+    "to": "karanas",
+    "type": "builds-on",
+    "note": "His poses belong to the same dance tradition."
+  },
+  {
+    "from": "ardhanarishvara",
+    "to": "shiva",
+    "type": "part-of"
+  },
+  {
+    "from": "ardhanarishvara",
+    "to": "devi",
+    "type": "belongs-to",
+    "note": "Half of the body is hers."
+  },
+  {
+    "from": "devi",
+    "to": "devi-sukta",
+    "type": "builds-on",
+    "note": "Śāktas read the hymn as her own voice."
+  },
+  {
+    "from": "devi-mahatmya",
+    "to": "devi",
+    "type": "explains"
+  },
+  {
+    "from": "devi-sukta",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Hymn 125 of book 10."
+  },
+  {
+    "from": "hiranyagarbha",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Hymn 121 of book 10."
+  },
+  {
+    "from": "hiranyagarbha",
+    "to": "nasadiya-sukta",
+    "type": "responds-to",
+    "note": "Another hymn that puts its beginning as a question."
+  },
+  {
+    "from": "pralaya",
+    "to": "cosmic-time",
+    "type": "part-of",
+    "note": "The ends that come with each day and life of Brahmā."
+  },
+  {
+    "from": "truti",
+    "to": "bhagavata-purana",
+    "type": "part-of",
+    "note": "Book 3, chapter 11."
+  },
+  {
+    "from": "truti",
+    "to": "surya-siddhanta",
+    "type": "builds-on",
+    "note": "The astronomers have their own truṭi."
+  },
+  {
+    "from": "kshana",
+    "to": "abhidharma",
+    "type": "part-of"
+  },
+  {
+    "from": "kshana",
+    "to": "atman-brahman",
+    "type": "argues-against",
+    "note": "If all is momentary there is no lasting self."
+  },
+  {
+    "from": "jain-time",
+    "to": "jainism",
+    "type": "part-of"
+  },
+  {
+    "from": "jain-time",
+    "to": "jain-loka",
+    "type": "explains",
+    "note": "The same world, seen through time."
+  },
+  {
+    "from": "kappa-similes",
+    "to": "pali-canon",
+    "type": "part-of",
+    "note": "In the Saṃyutta Nikāya."
+  },
+  {
+    "from": "buddhist-worlds",
+    "to": "meru",
+    "type": "builds-on",
+    "note": "Each world-system has its Meru."
+  },
+  {
+    "from": "buddhist-worlds",
+    "to": "buddhist-dharma",
+    "type": "part-of"
+  },
+  {
+    "from": "avatamsaka",
+    "to": "buddhist-worlds",
+    "type": "builds-on",
+    "note": "It takes the many world-systems and folds them into one another."
+  },
+  {
+    "from": "indras-net",
+    "to": "avatamsaka",
+    "type": "part-of",
+    "note": "The picture as the Huayan school drew it from the sūtra."
+  },
+  {
+    "from": "vimalakirti",
+    "to": "abhidharma",
+    "type": "responds-to",
+    "note": "The layman outargues the great disciples."
   }
 ]

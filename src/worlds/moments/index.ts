@@ -1,0 +1,287 @@
+import type { World } from '../types';
+import { stories } from './model';
+
+const vedabase = 'https://vedabase.io/en/library/sb';
+const bhagavata = 'Bhaktivedanta Book Trust text and translation, at Vedabase';
+const wisdomlib = 'https://www.wisdomlib.org/hinduism/book/yoga-vasistha-english/d';
+const mitra = 'Vihari-Lala Mitra’s English translation, at Wisdomlib';
+
+export const moments: World = {
+  id: 'moments',
+  title: 'A moment there, an age here',
+  short: 'Two clocks',
+  native: 'कालभेदः',
+  question: 'What if a single song outlasted everyone you knew?',
+  intro:
+    'The old books return again and again to one wonder: time does not run alike everywhere. A king waits politely for a song to finish and the world he came from is gone. A queen reigns for years while, in another house, eight days pass. Here each story has two clocks, one for “here” and one for “there”. Where a text gives a number, the clock is strung with that many beads. Where it says only that ages passed, the ring is left unbroken. These are stories about creators, sages and the mind, and we don’t read them as physics.',
+  sources: [
+    {
+      id: 'bhp-wait',
+      work: 'Bhāgavata Purāṇa',
+      locus: '9.3.30',
+      edition: bhagavata,
+      url: `${vedabase}/9/3/30/`,
+    },
+    {
+      id: 'bhp-laugh',
+      work: 'Bhāgavata Purāṇa',
+      locus: '9.3.31',
+      edition: bhagavata,
+      url: `${vedabase}/9/3/31/`,
+    },
+    {
+      id: 'bhp-27',
+      work: 'Bhāgavata Purāṇa',
+      locus: '9.3.32',
+      edition: bhagavata,
+      url: `${vedabase}/9/3/32/`,
+    },
+    {
+      id: 'vp-revati',
+      work: 'Viṣṇu Purāṇa',
+      locus: '4.1 (Wilson)',
+      edition: 'H. H. Wilson’s English translation, 1840',
+      url: 'https://sacred-texts.com/hin/vp/vp093.htm',
+    },
+    {
+      id: 'bhp-calves',
+      work: 'Bhāgavata Purāṇa',
+      locus: '10.13.40',
+      edition: bhagavata,
+      url: `${vedabase}/10/13/40`,
+    },
+    {
+      id: 'bhp-herd',
+      work: 'Bhāgavata Purāṇa',
+      locus: '10.13',
+      edition: 'Bhaktivedanta Book Trust translation',
+      url: 'https://www.vedabase.com/en/sb/10/13/chapter-view',
+    },
+    {
+      id: 'bhp-boys',
+      work: 'Bhāgavata Purāṇa',
+      locus: '10.14.43',
+      edition: bhagavata,
+      url: `${vedabase}/10/14/43/`,
+    },
+    {
+      id: 'bhp-muc',
+      work: 'Bhāgavata Purāṇa',
+      locus: '10.51.10–22',
+      edition: bhagavata,
+      url: `${vedabase}/10/51/advanced-view/`,
+    },
+    {
+      id: 'bhp-muc-kali',
+      work: 'Bhāgavata Purāṇa',
+      locus: '10.52.2',
+      edition: bhagavata,
+      url: `${vedabase}/10/52/2/`,
+    },
+    {
+      id: 'bhp-flood',
+      work: 'Bhāgavata Purāṇa',
+      locus: '12.9.19',
+      edition: bhagavata,
+      url: `${vedabase}/12/9/19/`,
+    },
+    {
+      id: 'bhp-leaf',
+      work: 'Bhāgavata Purāṇa',
+      locus: '12.9',
+      edition: 'Bhaktivedanta Book Trust translation',
+      url: 'https://www.vedabase.com/en/sb/12/9/chapter-view',
+    },
+    {
+      id: 'mbh-187',
+      work: 'Mahābhārata',
+      locus: '3, section 187 (Ganguli)',
+      edition: 'K. M. Ganguli’s English translation',
+      url: 'https://sacred-texts.com/hin/m03/m03187.htm',
+    },
+    {
+      id: 'yv-19',
+      work: 'Yoga Vāsiṣṭha',
+      locus: '3.19.28',
+      edition: mitra,
+      url: `${wisdomlib}/doc118073.html`,
+    },
+    {
+      id: 'yv-20',
+      work: 'Yoga Vāsiṣṭha',
+      locus: '3.20.27–28',
+      edition: mitra,
+      url: `${wisdomlib}/doc118074.html`,
+    },
+    {
+      id: 'yv-104',
+      work: 'Yoga Vāsiṣṭha',
+      locus: '3.104',
+      edition: mitra,
+      url: `${wisdomlib}/doc118162.html`,
+    },
+    {
+      id: 'yv-106',
+      work: 'Yoga Vāsiṣṭha',
+      locus: '3.106',
+      edition: mitra,
+      url: `${wisdomlib}/doc118164.html`,
+    },
+    {
+      id: 'yv-107',
+      work: 'Yoga Vāsiṣṭha',
+      locus: '3.107.47',
+      edition: mitra,
+      url: `${wisdomlib}/doc118165.html`,
+    },
+    {
+      id: 'yv-113',
+      work: 'Yoga Vāsiṣṭha',
+      locus: '3.113.28',
+      edition: 'Sanskrit with English, at Jñānālaya',
+      url: 'https://jnanalaya.kailasa.ai/books/yoga-vasistha-book-3-utpatti-khanda/chapter-113',
+    },
+    {
+      id: 'yv-544',
+      work: 'Yoga Vāsiṣṭha',
+      locus: '5.44',
+      edition: mitra,
+      url: `${wisdomlib}/doc118291.html`,
+    },
+    {
+      id: 'yv-546',
+      work: 'Yoga Vāsiṣṭha',
+      locus: '5.46',
+      edition: mitra,
+      url: `${wisdomlib}/doc118293.html`,
+    },
+    {
+      id: 'yv-548',
+      work: 'Yoga Vāsiṣṭha',
+      locus: '5.48',
+      edition: mitra,
+      url: `${wisdomlib}/doc118295.html`,
+    },
+    {
+      id: 'sn15',
+      work: 'Saṃyutta Nikāya',
+      locus: '15.5–8',
+      edition: 'Bhikkhu Sujato’s translation (CC0), in a mirror of SuttaCentral',
+      url: 'https://nikaya2.pages.dev/kinhtuongung/sujato-en/15-linked-discourses-on-the-unknowable-beginning',
+    },
+    {
+      id: 'dbhp-narada',
+      work: 'Devī Bhāgavata Purāṇa',
+      locus: '6.29 (Vijñanananda)',
+      edition: 'Swami Vijñanananda’s English translation, at Wisdomlib',
+      url: 'https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57254.html',
+    },
+  ],
+  claims: [
+    {
+      evidence: 'text',
+      text: 'Kakudmī finds Gandharvas performing for Brahmā and waits. Brahmā then laughs and says that twenty-seven rounds of the four yugas have passed.',
+      sources: ['bhp-wait', 'bhp-laugh', 'bhp-27'],
+    },
+    {
+      evidence: 'text',
+      text: 'The Viṣṇu Purāṇa tells it too: the singers are Hāhā and Hūhū, the king takes ages for a moment, people have shrunk on his return, and Balarāma shortens Revatī with his ploughshare.',
+      sources: ['vp-revati'],
+    },
+    {
+      evidence: 'text',
+      text: 'Brahmā comes back after a truṭi by his own measure to find that a year has passed. The hidden boys think it was half a moment.',
+      sources: ['bhp-herd', 'bhp-calves', 'bhp-boys'],
+    },
+    {
+      evidence: 'text',
+      text: 'Mucukunda guards the gods for a long time, is told that everyone of his age has died, and asks for sleep. The chapter gives no number of years for either.',
+      sources: ['bhp-muc'],
+    },
+    {
+      evidence: 'text',
+      text: 'When he comes out of the cave, people, animals and plants are small, and he knows that the Kali age has come.',
+      sources: ['bhp-muc-kali'],
+    },
+    {
+      evidence: 'text',
+      text: 'Mārkaṇḍeya wanders the flood for hundreds and thousands of ayutas of ayutas of years, is breathed into the child on the banyan leaf, and afterwards finds himself in his hermitage as before.',
+      sources: ['bhp-flood', 'bhp-leaf'],
+    },
+    {
+      evidence: 'text',
+      text: 'In the Mahābhārata he wanders inside the child’s body for many centuries and finds no limit to it.',
+      sources: ['mbh-187'],
+    },
+    {
+      evidence: 'text',
+      text: 'The goddess tells Līlā that the Brahmin couple died eight days ago. Līlā objects that she and her husband have reigned for many years.',
+      sources: ['yv-19', 'yv-20'],
+    },
+    {
+      evidence: 'text',
+      text: 'King Lavaṇa lives sixty painful years while he sits entranced before a magician. A later verse says a muhūrta was made into a row of years. The translator of the first telling gives the trance as “a couple of hours”.',
+      sources: ['yv-104', 'yv-106', 'yv-107', 'yv-113'],
+    },
+    {
+      evidence: 'text',
+      text: 'Gādhi, bathing, lives another life in which he reigns eight years over the Kīras. Afterwards he hears from others that such a king did reign.',
+      sources: ['yv-544', 'yv-546', 'yv-548'],
+    },
+    {
+      evidence: 'text',
+      text: 'The Buddha gives an eon as longer than it would take to wear away a stone mountain a league on each side by stroking it once a century with a fine cloth, or to empty a city of mustard seed one seed a century.',
+      sources: ['sn15'],
+    },
+    {
+      evidence: 'text',
+      text: 'You may have heard that Nārada went to fetch water and lived a lifetime before Viṣṇu missed him. That is not how the Devī Bhāgavata tells it: there Nārada is turned into a woman at a pool, and twelve years of married life pass “as if a moment”, with sons born after.',
+      sources: ['dbhp-narada'],
+    },
+    {
+      evidence: 'derived',
+      text: 'Twenty-seven rounds of 4,320,000 years are 116,640,000 years. That is 27 thousandths of one day of Brahmā. If his daytime were twelve of our hours, the song lasted about 19 minutes.',
+      sources: ['bhp-27'],
+    },
+    {
+      evidence: 'derived',
+      text: 'By the Viṣṇu Purāṇa’s units a year holds 10,800 muhūrtas, so Lavaṇa’s sixty years hold 648,000 of the one muhūrta he sat.',
+      sources: ['yv-107', 'yv-113'],
+    },
+    {
+      evidence: 'choice',
+      text: 'The paintings, the clock faces, the jewelled rings and the colours are ours. So is the way the scrubber paces each story: the texts don’t say how the time was spread out.',
+    },
+    {
+      evidence: 'choice',
+      text: 'The second clock of a story shows what was lived on the other side, which is sometimes a heaven, sometimes a dream or a vision. Setting them side by side is our arrangement. The texts draw different morals from them.',
+    },
+    {
+      evidence: 'choice',
+      text: 'We left out the well-known parade of ants before Indra, usually credited to the Brahmavaivarta Purāṇa. We couldn’t open the chapter itself to check what it says.',
+    },
+  ],
+  controls: [
+    {
+      kind: 'choice',
+      id: 'story',
+      label: 'Story',
+      options: stories.map((s) => ({ value: s.id, label: s.label })),
+      initial: 'revati',
+    },
+    {
+      kind: 'range',
+      id: 'scrub',
+      label: 'Let time run',
+      min: 0,
+      max: 1,
+      step: 0.01,
+      initial: 0.75,
+      format: (v) => (v <= 0 ? 'The start' : v >= 1 ? 'The end' : `${Math.round(v * 100)}%`),
+    },
+  ],
+  shot: { position: [0, 0.35, 11.4], target: [0, -0.15, 0] },
+  minDistance: 4,
+  maxDistance: 45,
+  load: async (ctx) => (await import('./scene')).createMoments(ctx),
+};

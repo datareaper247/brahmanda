@@ -3,7 +3,10 @@ import { mandukya } from './mandukya';
 import { mars } from './mars';
 import { meru } from './meru';
 import { metre } from './metre';
+import { moments } from './moments';
 import { net } from './net';
+import { ocean } from './ocean';
+import { pillar } from './pillar';
 import { reason } from './reason';
 import { rings } from './rings';
 import { samkhya } from './samkhya';
@@ -18,6 +21,9 @@ export const worlds: World[] = [
   sky,
   mars,
   time,
+  moments,
+  ocean,
+  pillar,
   altar,
   sound,
   metre,
