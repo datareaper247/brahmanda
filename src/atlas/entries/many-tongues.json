@@ -1,0 +1,721 @@
+[
+  {
+    "id": "sangam",
+    "name": "Caṅkam poetry",
+    "native": "சங்க இலக்கியம்",
+    "kind": "text",
+    "realm": "vani",
+    "when": "Most of the poems probably between 100 BCE and 250 CE. Some scholars go earlier and a few much later",
+    "sutra": "A poet known only by his image: rain on red earth.",
+    "gloss": [
+      "Nearly 2,400 Tamil poems survive from the time of the early Cēra, Cōḻa and Pāṇṭiya kings. They are called Caṅkam, “academy”, and they sort life in two: akam, the inside, which is love, and puṟam, the outside, which is war, gifts and grief.",
+      "Love poems name no one. A girl speaks, or her friend, or the man on his way home. In one, two strangers become lovers and the man wonders how it happened, since their parents had never met. The author’s own name was lost, so the editors called him after his line about rain falling on red earth.",
+      "Then for some centuries hardly anyone read them. In the nineteenth, Dāmōdaram Piḷḷai and Swaminatha Iyer hunted out palm-leaf copies and put them into print."
+    ],
+    "dispute": "The name comes from a story, told centuries after the poems, of three royal academies of poets, two of them lost under the sea. No one has found evidence for the first two. Herman Tieken has argued that the poems themselves are learned work of a much later court, and most specialists disagree with him.",
+    "passage": {
+      "original": "யாயும் ஞாயும் யாரா கியரோ\nஎந்தையும் நுந்தையும் எம்முறைக் கேளிர்\nயானும் நீயும் எவ்வழி யறிதும்\nசெம்புலப் பெயனீர் போல\nஅன்புடை நெஞ்சம் தாங்கலந் தனவே.",
+      "translit": "yāyum ñāyum yārā kiyarō\nentaiyum nuntaiyum emmuṟaik kēḷir\nyāṉum nīyum evvaḻi yaṟitum\ncempulap peyaṉīr pōla\naṉpuṭai neñcam tāṅkalan taṉavē.",
+      "english": "My mother and yours, what are they to each other? My father and yours, how are they kin? And you and I, how did we ever know each other? Yet like rain fallen on red earth our loving hearts have mixed.",
+      "translator": "ours",
+      "locus": "Kuṟuntokai 40",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm110__u.htm"
+    },
+    "sources": [
+      {
+        "label": "Kuṟuntokai, Tamil text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm110__u.htm"
+      },
+      {
+        "label": "Kuṟuntokai in Tamil script (Project Madurai)",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0110.html"
+      },
+      {
+        "label": "Eva Wilden on the academy legends",
+        "url": "https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc08-wilden.pdf"
+      }
+    ]
+  },
+  {
+    "id": "tinai",
+    "name": "Tiṇai",
+    "native": "திணை",
+    "kind": "idea",
+    "realm": "vani",
+    "when": "In the Caṅkam poems and set down as rules in the Tolkāppiyam, whose own date is disputed",
+    "sutra": "Name the kuṟiñci flower and it is midnight in the hills, with two people meeting.",
+    "gloss": [
+      "In old Tamil love poetry a place is also a feeling. The poets worked with five landscapes, or tiṇai, each named after a plant that grows there, and each with its own hour, season, birds, work and moment in love.",
+      "Kuṟiñci is the hills at midnight, where lovers meet in secret. Mullai is pasture on a rainy evening, when a wife waits. Marutam is farmland before dawn, and a quarrel over his other woman. Neytal is the seashore at sunset, and grief. Pālai, the scorched waste at noon, is parting.",
+      "So a poem can leave the feeling unsaid. A heron on the sand is enough."
+    ],
+    "dispute": "The Tolkāppiyam lists five moods and gives the landscapes their hours, but the verse that names the moods doesn’t say which belongs where. That pairing comes from the commentators and from the poems. The same book also allows landscapes to mix.",
+    "passage": {
+      "original": "புணர்தல் பிரிதல் இருத்தல் இரங்கல்\nஊடல் அவற்றின் நிமித்தம் என்றிவை\nதேரும் காலை திணைக்கு உரிப்பொருளே.",
+      "translit": "puṇartal pirital iruttal iraṅkal\nūṭal avaṟṟiṉ nimittam eṉṟivai\ntērum kālai tiṇaikku uripporuḷē.",
+      "english": "Union, parting, waiting, lament and sulking, with what brings each about: look closely, and these are the proper matter of the landscapes.",
+      "translator": "ours",
+      "locus": "Tolkāppiyam, Poruḷatikāram 1.16 (numbering of the Project Madurai text)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0100.html"
+    },
+    "sources": [
+      {
+        "label": "Tolkāppiyam, book 3, in Tamil script (Project Madurai)",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0100.html"
+      },
+      {
+        "label": "Kuṟuntokai, with each poem’s landscape marked (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm110__u.htm"
+      }
+    ]
+  },
+  {
+    "id": "tolkappiyam",
+    "name": "Tolkāppiyam",
+    "native": "தொல்காப்பியம்",
+    "kind": "text",
+    "realm": "vani",
+    "when": "Much disputed. The core may be from the last centuries BCE and the final form from about the fifth century CE",
+    "sutra": "For p and m, it says, the lips must meet.",
+    "gloss": [
+      "The Tolkāppiyam is the oldest Tamil grammar we have. Its first book is about sounds, its second about words, and its third about what poems are made of, down to the hour of day that suits each landscape.",
+      "The section on sounds begins with air rising from the navel and follows it through chest, throat, head, tongue, teeth and nose. Its author knew that the brāhmaṇas had their own teaching about the breath inside the body. That is in their Veda, he says, and he leaves it there. He will measure only the breath that comes out and can be heard.",
+      "He knew Sanskrit grammar and used what fitted. Tamil has no matching pairs of breathed and unbreathed consonants, and he doesn’t pretend that it has."
+    ],
+    "dispute": "Kamil Zvelebil put the core in the second or first century BCE, with later layers. Herman Tieken argues for the ninth century CE. The three books may not all be of one age or by one person.",
+    "passage": {
+      "original": "இதழ் இயைந்து பிறக்கும் பகார மகாரம்.",
+      "translit": "itaḻ iyaintu piṟakkum pakāra makāram.",
+      "english": "With the lips brought together, p and m are born.",
+      "translator": "ours",
+      "locus": "Tolkāppiyam, Eḻuttatikāram 3.15 (numbering of the e-text)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0100.html"
+    },
+    "sources": [
+      {
+        "label": "Tolkāppiyam, all three books (Project Madurai)",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0100.html"
+      },
+      {
+        "label": "Tolkāppiyam (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Tolk%C4%81ppiyam"
+      }
+    ]
+  },
+  {
+    "id": "purananuru",
+    "name": "Puṟanāṉūṟu",
+    "native": "புறநானூறு",
+    "kind": "text",
+    "realm": "vani",
+    "when": "Roughly the first to third centuries CE",
+    "sutra": "A king writes that the wise son is sent for before the eldest.",
+    "gloss": [
+      "Four hundred poems on the outer life, two of them now lost, make up the Puṟanāṉūṟu: raids, feasts, hunger, dead sons, stingy patrons and generous ones. Old notes name the poet and often the king.",
+      "The best-known begins by calling every town our town. Read on and it gives a reason. Life goes the way of a raft on a river in flood, so there is no cause to marvel at the great, and still less to look down on the small.",
+      "In poem 183 the speaker is himself a king, Neṭuñceḻiyaṉ. Even a mother, he says, leans towards the son who has learned something. And if a man of the lowest of the four classes has studied, a man of the highest will go to him to be taught."
+    ],
+    "dispute": "The first line of 192 is now quoted in speeches as a motto of world citizenship. In the poem it opens an argument about accepting what comes.",
+    "passage": {
+      "original": "யாதும் ஊரே ; யாவரும் கேளிர் ;\nதீதும் நன்றும் பிறர்தர வாரா ;",
+      "translit": "yātum ūrē ; yāvarum kēḷir ;\ntītum naṉṟum piṟartara vārā ;",
+      "english": "Every town is our town, everyone is our kin. Harm and good do not come from others.",
+      "translator": "ours",
+      "locus": "Puṟanāṉūṟu 192, lines 1–2, by Kaṇiyaṉ Pūṅkuṉṟaṉ",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm057__u.htm"
+    },
+    "sources": [
+      {
+        "label": "Puṟanāṉūṟu, Tamil text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm057__u.htm"
+      },
+      {
+        "label": "Puṟanāṉūṟu in Tamil script (Project Madurai)",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0057.html"
+      }
+    ]
+  },
+  {
+    "id": "avvaiyar",
+    "name": "Auvaiyār",
+    "native": "ஔவையார்",
+    "kind": "person",
+    "realm": "vani",
+    "when": "The first of the name belongs to about the first centuries CE",
+    "sutra": "She praised one king’s spotless spears and meant that they had never been used.",
+    "gloss": [
+      "Auvaiyār means something like “respected lady”, and the first poet we know by it sang for the chief Atiyamāṉ. The old anthologies credit her with fifty-nine poems, thirty-three of them in the Puṟanāṉūṟu.",
+      "He sent her as his envoy to a rival who showed off his armoury. Her poem on the visit is all courtesy. These weapons, she says, are oiled and garlanded and hung with peacock feathers, in a guarded hall. My lord’s are at the blacksmith’s, with their points broken.",
+      "Tamil children learn their first moral maxims from an Auvaiyār too. That is a different poet, about a thousand years younger, who shared the name."
+    ],
+    "passage": {
+      "original": "நாடா கொன்றோ ; காடா கொன்றோ;\nஅவலா கொன்றோ ; மிசையா கொன்றோ;\nஎவ்வழி நல்லவர் ஆடவர்,\nஅவ்வழி நல்லை ; வாழிய நிலனே!",
+      "translit": "nāṭā koṉṟō ; kāṭā koṉṟō;\navalā koṉṟō ; micaiyā koṉṟō;\nevvaḻi nallavar āṭavar,\navvaḻi nallai ; vāḻiya nilaṉē!",
+      "english": "Be farmland or be forest, be hollow or be hill: wherever the men are good, there you are good. Long life to you, land.",
+      "translator": "ours",
+      "locus": "Puṟanāṉūṟu 187",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm057__u.htm"
+    },
+    "sources": [
+      {
+        "label": "Puṟanāṉūṟu, poems 95 and 187 (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm057__u.htm"
+      },
+      {
+        "label": "Avvaiyar, the Sangam poet (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Avvaiyar_(Sangam_poet)"
+      }
+    ]
+  },
+  {
+    "id": "tirukkural",
+    "name": "Tirukkuṟaḷ",
+    "native": "திருக்குறள்",
+    "kind": "text",
+    "realm": "vani",
+    "when": "Proposals run from 300 BCE to the fifth century CE. Kamil Zvelebil favoured 450 to 500",
+    "sutra": "Seven feet to a couplet, and no word on whose god is meant.",
+    "gloss": [
+      "The Tirukkuṟaḷ is a book of 1,330 Tamil couplets, set out in 133 chapters of ten. The first part is on how to live at home and as an ascetic, the second on kings, ministers, money and friends, and the third on love.",
+      "Each couplet has seven feet, four and then three, so there is no room to explain. The book opens with a god described only by qualities. Jains, Śaivas, Vaiṣṇavas and others have each found their own teacher in those lines. Of Tiruvaḷḷuvar, its author, nothing certain is known.",
+      "It is firm on not killing. Chapter 33 calls that the whole of right conduct, and chapter 26 has no patience with those who eat meat and speak of kindness."
+    ],
+    "dispute": "Couplet 972 is often quoted against caste, and it does say that birth is alike for all. The chapter around it is about greatness of character, and the book nowhere sets out to abolish rank. Readers have weighed the line differently.",
+    "passage": {
+      "original": "பிறப்பொக்கும் எல்லா உயிர்க்கும் சிறப்பொவ்வா\nசெய்தொழில் வேற்றுமை யான்.",
+      "translit": "piṟappokkum ellā uyirkkum ciṟappovvā\nceytoḻil vēṟṟumai yāṉ.",
+      "english": "All living beings are alike in birth. Their distinction is not alike, because what they do differs.",
+      "translator": "ours",
+      "locus": "Tirukkuṟaḷ 972",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm001__u.htm"
+    },
+    "sources": [
+      {
+        "label": "Tirukkuṟaḷ, Tamil text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm001__u.htm"
+      },
+      {
+        "label": "Tirukkuṟaḷ in Tamil script (Project Madurai)",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html"
+      }
+    ]
+  },
+  {
+    "id": "cilappatikaram",
+    "name": "Cilappatikāram",
+    "native": "சிலப்பதிகாரம்",
+    "kind": "text",
+    "realm": "vani",
+    "when": "Probably fifth or sixth century CE",
+    "sutra": "Rubies rolled out where the queen’s pearls should have been, and Madurai burned.",
+    "gloss": [
+      "The Cilappatikāram, “the tale of the anklet”, follows a merchant’s wife. Kōvalaṉ ruins himself over the dancer Mātavi, returns to his wife Kaṇṇaki, and goes to Madurai to sell her anklet. A goldsmith says it is the queen’s, and the king has him killed.",
+      "Kaṇṇaki walks into court with the other anklet and breaks it open. The queen’s held pearls. Hers holds rubies. The king dies of shame. She tears off her breast, throws it at the city, and the city burns.",
+      "The author is said to be Iḷaṅkō Aṭikaḷ, a prince turned Jain monk. He is exact about craft. The third canto measures Mātavi’s stage in rods of twenty-four finger-breadths, and retunes a fourteen-string harp, the yāḻ, step by step from one mode into the next."
+    ],
+    "sources": [
+      {
+        "label": "Cilappatikāram, book 1, with canto 3 (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm046__u.htm"
+      },
+      {
+        "label": "The story retold (Live History India)",
+        "url": "https://livehistoryindia.com/story/living-culture/tamil-literatures-enduring-classics"
+      },
+      {
+        "label": "The epic of the anklet (Free Malaysia Today)",
+        "url": "https://www.freemalaysiatoday.com/category/leisure/2017/05/30/the-epic-of-the-anklet"
+      }
+    ]
+  },
+  {
+    "id": "manimekalai",
+    "name": "Maṇimēkalai",
+    "native": "மணிமேகலை",
+    "kind": "text",
+    "realm": "vani",
+    "when": "Probably sixth century CE",
+    "sutra": "A dancer’s daughter interviews every philosopher in town and chooses the Buddha.",
+    "gloss": [
+      "Maṇimēkalai carries on from the Cilappatikāram. Its heroine is the daughter of Mātavi, the dancer. A prince wants her and her grandmother wants her on the stage. Instead she feeds the hungry from a bowl that never empties.",
+      "In the twenty-seventh canto she goes from teacher to teacher and asks each to state his view: Vedic, Śaiva, Ājīvika, Jain, Sāṃkhya, and last the materialist. He says that awareness comes from the elements as liquor comes from flowers and sugar, and that memories of earlier lives are dreams. Her answer is a question about his own parents.",
+      "The book ends with her as a Buddhist nun, hearing the chain of causes explained. It is the one long Buddhist poem in old Tamil to come down whole."
+    ],
+    "passage": {
+      "original": "நின்\nதந்தை தாயரை அனுமானத்தால் அலது\nஇந்த ஞாலத்து எவ் வகை அறிவாய்?",
+      "translit": "niṉ\ntantai tāyarai aṉumāṉattāl alatu\ninta ñālattu ev vakai aṟivāy?",
+      "english": "Your own father and mother: except by inference, how in this world do you know them?",
+      "translator": "ours",
+      "locus": "Maṇimēkalai 27.283–285",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm141__u.htm"
+    },
+    "sources": [
+      {
+        "label": "Maṇimēkalai, Tamil text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm141__u.htm"
+      },
+      {
+        "label": "Maṇimēkalai in Tamil script (Project Madurai)",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0141.html"
+      }
+    ]
+  },
+  {
+    "id": "alvars",
+    "name": "Āḻvārs",
+    "native": "ஆழ்வார்கள்",
+    "kind": "school",
+    "realm": "vani",
+    "when": "Roughly sixth to tenth century CE",
+    "sutra": "They sang to Viṣṇu in Tamil, and priests came to chant the songs beside the Veda.",
+    "gloss": [
+      "Twelve poets are counted as Āḻvārs, “those who are immersed”. They went from shrine to shrine in the Tamil country singing to Viṣṇu as king, child and lover. Their verses name some ninety-five temples.",
+      "They came from many stations: temple priests, chieftains, a landowner, a bard, one woman. Tiruppāṇ was of a caste treated as untouchable. The story says a priest threw a stone at him and was told by the god to carry him into the temple on his shoulders.",
+      "In the tenth century Nāthamuni gathered the songs into four books, as the Vedas are four. The longest poem, Nammāḻvār’s Tiruvāymoḻi, was called the Tamil Veda, and Rāmānuja’s tradition reads it as scripture. Its author was not a brāhmaṇa."
+    ],
+    "dispute": "Twelve is the tradition’s number. The verses themselves name only seven poets, and about half of the works carry no name. The life stories were written later, by the community that had made the songs its own.",
+    "sources": [
+      {
+        "label": "Friedhelm Hardy on the Āḻvārs (Encyclopedia of Religion)",
+        "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/alvars"
+      },
+      {
+        "label": "The first 947 verses in Tamil (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm005__u.htm"
+      }
+    ]
+  },
+  {
+    "id": "andal",
+    "name": "Āṇṭāḷ",
+    "native": "ஆண்டாள்",
+    "kind": "person",
+    "realm": "vani",
+    "when": "Usually placed in the eighth or ninth century CE",
+    "sutra": "Venus has risen, Jupiter has gone to sleep, and one girl is still in bed.",
+    "gloss": [
+      "Āṇṭāḷ is the one woman among the twelve Āḻvārs. She calls herself Kōtai, of the town of Villiputtūr. In the story her father wove garlands for the temple, and caught her trying one on before it went to the god. The god said he liked it better that way.",
+      "Her Tiruppāvai has thirty songs. In the cold month of Mārkaḻi, December into January, the girls of a cowherd village wake one another before dawn to bathe and ask Kṛṣṇa for a gift. In many Vaiṣṇava homes and temples the songs are recited through that month, and daily the rest of the year.",
+      "A second poem, the Nācciyār Tirumoḻi, speaks to the god as a bridegroom who hasn’t come. Its wedding dream is sung at marriages."
+    ],
+    "dispute": "The rising of Venus and setting of Jupiter in song 13 has been used to fix her date. Vidya Dehejia puts her in the middle of the ninth century. Others doubt that one line of a song can bear a date.",
+    "passage": {
+      "translit": "mārkaḻit tiṅkaḷ mati niṟainta naṉṉāḷāl\nnīrāṭap pōtuvīr pōtumiṉō nēriḻaiyīr",
+      "english": "It is the month of Mārkaḻi, a good day, and the moon is full. You who are going to bathe, come along, girls in your fine jewels.",
+      "translator": "ours",
+      "locus": "Tiruppāvai 1, lines 1–2 (Nālāyira Tivviya Pirapantam 474)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm005__u.htm"
+    },
+    "sources": [
+      {
+        "label": "Tiruppāvai, Tamil text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm005__u.htm"
+      },
+      {
+        "label": "The legend of Andal (Live History India)",
+        "url": "https://livehistoryindia.com/story/cover-story/saint-andal"
+      }
+    ]
+  },
+  {
+    "id": "karaikkal-ammaiyar",
+    "name": "Kāraikkāl Ammaiyār",
+    "native": "காரைக்கால் அம்மையார்",
+    "kind": "person",
+    "realm": "vani",
+    "when": "Probably fifth or sixth century CE",
+    "sutra": "She signed her hymns “the ghoul from Kāraikkāl”.",
+    "gloss": [
+      "Kāraikkāl Ammaiyār, “the lady of Kāraikkāl”, may be the first poet to give all her Tamil verse to Śiva. She is one of three women among the sixty-three saints called Nāyaṉmār.",
+      "Two of her hymns are set on the burning ground at Ālaṅkāṭu. It is night, a pyre is lit, ghouls with sunken eyes and long teeth eat what they find, and the god dances with fire in his hand. She watches from among them, and in the last verse gives her name as one of them.",
+      "Six centuries later Cēkkiḻār wrote her life. There she is a merchant’s wife whose husband takes fright at her powers, and she prays to be rid of her beauty. Bronzes show her as skin and bone, keeping time with cymbals."
+    ],
+    "dispute": "The poems call the singer a ghoul, a pēy, but never say how that came about. Pechilis doubts that she meant it literally, since the ghouls in her verse can’t speak as she does.",
+    "passage": {
+      "original": "பிறந்து மொழி பயின்ற பின்னெல்லாம் காதல்\nசிறந்துநின் சேவடியே சேர்ந்தேன் - நிறந்திகழும்\nமைஞ்ஞான்ற கண்டத்து வானோர் பெருமானே\nஎஞ்ஞான்று தீர்ப்ப திடர்.",
+      "translit": "piṟantu moḻi payiṉṟa piṉṉellām kātal\nciṟantuniṉ cēvaṭiyē cērntēṉ - niṟantikaḻum\nmaiññāṉṟa kaṇṭattu vāṉōr perumāṉē\neññāṉṟu tīrppa tiṭar.",
+      "english": "Ever since I was born and learned to speak, my love has grown and I have come to your red feet. Lord of the gods, whose throat shines dark, when will you end my trouble?",
+      "translator": "ours",
+      "locus": "Aṟputat Tiruvantāti 1 (Tirumuṟai 11.44)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm126__u.htm"
+    },
+    "sources": [
+      {
+        "label": "Karen Pechilis on Karaikkal Ammaiyar (World Religions and Spirituality)",
+        "url": "https://wrldrels.org/?p=3239"
+      },
+      {
+        "label": "Her poems in the eleventh Tirumuṟai (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm126__u.htm"
+      }
+    ]
+  },
+  {
+    "id": "kavirajamarga",
+    "name": "Kavirājamārga",
+    "native": "ಕವಿರಾಜಮಾರ್ಗಂ",
+    "kind": "text",
+    "realm": "vani",
+    "when": "About 850 CE",
+    "sutra": "The first Kannada book we have already argues about how Kannada should be written.",
+    "gloss": [
+      "Kavirājamārga, “the royal road of poets”, is the oldest Kannada book to survive. It is a manual of style from the court of the Rāṣṭrakūṭa king Amōghavarṣa, in three chapters, and it takes much of its plan from Daṇḍin’s Sanskrit Mirror of Poetry.",
+      "Where Kannada differs, it says so. It warns against clumsy compounds that yoke Sanskrit words to Kannada ones, and it quotes verses by poets whose books are gone. A first book that looks back on earlier ones shows how much has been lost.",
+      "It also draws a map. The land of Kannada lies between the Kāvērī and the Gōdāvarī, and the people there, it claims, have an ear for verse even if they never went to school."
+    ],
+    "dispute": "The king’s name is on the book, and he was long taken for its author. The closing lines of each chapter name Śrīvijaya, a poet of his court, writing by the king’s leave or on lines he approved. Most scholars now credit Śrīvijaya.",
+    "passage": {
+      "english": "The people of that land are skilled\nTo speak in rhythmic tone;\nAnd quick to grasp a poet’s thought,\nSo kindred to their own.",
+      "translator": "E. P. Rice, A History of Kanarese Literature, in rhymed verse",
+      "locus": "Kavirājamārga, from 1.36–39",
+      "url": "https://archive.org/download/historyofkanares00rice/historyofkanares00rice_djvu.txt"
+    },
+    "sources": [
+      {
+        "label": "E. P. Rice, A History of Kanarese Literature",
+        "url": "https://archive.org/download/historyofkanares00rice/historyofkanares00rice_djvu.txt"
+      },
+      {
+        "label": "Epigraphia Indica 10, on Śrīvijaya",
+        "url": "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_10/032564/194"
+      },
+      {
+        "label": "Kavirajamarga (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Kavirajamarga"
+      }
+    ]
+  },
+  {
+    "id": "vachanas",
+    "name": "Vacanas",
+    "native": "ವಚನಗಳು",
+    "kind": "text",
+    "realm": "vani",
+    "when": "From the eleventh century, at their height in the twelfth. The collections we read were made later",
+    "sutra": "A weaver, a washerman and a basket maker each signed a different name for Śiva.",
+    "gloss": [
+      "Vacana means “what is said”. These are short pieces of rhythmic Kannada prose, spoken to Śiva in the words people used at work. More than two hundred poets made them, and over thirty of the poets were women.",
+      "You can tell who is speaking by the name of the god. Nearly every poet has one, usually kept for the end: lord of the meeting rivers for Basavaṇṇa, lord of caves for Allama. Many carry their trades in their own names, like Mācayya the washerman.",
+      "They are sharp about temples, pedigree and people who say one thing and do another. A woman named Goggavve observes that breasts and a braid are called female and a moustache is called male, and asks which of them the knowledge inside is."
+    ],
+    "dispute": "Almost all the manuscripts are centuries younger than the poets, and some vacanas were certainly added on the way. How far the movement attacked caste itself, and how far it attacked the pride of caste among devotees, is still argued in Karnataka.",
+    "sources": [
+      {
+        "label": "Vachana Sanchaya, a searchable corpus in Kannada",
+        "url": "https://vachana.sanchaya.net/"
+      },
+      {
+        "label": "The Vachanas of Akkamahadevi (Sahapedia)",
+        "url": "https://www.sahapedia.org/the-vachanas-of-akkamahadevi-0"
+      }
+    ]
+  },
+  {
+    "id": "basava",
+    "name": "Basavaṇṇa",
+    "native": "ಬಸವಣ್ಣ",
+    "kind": "person",
+    "realm": "vani",
+    "when": "Twelfth century CE. Often given as about 1106 to 1167. Another reckoning gives 1131 to 1196",
+    "sutra": "The rich put up temples. He offered his legs for pillars.",
+    "gloss": [
+      "Basavaṇṇa was a minister at Kalyāṇa under King Bijjaḷa, and had charge of the treasury. Round him gathered the Śaraṇas, devotees of Śiva who ate together across caste and wore the god’s emblem on the body.",
+      "His vacanas address Kūḍalasaṅgamadēva, the lord where the rivers meet, after the place where he studied as a boy. The best known sets two words against each other. Sthāvara is what stands, like a temple. Jaṅgama is what moves, and is also the word for a wandering holy man. The first falls down, he says. The second doesn’t.",
+      "Most accounts have it end in violence at Kalyāṇa and the death of the king, and they disagree about the blame. The Liṅgāyats, millions of them today, look back to him."
+    ],
+    "dispute": "He is famous for the Anubhava Maṇṭapa, a hall where men and women of every caste debated. The scenes set there come from works of the fifteenth century. That the Śaraṇas met and argued is likely. Whether there was a hall is not known.",
+    "passage": {
+      "original": "ಉಳ್ಳವರು ಶಿವಾಲಯ ಮಾಡಿಹರು,\nನಾನೇನ ಮಾಡುವೆ ಬಡವನಯ್ಯಾ.\nಎನ್ನ ಕಾಲೇ ಕಂಬ, ದೇಹವೇ ದೇಗುಲ,\nಶಿರ ಹೊನ್ನ ಕಲಶವಯ್ಯಾ.\nಕೂಡಲಸಂಗಮದೇವಾ, ಕೇಳಯ್ಯಾ\nಸ್ಥಾವರಕ್ಕಳಿವುಂಟು, ಜಂಗಮಕ್ಕಳಿವಿಲ್ಲ.",
+      "translit": "uḷḷavaru śivālaya māḍiharu,\nnānēna māḍuve baḍavanayyā.\nenna kālē kamba, dēhavē dēgula,\nśira honna kalaśavayyā.\nkūḍalasaṅgamadēvā, kēḷayyā\nsthāvarakkaḷivuṇṭu, jaṅgamakkaḷivilla.",
+      "english": "Those who have will build houses for Śiva. What can I do? I am a poor man. My own legs are the pillars, the body itself is the temple, the head is its golden finial. Listen, lord of the meeting rivers: for what stands there is an end, for what moves there is none.",
+      "translator": "ours",
+      "locus": "Basavaṇṇa, vacana 821 (Samagra Vacana Sampuṭa, volume 1)",
+      "url": "https://vachana.sanchaya.net/vachanas/7279-4307c439b"
+    },
+    "sources": [
+      {
+        "label": "Vacana 821 in Kannada (Vachana Sanchaya)",
+        "url": "https://vachana.sanchaya.net/vachanas/7279-4307c439b"
+      },
+      {
+        "label": "Basavanna (Lochtefeld, Encyclopedia of Hinduism)",
+        "url": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/B/Basavanna"
+      },
+      {
+        "label": "P. B. Desai on Basava in the inscriptions (Epigraphia Indica 29)",
+        "url": "https://whatisindia.com/inscriptions/epigraphica_indica/vol29_1951-52/desai19.html"
+      }
+    ]
+  },
+  {
+    "id": "akka-mahadevi",
+    "name": "Akka Mahādēvi",
+    "native": "ಅಕ್ಕಮಹಾದೇವಿ",
+    "kind": "person",
+    "realm": "vani",
+    "when": "Twelfth century CE, active about 1130 to 1160",
+    "sutra": "She wanted a husband who could not die, and there was only one.",
+    "gloss": [
+      "Akka Mahādēvi made vacanas, short free verses in Kannada, and more than four hundred stand under her name. Akka means elder sister. She calls Śiva Cennamallikārjuna, often rendered as the lord white as jasmine, and talks to him as a wife would.",
+      "The poems are hard on ordinary husbands, who die and decay. They talk about hunger, begging and being stared at. She says she has gone without clothes and that the light of her lord covers her.",
+      "Tradition takes her from Uḍutaḍi to Kalyāṇa, where the other devotees tested her before they would let her sit down. From there she went on to the forests of Śrīśailam, and it is said she was never seen again."
+    ],
+    "dispute": "Whether she was ever married is unclear. Harihara, her first biographer, has a local ruler named Kauśika press her into it, on conditions he then broke. Others say she took no husband but the god. Little outside her own poems can be checked.",
+    "passage": {
+      "original": "ಸಾವಿಲ್ಲದ ಕೇಡಿಲ್ಲದ ರೂಹಿಲ್ಲದ ಚೆಲುವಂಗೆ ನಾನೊಲಿದೆ.",
+      "translit": "sāvillada kēḍillada rūhillada celuvaṅge nānolide.",
+      "english": "I have fallen in love with the beautiful one who has no death, no decay, no form.",
+      "translator": "ours",
+      "locus": "Akka Mahādēvi, vacana 398, first line (Samagra Vacana Sampuṭa, volume 5)",
+      "url": "https://vachana.sanchaya.net/vachanas/2885-d6a717f71"
+    },
+    "sources": [
+      {
+        "label": "Vacana 398 in Kannada (Vachana Sanchaya)",
+        "url": "https://vachana.sanchaya.net/vachanas/2885-d6a717f71"
+      },
+      {
+        "label": "The Vachanas of Akkamahadevi (Sahapedia)",
+        "url": "https://www.sahapedia.org/the-vachanas-of-akkamahadevi-0"
+      }
+    ]
+  },
+  {
+    "id": "allama-prabhu",
+    "name": "Allama Prabhu",
+    "native": "ಅಲ್ಲಮಪ್ರಭು",
+    "kind": "person",
+    "realm": "vani",
+    "when": "Twelfth century CE",
+    "sutra": "Sea salt meets a gooseberry from the hill, and he asks how they are kin.",
+    "gloss": [
+      "Allama Prabhu is the hardest of the vacana poets. Over 1,300 pieces are printed under his name, signed to Guhēśvara, the lord of caves. Many are beḍagu, riddles built to stop the mind that tries to solve them.",
+      "He had been a temple drummer, the stories say, before he became a wanderer. Other poets plead with Śiva or love him. Allama asks what a person could mean by saying “I” and “the god” in one breath. He was as hard on his friends’ devotion as on anyone’s ritual, and spoke of the shame that words feel.",
+      "In the Śūnyasampādane, compiled in the fifteenth century, he sits at the head of the gathering at Kalyāṇa and cross-examines each arrival. The book strings the older vacanas into a conversation."
+    ],
+    "passage": {
+      "original": "ಎತ್ತಣ ಮಾಮರ ಎತ್ತಣ ಕೋಗಿಲೆ, ಎತ್ತಣಿಂದೆತ್ತ ಸಂಬಂಧವಯ್ಯಾ ?\nಬೆಟ್ಟದ ಮೇಲಣ ನೆಲ್ಲಿಯ ಕಾಯಿ ಸಮುದ್ರದೊಳಗಣ ಉಪ್ಪು,\nಎತ್ತಣಿಂದೆತ್ತ ಸಂಬಂಧವಯ್ಯಾ ?\nಗುಹೇಶ್ವರಲಿಂಗಕ್ಕೆಯೂ ನಮಗೆಯೂ ಎತ್ತಣಿಂದೆತ್ತ ಸಂಬಂಧವಯ್ಯಾ.",
+      "translit": "ettaṇa māmara ettaṇa kōgile, ettaṇindetta sambandhavayyā ?\nbeṭṭada mēlaṇa nelliya kāyi samudradoḷagaṇa uppu,\nettaṇindetta sambandhavayyā ?\nguhēśvaraliṅgakkeyū namageyū ettaṇindetta sambandhavayyā.",
+      "english": "Where is the mango tree and where the koel? From where to where are they kin? The gooseberry up on the hill, the salt down in the sea: from where to where are they kin? And Guhēśvaraliṅga and we, from where to where are we kin?",
+      "translator": "ours",
+      "locus": "Allama Prabhu, vacana 59 (Samagra Vacana Sampuṭa, volume 2)",
+      "url": "https://vachana.sanchaya.net/vachanas/474-32cbdaedd"
+    },
+    "sources": [
+      {
+        "label": "Vacana 59 in Kannada (Vachana Sanchaya)",
+        "url": "https://vachana.sanchaya.net/vachanas/474-32cbdaedd"
+      },
+      {
+        "label": "Allama’s vacanas and their editions (Shastriya Kannada, CIIL)",
+        "url": "https://shastriyakannada.org/database/english/literature/ALLAMANA%20VACHANAGALU.htm"
+      }
+    ]
+  },
+  {
+    "id": "therigatha",
+    "name": "Therīgāthā",
+    "native": "थेरीगाथा",
+    "kind": "text",
+    "realm": "vani",
+    "when": "The oldest poems may go back to the third century BCE. Written down in Pali about 80 BCE",
+    "sutra": "Muttā counts what she is free of: a mortar, a pestle and a crooked husband.",
+    "gloss": [
+      "The Therīgāthā holds seventy-three poems in the voices of the first Buddhist nuns. Among them are a courtesan grown old, a mother whose child has died, a rich man’s daughter and a widow who had begged. It is one of the oldest collections of women’s verse anywhere.",
+      "They say what they left. Muttā’s poem is three lines long, and puts release from birth and death beside release from pounding rice.",
+      "Somā has an answer for Māra, the tempter. He tells her that a woman’s two-finger wit can’t reach the place the sages reach. The commentary explains that women test boiled rice by pressing a grain between two fingers. She asks what womanhood has to do with it."
+    ],
+    "dispute": "The names of the poets come from the tradition that handed the poems down. Some verses are spoken to a nun and some are about her, so not every poem need be by the woman it is filed under.",
+    "passage": {
+      "translit": "itthibhāvo no kiṃ kayirā cittamhi susamāhite |\nñāṇamhi vattamānamhi sammā dhammaṃ vipassato. ||",
+      "english": "What should being a woman matter, when the mind is well settled, when knowing is under way, for one who sees rightly how things are?",
+      "translator": "ours",
+      "locus": "Therīgāthā 61 (Somā)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/therigou.htm"
+    },
+    "sources": [
+      {
+        "label": "Therīgāthā, Pali Text Society text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/therigou.htm"
+      },
+      {
+        "label": "C. A. F. Rhys Davids, Psalms of the Sisters, 1909",
+        "url": "https://archive.org/download/psalmsofearlybud01davi/psalmsofearlybud01davi_djvu.txt"
+      }
+    ]
+  },
+  {
+    "id": "jnaneshvar",
+    "name": "Jñāneśvar",
+    "native": "ज्ञानेश्वर",
+    "kind": "person",
+    "realm": "vani",
+    "when": "Usually 1275 to 1296 CE. His Gītā commentary is dated 1290",
+    "sutra": "At fifteen he told Vyāsa’s Gītā in Marathi, and said a puddle also holds the sky.",
+    "gloss": [
+      "Jñāneśvar turned the 700 verses of the Bhagavadgītā into some nine thousand of Marathi, so that people without Sanskrit could follow the argument. The book is called the Jñāneśvarī. He piles up likenesses from kitchens, rivers and weather until the point gives way.",
+      "By tradition his father took a renouncer’s vows and then went home to his wife. For that the brāhmaṇas of Āḷandī shut the whole family out, children included. His teacher was his elder brother Nivṛtti, a yogi of the Nātha order.",
+      "Near the end he defends himself for writing in the common tongue. The sea reflects the sky, he says, and so does a small pool. He is said to have entered his tomb alive at twenty-one. Every summer pilgrims carry his sandals from Āḷandī to Paṇḍharpūr."
+    ],
+    "sources": [
+      {
+        "label": "The Jnaneshvari (Vinay Lal, UCLA)",
+        "url": "https://southasia.ucla.edu/religions/texts/jnaneshvari"
+      },
+      {
+        "label": "Jñāneśvar (Concise Oxford Dictionary of World Religions)",
+        "url": "https://encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/jnanesvar"
+      }
+    ]
+  },
+  {
+    "id": "chokhamela",
+    "name": "Cokhāmeḷā",
+    "native": "चोखामेळा",
+    "kind": "person",
+    "realm": "vani",
+    "when": "Thirteenth to fourteenth century CE. His death is put at about 1338",
+    "sutra": "He sang from outside the door, and his bones are buried there.",
+    "gloss": [
+      "Cokhāmeḷā belonged to the Mahārs, a caste treated as untouchable. He made songs in Marathi to Viṭṭhal, the god of Paṇḍharpūr, and was not allowed into the temple.",
+      "His whole family composed. His wife Soyarābāī signs herself “Cokhā’s Mahārī”, using the caste name that others used as an insult. His son Karmameḷā is angrier. The god ate our curd and rice, he says, and the brāhmaṇas put my father in chains for it.",
+      "About 1338 he was among the labourers forced to work on the town wall at Maṅgaḷveḍhā when it fell on them. Nāmdev is said to have gathered the bones and buried them in front of the temple’s outer door. The door was opened to his people in May 1947, after a reformer’s fast."
+    ],
+    "dispute": "Some poems under his name explain his low birth as the fruit of a past life. Others say that no one is born clean. Later Dalit readers have honoured him and also asked why he waited at the door.",
+    "sources": [
+      {
+        "label": "Selected Poems by Four Saints, tr. Chandrakant Mhatre (English PEN)",
+        "url": "https://www.englishpen.org/wp-content/uploads/2026/04/Selected-Poems-by-Four-Saints-tr.-Chandrakant-Mhatre.pdf"
+      },
+      {
+        "label": "Chokhamela (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Chokhamela"
+      }
+    ]
+  },
+  {
+    "id": "kabir",
+    "name": "Kabīr",
+    "native": "कबीर",
+    "kind": "person",
+    "realm": "vani",
+    "when": "Fifteenth century CE. The dates offered are 1398 to 1448 and 1440 to 1518",
+    "sutra": "He asked a brāhmaṇa why he had not come into the world by another road.",
+    "gloss": [
+      "Kabīr was a weaver, born into a Muslim family of the Julāhā caste in or near Banaras. He may not have been able to read. He made songs and couplets in the spoken Hindi of his day, and aimed them at paṇḍit and mullah alike.",
+      "He calls God Rām, though he rarely means the prince of the Rāmāyaṇa. The name stands for something without form that sits in the listener’s own body. Scripture, pilgrimage, circumcision and the sacred thread are all beside the point.",
+      "Both communities claimed him. The story goes that when he died they came to blows over the body, lifted the sheet and found flowers, which they divided. One half was burned and the other buried."
+    ],
+    "dispute": "There is no single “real” Kabīr to go back to. A manuscript of 1582 has some of his songs, the Sikh scripture of 1604 has others, and the Bījak of the eastern singers sounds different again. Many poems sung as his today are in none of them.",
+    "passage": {
+      "original": "जौ तूं ब्राहमणु ब्रहमणी जाइआ ॥\nतउ आन बाट काहे नही आइआ ॥२॥",
+      "translit": "jau tūṃ brāhamaṇu brahamaṇī jāiā ||\ntau āna bāṭa kāhe nahī āiā ||2||",
+      "english": "If you are a brāhmaṇa, born of a brāhmaṇa mother, then why didn’t you come by some other road?",
+      "translator": "ours",
+      "locus": "Ādi Granth, page 324, Rāg Gauṛī, Kabīr 7",
+      "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=324"
+    },
+    "sources": [
+      {
+        "label": "Kabīr in the Ādi Granth, page 324 (SriGranth.org)",
+        "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=324"
+      },
+      {
+        "label": "Charlotte Vaudeville on Kabīr (Encyclopedia of Religion)",
+        "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/kabir"
+      }
+    ]
+  },
+  {
+    "id": "lal-ded",
+    "name": "Lal Dĕd",
+    "native": "लल द्यद",
+    "kind": "person",
+    "realm": "vani",
+    "when": "Fourteenth century CE. Her dates are tradition, and nothing written about her is earlier than 1587",
+    "sutra": "Her mother-in-law hid a stone under the rice, and Lalla said nothing.",
+    "gloss": [
+      "Lal Dĕd, “Granny Lal”, is the oldest poet in Kashmiri whose words people still know by heart. Her sayings, called vākhs, are four short lines each. She takes the Śaiva yoga of breath and inner light and says it with a washerman’s stone and a boat towed by an untwisted thread.",
+      "In the story she was married young and half starved by her husband’s mother, who put a stone on her plate and covered it thinly with rice. That became a proverb. She left, found a teacher, and wandered half-clothed, singing.",
+      "Hindus and Muslims in the valley both claim her. The text we have was taken down in 1914 from an old brāhmaṇa of the village of Gush, Dharmadāsa Darwēsh, who recited it as his family had passed it on."
+    ],
+    "dispute": "No early manuscript exists, and Grierson found that no two collections agreed. Verses by later poets have been given to her. That she was a Śaiva yoginī is clear from the vākhs. The stories of her meeting the Sufi Sayyid ʿAlī Hamadānī are legend.",
+    "passage": {
+      "english": "An idol is but a lump of stone, a temple is but a lump of stone. From crown to sole each is of but the one stuff.",
+      "translator": "G. A. Grierson and L. D. Barnett, 1920",
+      "locus": "Lallā-vākyāni 17, first half",
+      "url": "https://archive.org/download/lallavakyani014969mbp/lallavakyani014969mbp_djvu.txt"
+    },
+    "sources": [
+      {
+        "label": "Grierson and Barnett, Lallā-vākyāni, 1920",
+        "url": "https://archive.org/download/lallavakyani014969mbp/lallavakyani014969mbp_djvu.txt"
+      },
+      {
+        "label": "Lalleshwari (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Lalleshwari"
+      }
+    ]
+  },
+  {
+    "id": "mirabai",
+    "name": "Mīrābāī",
+    "native": "मीराबाई",
+    "kind": "person",
+    "realm": "vani",
+    "when": "About 1498 to 1546 CE. The dates are traditional",
+    "sutra": "A handful of her songs are early, and over five thousand now bear her name.",
+    "gloss": [
+      "Mīrābāī was a Rajput princess who held that she was already married, to Kṛṣṇa. The songs say so in the first person. She ties bells on her ankles, sits with holy men, and lets her in-laws be ashamed.",
+      "In the stories they send her a cup of poison, which she drinks, and a snake in a basket, which turns into an image of the god. At the end she walks into his temple at Dvārkā and is not found again. No record of her time confirms any of it.",
+      "One count, made from manuscripts at hand, has six songs of the seventeenth century. Winand Callewaert found 5,197 with her signature line by the end of the twentieth. Most were made by people who sang as her."
+    ],
+    "dispute": "Scholars count the early songs differently. J. S. Hawley lists 22 from before 1700, but the manuscripts of 15 can’t now be found.",
+    "sources": [
+      {
+        "label": "Imre Bangha on how bhakti texts were transmitted (Oxford)",
+        "url": "https://ora.ox.ac.uk/objects/uuid:427d87d3-6b27-4bbf-9427-2d851106de98/files/rz603r0648"
+      },
+      {
+        "label": "Mira Bai, with Hawley’s count of the early songs (The New Historia)",
+        "url": "https://thenewhistoria.org/schema/mira-bai/"
+      },
+      {
+        "label": "Mirabai (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Mirabai"
+      }
+    ]
+  },
+  {
+    "id": "bhakti",
+    "name": "Bhakti",
+    "native": "भक्तिः",
+    "kind": "idea",
+    "realm": "vani",
+    "when": "The word is in the late upaniṣads and the Gītā. As sung poetry it starts in the Tamil country about the sixth century CE",
+    "sutra": "The word began as a share in something and became the love of a god.",
+    "gloss": [
+      "Bhakti is devotion, from a verb that means to share or have a part in something. The devotee has a share in the god, and the god in the devotee. In the Gītā Kṛṣṇa offers it as a path open to everyone, naming women, traders and labourers.",
+      "From about the sixth century it was sung. The Tamil poets took the old love poem, with its waiting girl and absent man, and put Śiva or Viṣṇu in the man’s place. Later poets did the same in Kannada, Marathi, Hindi, Bengali and Kashmiri.",
+      "Song let in people whom learning had shut out: weavers, a cobbler, a barber, women who had left their husbands. In front of the temple the old rules mostly held."
+    ],
+    "dispute": "Schoolbooks tell of one bhakti movement that rose in the south and swept north between 600 and 1600. J. S. Hawley has shown that this story took its present shape in the early twentieth century, in the circle around Tagore. The poets were real. Most did not know they were in a movement.",
+    "passage": {
+      "translit": "yasya deve parā bhaktir yathā deve tathā gurau\ntasyaite kathitā hy arthāḥ prakāśante mahātmanaḥ",
+      "english": "Whoever has the highest devotion to God, and to the teacher as to God, to that great-hearted one these things, once told, shine clear.",
+      "translator": "ours",
+      "locus": "Śvetāśvatara Upaniṣad 6.23",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zvetAzvataropaniSad.htm"
+    },
+    "sources": [
+      {
+        "label": "Śvetāśvatara Upaniṣad (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zvetAzvataropaniSad.htm"
+      },
+      {
+        "label": "J. S. Hawley, A Storm of Songs (Columbia)",
+        "url": "https://universityseminars.columbia.edu/books/a-storm-of-songs-india-and-the-idea-of-the-bhakti-movement"
+      }
+    ]
+  }
+]

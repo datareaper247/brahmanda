@@ -1,0 +1,266 @@
+[
+  {
+    "id": "gretil",
+    "name": "GRETIL",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+    "shelf": "Read the texts",
+    "holds": "Göttingen’s register of machine-readable texts in Indian languages, typed by many hands over decades. Start here for a Sanskrit text you can search.",
+    "licence": "Licence not stated on the page we read. Terms vary by text"
+  },
+  {
+    "id": "sarit",
+    "name": "SARIT",
+    "url": "https://indology.info/SARIT-corpus/",
+    "shelf": "Read the texts",
+    "holds": "Carefully encoded editions of Sanskrit texts, searchable in the browser.",
+    "licence": "Stated in each text’s header"
+  },
+  {
+    "id": "muktabodha",
+    "name": "Muktabodha",
+    "url": "https://www.muktabodha.org/",
+    "shelf": "Read the texts",
+    "holds": "More than 3,000 tantric texts, most of them from the Śaiva traditions of Kashmir.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "vedic-heritage-portal",
+    "name": "Vedic Heritage Portal",
+    "url": "https://vedicheritage.gov.in/",
+    "shelf": "Read the texts",
+    "holds": "The Indian government’s collection of Vedic texts, with recordings of their recitation.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "ambuda",
+    "name": "Ambuda",
+    "url": "https://ambuda.org/about/",
+    "shelf": "Read the texts",
+    "holds": "A reading room for Sanskrit, built so that you can tap a word and see what it is.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "hss",
+    "name": "Heritage Scripture Server",
+    "url": "https://heritage.iitk.ac.in/",
+    "shelf": "Read the texts",
+    "holds": "IIT Kanpur’s library of 169 texts and about 176,000 verses, with commentaries kept apart by tradition.",
+    "licence": "Varies by item"
+  },
+  {
+    "id": "gita-supersite",
+    "name": "Gita Supersite",
+    "url": "https://gitasupersite.iitk.ac.in/",
+    "shelf": "Read the texts",
+    "holds": "The Bhagavad Gītā beside many of its classical commentaries, so you can watch them disagree.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "suttacentral-bilara-data",
+    "name": "SuttaCentral",
+    "url": "https://suttacentral.net/",
+    "shelf": "Read the texts",
+    "holds": "Early Buddhist discourses in Pali and other languages, set beside translations line by line.",
+    "licence": "Supported translations are CC0"
+  },
+  {
+    "id": "84000",
+    "name": "84000",
+    "url": "https://84000.co/",
+    "shelf": "Read the texts",
+    "holds": "English translations of the Tibetan Buddhist canon, much of it lost in Sanskrit.",
+    "licence": "Free to read. No derivatives"
+  },
+  {
+    "id": "sanskritdocuments-org",
+    "name": "Sanskrit Documents",
+    "url": "https://sanskritdocuments.org/",
+    "shelf": "Read the texts",
+    "holds": "Hymns, stotras and much else, typed by volunteers. The place to look for something your grandmother recited.",
+    "licence": "Personal study only"
+  },
+  {
+    "id": "vedabase",
+    "name": "Vedabase",
+    "url": "https://vedabase.io/en/library/sb/",
+    "shelf": "Read the texts",
+    "holds": "The Bhāgavata Purāṇa and Gītā, word by word, in one Vaiṣṇava lineage’s translation. Our Rings world leans on it.",
+    "licence": "© Bhaktivedanta Book Trust"
+  },
+  {
+    "id": "wisdomlib",
+    "name": "Wisdom Library",
+    "url": "https://wisdomlib.org/m/about.html",
+    "shelf": "Read the texts",
+    "holds": "Thousands of books and a glossary of more than 350,000 definitions from Hindu, Buddhist and Jain works.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "cologne",
+    "name": "Cologne Sanskrit Dictionaries",
+    "url": "https://www.sanskrit-lexicon.uni-koeln.de/",
+    "shelf": "Words and grammar",
+    "holds": "Forty-four dictionaries in one search box, Monier-Williams among them.",
+    "licence": "Set for each dictionary"
+  },
+  {
+    "id": "digital-corpus-of-sanskrit-dcs",
+    "name": "Digital Corpus of Sanskrit",
+    "url": "https://www.sanskrit-linguistics.org/dcs/",
+    "shelf": "Words and grammar",
+    "holds": "Over five and a half million words of Sanskrit, each one parsed. Shows how a word was used and when.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "vedaweb",
+    "name": "VedaWeb",
+    "url": "https://vedaweb.uni-koeln.de/",
+    "shelf": "Words and grammar",
+    "holds": "The Ṛgveda with every word glossed, its metre marked and recitation to listen to.",
+    "licence": "Licence not stated on the page we read, which says open access"
+  },
+  {
+    "id": "samsaadhanii-scl",
+    "name": "Saṃsādhanī",
+    "url": "https://github.com/samsaadhanii/scl",
+    "shelf": "Words and grammar",
+    "holds": "Tools from Hyderabad that join and split words and run Pāṇini’s rules step by step.",
+    "licence": "GPL 2.0"
+  },
+  {
+    "id": "sanskrit-heritage-linguistic-resources",
+    "name": "Sanskrit Heritage",
+    "url": "https://sanskrit.inria.fr/",
+    "shelf": "Words and grammar",
+    "holds": "Gérard Huet’s dictionary, conjugator and reader, made over a working lifetime.",
+    "licence": "Data under LGPLLR"
+  },
+  {
+    "id": "ud-sanskrit-vedic-treebank",
+    "name": "Sanskrit Vedic Treebank",
+    "url": "https://universaldependencies.org/treebanks/sa_vedic",
+    "shelf": "Words and grammar",
+    "holds": "Vedic sentences with their grammar drawn as trees.",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "id": "vedaweb-zurich-annotation-corpus-morphol",
+    "name": "Zurich annotated Ṛgveda",
+    "url": "https://zenodo.org/records/21527084",
+    "shelf": "Words and grammar",
+    "holds": "The Ṛgveda’s word-by-word analysis as one spreadsheet you can download.",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "id": "skrutable",
+    "name": "Skrutable",
+    "url": "https://pypi.org/project/skrutable/2.1.3/",
+    "shelf": "Verse and sound",
+    "holds": "Paste a verse and it finds the metre, marks light and heavy syllables, and converts between scripts.",
+    "licence": "CC BY-SA 4.0"
+  },
+  {
+    "id": "chandojnanam",
+    "name": "Chandojñānam",
+    "url": "https://sanskrit.iitk.ac.in/jnanasangraha/chanda",
+    "shelf": "Verse and sound",
+    "holds": "IIT Kanpur’s metre finder. It suggests repairs when a line doesn’t scan.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "vidyut-chandas",
+    "name": "Vidyut Chandas",
+    "url": "https://lib.rs/crates/vidyut-chandas",
+    "shelf": "Verse and sound",
+    "holds": "A fast metre classifier for programmers.",
+    "licence": "MIT"
+  },
+  {
+    "id": "raga-viz",
+    "name": "Rāga visualiser",
+    "url": "https://mtg.github.io/musical-bridges-carnatic-tools/en/ragaCharacteristicPhrases.html",
+    "shelf": "Verse and sound",
+    "holds": "Follow a Carnatic singer’s voice as it moves between the notes of a rāga.",
+    "licence": "Content CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "jyotisha",
+    "name": "Jyotisha",
+    "url": "https://github.com/jyotisham/jyotisha/",
+    "shelf": "Sky and calendar",
+    "holds": "Code that computes the traditional calendar for any place and year.",
+    "licence": "MIT"
+  },
+  {
+    "id": "jantarmantar-org",
+    "name": "Jantar Mantar",
+    "url": "https://jantarmantar.org/",
+    "shelf": "Sky and calendar",
+    "holds": "Walk through Jai Singh’s stone observatories in panoramas and models.",
+    "licence": "All rights reserved"
+  },
+  {
+    "id": "jm-unity",
+    "name": "Jantar Mantar in the browser",
+    "url": "https://alfolio.github.io/docs/2022/jantar-mantar",
+    "shelf": "Sky and calendar",
+    "holds": "A working model of the great sundial. Set the time and watch the shadow move.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "panditya",
+    "name": "Pāṇḍitya",
+    "url": "https://panditya.info",
+    "shelf": "People, works and connections",
+    "holds": "A graph of 12,700 works and 3,797 authors, showing who wrote on whom.",
+    "licence": "CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "pandit-project",
+    "name": "PANDiT",
+    "url": "https://panditproject.org/about",
+    "shelf": "People, works and connections",
+    "holds": "The scholars’ database of premodern South Asian works, people, places and manuscripts.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "ayurjnanam",
+    "name": "Āyurjñānam",
+    "url": "https://sanskrit.iitk.ac.in/knowledge_graph",
+    "shelf": "People, works and connections",
+    "holds": "A hand-made graph of the herbs and foods in the Bhāvaprakāśa, open to questions.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "ithihasas",
+    "name": "Ithihasas",
+    "url": "https://www.ithihasas.in",
+    "shelf": "People, works and connections",
+    "holds": "Who is who in the Mahābhārata and Rāmāyaṇa, as a web you can pull at.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "philo",
+    "name": "History of Philosophy",
+    "url": "https://www.denizcemonduygu.com/philo/philosophers/",
+    "shelf": "People, works and connections",
+    "holds": "Deniz Cem Önduygu’s graph of who agreed and disagreed with whom. Mostly Western, and a model for this atlas.",
+    "licence": "Free to view"
+  },
+  {
+    "id": "cambridge",
+    "name": "Cambridge Sanskrit manuscripts",
+    "url": "https://cudl.lib.cam.ac.uk/collections/sanskrit",
+    "shelf": "Manuscripts",
+    "holds": "More than 1,600 works, photographed leaf by leaf.",
+    "licence": "Licence not stated on the page we read"
+  },
+  {
+    "id": "handlist-of-sanskrit-and-prakrit-manuscr",
+    "name": "Wellcome handlist",
+    "url": "https://wellcomecollection.org/works/n5usb8kq",
+    "shelf": "Manuscripts",
+    "holds": "Dominik Wujastyk’s catalogue of the Wellcome library’s Sanskrit and Prakrit manuscripts.",
+    "licence": "CC BY 4.0"
+  }
+]

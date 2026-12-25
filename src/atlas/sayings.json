@@ -1,0 +1,286 @@
+[
+  {
+    "id": "vimana-shastra",
+    "saying": "Ancient sages wrote a manual for building aircraft",
+    "verdict": "not found",
+    "answer": [
+      "The Vaimānika Śāstra names the sage Bharadvāja as its author. In 1974 five engineers at the Indian Institute of Science traced its history. They found that Pandit Subbaraya Shastry dictated it between about 1900 and 1922, in modern Sanskrit. The drawings were made in the same period by a local draughtsman. They judged that the craft could not fly.",
+      "The study does not accuse Shastry of fraud. It describes a humble man who doubted that the designs were practical. Flying vehicles do appear in older literature, including the Rāmāyaṇa. The engineers found no account there of how one would fly."
+    ],
+    "sources": [
+      {
+        "label": "Mukunda and others, A Critical Study of the Work Vymanika Shastra (1974)",
+        "url": "https://cgpl.iisc.ac.in/oldwebcontent/site/Portals/0/Publications/ReferedJournal/ACriticalStudyOfTheWorkVaimanikaShastra.pdf"
+      }
+    ],
+    "entries": ["vastushastra"]
+  },
+  {
+    "id": "aryabhata-zero",
+    "saying": "Āryabhaṭa invented zero",
+    "verdict": "not found",
+    "answer": [
+      "The Āryabhaṭīya of 499 CE has a way of writing large numbers by place, and it manages without a zero sign. Āryabhaṭa uses the word kha for a position. Later writers used the same word for zero.",
+      "The credit in India belongs a little further on. In the seventh century Brahmagupta set out rules for adding, subtracting and multiplying with zero. He also tried division and went wrong there. An inscription at Gwalior dated 876 is an early firmly dated zero within a written number. Babylonian and Maya scribes had zero signs of their own. No single inventor is known."
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: A history of zero",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/"
+      },
+      {
+        "label": "MacTutor: Āryabhaṭa",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+      }
+    ],
+    "entries": ["zero", "aryabhata", "place-value"]
+  },
+  {
+    "id": "prosody-fibonacci",
+    "saying": "Indian poets knew the Fibonacci numbers first",
+    "verdict": "says so",
+    "answer": [
+      "The numbers come from counting metres. A light syllable lasts one beat and a heavy syllable two. The scholar wants to know how many patterns fill a given number of beats. Virahāṅka, between 600 and 800 CE, gave the rule: add the counts for the two shorter lengths.",
+      "Gopāla, before 1135, worked it through as 3, 5, 8, 13, 21. Hemacandra gave the same rule around 1150. Leonardo of Pisa, called Fibonacci, wrote in 1202. The people who found the sequence in India were scholars of metre. Their question was about verse. Claims about flowers and shells belong to modern books."
+    ],
+    "sources": [
+      {
+        "label": "Singh, The So-called Fibonacci Numbers in Ancient and Medieval India (1985)",
+        "url": "https://courses.cs.cornell.edu/cs2110/2017fa/L25-Fibonacci/Singh-so-called-Fibs.pdf"
+      }
+    ],
+    "entries": ["hemachandra", "pingala", "prastara"]
+  },
+  {
+    "id": "only-religion-no-science",
+    "saying": "Ancient India had religion but no science",
+    "verdict": "not found",
+    "answer": [
+      "Macaulay’s Minute of 1835 is the best-known source. He wrote that he knew no Sanskrit. He still held one shelf of a European library to be worth all the literature of India and Arabia, and he mocked a geography of treacle and butter seas.",
+      "Those seas are in the Purāṇas. Bhāskara II described them as well, and closed by saying that the account rested on Purāṇic authority. His own astronomy proceeds by argument. Sanskrit also has Āryabhaṭa on the turning Earth and Suśruta on surgery. Much of this work served ritual or the calendar, and its authors often gave rules without showing how they were found."
+    ],
+    "sources": [
+      {
+        "label": "Macaulay, Minute on Education (1835)",
+        "url": "https://franpritchett.com/00generallinks/macaulay/txt_minute_education_1835.html"
+      },
+      {
+        "label": "Brennand, Hindu Astronomy (1896), p. 85–86",
+        "url": "https://rarebooksocietyofindia.org/book_archive/196174216674_10151168840336675.pdf"
+      }
+    ],
+    "entries": ["ayurveda", "aryabhatiya", "ashtadhyayi", "lokayata"]
+  },
+  {
+    "id": "sayana-speed-of-light",
+    "saying": "The Ṛgveda gives the speed of light",
+    "verdict": "a later reading",
+    "answer": [
+      "The number is in a commentary. Sāyaṇa, in the fourteenth century, was explaining a verse to the Sun, Ṛgveda 1.50.4. He cites a remembered saying that the Sun crosses 2,202 yojanas in half a nimeṣa. An earlier commentator, Bhaṭṭa Bhāskara, has the same line.",
+      "The words address the Sun. Modern writers took them to mean sunlight. With a yojana of about nine miles the figure comes close to 186,000 miles a second. Other yojanas were in use and give other answers. Subhash Kak, who studied the passage with sympathy, calls the match a coincidence and looks for its source in Purāṇic cosmology."
+    ],
+    "sources": [
+      {
+        "label": "Kak, The Speed of Light and Purāṇic Cosmology",
+        "url": "https://arxiv.org/pdf/physics/9804020"
+      }
+    ],
+    "entries": ["sayana", "rigveda"]
+  },
+  {
+    "id": "sushruta-nose",
+    "saying": "Suśruta described rebuilding a nose",
+    "verdict": "says so",
+    "answer": [
+      "The Suśruta Saṃhitā gives the steps. A leaf is cut to the size of the missing part. Skin of that size is raised from the cheek and left attached at one edge. The nose is freshened with a knife, the flap is joined to it, and tubes keep the nostrils open.",
+      "The book was compiled over a long period and its date is disputed. The forehead flap that made the operation famous in Europe is a later form, and nobody knows when it replaced the cheek. A London magazine described it in 1794 after a case near Poona. Joseph Carpue performed it in England in 1814."
+    ],
+    "sources": [
+      {
+        "label": "Review article on Suśruta and plastic surgery, PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11000756/"
+      }
+    ],
+    "entries": ["rhinoplasty", "sushruta-samhita"]
+  },
+  {
+    "id": "thirty-three-crore-gods",
+    "saying": "Hinduism has 33 crore gods",
+    "verdict": "a later reading",
+    "answer": [
+      "In the Bṛhadāraṇyaka Upaniṣad, 3.9, Yājñavalkya is asked how many gods there are. He begins with three hundred and three, and three thousand and three. Asked again, he says thirty-three, then six, and goes on down to one. The thirty-three are eight Vasus, eleven Rudras and twelve Ādityas, with Indra and Prajāpati.",
+      "A crore is ten million, koṭi in Sanskrit. The word can also mean a class, so some say that thirty-three kinds were intended. Dictionaries record both senses. This passage needs neither, since it says only thirty-three. We have not traced where the larger number began."
+    ],
+    "sources": [
+      {
+        "label": "Bṛhadāraṇyaka Upaniṣad 3.9, with Śaṅkara’s commentary",
+        "url": "https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc118360.html"
+      },
+      {
+        "label": "Wisdom Library: dictionary entries for koṭi",
+        "url": "https://www.wisdomlib.org/definition/koti"
+      }
+    ],
+    "entries": ["yajnavalkya", "brihadaranyaka-upanishad"]
+  },
+  {
+    "id": "aryabhata-earth-spins",
+    "saying": "Āryabhaṭa said the Earth spins",
+    "verdict": "says so",
+    "answer": [
+      "In the Āryabhaṭīya, finished in 499 CE, verse 9 of the chapter on the sphere uses a boat. A person moving forward in it sees fixed things on the bank go backward. In the same way, people at Laṅkā on the equator see the fixed stars move west.",
+      "The next verse says that a wind drives the stars westward. Some translators add the words “it appears as if” to bring the two verses together. The turning Earth is still the plain sense of the boat. It is sometimes said that he also put the Sun at the centre. These verses do not say that."
+    ],
+    "sources": [
+      {
+        "label": "Parakh, A Note on Āryabhaṭa’s Principle of Relativity",
+        "url": "https://arxiv.org/pdf/physics/0610095"
+      },
+      {
+        "label": "MacTutor: Āryabhaṭa",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+      }
+    ],
+    "entries": ["earth-rotation", "aryabhatiya"]
+  },
+  {
+    "id": "vedic-mathematics",
+    "saying": "Vedic mathematics comes from the Vedas",
+    "verdict": "not found",
+    "answer": [
+      "The sixteen sūtras come from a book by Bhāratī Kṛṣṇa Tīrtha, published in 1965 after his death. He linked them to an appendix of the Atharvaveda. The historian K. S. Shukla brought him a printed edition and asked where they were. He is reported to have said that they appeared only in his own appendix.",
+      "The methods work. They are quick ways to multiply, divide and handle some algebra, and many people enjoy them. The oldest surviving mathematics tied to Vedic ritual is of another kind. It is the altar geometry of the Śulbasūtras."
+    ],
+    "sources": [
+      {
+        "label": "IIT Kanpur: notes on Vedic Mathematics, citing Narlikar and Dani",
+        "url": "https://www.cse.iitk.ac.in/users/amit/books/krishna-1992-vedic-mathematics-sixteen.html"
+      },
+      {
+        "label": "Wikipedia: Vedic Mathematics, with references",
+        "url": "https://en.wikipedia.org/wiki/Vedic_Mathematics"
+      },
+      {
+        "label": "MacTutor: The Indian Śulbasūtras",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/"
+      }
+    ],
+    "entries": ["shulbasutras", "atharvaveda"]
+  },
+  {
+    "id": "sulbasutra-pythagoras",
+    "saying": "India knew Pythagoras’ theorem before Pythagoras",
+    "verdict": "says so",
+    "answer": [
+      "The Śulbasūtras are manuals for laying out altars with cords. They state that the cord across a square makes an area twice the size. They state the general rule for a rectangle too: the diagonal makes the area that the two sides make together. Baudhāyana’s text is usually put near 800 BCE. Such dates are estimates.",
+      "The manuals give rules without proofs. They use whole-number triangles such as 5, 12, 13 and use the rule to combine two squares into one. Babylonian scribes worked with the same relation earlier still. The theorem’s modern name reflects Greek tradition."
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: The Indian Śulbasūtras",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/"
+      }
+    ],
+    "entries": ["shulbasutras", "baudhayana"]
+  },
+  {
+    "id": "vasudhaiva-kutumbakam",
+    "saying": "Vasudhaiva kuṭumbakam is a Vedic call for world unity",
+    "verdict": "a later reading",
+    "answer": [
+      "The verse says that small minds count one person as kin and another as a stranger. For the large-hearted, the earth is a family. It stands in the sixth chapter of the Mahā Upaniṣad, where it describes a person who has let go of attachment. That text is outside the oldest Upaniṣads, and its date is uncertain.",
+      "In the Hitopadeśa a jackal recites the verse to win the trust of a deer he means to eat. Other story collections use it to praise a generous king. Its use as a motto between nations is modern. The generous sense of the words is old."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Vasudhaiva Kutumbakam, citing Warrier’s 1953 translation of the Mahā Upaniṣad",
+        "url": "https://en.wikipedia.org/wiki/Vasudhaiva_Kutumbakam"
+      },
+      {
+        "label": "A critical view: the verse in the jackal’s mouth (The Wire)",
+        "url": "https://thewire.in/religion/vasudhaiva-kutumbakam-and-the-way-of-the-jackal"
+      }
+    ],
+    "entries": ["panchatantra"]
+  },
+  {
+    "id": "kerala-calculus",
+    "saying": "Kerala mathematicians had calculus before Newton",
+    "verdict": "in part",
+    "answer": [
+      "Mādhava, who lived near Cochin around 1400, found infinite series for the sine, cosine and arctangent. Europe reached them more than two hundred years later. His mathematical writings are lost. We know the results through later Kerala authors, such as Jyeṣṭhadeva, who explained them in Malayalam in the sixteenth century. Mādhava also gave π to eleven decimal places.",
+      "These series are a central part of what became calculus, and historians compare the reasoning to integrating term by term. Newton and Leibniz built a general method for curves of many kinds. The Kerala work stayed with the circle. No proof is known that it travelled to Europe."
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: Mādhava",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/"
+      }
+    ],
+    "entries": ["madhava", "infinite-series", "yuktibhasha"]
+  },
+  {
+    "id": "nasa-sanskrit-computers",
+    "saying": "NASA says Sanskrit is the best computer language",
+    "verdict": "not found",
+    "answer": [
+      "The source is a 1985 article in AI Magazine by Rick Briggs, a researcher at NASA Ames. He compared a way of storing meaning in computers with the way Sanskrit grammarians paraphrased sentences. His main example is Nāgeśa, of the eighteenth century. He found the two methods very close. He did not propose writing programs in Sanskrit, and the article is one author’s argument.",
+      "Pāṇini’s grammar is the older achievement. Around the middle of the first millennium BCE it described Sanskrit in short, ordered rules that Briggs calls algebraic. Its likeness to formal systems in computing is a modern comparison, and a fair one."
+    ],
+    "sources": [
+      {
+        "label": "Briggs, Knowledge Representation in Sanskrit and Artificial Intelligence (1985), online copy",
+        "url": "https://vedicscience.gosai.com/articles/sanskrit-nasa.html"
+      }
+    ],
+    "entries": ["ashtadhyayi", "navya-nyaya"]
+  },
+  {
+    "id": "bhaskara-gravity",
+    "saying": "Bhāskara described gravity before Newton",
+    "verdict": "in part",
+    "answer": [
+      "Bhāskara II, in the twelfth century, asks what holds the Earth up. A support would need another support, and so on without end. He answers that the Earth has its own power of attraction. It draws unsupported heavy things to itself, and they appear to fall. Space is alike on every side, so the Earth has nowhere to fall.",
+      "That is a clear idea of a pull towards the Earth, some five centuries before Newton. The passage gives no law for its strength and does not extend it to the Moon or planets. Newton’s work supplied both."
+    ],
+    "sources": [
+      {
+        "label": "Brennand, Hindu Astronomy (1896), p. 85–86",
+        "url": "https://rarebooksocietyofindia.org/book_archive/196174216674_10151168840336675.pdf"
+      }
+    ],
+    "entries": ["bhaskara-2"]
+  },
+  {
+    "id": "sanskrit-mother-of-languages",
+    "saying": "Sanskrit is the mother of all languages",
+    "verdict": "not found",
+    "answer": [
+      "In 1786 William Jones told the Asiatic Society that Sanskrit, Greek and Latin were too alike for chance. He praised Sanskrit above the other two. He then proposed that all three came from a common source which perhaps no longer existed. That makes Sanskrit a sister of Greek and Latin.",
+      "Linguists still hold this view and call the lost source Proto-Indo-European. Hindi, Bengali and Marathi descend from early Indian speech closely related to Sanskrit. Tamil and Kannada belong to a separate family, Dravidian, though they have borrowed many Sanskrit words. Most of the world’s languages have no known link to it."
+    ],
+    "sources": [
+      {
+        "label": "Jones, Third Anniversary Discourse (1786), University of Texas",
+        "url": "https://lrc.la.utexas.edu/books/reader/1-wm-jones"
+      }
+    ],
+    "entries": ["william-jones", "indo-aryan", "tolkappiyam"]
+  },
+  {
+    "id": "vedanta-quantum",
+    "saying": "Vedānta anticipated quantum physics",
+    "verdict": "a later reading",
+    "answer": [
+      "The Upaniṣads ask what the self is and how it stands to brahman. They contain no theory of matter at small scales. The link to physics comes largely through Erwin Schrödinger. His notebooks from around 1918 show him reading about Indian thought, led there by Schopenhauer. His wave mechanics came several years later.",
+      "His interest was real and lasted all his life. He held that the many minds are one, a view close to Śaṅkara’s Advaita. A recent study finds that it shaped his philosophy, including how he spoke of subject and object. He did not claim to have found his equation in the Upaniṣads."
+    ],
+    "sources": [
+      {
+        "label": "Schrödinger’s Doctrine of Identity: On the Role of Advaita Vedānta, PubMed Central",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12319367/"
+      }
+    ],
+    "entries": ["vedanta", "atman-brahman"]
+  }
+]

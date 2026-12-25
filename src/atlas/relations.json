@@ -1,0 +1,2318 @@
+[
+  {
+    "from": "samaveda",
+    "to": "rigveda",
+    "type": "builds-on",
+    "note": "All but about 75 of its verses are Ṛgvedic, set to be sung."
+  },
+  {
+    "from": "yajurveda",
+    "to": "rigveda",
+    "type": "builds-on",
+    "note": "Uses many Ṛgvedic verses among its formulas."
+  },
+  {
+    "from": "atharvaveda",
+    "to": "rigveda",
+    "type": "builds-on",
+    "note": "About a sixth of its text adapts Ṛgvedic verses."
+  },
+  {
+    "from": "nasadiya-sukta",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Hymn 129 of book 10."
+  },
+  {
+    "from": "purusha-sukta",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Hymn 90 of book 10."
+  },
+  {
+    "from": "rigveda",
+    "to": "rita",
+    "type": "explains",
+    "note": "4.23.8–10 is built round the word."
+  },
+  {
+    "from": "brahmanas",
+    "to": "yajna",
+    "type": "explains",
+    "note": "Say how and why each act is done."
+  },
+  {
+    "from": "shatapatha-brahmana",
+    "to": "brahmanas",
+    "type": "part-of",
+    "note": "The brāhmaṇa of the White Yajurveda."
+  },
+  {
+    "from": "shatapatha-brahmana",
+    "to": "yajurveda",
+    "type": "explains",
+    "note": "Goes through its formulas in order."
+  },
+  {
+    "from": "aranyakas",
+    "to": "brahmanas",
+    "type": "builds-on",
+    "note": "Attached to them, for rites too dangerous to teach in the village."
+  },
+  {
+    "from": "upanishads",
+    "to": "aranyakas",
+    "type": "builds-on",
+    "note": "Several are embedded in āraṇyakas."
+  },
+  {
+    "from": "brihadaranyaka-upanishad",
+    "to": "shatapatha-brahmana",
+    "type": "part-of",
+    "note": "Its closing chapters."
+  },
+  {
+    "from": "brihadaranyaka-upanishad",
+    "to": "upanishads",
+    "type": "part-of",
+    "note": "One of the two oldest and longest."
+  },
+  {
+    "from": "chandogya-upanishad",
+    "to": "upanishads",
+    "type": "part-of",
+    "note": "One of the two oldest and longest."
+  },
+  {
+    "from": "taittiriya-upanishad",
+    "to": "aranyakas",
+    "type": "part-of",
+    "note": "Chapters 7–9 of the Taittirīya Āraṇyaka."
+  },
+  {
+    "from": "taittiriya-upanishad",
+    "to": "upanishads",
+    "type": "part-of",
+    "note": "Early prose group."
+  },
+  {
+    "from": "aitareya-upanishad",
+    "to": "aranyakas",
+    "type": "part-of",
+    "note": "Inside the second book of the Aitareya Āraṇyaka."
+  },
+  {
+    "from": "aitareya-upanishad",
+    "to": "upanishads",
+    "type": "part-of",
+    "note": "Early prose group."
+  },
+  {
+    "from": "kaushitaki-upanishad",
+    "to": "aranyakas",
+    "type": "part-of",
+    "note": "Four chapters of the Śāṅkhāyana Āraṇyaka."
+  },
+  {
+    "from": "kaushitaki-upanishad",
+    "to": "upanishads",
+    "type": "part-of",
+    "note": "Early prose group."
+  },
+  {
+    "from": "kena-upanishad",
+    "to": "upanishads",
+    "type": "part-of",
+    "note": "Transmitted with the Sāmaveda."
+  },
+  {
+    "from": "isha-upanishad",
+    "to": "yajurveda",
+    "type": "part-of",
+    "note": "Chapter 40 of the White Yajurveda collection."
+  },
+  {
+    "from": "isha-upanishad",
+    "to": "upanishads",
+    "type": "part-of",
+    "note": "Verse group."
+  },
+  {
+    "from": "katha-upanishad",
+    "to": "upanishads",
+    "type": "part-of",
+    "note": "Attached to the Black Yajurveda."
+  },
+  {
+    "from": "shvetashvatara-upanishad",
+    "to": "upanishads",
+    "type": "part-of",
+    "note": "Attached to the Black Yajurveda."
+  },
+  {
+    "from": "mundaka-upanishad",
+    "to": "upanishads",
+    "type": "part-of",
+    "note": "Attached to the Atharvaveda."
+  },
+  {
+    "from": "prashna-upanishad",
+    "to": "upanishads",
+    "type": "part-of",
+    "note": "Attached to the Atharvaveda."
+  },
+  {
+    "from": "mandukya-upanishad",
+    "to": "upanishads",
+    "type": "part-of",
+    "note": "Attached to the Atharvaveda."
+  },
+  {
+    "from": "upanishads",
+    "to": "atman-brahman",
+    "type": "explains",
+    "note": "Their most discussed subject."
+  },
+  {
+    "from": "aitareya-upanishad",
+    "to": "atman-brahman",
+    "type": "explains",
+    "note": "3.1.3 identifies awareness with brahman."
+  },
+  {
+    "from": "isha-upanishad",
+    "to": "atman-brahman",
+    "type": "explains",
+    "note": "Sees all beings in the self and the self in all beings."
+  },
+  {
+    "from": "brihadaranyaka-upanishad",
+    "to": "karma-rebirth",
+    "type": "explains",
+    "note": "4.4.5 ties what one becomes to what one does."
+  },
+  {
+    "from": "kaushitaki-upanishad",
+    "to": "karma-rebirth",
+    "type": "explains",
+    "note": "The moon sends back those who cannot answer it, to be born by their deeds."
+  },
+  {
+    "from": "yajnavalkya",
+    "to": "brihadaranyaka-upanishad",
+    "type": "speaks-in",
+    "note": "Main teacher of its middle chapters."
+  },
+  {
+    "from": "gargi",
+    "to": "brihadaranyaka-upanishad",
+    "type": "speaks-in",
+    "note": "3.6 and 3.8."
+  },
+  {
+    "from": "maitreyi",
+    "to": "brihadaranyaka-upanishad",
+    "type": "speaks-in",
+    "note": "2.4 and 4.5."
+  },
+  {
+    "from": "uddalaka-aruni",
+    "to": "chandogya-upanishad",
+    "type": "speaks-in",
+    "note": "Teaches Śvetaketu in book 6."
+  },
+  {
+    "from": "uddalaka-aruni",
+    "to": "atman-brahman",
+    "type": "explains",
+    "note": "Teaches his son what the self is, and never uses the word brahman."
+  },
+  {
+    "from": "gargi",
+    "to": "yajnavalkya",
+    "type": "argues-against",
+    "note": "Questions him twice before the assembly."
+  },
+  {
+    "from": "uddalaka-aruni",
+    "to": "yajnavalkya",
+    "type": "argues-against",
+    "note": "Questions him on the inner controller in Bṛhadāraṇyaka 3.7."
+  },
+  {
+    "from": "yajnavalkya",
+    "to": "atman-brahman",
+    "type": "explains",
+    "note": "Describes the self by “not this, not this”."
+  },
+  {
+    "from": "mundaka-upanishad",
+    "to": "yajna",
+    "type": "argues-against",
+    "note": "Calls sacrifices unsafe boats."
+  },
+  {
+    "from": "kalpa-sutras",
+    "to": "vedangas",
+    "type": "part-of",
+    "note": "The ritual limb."
+  },
+  {
+    "from": "kalpa-sutras",
+    "to": "yajna",
+    "type": "explains",
+    "note": "Procedure, step by step."
+  },
+  {
+    "from": "shiksha",
+    "to": "vedangas",
+    "type": "part-of",
+    "note": "The phonetic limb."
+  },
+  {
+    "from": "nirukta",
+    "to": "vedangas",
+    "type": "part-of",
+    "note": "The limb of word explanation."
+  },
+  {
+    "from": "ashtadhyayi",
+    "to": "vedangas",
+    "type": "part-of",
+    "note": "Became the standard text of the grammatical limb."
+  },
+  {
+    "from": "chandahshastra",
+    "to": "vedangas",
+    "type": "part-of",
+    "note": "The limb of metre."
+  },
+  {
+    "from": "vedanga-jyotisha",
+    "to": "vedangas",
+    "type": "part-of",
+    "note": "The limb of timekeeping."
+  },
+  {
+    "from": "vedangas",
+    "to": "rigveda",
+    "type": "explains",
+    "note": "Keep its sound, sense and use intact."
+  },
+  {
+    "from": "draupadi-question",
+    "to": "mahabharata",
+    "type": "part-of",
+    "note": "Book 2, the dice game."
+  },
+  {
+    "from": "bhagavad-gita",
+    "to": "mahabharata",
+    "type": "part-of",
+    "note": "Book 6, before the battle."
+  },
+  {
+    "from": "sulabha",
+    "to": "mahabharata",
+    "type": "speaks-in",
+    "note": "Book 12, against King Janaka."
+  },
+  {
+    "from": "mahabharata",
+    "to": "cosmic-time",
+    "type": "explains",
+    "note": "Book 12 sets out the four ages."
+  },
+  {
+    "from": "many-ramayanas",
+    "to": "ramayana",
+    "type": "builds-on",
+    "note": "Retell, correct and answer Vālmīki."
+  },
+  {
+    "from": "puranas",
+    "to": "mahabharata",
+    "type": "builds-on",
+    "note": "They carry on its genealogies and retell its stories."
+  },
+  {
+    "from": "vishnu-purana",
+    "to": "puranas",
+    "type": "part-of",
+    "note": "Third in its own list of the eighteen, at 3.6.21."
+  },
+  {
+    "from": "bhagavata-purana",
+    "to": "puranas",
+    "type": "part-of",
+    "note": "In most lists of the eighteen."
+  },
+  {
+    "from": "devi-mahatmya",
+    "to": "puranas",
+    "type": "part-of",
+    "note": "Chapters of the Mārkaṇḍeya Purāṇa."
+  },
+  {
+    "from": "vishnu-purana",
+    "to": "meru",
+    "type": "explains",
+    "note": "2.2 gives height, depth and width."
+  },
+  {
+    "from": "vishnu-purana",
+    "to": "seven-dvipas",
+    "type": "explains",
+    "note": "2.4 goes ring by ring."
+  },
+  {
+    "from": "bhagavata-purana",
+    "to": "seven-dvipas",
+    "type": "explains",
+    "note": "5.20, with the seas of milk and curds the other way round."
+  },
+  {
+    "from": "vishnu-purana",
+    "to": "cosmic-time",
+    "type": "explains",
+    "note": "1.3 counts the ages and kalpas."
+  },
+  {
+    "from": "bhagavata-purana",
+    "to": "bhakti",
+    "type": "explains",
+    "note": "Lists its forms and tells its best-loved stories."
+  },
+  {
+    "from": "bhagavata-purana",
+    "to": "alvars",
+    "type": "builds-on",
+    "note": "Shares their emotional devotion to Kṛṣṇa; many scholars see direct influence."
+  },
+  {
+    "from": "meru",
+    "to": "seven-dvipas",
+    "type": "part-of",
+    "note": "Stands at the centre of the innermost one."
+  },
+  {
+    "from": "jain-loka",
+    "to": "jainism",
+    "type": "part-of",
+    "note": "Its account of the inhabited universe."
+  },
+  {
+    "from": "jatakas",
+    "to": "pali-canon",
+    "type": "part-of",
+    "note": "The verses are canonical; the prose is commentary."
+  },
+  {
+    "from": "jatakas",
+    "to": "many-ramayanas",
+    "type": "part-of",
+    "note": "The Dasaratha Jātaka tells Rāma’s story without an abduction or a war."
+  },
+  {
+    "from": "buddhacarita",
+    "to": "buddha",
+    "type": "explains",
+    "note": "Tells his life up to and beyond the awakening."
+  },
+  {
+    "from": "buddhacarita",
+    "to": "samkhya",
+    "type": "explains",
+    "note": "Canto 12 preserves an early form, taught by Arāḍa."
+  },
+  {
+    "from": "kalidasa",
+    "to": "mahabharata",
+    "type": "builds-on",
+    "note": "Reworks its story of Śakuntalā."
+  },
+  {
+    "from": "kalidasa",
+    "to": "ramayana",
+    "type": "builds-on",
+    "note": "His Raghuvaṃśa follows Rāma’s dynasty, before him and after."
+  },
+  {
+    "from": "kalidasa",
+    "to": "rasa",
+    "type": "practises",
+    "note": "Later critics’ standard example."
+  },
+  {
+    "from": "panchatantra",
+    "to": "arthashastra",
+    "type": "builds-on",
+    "note": "Its opening salutes Cāṇakya among the masters of policy."
+  },
+  {
+    "from": "samkhyakarika",
+    "to": "samkhya",
+    "type": "explains",
+    "note": "Its classical statement."
+  },
+  {
+    "from": "samkhya",
+    "to": "katha-upanishad",
+    "type": "builds-on",
+    "note": "The ladder from senses to the unmanifest is already there."
+  },
+  {
+    "from": "bhagavad-gita",
+    "to": "samkhya",
+    "type": "builds-on",
+    "note": "Uses its guṇas and its split of nature and person."
+  },
+  {
+    "from": "bhagavad-gita",
+    "to": "katha-upanishad",
+    "type": "builds-on",
+    "note": "Repeats some of its verses closely."
+  },
+  {
+    "from": "bhagavad-gita",
+    "to": "bhakti",
+    "type": "explains",
+    "note": "Offers devotion as a path open to all."
+  },
+  {
+    "from": "vaisheshika",
+    "to": "atomism",
+    "type": "explains",
+    "note": "Eternal atoms of earth, water, fire and air."
+  },
+  {
+    "from": "jainism",
+    "to": "atomism",
+    "type": "explains",
+    "note": "One kind of atom, able to take on any quality."
+  },
+  {
+    "from": "ajivikas",
+    "to": "atomism",
+    "type": "explains",
+    "note": "Reported by their opponents."
+  },
+  {
+    "from": "vasubandhu",
+    "to": "atomism",
+    "type": "argues-against",
+    "note": "An atom with neighbours has sides, he says, and so has parts."
+  },
+  {
+    "from": "nyaya",
+    "to": "vaisheshika",
+    "type": "builds-on",
+    "note": "Takes over its list of what there is."
+  },
+  {
+    "from": "mimamsa",
+    "to": "yajna",
+    "type": "explains",
+    "note": "Works out what each injunction requires."
+  },
+  {
+    "from": "mimamsa",
+    "to": "brahmanas",
+    "type": "builds-on",
+    "note": "Its raw material is their commands."
+  },
+  {
+    "from": "kumarila",
+    "to": "mimamsa",
+    "type": "belongs-to",
+    "note": "Its most influential author."
+  },
+  {
+    "from": "kumarila",
+    "to": "apoha",
+    "type": "argues-against",
+    "note": "Says exclusion presupposes what it explains."
+  },
+  {
+    "from": "kumarila",
+    "to": "buddhist-dharma",
+    "type": "argues-against",
+    "note": "Denies the Buddha’s omniscience and authority on dharma."
+  },
+  {
+    "from": "kumarila",
+    "to": "dignaga",
+    "type": "argues-against",
+    "note": "Attacks his account of perception and reasons."
+  },
+  {
+    "from": "dharmakirti",
+    "to": "mimamsa",
+    "type": "argues-against",
+    "note": "Rejects an authorless, eternal Veda."
+  },
+  {
+    "from": "vedanta",
+    "to": "upanishads",
+    "type": "builds-on",
+    "note": "Takes them as its first authority."
+  },
+  {
+    "from": "vedanta",
+    "to": "bhagavad-gita",
+    "type": "builds-on",
+    "note": "One of its three bases."
+  },
+  {
+    "from": "vedanta",
+    "to": "mimamsa",
+    "type": "builds-on",
+    "note": "Shares its rules of interpretation."
+  },
+  {
+    "from": "brahmasutra",
+    "to": "upanishads",
+    "type": "explains",
+    "note": "Tries to reconcile them."
+  },
+  {
+    "from": "brahmasutra",
+    "to": "vedanta",
+    "type": "part-of",
+    "note": "Its root text."
+  },
+  {
+    "from": "brahmasutra",
+    "to": "samkhya",
+    "type": "argues-against",
+    "note": "Denies that unconscious nature could be the cause."
+  },
+  {
+    "from": "brahmasutra",
+    "to": "buddhist-dharma",
+    "type": "argues-against",
+    "note": "At 2.2.18–32, on momentary things and on a world made only of awareness."
+  },
+  {
+    "from": "advaita",
+    "to": "vedanta",
+    "type": "belongs-to",
+    "note": "The non-dual reading."
+  },
+  {
+    "from": "vishishtadvaita",
+    "to": "vedanta",
+    "type": "belongs-to",
+    "note": "The qualified non-dual reading."
+  },
+  {
+    "from": "dvaita",
+    "to": "vedanta",
+    "type": "belongs-to",
+    "note": "The dualist reading."
+  },
+  {
+    "from": "gaudapada",
+    "to": "advaita",
+    "type": "belongs-to",
+    "note": "Author of its oldest surviving full work."
+  },
+  {
+    "from": "gaudapada",
+    "to": "mandukya-upanishad",
+    "type": "comments-on",
+    "note": "Four chapters of verse built round it."
+  },
+  {
+    "from": "gaudapada",
+    "to": "madhyamaka",
+    "type": "builds-on",
+    "note": "Uses similar arguments against anything being born. How much he borrowed is debated."
+  },
+  {
+    "from": "shankara",
+    "to": "advaita",
+    "type": "belongs-to",
+    "note": "Its most influential teacher."
+  },
+  {
+    "from": "shankara",
+    "to": "brahmasutra",
+    "type": "comments-on",
+    "note": "The oldest complete commentary that survives."
+  },
+  {
+    "from": "shankara",
+    "to": "brihadaranyaka-upanishad",
+    "type": "comments-on",
+    "note": "One of his longest works."
+  },
+  {
+    "from": "shankara",
+    "to": "chandogya-upanishad",
+    "type": "comments-on",
+    "note": "His reading of its sixth chapter, with ‘you are that’, is central to Advaita."
+  },
+  {
+    "from": "shankara",
+    "to": "bhagavad-gita",
+    "type": "comments-on",
+    "note": "The oldest complete commentary on it that survives."
+  },
+  {
+    "from": "shankara",
+    "to": "gaudapada",
+    "type": "builds-on",
+    "note": "Tradition makes him the pupil of Gauḍapāda’s pupil."
+  },
+  {
+    "from": "shankara",
+    "to": "samkhya",
+    "type": "argues-against",
+    "note": "Calls it the chief opponent."
+  },
+  {
+    "from": "shankara",
+    "to": "yogacara",
+    "type": "argues-against",
+    "note": "On Brahmasūtra 2.2.28: people see a post or a wall, never just a perception."
+  },
+  {
+    "from": "advaita",
+    "to": "two-truths",
+    "type": "builds-on",
+    "note": "Works with a similar pair, the everyday and the final."
+  },
+  {
+    "from": "ramanuja",
+    "to": "vishishtadvaita",
+    "type": "belongs-to",
+    "note": "Its leading author."
+  },
+  {
+    "from": "ramanuja",
+    "to": "brahmasutra",
+    "type": "comments-on",
+    "note": "The Śrībhāṣya."
+  },
+  {
+    "from": "ramanuja",
+    "to": "bhagavad-gita",
+    "type": "comments-on",
+    "note": "His Gītābhāṣya."
+  },
+  {
+    "from": "ramanuja",
+    "to": "advaita",
+    "type": "argues-against",
+    "note": "Lists objections to an unreal world."
+  },
+  {
+    "from": "vishishtadvaita",
+    "to": "alvars",
+    "type": "builds-on",
+    "note": "Treats their hymns as scripture."
+  },
+  {
+    "from": "madhva",
+    "to": "dvaita",
+    "type": "belongs-to",
+    "note": "Its founder."
+  },
+  {
+    "from": "madhva",
+    "to": "advaita",
+    "type": "argues-against",
+    "note": "His constant target."
+  },
+  {
+    "from": "madhva",
+    "to": "brahmasutra",
+    "type": "comments-on",
+    "note": "Several works on it."
+  },
+  {
+    "from": "buddha",
+    "to": "buddhist-dharma",
+    "type": "belongs-to",
+    "note": "Its teacher."
+  },
+  {
+    "from": "buddha",
+    "to": "pali-canon",
+    "type": "speaks-in",
+    "note": "Speaker of most of its discourses."
+  },
+  {
+    "from": "buddha",
+    "to": "yajna",
+    "type": "argues-against",
+    "note": "Rejects animal sacrifice and recommends generosity and good conduct instead."
+  },
+  {
+    "from": "buddhist-dharma",
+    "to": "varna",
+    "type": "argues-against",
+    "note": "Suttanipāta 136: not by birth but by action."
+  },
+  {
+    "from": "buddhist-dharma",
+    "to": "karma-rebirth",
+    "type": "explains",
+    "note": "Defines action as intention."
+  },
+  {
+    "from": "anatman",
+    "to": "buddhist-dharma",
+    "type": "part-of",
+    "note": "One of the three marks of existence, with impermanence and suffering."
+  },
+  {
+    "from": "anatman",
+    "to": "atman-brahman",
+    "type": "argues-against",
+    "note": "Finds no lasting self to identify."
+  },
+  {
+    "from": "nyaya",
+    "to": "anatman",
+    "type": "argues-against",
+    "note": "Argues for a self from memory and desire."
+  },
+  {
+    "from": "dependent-origination",
+    "to": "buddhist-dharma",
+    "type": "part-of",
+    "note": "Its account of how things arise."
+  },
+  {
+    "from": "pali-canon",
+    "to": "buddhist-dharma",
+    "type": "transmits",
+    "note": "In the language of the Theravāda."
+  },
+  {
+    "from": "abhidharma",
+    "to": "buddhist-dharma",
+    "type": "explains",
+    "note": "Sorts the teaching into lists and relations."
+  },
+  {
+    "from": "abhidharma",
+    "to": "pali-canon",
+    "type": "part-of",
+    "note": "The third collection, in its Pali version."
+  },
+  {
+    "from": "nagarjuna",
+    "to": "madhyamaka",
+    "type": "belongs-to",
+    "note": "Its founder."
+  },
+  {
+    "from": "nagarjuna",
+    "to": "mulamadhyamakakarika",
+    "type": "composed",
+    "note": "His main work."
+  },
+  {
+    "from": "mulamadhyamakakarika",
+    "to": "dependent-origination",
+    "type": "explains",
+    "note": "24.18 equates it with emptiness."
+  },
+  {
+    "from": "mulamadhyamakakarika",
+    "to": "two-truths",
+    "type": "explains",
+    "note": "24.8–10: the everyday truth is needed to teach the highest one."
+  },
+  {
+    "from": "madhyamaka",
+    "to": "abhidharma",
+    "type": "argues-against",
+    "note": "Denies that dharmas have natures of their own."
+  },
+  {
+    "from": "yogacara",
+    "to": "abhidharma",
+    "type": "builds-on",
+    "note": "Keeps its analysis and relocates it in awareness."
+  },
+  {
+    "from": "yogacara",
+    "to": "madhyamaka",
+    "type": "builds-on",
+    "note": "Accepts emptiness and explains it differently."
+  },
+  {
+    "from": "vasubandhu",
+    "to": "yogacara",
+    "type": "belongs-to",
+    "note": "With his half-brother Asaṅga."
+  },
+  {
+    "from": "vasubandhu",
+    "to": "abhidharma",
+    "type": "explains",
+    "note": "The Abhidharmakośa and its commentary."
+  },
+  {
+    "from": "shantideva",
+    "to": "madhyamaka",
+    "type": "belongs-to",
+    "note": "Chapter 9 of his book argues its case."
+  },
+  {
+    "from": "shantideva",
+    "to": "two-truths",
+    "type": "explains",
+    "note": "Bodhicaryāvatāra 9.2 names the two and puts reality beyond the reach of intellect."
+  },
+  {
+    "from": "mahavira-jina",
+    "to": "jainism",
+    "type": "belongs-to",
+    "note": "The last Jina of this age."
+  },
+  {
+    "from": "mahavira-jina",
+    "to": "ahimsa",
+    "type": "practises",
+    "note": "The example Jain ascetics follow."
+  },
+  {
+    "from": "anekantavada",
+    "to": "jainism",
+    "type": "part-of",
+    "note": "Its way of handling opposed claims."
+  },
+  {
+    "from": "anekantavada",
+    "to": "advaita",
+    "type": "argues-against",
+    "note": "Against any single-sided account of what is."
+  },
+  {
+    "from": "tattvarthasutra",
+    "to": "jainism",
+    "type": "explains",
+    "note": "Its first systematic digest in Sanskrit."
+  },
+  {
+    "from": "tattvarthasutra",
+    "to": "karma-rebirth",
+    "type": "explains",
+    "note": "Lists eight kinds of karmic matter."
+  },
+  {
+    "from": "jainism",
+    "to": "karma-rebirth",
+    "type": "explains",
+    "note": "Karma as fine matter on the self."
+  },
+  {
+    "from": "jainism",
+    "to": "ahimsa",
+    "type": "practises",
+    "note": "The first vow for monks, nuns and laity."
+  },
+  {
+    "from": "lokayata",
+    "to": "karma-rebirth",
+    "type": "argues-against",
+    "note": "Nothing is left to be reborn."
+  },
+  {
+    "from": "lokayata",
+    "to": "yajna",
+    "type": "argues-against",
+    "note": "No fruit from offerings, says Ajita in Dīgha Nikāya 2."
+  },
+  {
+    "from": "jayarashi",
+    "to": "lokayata",
+    "type": "builds-on",
+    "note": "Quotes its opening sūtra, then goes further."
+  },
+  {
+    "from": "jayarashi",
+    "to": "pramana",
+    "type": "argues-against",
+    "note": "Finds fault with every definition of knowing."
+  },
+  {
+    "from": "ajivikas",
+    "to": "karma-rebirth",
+    "type": "argues-against",
+    "note": "Accept rebirth, deny that acts affect it."
+  },
+  {
+    "from": "manimekalai",
+    "to": "lokayata",
+    "type": "explains",
+    "note": "Gives its view a short speech in canto 27."
+  },
+  {
+    "from": "manimekalai",
+    "to": "ajivikas",
+    "type": "explains",
+    "note": "One of the few outside accounts in Tamil."
+  },
+  {
+    "from": "kashmir-shaivism",
+    "to": "bhartrihari",
+    "type": "builds-on",
+    "note": "Uses his view that awareness is shot through with speech."
+  },
+  {
+    "from": "kashmir-shaivism",
+    "to": "buddhist-dharma",
+    "type": "argues-against",
+    "note": "Argues from memory that one awareness runs through separate moments."
+  },
+  {
+    "from": "abhinavagupta",
+    "to": "kashmir-shaivism",
+    "type": "belongs-to",
+    "note": "Its fullest systematiser."
+  },
+  {
+    "from": "taittiriya-upanishad",
+    "to": "shiksha",
+    "type": "explains",
+    "note": "1.2.1 names its six topics."
+  },
+  {
+    "from": "nirukta",
+    "to": "rigveda",
+    "type": "explains",
+    "note": "Glosses its hard words."
+  },
+  {
+    "from": "panini",
+    "to": "ashtadhyayi",
+    "type": "composed",
+    "note": "Named as author by all tradition."
+  },
+  {
+    "from": "panini",
+    "to": "shiksha",
+    "type": "builds-on",
+    "note": "His rules take the sorting of sounds by place for granted."
+  },
+  {
+    "from": "shivasutras",
+    "to": "ashtadhyayi",
+    "type": "part-of",
+    "note": "The sound list its rules refer to."
+  },
+  {
+    "from": "katyayana",
+    "to": "ashtadhyayi",
+    "type": "comments-on",
+    "note": "The vārttikas."
+  },
+  {
+    "from": "mahabhashya",
+    "to": "ashtadhyayi",
+    "type": "comments-on",
+    "note": "By way of Kātyāyana’s notes."
+  },
+  {
+    "from": "mahabhashya",
+    "to": "katyayana",
+    "type": "builds-on",
+    "note": "Quotes and debates each note."
+  },
+  {
+    "from": "bhartrihari",
+    "to": "vakyapadiya",
+    "type": "composed",
+    "note": "His main work."
+  },
+  {
+    "from": "bhartrihari",
+    "to": "mahabhashya",
+    "type": "comments-on",
+    "note": "Part of his commentary survives."
+  },
+  {
+    "from": "vakyapadiya",
+    "to": "sphota",
+    "type": "explains",
+    "note": "Book 1 separates the word that means from the sounds that reveal it."
+  },
+  {
+    "from": "sphota",
+    "to": "mahabhashya",
+    "type": "builds-on",
+    "note": "Patañjali used the word for the sound that stays the same at any speed."
+  },
+  {
+    "from": "kumarila",
+    "to": "sphota",
+    "type": "argues-against",
+    "note": "Says the letters convey the meaning."
+  },
+  {
+    "from": "pingala",
+    "to": "chandahshastra",
+    "type": "composed",
+    "note": "The traditional attribution."
+  },
+  {
+    "from": "chandahshastra",
+    "to": "prastara",
+    "type": "explains",
+    "note": "In its last chapter."
+  },
+  {
+    "from": "hemachandra",
+    "to": "prastara",
+    "type": "builds-on",
+    "note": "Counts metres by length instead of by syllables."
+  },
+  {
+    "from": "hemachandra",
+    "to": "jainism",
+    "type": "belongs-to",
+    "note": "An ordained Śvetāmbara monk."
+  },
+  {
+    "from": "nyayasutra",
+    "to": "nyaya",
+    "type": "part-of",
+    "note": "Its root text."
+  },
+  {
+    "from": "nyaya",
+    "to": "pramana",
+    "type": "explains",
+    "note": "Four means of knowing."
+  },
+  {
+    "from": "nyayasutra",
+    "to": "five-part-argument",
+    "type": "explains",
+    "note": "1.1.32 names the five parts and the next sūtras define them."
+  },
+  {
+    "from": "charaka-samhita",
+    "to": "five-part-argument",
+    "type": "explains",
+    "note": "In its chapter on debate, with worked examples."
+  },
+  {
+    "from": "dignaga",
+    "to": "yogacara",
+    "type": "belongs-to",
+    "note": "In its logical and epistemological branch."
+  },
+  {
+    "from": "dignaga",
+    "to": "nyaya",
+    "type": "argues-against",
+    "note": "Cuts the means of knowing to two and trims the argument."
+  },
+  {
+    "from": "dignaga",
+    "to": "apoha",
+    "type": "explains",
+    "note": "His account of word meaning."
+  },
+  {
+    "from": "dignaga",
+    "to": "bhartrihari",
+    "type": "builds-on",
+    "note": "Takes up his questions about how words mean, and answers them as a Buddhist."
+  },
+  {
+    "from": "dharmakirti",
+    "to": "dignaga",
+    "type": "builds-on",
+    "note": "Presents himself as his commentator."
+  },
+  {
+    "from": "dharmakirti",
+    "to": "pramana",
+    "type": "explains",
+    "note": "Knowledge does not let you down in action."
+  },
+  {
+    "from": "apoha",
+    "to": "vaisheshika",
+    "type": "argues-against",
+    "note": "Does away with its real universals."
+  },
+  {
+    "from": "navya-nyaya",
+    "to": "nyaya",
+    "type": "builds-on",
+    "note": "Same school, new instruments."
+  },
+  {
+    "from": "navya-nyaya",
+    "to": "vaisheshika",
+    "type": "builds-on",
+    "note": "The two have merged by now."
+  },
+  {
+    "from": "gangesha",
+    "to": "navya-nyaya",
+    "type": "belongs-to",
+    "note": "His book sets its agenda."
+  },
+  {
+    "from": "gangesha",
+    "to": "pramana",
+    "type": "explains",
+    "note": "One part of his work for each means."
+  },
+  {
+    "from": "shulbasutras",
+    "to": "kalpa-sutras",
+    "type": "part-of",
+    "note": "The altar-measuring portions."
+  },
+  {
+    "from": "baudhayana",
+    "to": "shulbasutras",
+    "type": "composed",
+    "note": "The oldest one bears his name."
+  },
+  {
+    "from": "zero",
+    "to": "place-value",
+    "type": "builds-on",
+    "note": "An empty place needs a mark."
+  },
+  {
+    "from": "brahmasphutasiddhanta",
+    "to": "zero",
+    "type": "explains",
+    "note": "Gives rules for sums with zero, debts and fortunes, in chapter 18."
+  },
+  {
+    "from": "bakhshali",
+    "to": "place-value",
+    "type": "practises",
+    "note": "Uses it throughout, with a dot for zero."
+  },
+  {
+    "from": "aryabhata",
+    "to": "aryabhatiya",
+    "type": "composed",
+    "note": "He names himself in it."
+  },
+  {
+    "from": "aryabhatiya",
+    "to": "earth-rotation",
+    "type": "explains",
+    "note": "4.9."
+  },
+  {
+    "from": "aryabhatiya",
+    "to": "sine",
+    "type": "explains",
+    "note": "1.12 and 2.11–12."
+  },
+  {
+    "from": "aryabhatiya",
+    "to": "kuttaka",
+    "type": "explains",
+    "note": "2.32–33."
+  },
+  {
+    "from": "aryabhatiya",
+    "to": "cosmic-time",
+    "type": "explains",
+    "note": "Counts by quarters of a yuga, which later writers took to be equal in length."
+  },
+  {
+    "from": "brahmagupta",
+    "to": "earth-rotation",
+    "type": "argues-against",
+    "note": "Asks why tall things do not fall over if the Earth turns."
+  },
+  {
+    "from": "brahmagupta",
+    "to": "aryabhata",
+    "type": "argues-against",
+    "note": "Names him some sixty times, mostly to say that he left tradition or did not know astronomy."
+  },
+  {
+    "from": "brahmagupta",
+    "to": "brahmasphutasiddhanta",
+    "type": "composed",
+    "note": "In 628."
+  },
+  {
+    "from": "brahmasphutasiddhanta",
+    "to": "kuttaka",
+    "type": "explains",
+    "note": "Opens chapter 18."
+  },
+  {
+    "from": "bhaskara-1",
+    "to": "aryabhatiya",
+    "type": "comments-on",
+    "note": "In 629, the oldest that survives."
+  },
+  {
+    "from": "bhaskara-1",
+    "to": "sine",
+    "type": "explains",
+    "note": "Gives a formula without a table."
+  },
+  {
+    "from": "bhaskara-2",
+    "to": "brahmagupta",
+    "type": "builds-on",
+    "note": "Extends his algebra and says so."
+  },
+  {
+    "from": "bhaskara-2",
+    "to": "lilavati",
+    "type": "composed",
+    "note": "About 1150."
+  },
+  {
+    "from": "bhaskara-2",
+    "to": "chakravala",
+    "type": "explains",
+    "note": "In the Bījagaṇita."
+  },
+  {
+    "from": "chakravala",
+    "to": "brahmasphutasiddhanta",
+    "type": "builds-on",
+    "note": "Needs its rule for combining solutions."
+  },
+  {
+    "from": "chakravala",
+    "to": "kuttaka",
+    "type": "builds-on",
+    "note": "Uses it at each turn of the cycle."
+  },
+  {
+    "from": "lilavati",
+    "to": "zero",
+    "type": "explains",
+    "note": "Gives eight operations with it."
+  },
+  {
+    "from": "surya-siddhanta",
+    "to": "sine",
+    "type": "explains",
+    "note": "A table of twenty-four values."
+  },
+  {
+    "from": "madhava",
+    "to": "kerala-school",
+    "type": "belongs-to",
+    "note": "Its first great name."
+  },
+  {
+    "from": "madhava",
+    "to": "sine",
+    "type": "builds-on",
+    "note": "Finds series that give it to any accuracy."
+  },
+  {
+    "from": "infinite-series",
+    "to": "kerala-school",
+    "type": "part-of",
+    "note": "Its best-known result."
+  },
+  {
+    "from": "madhava",
+    "to": "infinite-series",
+    "type": "explains",
+    "note": "Found them, according to later Kerala authors who name him."
+  },
+  {
+    "from": "nilakantha",
+    "to": "kerala-school",
+    "type": "belongs-to",
+    "note": "Taught by Dāmodara, whose father Parameśvara was Mādhava’s pupil."
+  },
+  {
+    "from": "nilakantha",
+    "to": "aryabhatiya",
+    "type": "comments-on",
+    "note": "A long commentary late in life."
+  },
+  {
+    "from": "nilakantha",
+    "to": "infinite-series",
+    "type": "transmits",
+    "note": "Quotes Mādhava’s results."
+  },
+  {
+    "from": "yuktibhasha",
+    "to": "infinite-series",
+    "type": "explains",
+    "note": "With reasons, in Malayalam."
+  },
+  {
+    "from": "yuktibhasha",
+    "to": "kerala-school",
+    "type": "part-of",
+    "note": "Its teaching book."
+  },
+  {
+    "from": "yuktibhasha",
+    "to": "nilakantha",
+    "type": "builds-on",
+    "note": "Based on his Tantrasaṅgraha."
+  },
+  {
+    "from": "kerala-school",
+    "to": "aryabhatiya",
+    "type": "builds-on",
+    "note": "Its members kept commenting on it."
+  },
+  {
+    "from": "vedanga-jyotisha",
+    "to": "nakshatras",
+    "type": "explains",
+    "note": "Lists them by a code of syllables."
+  },
+  {
+    "from": "atharvaveda",
+    "to": "nakshatras",
+    "type": "explains",
+    "note": "19.7 names them in order."
+  },
+  {
+    "from": "panchanga",
+    "to": "nakshatras",
+    "type": "builds-on",
+    "note": "One of its five members."
+  },
+  {
+    "from": "panchanga",
+    "to": "vedanga-jyotisha",
+    "type": "builds-on",
+    "note": "Replaces its five-year cycle with true motions."
+  },
+  {
+    "from": "surya-siddhanta",
+    "to": "panchanga",
+    "type": "explains",
+    "note": "14.12 defines the tithi."
+  },
+  {
+    "from": "surya-siddhanta",
+    "to": "cosmic-time",
+    "type": "explains",
+    "note": "1.13–20."
+  },
+  {
+    "from": "manusmriti",
+    "to": "cosmic-time",
+    "type": "explains",
+    "note": "1.64–73 builds the ages up from the blink of an eye."
+  },
+  {
+    "from": "varahamihira",
+    "to": "surya-siddhanta",
+    "type": "comments-on",
+    "note": "Summarises an older version, one of the five systems in his Pañcasiddhāntikā."
+  },
+  {
+    "from": "varahamihira",
+    "to": "vastushastra",
+    "type": "explains",
+    "note": "Bṛhatsaṃhitā 52: sites, soils, house sizes and the grid."
+  },
+  {
+    "from": "jantar-mantar",
+    "to": "panchanga",
+    "type": "practises",
+    "note": "Built to improve the tables that almanacs depend on."
+  },
+  {
+    "from": "charaka-samhita",
+    "to": "ayurveda",
+    "type": "explains",
+    "note": "One of its founding works."
+  },
+  {
+    "from": "sushruta-samhita",
+    "to": "ayurveda",
+    "type": "explains",
+    "note": "One of its founding works."
+  },
+  {
+    "from": "ashtangahridaya",
+    "to": "charaka-samhita",
+    "type": "builds-on",
+    "note": "Says it draws on the earlier compendia."
+  },
+  {
+    "from": "ashtangahridaya",
+    "to": "sushruta-samhita",
+    "type": "builds-on",
+    "note": "Says it draws on the earlier compendia."
+  },
+  {
+    "from": "sushruta-samhita",
+    "to": "rhinoplasty",
+    "type": "explains",
+    "note": "In its first section."
+  },
+  {
+    "from": "charaka-samhita",
+    "to": "doshas",
+    "type": "explains",
+    "note": "Basis of its account of disease."
+  },
+  {
+    "from": "ashtangahridaya",
+    "to": "doshas",
+    "type": "explains",
+    "note": "1.6 names them."
+  },
+  {
+    "from": "charaka-samhita",
+    "to": "vaisheshika",
+    "type": "builds-on",
+    "note": "Shares its categories, such as substance, quality and action."
+  },
+  {
+    "from": "bower-manuscript",
+    "to": "ayurveda",
+    "type": "transmits",
+    "note": "Remedies, a garlic tract and more."
+  },
+  {
+    "from": "ayurveda",
+    "to": "atharvaveda",
+    "type": "builds-on",
+    "note": "Claimed as its root. The practice is largely new."
+  },
+  {
+    "from": "yogasutra",
+    "to": "eight-limbs",
+    "type": "explains",
+    "note": "2.29."
+  },
+  {
+    "from": "yogasutra",
+    "to": "samkhya",
+    "type": "builds-on",
+    "note": "Shares its two principles, and adds a lord."
+  },
+  {
+    "from": "yogasutra",
+    "to": "buddhist-dharma",
+    "type": "builds-on",
+    "note": "Shares vocabulary and stages of absorption."
+  },
+  {
+    "from": "eight-limbs",
+    "to": "ahimsa",
+    "type": "builds-on",
+    "note": "Its first restraint."
+  },
+  {
+    "from": "satipatthana",
+    "to": "buddhist-dharma",
+    "type": "part-of",
+    "note": "A way of practice set out in the discourses."
+  },
+  {
+    "from": "hatha-yoga",
+    "to": "eight-limbs",
+    "type": "builds-on",
+    "note": "Keeps parts and puts breath and body first."
+  },
+  {
+    "from": "hatha-yoga",
+    "to": "buddhist-dharma",
+    "type": "builds-on",
+    "note": "Its earliest substantial text, of about the eleventh century, comes from tantric Buddhists."
+  },
+  {
+    "from": "hathapradipika",
+    "to": "hatha-yoga",
+    "type": "explains",
+    "note": "Its best-known handbook."
+  },
+  {
+    "from": "dharmasutras",
+    "to": "dharma",
+    "type": "explains",
+    "note": "Learned from the Veda and from good people."
+  },
+  {
+    "from": "dharmasutras",
+    "to": "kalpa-sutras",
+    "type": "part-of",
+    "note": "The conduct portions."
+  },
+  {
+    "from": "dharmasutras",
+    "to": "varna",
+    "type": "explains",
+    "note": "Āpastamba 1.1.1.4–5 ranks by birth."
+  },
+  {
+    "from": "dharmasutras",
+    "to": "exclusion",
+    "type": "explains",
+    "note": "Gautama 12.4–6 sets mutilation for a śūdra who hears, recites or remembers the Veda."
+  },
+  {
+    "from": "purusharthas",
+    "to": "dharma",
+    "type": "builds-on",
+    "note": "The first of the four."
+  },
+  {
+    "from": "mimamsa",
+    "to": "dharma",
+    "type": "explains",
+    "note": "“What a Vedic command makes known.”"
+  },
+  {
+    "from": "ashoka",
+    "to": "dharma",
+    "type": "explains",
+    "note": "Kindness, giving, truth and purity, in his edicts."
+  },
+  {
+    "from": "manusmriti",
+    "to": "dharmasutras",
+    "type": "builds-on",
+    "note": "Puts and extends their rules in verse."
+  },
+  {
+    "from": "manusmriti",
+    "to": "varna",
+    "type": "explains",
+    "note": "Chapters 1 and 10 give each class its work."
+  },
+  {
+    "from": "manusmriti",
+    "to": "exclusion",
+    "type": "explains",
+    "note": "4.80 forbids teaching a śūdra dharma. 8.270 sets loss of the tongue for insult."
+  },
+  {
+    "from": "yajnavalkya-smriti",
+    "to": "manusmriti",
+    "type": "builds-on",
+    "note": "Shortens and reorders the subject."
+  },
+  {
+    "from": "yajnavalkya-smriti",
+    "to": "svara-shruti",
+    "type": "explains",
+    "note": "3.115: one skilled in vīṇā, śruti and tāla reaches the road to release."
+  },
+  {
+    "from": "yajnavalkya-smriti",
+    "to": "arthashastra",
+    "type": "argues-against",
+    "note": "2.21: where texts on policy and texts on dharma conflict, dharma prevails."
+  },
+  {
+    "from": "purusha-sukta",
+    "to": "varna",
+    "type": "explains",
+    "note": "The oldest list of the four."
+  },
+  {
+    "from": "bhagavad-gita",
+    "to": "varna",
+    "type": "explains",
+    "note": "4.13 and 18.41–44."
+  },
+  {
+    "from": "brahmasutra",
+    "to": "exclusion",
+    "type": "explains",
+    "note": "1.3.34–38 bars śūdras from Vedic study."
+  },
+  {
+    "from": "varna",
+    "to": "dharma",
+    "type": "part-of",
+    "note": "“Dharma by class and stage of life.”"
+  },
+  {
+    "from": "exclusion",
+    "to": "varna",
+    "type": "builds-on",
+    "note": "Puts some people below or outside the four."
+  },
+  {
+    "from": "vajrasuchi",
+    "to": "varna",
+    "type": "argues-against",
+    "note": "Cites the scriptures against birth-rank."
+  },
+  {
+    "from": "annihilation-of-caste",
+    "to": "exclusion",
+    "type": "argues-against",
+    "note": "Calls for ending it at its scriptural root."
+  },
+  {
+    "from": "annihilation-of-caste",
+    "to": "manusmriti",
+    "type": "argues-against",
+    "note": "Treats it as a chief support of caste."
+  },
+  {
+    "from": "chokhamela",
+    "to": "exclusion",
+    "type": "argues-against",
+    "note": "Sang from outside the temple door."
+  },
+  {
+    "from": "vachanas",
+    "to": "varna",
+    "type": "argues-against",
+    "note": "Many mock pride of birth, and tradition says the devotees ate together."
+  },
+  {
+    "from": "kabir",
+    "to": "varna",
+    "type": "argues-against",
+    "note": "Asks a brāhmaṇa why he was not born by some other road."
+  },
+  {
+    "from": "tirukkural",
+    "to": "varna",
+    "type": "argues-against",
+    "note": "972 says birth is alike for all and only deeds differ."
+  },
+  {
+    "from": "purananuru",
+    "to": "varna",
+    "type": "argues-against",
+    "note": "In 183 a man of the highest class goes to learn from one of the lowest."
+  },
+  {
+    "from": "kautilya",
+    "to": "arthashastra",
+    "type": "composed",
+    "note": "The text names him as its author. Most scholars now see several hands."
+  },
+  {
+    "from": "arthashastra",
+    "to": "lokayata",
+    "type": "explains",
+    "note": "1.2.10 counts it as reasoned inquiry."
+  },
+  {
+    "from": "arthashastra",
+    "to": "samkhya",
+    "type": "explains",
+    "note": "1.2.10 names it with Yoga and Lokāyata."
+  },
+  {
+    "from": "arthashastra",
+    "to": "purusharthas",
+    "type": "explains",
+    "note": "1.7.6–7: wealth comes first, because the other two rest on it."
+  },
+  {
+    "from": "ashoka",
+    "to": "ashoka-edicts",
+    "type": "composed",
+    "note": "In the first person."
+  },
+  {
+    "from": "ashoka-edicts",
+    "to": "brahmi",
+    "type": "practises",
+    "note": "Its oldest securely dated use."
+  },
+  {
+    "from": "ashoka-edicts",
+    "to": "dharma",
+    "type": "explains",
+    "note": "A public ethic for all sects."
+  },
+  {
+    "from": "ashoka",
+    "to": "ahimsa",
+    "type": "practises",
+    "note": "Rock Edict I cuts the animals killed for his kitchen, and promises to end it."
+  },
+  {
+    "from": "kamasutra",
+    "to": "purusharthas",
+    "type": "explains",
+    "note": "1.2 shares out a lifetime among the aims and ranks them."
+  },
+  {
+    "from": "kamasutra",
+    "to": "arthashastra",
+    "type": "builds-on",
+    "note": "Follows its form and some of its method."
+  },
+  {
+    "from": "natyashastra",
+    "to": "rasa",
+    "type": "explains",
+    "note": "Chapters 6 and 7."
+  },
+  {
+    "from": "natyashastra",
+    "to": "karanas",
+    "type": "explains",
+    "note": "Chapter 4."
+  },
+  {
+    "from": "natyashastra",
+    "to": "svara-shruti",
+    "type": "explains",
+    "note": "Chapter 28."
+  },
+  {
+    "from": "natyashastra",
+    "to": "samaveda",
+    "type": "builds-on",
+    "note": "1.17 says song came from it."
+  },
+  {
+    "from": "natyashastra",
+    "to": "exclusion",
+    "type": "responds-to",
+    "note": "In 1.12 the gods accept that śūdras may not hear the Vedas, and ask for a fifth open to every varṇa."
+  },
+  {
+    "from": "dhvani",
+    "to": "rasa",
+    "type": "builds-on",
+    "note": "Rasa can only be suggested, not stated."
+  },
+  {
+    "from": "dhvani",
+    "to": "sphota",
+    "type": "builds-on",
+    "note": "Borrows the grammarians’ word for sound that reveals."
+  },
+  {
+    "from": "dhvani",
+    "to": "kavyadarsha",
+    "type": "argues-against",
+    "note": "Ornament alone does not make a poem."
+  },
+  {
+    "from": "abhinavagupta",
+    "to": "natyashastra",
+    "type": "comments-on",
+    "note": "The Abhinavabhāratī."
+  },
+  {
+    "from": "abhinavagupta",
+    "to": "dhvani",
+    "type": "explains",
+    "note": "In his Locana on the Dhvanyāloka."
+  },
+  {
+    "from": "abhinavagupta",
+    "to": "rasa",
+    "type": "explains",
+    "note": "As feeling shared and freed from any one owner."
+  },
+  {
+    "from": "raga",
+    "to": "svara-shruti",
+    "type": "builds-on",
+    "note": "Made of its notes and movements."
+  },
+  {
+    "from": "sangitaratnakara",
+    "to": "raga",
+    "type": "explains",
+    "note": "Its second chapter describes 253 of them."
+  },
+  {
+    "from": "sangitaratnakara",
+    "to": "natyashastra",
+    "type": "builds-on",
+    "note": "Restates its music and dance."
+  },
+  {
+    "from": "kavirajamarga",
+    "to": "kavyadarsha",
+    "type": "builds-on",
+    "note": "Adapts much of Daṇḍin’s Sanskrit book for Kannada."
+  },
+  {
+    "from": "brihadishvara",
+    "to": "meru",
+    "type": "builds-on",
+    "note": "Its inscriptions call it the southern Meru."
+  },
+  {
+    "from": "brihadishvara",
+    "to": "karanas",
+    "type": "transmits",
+    "note": "Eighty-one of the 108 are carved along the corridor above the sanctum."
+  },
+  {
+    "from": "ajanta",
+    "to": "buddhist-dharma",
+    "type": "practises",
+    "note": "Halls for monks and worship."
+  },
+  {
+    "from": "rasashastra",
+    "to": "ayurveda",
+    "type": "builds-on",
+    "note": "Later joins its pharmacy."
+  },
+  {
+    "from": "tinai",
+    "to": "sangam",
+    "type": "part-of",
+    "note": "The setting and season of its love poems."
+  },
+  {
+    "from": "tolkappiyam",
+    "to": "tinai",
+    "type": "explains",
+    "note": "In its third book."
+  },
+  {
+    "from": "tolkappiyam",
+    "to": "ashtadhyayi",
+    "type": "builds-on",
+    "note": "Shares ideas with Sanskrit grammar, though its preface names the Aindra school and not Pāṇini."
+  },
+  {
+    "from": "tolkappiyam",
+    "to": "shiksha",
+    "type": "builds-on",
+    "note": "Tells where each sound is made, and leaves the breath inside the body to the Veda."
+  },
+  {
+    "from": "purananuru",
+    "to": "sangam",
+    "type": "part-of",
+    "note": "One of the Eight Anthologies."
+  },
+  {
+    "from": "avvaiyar",
+    "to": "purananuru",
+    "type": "speaks-in",
+    "note": "Many of its poems on Atiyamāṉ are hers."
+  },
+  {
+    "from": "avvaiyar",
+    "to": "sangam",
+    "type": "speaks-in",
+    "note": "Also in the love anthologies."
+  },
+  {
+    "from": "tirukkural",
+    "to": "purusharthas",
+    "type": "explains",
+    "note": "Virtue, wealth and love; release is only implied."
+  },
+  {
+    "from": "tirukkural",
+    "to": "ahimsa",
+    "type": "explains",
+    "note": "Chapters 26 and 33."
+  },
+  {
+    "from": "cilappatikaram",
+    "to": "tinai",
+    "type": "builds-on",
+    "note": "Its story passes through seashore, wasteland, pasture and hills, with songs for each."
+  },
+  {
+    "from": "cilappatikaram",
+    "to": "svara-shruti",
+    "type": "explains",
+    "note": "On the tuning of the yāḻ."
+  },
+  {
+    "from": "manimekalai",
+    "to": "cilappatikaram",
+    "type": "builds-on",
+    "note": "Follows the dancer’s daughter."
+  },
+  {
+    "from": "manimekalai",
+    "to": "dependent-origination",
+    "type": "explains",
+    "note": "The last canto goes through the chain link by link."
+  },
+  {
+    "from": "andal",
+    "to": "alvars",
+    "type": "belongs-to",
+    "note": "The one woman of the twelve."
+  },
+  {
+    "from": "alvars",
+    "to": "bhakti",
+    "type": "practises",
+    "note": "Hymns to Viṣṇu at his temples."
+  },
+  {
+    "from": "karaikkal-ammaiyar",
+    "to": "bhakti",
+    "type": "practises",
+    "note": "Among the earliest of Śiva’s Tamil poets."
+  },
+  {
+    "from": "bhakti",
+    "to": "sangam",
+    "type": "builds-on",
+    "note": "Tamil hymns reuse its love and praise."
+  },
+  {
+    "from": "basava",
+    "to": "vachanas",
+    "type": "speaks-in",
+    "note": "Signs with Kūḍalasaṅgamadēva."
+  },
+  {
+    "from": "akka-mahadevi",
+    "to": "vachanas",
+    "type": "speaks-in",
+    "note": "Signs with Cennamallikārjuna."
+  },
+  {
+    "from": "allama-prabhu",
+    "to": "vachanas",
+    "type": "speaks-in",
+    "note": "Signs with Guhēśvara."
+  },
+  {
+    "from": "vachanas",
+    "to": "bhakti",
+    "type": "practises",
+    "note": "Direct speech to Śiva."
+  },
+  {
+    "from": "allama-prabhu",
+    "to": "akka-mahadevi",
+    "type": "argues-against",
+    "note": "In a fifteenth-century telling he questions her before she may join them."
+  },
+  {
+    "from": "therigatha",
+    "to": "pali-canon",
+    "type": "part-of",
+    "note": "In its fifth collection."
+  },
+  {
+    "from": "therigatha",
+    "to": "exclusion",
+    "type": "argues-against",
+    "note": "Somā tells Māra that being a woman is no bar to awakening."
+  },
+  {
+    "from": "jnaneshvar",
+    "to": "bhagavad-gita",
+    "type": "comments-on",
+    "note": "In Marathi, 1290."
+  },
+  {
+    "from": "jnaneshvar",
+    "to": "bhakti",
+    "type": "practises",
+    "note": "The Vārkarī pilgrims of Paṇḍharpūr honour him as their founder."
+  },
+  {
+    "from": "jnaneshvar",
+    "to": "advaita",
+    "type": "builds-on",
+    "note": "Reads the Gītā as teaching one reality. His own teacher was a Nātha yogi."
+  },
+  {
+    "from": "chokhamela",
+    "to": "bhakti",
+    "type": "practises",
+    "note": "Of Viṭhōbā at Paṇḍharpūr."
+  },
+  {
+    "from": "kabir",
+    "to": "bhakti",
+    "type": "practises",
+    "note": "To a god without form."
+  },
+  {
+    "from": "mirabai",
+    "to": "bhakti",
+    "type": "practises",
+    "note": "To Kṛṣṇa."
+  },
+  {
+    "from": "lal-ded",
+    "to": "kashmir-shaivism",
+    "type": "builds-on",
+    "note": "Its ideas in everyday Kashmiri."
+  },
+  {
+    "from": "shvetashvatara-upanishad",
+    "to": "bhakti",
+    "type": "explains",
+    "note": "The word is in its last verse."
+  },
+  {
+    "from": "vedic-recitation",
+    "to": "rigveda",
+    "type": "transmits",
+    "note": "By memory, in several patterns."
+  },
+  {
+    "from": "vedic-recitation",
+    "to": "samaveda",
+    "type": "transmits",
+    "note": "With its melodies."
+  },
+  {
+    "from": "vedic-recitation",
+    "to": "shiksha",
+    "type": "builds-on",
+    "note": "Pronunciation by rule."
+  },
+  {
+    "from": "brahmi",
+    "to": "shiksha",
+    "type": "builds-on",
+    "note": "Its letters are usually listed in the phoneticians’ order, by place in the mouth."
+  },
+  {
+    "from": "indo-aryan",
+    "to": "rigveda",
+    "type": "explains",
+    "note": "Background to its language and date."
+  },
+  {
+    "from": "william-jones",
+    "to": "indo-aryan",
+    "type": "explains",
+    "note": "In 1786 he proposed a common source for Sanskrit, Greek and Latin."
+  },
+  {
+    "from": "indus-script",
+    "to": "indo-aryan",
+    "type": "part-of",
+    "note": "Often brought into the argument. Undeciphered, it settles nothing."
+  },
+  {
+    "from": "nalanda",
+    "to": "buddhist-dharma",
+    "type": "transmits",
+    "note": "For several centuries, to students from across Asia."
+  },
+  {
+    "from": "nalanda",
+    "to": "pramana",
+    "type": "practises",
+    "note": "Debate was part of its teaching."
+  },
+  {
+    "from": "xuanzang",
+    "to": "yogacara",
+    "type": "transmits",
+    "note": "Studied it at Nālandā and translated it."
+  },
+  {
+    "from": "xuanzang",
+    "to": "nalanda",
+    "type": "explains",
+    "note": "One of the main witnesses to it."
+  },
+  {
+    "from": "al-biruni",
+    "to": "brahmasphutasiddhanta",
+    "type": "transmits",
+    "note": "Reports and discusses Brahmagupta."
+  },
+  {
+    "from": "al-biruni",
+    "to": "puranas",
+    "type": "explains",
+    "note": "Quotes them on geography and time."
+  },
+  {
+    "from": "sayana",
+    "to": "rigveda",
+    "type": "comments-on",
+    "note": "The commentary printed by Max Müller."
+  },
+  {
+    "from": "sayana",
+    "to": "nirukta",
+    "type": "builds-on",
+    "note": "Uses it for word meanings."
+  },
+  {
+    "from": "sayana",
+    "to": "mimamsa",
+    "type": "builds-on",
+    "note": "Reads the hymns as serving ritual."
+  },
+  {
+    "from": "dara-shikoh",
+    "to": "upanishads",
+    "type": "transmits",
+    "note": "Into Persian."
+  },
+  {
+    "from": "william-jones",
+    "to": "kalidasa",
+    "type": "transmits",
+    "note": "Put the Śākuntala into English."
+  },
+  {
+    "from": "william-jones",
+    "to": "manusmriti",
+    "type": "transmits",
+    "note": "His English version appeared in 1794."
+  },
+  {
+    "from": "macaulay-minute",
+    "to": "ayurveda",
+    "type": "argues-against",
+    "note": "Says that its medical doctrines “would disgrace an English farrier”."
+  },
+  {
+    "from": "critical-edition",
+    "to": "mahabharata",
+    "type": "transmits",
+    "note": "Its reconstructed text is the one cited here."
+  },
+  {
+    "from": "critical-edition",
+    "to": "draupadi-question",
+    "type": "explains",
+    "note": "Moves the prayer to Kṛṣṇa out of the main text."
+  },
+  {
+    "from": "dharma",
+    "to": "rita",
+    "type": "builds-on",
+    "note": "Takes over much of what ṛta had meant."
+  },
+  {
+    "from": "iron-pillar",
+    "to": "brahmi",
+    "type": "transmits",
+    "note": "Its Sanskrit verses are in a later form of the script."
+  },
+  {
+    "from": "arthashastra",
+    "to": "metalwork",
+    "type": "explains",
+    "note": "2.12, on mines and ores."
+  },
+  {
+    "from": "iron-pillar",
+    "to": "metalwork",
+    "type": "practises",
+    "note": "Forge-welding on a very large scale."
+  },
+  {
+    "from": "wootz",
+    "to": "metalwork",
+    "type": "part-of",
+    "note": "Crucible steel, made in the south."
+  },
+  {
+    "from": "rasashastra",
+    "to": "metalwork",
+    "type": "builds-on",
+    "note": "Works on ores and metals, with other ends in view."
+  },
+  {
+    "from": "yajna",
+    "to": "rigveda",
+    "type": "builds-on",
+    "note": "Its hymns are recited by the hotṛ priest."
+  },
+  {
+    "from": "yajna",
+    "to": "samaveda",
+    "type": "builds-on",
+    "note": "Its chants belong to the soma rites."
+  },
+  {
+    "from": "yajna",
+    "to": "yajurveda",
+    "type": "builds-on",
+    "note": "Its formulas go with the actions."
+  },
+  {
+    "from": "shulbasutras",
+    "to": "yajna",
+    "type": "explains",
+    "note": "How to lay out its altars."
+  },
+  {
+    "from": "shatapatha-brahmana",
+    "to": "yajna",
+    "type": "explains",
+    "note": "Books on building the fire altar."
+  },
+  {
+    "from": "vedanga-jyotisha",
+    "to": "yajna",
+    "type": "builds-on",
+    "note": "Written to time the rites."
+  },
+  {
+    "from": "pingala",
+    "to": "prastara",
+    "type": "explains",
+    "note": "His rules are the oldest known statement of it."
+  },
+  {
+    "from": "ajanta",
+    "to": "jatakas",
+    "type": "transmits",
+    "note": "Many of its paintings tell them."
+  },
+  {
+    "from": "aryabhatiya",
+    "to": "place-value",
+    "type": "explains",
+    "note": "2.2 names the places, each ten times the last."
+  },
+  {
+    "from": "aryabhatiya",
+    "to": "meru",
+    "type": "explains",
+    "note": "4.11 gives it one yojana, where the Purāṇas give 84,000 above ground."
+  },
+  {
+    "from": "jain-loka",
+    "to": "meru",
+    "type": "explains",
+    "note": "Also at the centre of its Jambūdvīpa."
+  },
+  {
+    "from": "draupadi-question",
+    "to": "dharma",
+    "type": "explains",
+    "note": "A case the elders cannot settle."
+  },
+  {
+    "from": "sulabha",
+    "to": "samkhya",
+    "type": "explains",
+    "note": "Counts out what a person is made of, in Sāṃkhya fashion."
+  },
+  {
+    "from": "lokayata",
+    "to": "nyaya",
+    "type": "argues-against",
+    "note": "Doubts that inference can give certainty."
+  }
+]

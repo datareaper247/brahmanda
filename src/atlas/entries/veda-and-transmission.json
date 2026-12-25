@@ -1,0 +1,1425 @@
+[
+  {
+    "id": "rigveda",
+    "name": "Ṛgveda",
+    "native": "ऋग्वेदः",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Probably about 1500 to 1000 BCE, judged from the language. Nothing dates it directly",
+    "sutra": "A thousand hymns to fire, dawn and rain, carried by mouth for centuries.",
+    "gloss": [
+      "The Ṛgveda is a collection of 1,028 hymns in ten books, and the oldest Sanskrit we have. Most of them praise a god and ask for something: rain, cattle, sons, a long life. Agni, the fire, is the first word of the first hymn.",
+      "Books two to seven each belong to one family of poets. Inside those books the hymns are sorted by god and then by length, longest first, the way one might shelve a library by size.",
+      "It was learnt by ear for many centuries before anyone wrote it down. The oldest surviving manuscripts, found in Nepal, are from about 1040 CE. One version of the text, the Śākala, has come down complete."
+    ],
+    "passage": {
+      "original": "अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम् ।\nहोतारं रत्नधातमम् ॥",
+      "translit": "agnim īḻe purohitaṁ yajñasya devam ṛtvijam |\nhotāraṁ ratnadhātamam ||",
+      "english": "I praise Agni, set in front, god and officiant of the sacrifice, the hotṛ who brings most treasure.",
+      "translator": "ours",
+      "locus": "Ṛgveda 1.1.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      },
+      {
+        "label": "Wikipedia: Rigveda",
+        "url": "https://en.wikipedia.org/wiki/Rigveda"
+      },
+      {
+        "label": "Jamison and Witzel: Vedic Hinduism",
+        "url": "https://sites.harvard.edu/witzel/?p=419"
+      }
+    ]
+  },
+  {
+    "id": "samaveda",
+    "name": "Sāmaveda",
+    "native": "सामवेदः",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Perhaps 1200 to 900 BCE. The melodies may be older than the collection",
+    "sutra": "Take the verses you know and stretch them until they are song.",
+    "gloss": [
+      "Nearly every word of the Sāmaveda is already in the Ṛgveda. It has 1,875 verses, and all but about 75 are borrowed. The tune is what is new.",
+      "A sāman is a melody. The singer, the udgātṛ, fits a verse to it by drawing out vowels, repeating syllables and adding sounds that mean nothing at all. So the collection comes in two parts, books of verses and books of songs, and the song books are the longer. Some manuscripts mark the notes above the line in numbers or syllables.",
+      "The songs belong to the soma sacrifice. The verse below also stands at Ṛgveda 6.16.10, where it is recited and not sung."
+    ],
+    "passage": {
+      "original": "अग्न आ याहि वीतये गृणानो हव्यदातये ।\nनि होता सत्सि बर्हिषि ॥",
+      "translit": "agna ā yāhi vītaye gṛṇāno havyadātaye |\nni hotā satsi barhiṣi ||",
+      "english": "Come, Agni, to the feast, praised in song, for the giving of the offering. Sit down as hotṛ on the sacred grass.",
+      "translator": "ours",
+      "locus": "Sāmaveda, Pūrvārcika 1.1.1.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sAmavedasaMhitA.htm"
+    },
+    "sources": [
+      {
+        "label": "Sāmaveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sAmavedasaMhitA.htm"
+      },
+      {
+        "label": "Wikipedia: Samaveda",
+        "url": "https://en.wikipedia.org/wiki/Samaveda"
+      },
+      {
+        "label": "Jamison and Witzel: Vedic Hinduism",
+        "url": "https://sites.harvard.edu/witzel/?p=419"
+      }
+    ]
+  },
+  {
+    "id": "yajurveda",
+    "name": "Yajurveda",
+    "native": "यजुर्वेदः",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Probably 1200 to 800 BCE. The century is not known",
+    "sutra": "The hand that cuts the branch needs words of its own.",
+    "gloss": [
+      "The Yajurveda belongs to the priest who does the work. The adhvaryu measures the ground, builds the altar, milks, cooks and pours. As he does each thing he murmurs a short formula, a yajus.",
+      "One of these is four small words, “for food you, for strength you”. The Śatapatha Brāhmaṇa has him say it as he cuts the branch that will drive calves from their mothers, and explains that it is said for rain and for the sap that rain brings.",
+      "There are two forms. The Black Yajurveda mixes the formulas with prose that explains them. The White keeps the formulas in one book and the explanation in another, the Śatapatha Brāhmaṇa."
+    ],
+    "passage": {
+      "original": "इषे त्वोर्जे त्वा",
+      "translit": "iṣe tvorje tvā",
+      "english": "For food, you. For strength, you.",
+      "translator": "ours",
+      "locus": "Formula quoted in Śatapatha Brāhmaṇa 1.7.1.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_01_u.htm"
+    },
+    "sources": [
+      {
+        "label": "Jamison and Witzel: Vedic Hinduism",
+        "url": "https://sites.harvard.edu/witzel/?p=419"
+      },
+      {
+        "label": "Śatapatha Brāhmaṇa 1, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_01_u.htm"
+      },
+      {
+        "label": "Wikipedia: Yajurveda",
+        "url": "https://en.wikipedia.org/wiki/Yajurveda"
+      }
+    ]
+  },
+  {
+    "id": "atharvaveda",
+    "name": "Atharvaveda",
+    "native": "अथर्ववेदः",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Perhaps 1200 to 900 BCE. It was accepted as a fourth Veda later than the other three",
+    "sutra": "One of its charms tells a cough to leave like an arrow.",
+    "gloss": [
+      "The Atharvaveda is where the Vedas come indoors. Its 730 or so hymns, in twenty books, include charms against fever and jaundice, words for a wedding, for a king, for a house. The one against a cough is three verses long.",
+      "The same books hold long speculative hymns. The twelfth opens with sixty-three verses to the Earth, who carries people of many languages and customs. The digger speaks to her before he digs, and hopes not to wound her. The nineteenth names the nakṣatras, the star groups the moon passes through.",
+      "Older texts often speak of three Vedas and leave this one out. It survives in two versions, the Śaunaka and the Paippalāda."
+    ],
+    "passage": {
+      "original": "यत्ते भूमे विखनामि क्षिप्रं तदपि रोहतु ।\nमा ते मर्म विमृग्वरि मा ते हृदयमर्पिपम् ॥",
+      "translit": "yat te bhūme vikhanāmi kṣipraṃ tad api rohatu |\nmā te marma vimṛgvari mā te hṛdayam arpipam ||",
+      "english": "What I dig from you, Earth, may it quickly grow over. May I not pierce your vital spot, purifying one, nor your heart.",
+      "translator": "ours",
+      "locus": "Atharvaveda (Śaunaka) 12.1.35",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+    },
+    "sources": [
+      {
+        "label": "Atharvaveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+      },
+      {
+        "label": "Wikipedia: Atharvaveda",
+        "url": "https://en.wikipedia.org/wiki/Atharvaveda"
+      }
+    ]
+  },
+  {
+    "id": "nasadiya-sukta",
+    "name": "Nāsadīya Sūkta",
+    "native": "नासदीयसूक्तम्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Perhaps 1200 to 1000 BCE. It sits in the tenth book, among the later hymns",
+    "sutra": "A hymn about the beginning that ends by doubting its highest witness.",
+    "gloss": [
+      "The Nāsadīya is seven verses on how anything came to be. It begins before the beginning, when there was neither what is nor what is not, no death, no sign to part night from day. One thing breathed without wind, by its own power.",
+      "Then desire stirred, the first seed of mind. Poets looking into their own hearts found there the tie that binds what is to what is not.",
+      "After that the poet stops trusting the story. The gods came later than the world, so they cannot say. That leaves the one who watches from the highest heaven. He knows, says the last line, and then it adds that perhaps he does not."
+    ],
+    "passage": {
+      "original": "इयं विसृष्टिर्यत आबभूव यदि वा दधे यदि वा न ।\nयो अस्याध्यक्षः परमे व्योमन्सो अङ्ग वेद यदि वा न वेद ॥",
+      "translit": "iyaṁ visṛṣṭir yata ābabhūva yadi vā dadhe yadi vā na |\nyo asyādhyakṣaḥ parame vyoman so aṅga veda yadi vā na veda ||",
+      "english": "This creation, where it came from, whether it was made or whether not: the one who watches over it in the highest heaven surely knows, or perhaps he does not know.",
+      "translator": "ours",
+      "locus": "Ṛgveda 10.129.7",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      },
+      {
+        "label": "Wikipedia: Nasadiya Sukta",
+        "url": "https://en.wikipedia.org/wiki/Nasadiya_Sukta"
+      }
+    ]
+  },
+  {
+    "id": "purusha-sukta",
+    "name": "Puruṣa Sūkta",
+    "native": "पुरुषसूक्तम्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Perhaps 1200 to 900 BCE. Often judged one of the latest hymns in the Ṛgveda",
+    "sutra": "They cut up one man and called the pieces moon, wind and rank.",
+    "gloss": [
+      "In this hymn the gods perform a sacrifice, and what they offer is a person as large as everything. He has a thousand heads and a thousand eyes. From his mind comes the moon, from his eye the sun, from his breath the wind, from his feet the ground.",
+      "The twelfth verse does the same with people. Brāhmaṇa, warrior, commoner and śūdra are his mouth, arms, thighs and feet. No other hymn in the Ṛgveda names all four together.",
+      "Later law books took up the image to say that birth fixes a person’s work and worth, and that those born from the feet must serve. It was used that way for a very long time."
+    ],
+    "dispute": "Many scholars think the hymn is late, and some that it was added to give an unequal order a sacred origin. Stephanie Jamison and Joel Brereton find no elaborate caste system in the Ṛgveda. They see the four classes here as a scheme still forming, and an ideal more than a report. The later law books certainly read it as rank.",
+    "passage": {
+      "original": "ब्राह्मणोऽस्य मुखमासीद्बाहू राजन्यः कृतः ।\nऊरू तदस्य यद्वैश्यः पद्भ्यां शूद्रो अजायत ॥",
+      "translit": "brāhmaṇo ’sya mukham āsīd bāhū rājanyaḥ kṛtaḥ |\nūrū tad asya yad vaiśyaḥ padbhyāṁ śūdro ajāyata ||",
+      "english": "His mouth was the brāhmaṇa, his arms were made the warrior. What was the vaiśya, that was his thighs. From his feet the śūdra was born.",
+      "translator": "ours",
+      "locus": "Ṛgveda 10.90.12",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      },
+      {
+        "label": "Wikipedia: Purusha Sukta",
+        "url": "https://en.wikipedia.org/wiki/Purusha_Sukta"
+      },
+      {
+        "label": "Manusmṛti, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm"
+      }
+    ]
+  },
+  {
+    "id": "rita",
+    "name": "Ṛta",
+    "native": "ऋतम्",
+    "kind": "idea",
+    "realm": "shruti",
+    "when": "From the Ṛgveda, perhaps 1500 to 1000 BCE. The word fades in later texts",
+    "sutra": "The dawn that keeps her hour and the man who keeps his word obey one thing.",
+    "gloss": [
+      "Ṛta is what holds when things go as they should. Rivers run by it, dawns come back by it, and a promise kept is part of it. English has no single word. Order, truth and law each catch a piece.",
+      "Three verses of the Ṛgveda, 4.23.8 to 10, say the word again and again, nearly once in every line. Its supports are firm. The thought of it breaks crooked deeds. Its call has bored open deaf ears. For its sake the wide earth and sky give their milk.",
+      "In later Sanskrit the word grows rare, and dharma takes over much of its work. The opposite, anṛta, stayed in use as an ordinary word for a lie."
+    ],
+    "passage": {
+      "original": "ऋतस्य दृळ्हा धरुणानि सन्ति",
+      "translit": "ṛtasya dṛḻhā dharuṇāni santi",
+      "english": "Firm are the supports of ṛta.",
+      "translator": "ours",
+      "locus": "Ṛgveda 4.23.9, first quarter",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      },
+      {
+        "label": "Jamison and Witzel: Vedic Hinduism",
+        "url": "https://sites.harvard.edu/witzel/?p=419"
+      }
+    ]
+  },
+  {
+    "id": "yajna",
+    "name": "Yajña",
+    "native": "यज्ञः",
+    "kind": "practice",
+    "realm": "shruti",
+    "when": "From the Ṛgveda onward. A few of the great rites are still performed",
+    "sutra": "Give it to the fire, and the fire will carry it.",
+    "gloss": [
+      "Yajña is offering, and most of it goes into fire. Milk, butter, grain, soma juice and sometimes animals were given this way. The simplest rite, milk at dawn and dusk, needs one priest. The large ones need priests of several Vedas, one reciting, one singing, one doing the handwork and murmuring as he goes.",
+      "Exactness mattered, and it had consequences. Altars had to be laid out to the right shape and area with cords, which led to written geometry. The rites had to fall on the right day, which led to a calendar.",
+      "The Śatapatha Brāhmaṇa also counts five small offerings that any householder owes daily. To a guest, a bowl of water is enough. To the gods, a stick of wood."
+    ],
+    "passage": {
+      "original": "पञ्चैव महायज्ञाः तान्येव महासत्त्राणि भूतयज्ञो मनुष्ययज्ञः पितृयज्ञो देवयज्ञो ब्रह्मयज्ञ इति",
+      "translit": "pañcaiva mahāyajñāḥ tāny eva mahāsattrāṇi bhūtayajño manuṣyayajñaḥ pitṛyajño devayajño brahmayajña iti",
+      "english": "There are just five great sacrifices, and they are the great sessions: the offering to living beings, to people, to the ancestors, to the gods, and the offering of the Veda.",
+      "translator": "ours",
+      "locus": "Śatapatha Brāhmaṇa 11.5.6.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_11_u.htm"
+    },
+    "sources": [
+      {
+        "label": "Jamison and Witzel: Vedic Hinduism",
+        "url": "https://sites.harvard.edu/witzel/?p=419"
+      },
+      {
+        "label": "Śatapatha Brāhmaṇa 11, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_11_u.htm"
+      },
+      {
+        "label": "MacTutor: Indian Śulbasūtras",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/"
+      }
+    ],
+    "world": "altar"
+  },
+  {
+    "id": "brahmanas",
+    "name": "Brāhmaṇas",
+    "native": "ब्राह्मणानि",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Roughly 900 to 700 BCE, by the age of the language",
+    "sutra": "The sacrifice is a man, the year is death, and a brick is a day.",
+    "gloss": [
+      "Among the oldest prose in Sanskrit are the Brāhmaṇas. They go through the sacrifice act by act and say how each thing is done and why it works.",
+      "The reason is nearly always that one thing is another. The year is death, because days and nights wear a life away. The sacrifice is a man, because a man spreads it out and it takes his measure. European readers once found this tedious. It is a search for hidden ties between things, and the early upaniṣads go on with it.",
+      "Each Brāhmaṇa belongs to one of the four Vedas and to a school that taught it. Fewer than twenty are left."
+    ],
+    "passage": {
+      "original": "एष वै मृत्युर्यत्संवत्सरः एष हि मर्त्यानामहोरात्राभ्यामायुः क्षिणोति",
+      "translit": "eṣa vai mṛtyur yat saṃvatsaraḥ eṣa hi martyānām ahorātrābhyām āyuḥ kṣiṇoti",
+      "english": "The year is death. By day and night it wears away the life of mortals.",
+      "translator": "ours",
+      "locus": "Śatapatha Brāhmaṇa 10.4.3.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_10_u.htm"
+    },
+    "sources": [
+      {
+        "label": "Encyclopedia of Religion: Brāhmaṇas and Āraṇyakas",
+        "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/brahmanas-and-aran"
+      },
+      {
+        "label": "Jamison and Witzel: Vedic Hinduism",
+        "url": "https://sites.harvard.edu/witzel/?p=419"
+      },
+      {
+        "label": "Śatapatha Brāhmaṇa 10, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_10_u.htm"
+      },
+      {
+        "label": "Wikipedia: Brahmana",
+        "url": "https://en.wikipedia.org/wiki/Brahmana"
+      }
+    ]
+  },
+  {
+    "id": "shatapatha-brahmana",
+    "name": "Śatapatha Brāhmaṇa",
+    "native": "शतपथब्राह्मणम्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Perhaps 800 to 600 BCE, late among the Brāhmaṇas",
+    "sutra": "Its altar has a stone for every night and a brick for every day.",
+    "gloss": [
+      "The Śatapatha, “of a hundred paths”, is named for its hundred chapters. It explains the rites of the White Yajurveda and is among the longest books of its age.",
+      "Books six to ten build the fire altar. There are 360 enclosing stones and 360 bricks laid with a formula, and the text says why: a year has that many nights and that many days. Yājñavalkya is the great authority elsewhere in the work. In these five books it is Śāṇḍilya.",
+      "Near the end of them he turns inward. The self within, he teaches, is like a grain of millet, and larger than the sky. The book closes with the Bṛhadāraṇyaka Upaniṣad."
+    ],
+    "passage": {
+      "original": "यथा व्रीहिर्वा यवो वा श्यामाको वा श्यामाकतण्डुलो वैवमयमन्तरात्मन्पुरुषो हिरण्मयो यथा ज्योतिरधूमम्",
+      "translit": "yathā vrīhir vā yavo vā śyāmāko vā śyāmākataṇḍulo vaivam ayam antarātman puruṣo hiraṇmayo yathā jyotir adhūmam",
+      "english": "Like a grain of rice or barley or millet, or the kernel of a millet grain, so is this golden person within the self, like a light without smoke.",
+      "translator": "ours",
+      "locus": "Śatapatha Brāhmaṇa 10.6.3.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_10_u.htm"
+    },
+    "sources": [
+      {
+        "label": "Śatapatha Brāhmaṇa 10, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_10_u.htm"
+      },
+      {
+        "label": "Julius Eggeling: introduction to his translation",
+        "url": "https://vishvasa.github.io/vedAH_yajuH/vAjasaneyam/mAdhyandinam/shatapatha-brAhmaNam/meta/eggeling/intros"
+      },
+      {
+        "label": "Wikipedia: Shatapatha Brahmana",
+        "url": "https://en.wikipedia.org/wiki/Shatapatha_Brahmana"
+      }
+    ],
+    "world": "altar"
+  },
+  {
+    "id": "aranyakas",
+    "name": "Āraṇyakas",
+    "native": "आरण्यकानि",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Around 700 BCE, by the usual reckoning from language",
+    "sutra": "Learn this one where the roofs of the village are out of sight.",
+    "gloss": [
+      "“Forest books” is the usual translation. The name comes from araṇya, wild land, and it says where these texts were to be studied. Some rites were held to be too dangerous to teach at home. One of the texts asks for a spot from which the roofs of the settlement cannot be seen.",
+      "The Pravargya was one such rite. A clay pot is heated until it glows and milk is poured in. All three Āraṇyakas of the Yajurveda deal with it.",
+      "They were a loose sort of book, and other things were added to them. The Aitareya, Taittirīya and Kauṣītaki upaniṣads all come to us inside Āraṇyakas."
+    ],
+    "dispute": "An old and popular account says these were books for people who had left home to live as hermits in the forest. Most scholars now doubt it. The formal stage of life called “forest-dweller” seems to be later than the texts.",
+    "sources": [
+      {
+        "label": "Encyclopedia of Religion: Brāhmaṇas and Āraṇyakas",
+        "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/brahmanas-and-aran"
+      },
+      {
+        "label": "Jamison and Witzel: Vedic Hinduism",
+        "url": "https://sites.harvard.edu/witzel/?p=419"
+      },
+      {
+        "label": "Wikipedia: Aranyaka",
+        "url": "https://en.wikipedia.org/wiki/Aranyaka"
+      }
+    ]
+  },
+  {
+    "id": "upanishads",
+    "name": "Upaniṣads",
+    "native": "उपनिषदः",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "The early prose ones perhaps 700 to 500 BCE, the verse ones in the last centuries BCE, a few later still",
+    "sutra": "The teachers disagree, and nobody has tidied them up.",
+    "gloss": [
+      "The upaniṣads are the last layer of the Vedas: conversations, contests and lessons about what a person is and what is left at death. Around thirteen are counted as the principal ones. Hundreds of later works took the name.",
+      "They do not teach one doctrine. A king instructs a brāhmaṇa. A father sends his son to fetch a fig. One teacher says the self is the breath, and another says it cannot be described. The god Indra studies for a hundred and one years because the first three answers do not satisfy him.",
+      "In the oldest passages the word upaniṣad often means a hidden connection, or a secret name. “Sitting down near” a teacher is a later explanation of it."
+    ],
+    "sources": [
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      },
+      {
+        "label": "Jamison and Witzel: Vedic Hinduism",
+        "url": "https://sites.harvard.edu/witzel/?p=419"
+      }
+    ]
+  },
+  {
+    "id": "brihadaranyaka-upanishad",
+    "name": "Bṛhadāraṇyaka Upaniṣad",
+    "native": "बृहदारण्यकोपनिषत्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Perhaps 700 to 500 BCE, among the oldest of the upaniṣads",
+    "sutra": "A king’s sacrifice becomes a quarrel over a thousand cows and the self.",
+    "gloss": [
+      "The Bṛhadāraṇyaka, “the great forest one”, closes the Śatapatha Brāhmaṇa. It is the longest of the early upaniṣads and survives in two versions, Kāṇva and Mādhyandina.",
+      "It begins with a horse sacrifice in which the horse’s head is the dawn and its eye the sun. Its middle belongs to Yājñavalkya, who beats all comers at King Janaka’s court and later tells his wife Maitreyī why wealth will not help her. Here too is the teaching neti neti, “not so, not so”.",
+      "The three short prayers below are to be murmured at a soma rite, as the singer begins. The text explains them itself. Untruth and darkness both mean death, so all three ask for the same thing."
+    ],
+    "passage": {
+      "original": "असतो मा सद्गमय । तमसो मा ज्योतिर्गमय । मृत्योर्मामृतं गमय",
+      "translit": "asato mā sad gamaya | tamaso mā jyotir gamaya | mṛtyor māmṛtaṃ gamaya",
+      "english": "From what is not, lead me to what is. From darkness, lead me to light. From death, lead me to what does not die.",
+      "translator": "ours",
+      "locus": "Bṛhadāraṇyaka Upaniṣad (Kāṇva) 1.3.28",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Bṛhadāraṇyaka Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      }
+    ]
+  },
+  {
+    "id": "chandogya-upanishad",
+    "name": "Chāndogya Upaniṣad",
+    "native": "छान्दोग्योपनिषत्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Perhaps 700 to 500 BCE, among the oldest of the upaniṣads",
+    "sutra": "The salt is gone from the water and is in every sip.",
+    "gloss": [
+      "The Chāndogya belongs to the singers of the Sāmaveda, and it starts with what they sing. Its first instruction is to attend to the syllable Om.",
+      "In the sixth book a father teaches his son. He has him leave salt in water overnight and sip from the top, the middle and the bottom. It cannot be seen and it is everywhere. Nine times he ends with the same words, tat tvam asi.",
+      "In the seventh, Nārada lists what he has studied: the four Vedas, old stories, numbers, the stars, snakes and a good deal more. He says he knows the words and not himself, and that he is unhappy."
+    ],
+    "dispute": "Tat tvam asi is usually translated “you are that”, and Śaṅkara read it as saying that the self is brahman. Joel Brereton and others point out that tat is neuter, where a masculine word would be expected, and prefer “that is how you are”. We follow them here, though not everyone is persuaded. The older reading has shaped Vedānta for over a thousand years.",
+    "passage": {
+      "original": "तत्सत्यम् । स आत्मा । तत्त्वमसि श्वेतकेतो",
+      "translit": "tat satyam | sa ātmā | tat tvam asi śvetaketo",
+      "english": "That is the real. That is the self. That is how you are, Śvetaketu.",
+      "translator": "ours",
+      "locus": "Chāndogya Upaniṣad 6.8.7",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_chAndogyopaniSad-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Chāndogya Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_chAndogyopaniSad-comm.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      },
+      {
+        "label": "Wikipedia: Mahāvākyas",
+        "url": "https://en.wikipedia.org/wiki/Mah%C4%81v%C4%81kyas"
+      },
+      {
+        "label": "Stanford Encyclopedia: Śaṅkara",
+        "url": "https://plato.stanford.edu/entries/shankara/"
+      }
+    ]
+  },
+  {
+    "id": "taittiriya-upanishad",
+    "name": "Taittirīya Upaniṣad",
+    "native": "तैत्तिरीयोपनिषत्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Probably about 600 to 500 BCE",
+    "sutra": "It teaches you to pronounce, and then to find what is inside breath.",
+    "gloss": [
+      "The Taittirīya Upaniṣad opens like a schoolbook. Its first lesson names six things to get right when reciting: the sound, its accent, its length, its force, its evenness and the way it joins the next.",
+      "The second chapter describes a person as five selves, each inside the last and shaped like it. The outermost is made of food. Within it is one of breath, then mind, then understanding, then bliss. Each is described as a bird, with a head, two wings, a body and a tail.",
+      "The text is three chapters of the Taittirīya Āraṇyaka. A teacher’s parting words to pupils are also here: speak the truth, and treat mother, father, teacher and guest as gods."
+    ],
+    "passage": {
+      "original": "वर्णः स्वरः । मात्रा बलम् । साम सन्तानः । इत्युक्तः शीक्षाध्यायः",
+      "translit": "varṇaḥ svaraḥ | mātrā balam | sāma santānaḥ | ity uktaḥ śīkṣādhyāyaḥ",
+      "english": "Sound, accent. Length, force. Evenness, joining. So the lesson on pronunciation is told.",
+      "translator": "ours",
+      "locus": "Taittirīya Upaniṣad 1.2.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_taittirIyopaniSad-zaMkarabhASya.htm"
+    },
+    "sources": [
+      {
+        "label": "Taittirīya Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_taittirIyopaniSad-zaMkarabhASya.htm"
+      },
+      {
+        "label": "Wikipedia: Taittiriya Upanishad",
+        "url": "https://en.wikipedia.org/wiki/Taittiriya_Upanishad"
+      }
+    ]
+  },
+  {
+    "id": "aitareya-upanishad",
+    "name": "Aitareya Upaniṣad",
+    "native": "ऐतरेयोपनिषत्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Perhaps 700 to 500 BCE, one of the early prose group",
+    "sutra": "The self made a body, then looked for a way in.",
+    "gloss": [
+      "Three short chapters inside the Aitareya Āraṇyaka make up this upaniṣad. They begin with the self alone, and nothing else so much as blinking. It thinks of making worlds, and makes them.",
+      "Then the gods want a place to live and eat. It brings them a cow, and they say this isn’t enough. It brings a horse, and they say the same. It brings a person, and they are pleased. Fire enters the mouth as speech, the wind enters the nose as breath, the sun enters the eyes as sight. Last of all the self splits the crown of the head and goes in by that door.",
+      "The third chapter asks which part of us the self is, and answers with awareness. “Awareness is brahman”, it says, and later Vedānta made the phrase one of its great sentences."
+    ],
+    "passage": {
+      "original": "आत्मा वा इदमेक एवाग्र आसीत् ।\nनान्यत्किञ्चन मिषत् ।",
+      "translit": "ātmā vā idam eka evāgra āsīt |\nnānyat kiñcana miṣat |",
+      "english": "In the beginning this was the self, one and alone. Nothing else blinked.",
+      "translator": "ours",
+      "locus": "Aitareya Upaniṣad 1.1.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_aitareyopaniSad-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Aitareya Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_aitareyopaniSad-comm.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      }
+    ]
+  },
+  {
+    "id": "kaushitaki-upanishad",
+    "name": "Kauṣītaki Upaniṣad",
+    "native": "कौषीतक्युपनिषत्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Perhaps 600 to 500 BCE, after the two oldest upaniṣads",
+    "sutra": "The moon stops the dead and asks them who they are.",
+    "gloss": [
+      "The Kauṣītaki gives directions for the dead. Everyone who leaves this world goes first to the moon, which is the door of heaven. The moon puts a question to each. Whoever can answer is let through. The rest fall back to earth as rain and are born again as a worm, a fish, a bird, a lion or a person, according to what they did and knew.",
+      "Śvetaketu and his father Āruṇi do not know this. Āruṇi has to learn it from a man named Citra, and goes to him carrying firewood, as a pupil does.",
+      "A later chapter argues that breath and awareness go together. People live without speech, sight or hearing, it observes. Nobody lives without breath."
+    ],
+    "passage": {
+      "original": "जीवति वागपेतः । मूकान्हि पश्यामः",
+      "translit": "jīvati vāgapetaḥ | mūkān hi paśyāmaḥ",
+      "english": "One lives without speech, for we see people who are mute.",
+      "translator": "ours",
+      "locus": "Kauṣītaki Upaniṣad 3.3 (Śāṅkhāyana Āraṇyaka 5.3)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zaGkhAyana-AraNyaka.htm"
+    },
+    "sources": [
+      {
+        "label": "Śāṅkhāyana Āraṇyaka, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zaGkhAyana-AraNyaka.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      },
+      {
+        "label": "Wikipedia: Kaushitaki Upanishad",
+        "url": "https://en.wikipedia.org/wiki/Kaushitaki_Upanishad"
+      }
+    ]
+  },
+  {
+    "id": "kena-upanishad",
+    "name": "Kena Upaniṣad",
+    "native": "केनोपनिषत्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Disputed, somewhere between about 500 and 100 BCE. The prose half may be older than the verse half",
+    "sutra": "Fire could not burn one blade of grass, and went home puzzled.",
+    "gloss": [
+      "The Kena is named for its first word, “by whom”. By whom is the mind sent out, it asks, and who sets eye and ear to work. The answer is the ear of the ear and the mind of the mind, and neither sight nor speech can reach it.",
+      "The second half is a story. The gods have won a battle and are proud of it. A strange being appears and lays a blade of grass before Agni, who can burn anything. He can’t burn it. Vāyu, the wind, can’t move it. When Indra goes up, the being vanishes, and a woman is standing there, Umā, daughter of the snow mountain. She tells him it was brahman, and that the victory had been brahman’s.",
+      "The text belongs to the Sāmaveda."
+    ],
+    "passage": {
+      "original": "यस्यामतं तस्य मतं मतं यस्य न वेद सः ।\nअविज्ञातं विजानतां विज्ञातमविजानताम् ॥",
+      "translit": "yasyāmataṃ tasya mataṃ mataṃ yasya na veda saḥ |\navijñātaṃ vijānatāṃ vijñātam avijānatām ||",
+      "english": "Whoever does not think it has thought it. Whoever thinks it does not know it. It is not understood by those who understand, and is understood by those who do not.",
+      "translator": "ours",
+      "locus": "Kena Upaniṣad 2.3",
+      "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D"
+    },
+    "sources": [
+      {
+        "label": "Kena Upaniṣad, Sanskrit text (Wikisource)",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D"
+      },
+      {
+        "label": "Wikipedia: Kena Upanishad",
+        "url": "https://en.wikipedia.org/wiki/Kena_Upanishad"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      }
+    ]
+  },
+  {
+    "id": "isha-upanishad",
+    "name": "Īśā Upaniṣad",
+    "native": "ईशोपनिषत्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Somewhere in the last five centuries BCE. No agreed century",
+    "sutra": "Eighteen verses, and they want a hundred years of work from you.",
+    "gloss": [
+      "The Īśā is one of the shortest upaniṣads, eighteen verses in one version and seventeen in the other. It has an odd address. Most upaniṣads hang from the end of a prose book on ritual. This one is the fortieth and last chapter of the White Yajurveda’s own collection of formulas.",
+      "It opens by saying that everything that moves is to be clothed in the lord, and so one should enjoy by letting go. The next verse says to wish for a hundred years, spent in action. Commentators have worked hard to fit those two together. Śaṅkara gave them to two different kinds of people.",
+      "After that come lines that contradict themselves deliberately, like the one below."
+    ],
+    "passage": {
+      "original": "तदेजति तन्नैजति तद्दूरे तद्वन्तिके ।\nतदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ॥",
+      "translit": "tad ejati tan naijati tad dūre tad v antike |\ntad antar asya sarvasya tad u sarvasyāsya bāhyataḥ ||",
+      "english": "It moves, and it does not move. It is far, and it is near. It is inside all this, and it is outside all this.",
+      "translator": "ours",
+      "locus": "Īśā Upaniṣad 5 (Kāṇva)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Īśā Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      },
+      {
+        "label": "Wikipedia: Isha Upanishad",
+        "url": "https://en.wikipedia.org/wiki/Isha_Upanishad"
+      }
+    ]
+  },
+  {
+    "id": "katha-upanishad",
+    "name": "Kaṭha Upaniṣad",
+    "native": "कठोपनिषत्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Argued over. Most place it between the fifth and first centuries BCE",
+    "sutra": "A boy waits three hungry nights for Death, and Death apologises.",
+    "gloss": [
+      "Naciketas watches his father give away old cows that have drunk their last water, and asks to whom he himself will be given. To Death, says his father, in a temper. So the boy goes.",
+      "Death is out. When he returns he finds a brāhmaṇa guest unfed for three nights, and offers three wishes to make up for it. The boy asks first that his father’s anger should cool, and then for the fire rite that leads to heaven. The third time he asks what happens to a person who has died. Death offers him sons, elephants and gold to ask for something else. He won’t.",
+      "The answer includes the picture below of a chariot and its driver. Later on, holding the senses steady is called yoga."
+    ],
+    "passage": {
+      "original": "आत्मानं रथिनं विद्धि शरीरं रथमेव तु ।\nबुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च ॥",
+      "translit": "ātmānaṃ rathinaṃ viddhi śarīraṃ ratham eva tu |\nbuddhiṃ tu sārathiṃ viddhi manaḥ pragraham eva ca ||",
+      "english": "Know the self as the one who rides in the chariot, and the body as the chariot. Know the intellect as the driver, and the mind as the reins.",
+      "translator": "ours",
+      "locus": "Kaṭha Upaniṣad 3.3",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kathopaniSad.htm"
+    },
+    "sources": [
+      {
+        "label": "Kaṭha Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kathopaniSad.htm"
+      },
+      {
+        "label": "Wikipedia: Katha Upanishad",
+        "url": "https://en.wikipedia.org/wiki/Katha_Upanishad"
+      }
+    ]
+  },
+  {
+    "id": "shvetashvatara-upanishad",
+    "name": "Śvetāśvatara Upaniṣad",
+    "native": "श्वेताश्वतरोपनिषत्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Disputed. Often put at about 300 to 100 BCE. Some scholars prefer the fifth or fourth century BCE",
+    "sutra": "Before it names a god, it interviews time, nature and chance.",
+    "gloss": [
+      "The Śvetāśvatara starts with a list of suspects. People who study brahman ask what the cause is, where we were born from and what we live by. They name time, nature, necessity, chance, the elements, a womb, a person. None of them will do, alone or together, and the text goes on to argue for one god who rules them all, whom it calls Rudra.",
+      "It is also practical. Sit with the body straight. Choose a level, clean place, free of pebbles and fire, out of the wind, with nothing that hurts the eye. Mist, smoke and fireflies may appear first.",
+      "Its last verse speaks of bhakti, devotion, to god and to one’s teacher alike. That is one of the earliest uses of the word in this sense, though some think the verse was added."
+    ],
+    "sources": [
+      {
+        "label": "Śvetāśvatara Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zvetAzvataropaniSad.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      },
+      {
+        "label": "Wikipedia: Shvetashvatara Upanishad",
+        "url": "https://en.wikipedia.org/wiki/Shvetashvatara_Upanishad"
+      }
+    ]
+  },
+  {
+    "id": "mundaka-upanishad",
+    "name": "Muṇḍaka Upaniṣad",
+    "native": "मुण्डकोपनिषत्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Probably the last few centuries BCE",
+    "sutra": "The Vedas are listed, all four, under lower knowledge.",
+    "gloss": [
+      "A wealthy householder asks the sage Aṅgiras what one thing, if known, makes everything known. The answer sorts knowledge into two. The lower kind is the four Vedas together with phonetics, ritual, grammar, word-meaning, metre and astronomy. The higher is whatever reaches the imperishable.",
+      "For a text that is itself part of the Veda, this is bold, and it goes further. Sacrifices are boats that won’t hold. People who trust them go round and round, like the blind led by the blind. Then it tells the reader to find a teacher, and to go with firewood in hand.",
+      "India’s national motto, satyam eva jayate, “truth alone wins”, comes from its third part."
+    ],
+    "passage": {
+      "original": "प्लवा ह्येते अदृढा यज्ञरूपा",
+      "translit": "plavā hy ete adṛḍhā yajñarūpā",
+      "english": "For these are boats that do not hold, these forms of sacrifice.",
+      "translator": "ours",
+      "locus": "Muṇḍaka Upaniṣad 1.2.7, first quarter",
+      "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%95%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D"
+    },
+    "sources": [
+      {
+        "label": "Muṇḍaka Upaniṣad, Sanskrit text (Wikisource)",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%95%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      },
+      {
+        "label": "Wikipedia: Mundaka Upanishad",
+        "url": "https://en.wikipedia.org/wiki/Mundaka_Upanishad"
+      }
+    ]
+  },
+  {
+    "id": "prashna-upanishad",
+    "name": "Praśna Upaniṣad",
+    "native": "प्रश्नोपनिषत्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Late among the principal upaniṣads, perhaps the last two or three centuries BCE or a little after",
+    "sutra": "Six men bring firewood, wait a year, and ask one question each.",
+    "gloss": [
+      "The Praśna, “question”, is built on six of them. Six learned men come to the teacher Pippalāda carrying firewood, the sign of someone asking to be taught. He tells them to live with him for a year first. Then they may ask what they like, and if he knows he will tell them.",
+      "They ask where creatures come from, which power holds the body up, how breath arrives in it, what sleeps when we sleep, and what is won by meditating on Om until death.",
+      "The sixth man brings a confession along with his question. A prince once asked him about the person with sixteen parts, and he had to say he didn’t know. The line below is his reason for not pretending."
+    ],
+    "passage": {
+      "original": "समूलो वा एष परिशुष्यति योऽनृतमभिवदति",
+      "translit": "samūlo vā eṣa pariśuṣyati yo ’nṛtam abhivadati",
+      "english": "Whoever speaks what is untrue dries up, root and all.",
+      "translator": "ours",
+      "locus": "Praśna Upaniṣad 6.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_praznopaniSad-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Praśna Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_praznopaniSad-comm.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      }
+    ]
+  },
+  {
+    "id": "mandukya-upanishad",
+    "name": "Māṇḍūkya Upaniṣad",
+    "native": "माण्डूक्योपनिषत्",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Uncertain. Perhaps the last centuries BCE, perhaps the first centuries CE",
+    "sutra": "A, U, M, and the silence is counted as the fourth.",
+    "gloss": [
+      "Twelve short passages make up the whole Māṇḍūkya. It takes the syllable Om apart and sets the pieces beside the states everybody passes through in a day. A is waking, which knows what is outside. U is dreaming, which knows what is within. M is deep sleep, where nothing is wanted and no dream is seen.",
+      "Then it speaks of a fourth, which has no letter. It can’t be seen, handled or pointed to, and the text describes it almost entirely by saying what it isn’t. That, it says, is the self.",
+      "The verses Gauḍapāda later wrote around it are the oldest book of Advaita Vedānta that we still have."
+    ],
+    "passage": {
+      "original": "अयमात्मा ब्रह्म सोऽयमात्मा चतुष्पात्",
+      "translit": "ayam ātmā brahma so ’yam ātmā catuṣpāt",
+      "english": "This self is brahman. This self has four quarters.",
+      "translator": "ours",
+      "locus": "Māṇḍūkya Upaniṣad 2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml"
+    },
+    "sources": [
+      {
+        "label": "Māṇḍūkya Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      }
+    ],
+    "world": "mandukya"
+  },
+  {
+    "id": "atman-brahman",
+    "name": "Ātman and brahman",
+    "native": "आत्मा ब्रह्म च",
+    "kind": "idea",
+    "realm": "shruti",
+    "when": "Worked out in the early upaniṣads, perhaps 700 to 500 BCE, and argued over ever since",
+    "sutra": "One word began as oneself, the other as the force in a spoken verse.",
+    "gloss": [
+      "The upaniṣads return to these two words again and again. Ātman was everyday Sanskrit. It meant oneself, and could mean the body or the breath. Brahman was the power in sacred speech, the thing that made a true verse work.",
+      "In the upaniṣads each word is pushed as far as it will go. Ātman becomes whatever in a person is left when everything that can be named is set aside. Brahman becomes what the world rests on. Śāṇḍilya and Yājñavalkya say that they are the same. Uddālaka Āruṇi teaches the self at length to his son and never uses the word brahman.",
+      "Vedānta divided over this. Śaṅkara held that they are one, Rāmānuja that selves are like the body of brahman, Madhva that they are always distinct. The Buddhists said there was no such self to find."
+    ],
+    "sources": [
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      },
+      {
+        "label": "Bṛhadāraṇyaka Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm"
+      }
+    ]
+  },
+  {
+    "id": "karma-rebirth",
+    "name": "Karma and rebirth",
+    "native": "कर्म पुनर्जन्म च",
+    "kind": "idea",
+    "realm": "shruti",
+    "when": "First set out clearly perhaps 700 to 500 BCE. Whether it began among Vedic priests is debated",
+    "sutra": "Two men leave the hall to say in private that deeds are what remain.",
+    "gloss": [
+      "Karma meant an act, and for the priests an act of ritual. In the upaniṣads it comes to mean that what a person does decides what that person becomes, in this life and the next.",
+      "It seems to have been a guarded idea. At Janaka’s court Ārtabhāga asks where a man goes when his breath has joined the wind and his eye the sun. Yājñavalkya takes him by the hand and leads him out, because this is not to be discussed in front of people. What they spoke of, the text reports, was karma.",
+      "Buddhists, Jains and most Hindu schools accepted it and explained it differently. For the Jains it is a fine matter that sticks to the soul. The Buddha defined it as intention. The Lokāyatas denied it."
+    ],
+    "passage": {
+      "original": "यथाकारी यथाचारी तथा भवति ।\nसाधुकारी साधुर्भवति ।\nपापकारी पापो भवति ।",
+      "translit": "yathākārī yathācārī tathā bhavati |\nsādhukārī sādhur bhavati |\npāpakārī pāpo bhavati |",
+      "english": "As one acts, as one behaves, so one becomes. Doing good, one becomes good. Doing evil, one becomes evil.",
+      "translator": "ours",
+      "locus": "Bṛhadāraṇyaka Upaniṣad (Kāṇva) 4.4.5",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Bṛhadāraṇyaka Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Buddha",
+        "url": "https://iep.utm.edu/buddha/"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Jain philosophy",
+        "url": "https://iep.utm.edu/jain/"
+      }
+    ]
+  },
+  {
+    "id": "yajnavalkya",
+    "name": "Yājñavalkya",
+    "native": "याज्ञवल्क्यः",
+    "kind": "person",
+    "realm": "shruti",
+    "when": "Known only from the texts. If he lived, perhaps the eighth or seventh century BCE",
+    "sutra": "He sent the cows home first and answered questions afterwards.",
+    "gloss": [
+      "King Janaka penned a thousand cows, with gold tied to their horns, and offered them to the most learned brāhmaṇa present. Nobody dared. Yājñavalkya told his pupil to drive them home. When the others protested, he said he bowed to the most learned man. He just wanted the cows.",
+      "Then he had to earn them. One after another they question him, and he silences each. One rival, Śākalya, cannot answer the question he is asked in return, and his head falls off.",
+      "What Yājñavalkya teaches is that the self is the one who sees and cannot be seen. It can be described only by saying “not so, not so”. The law book that carries his name is about a thousand years later."
+    ],
+    "passage": {
+      "original": "नमो वयं ब्रह्मिष्ठाय कुर्मो गोकामा एव वयं स्म इति",
+      "translit": "namo vayaṃ brahmiṣṭhāya kurmo gokāmā eva vayaṃ sma iti",
+      "english": "We bow to the one who knows brahman best. We only want the cows.",
+      "translator": "ours",
+      "locus": "Bṛhadāraṇyaka Upaniṣad (Kāṇva) 3.1.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Bṛhadāraṇyaka Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      }
+    ]
+  },
+  {
+    "id": "uddalaka-aruni",
+    "name": "Uddālaka Āruṇi",
+    "native": "उद्दालक आरुणिः",
+    "kind": "person",
+    "realm": "shruti",
+    "when": "Known only from the texts. Usually placed in the eighth or seventh century BCE",
+    "sutra": "He had his son fast for fifteen days to show what memory is made of.",
+    "gloss": [
+      "Śvetaketu comes home after twelve years of study, proud of himself. His father Uddālaka asks whether he learnt the thing by which the unknown becomes known. He hadn’t. So the lessons begin again, with a lump of clay.",
+      "Uddālaka teaches by trial. He tells the boy to eat nothing for fifteen days, only to drink. After that Śvetaketu cannot recall a single verse. He eats, and the verses come back, so the mind is made of food. He has him split a fig, then one of its seeds, and say what he sees inside. Nothing, says the boy. From what you can’t see, says his father, this great tree stands.",
+      "His claim that things come from what already exists, and never from nothing, is often linked to later Sāṃkhya."
+    ],
+    "passage": {
+      "original": "यथा सोम्यैकेन मृत्पिण्डेन सर्वं मृन्मयं विज्ञातं स्यात्",
+      "translit": "yathā somyaikena mṛtpiṇḍena sarvaṃ mṛnmayaṃ vijñātaṃ syāt",
+      "english": "As by one lump of clay, dear boy, everything made of clay would be known.",
+      "translator": "ours",
+      "locus": "Chāndogya Upaniṣad 6.1.4",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_chAndogyopaniSad-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Chāndogya Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_chAndogyopaniSad-comm.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      }
+    ]
+  },
+  {
+    "id": "gargi",
+    "name": "Gārgī Vācaknavī",
+    "native": "गार्गी वाचक्नवी",
+    "kind": "person",
+    "realm": "shruti",
+    "when": "Known only from the Bṛhadāraṇyaka Upaniṣad, perhaps 700 to 500 BCE",
+    "sutra": "She stood up twice, the second time with two questions like arrows.",
+    "gloss": [
+      "Gārgī Vācaknavī is the one woman who questions Yājñavalkya in the contest at Janaka’s court. She asks what water is woven on. Wind, he says. She goes on upward, through the worlds of the moon and the stars, until he warns her that her head will fall off.",
+      "Later she stands again. If he can answer two more questions, she tells the assembly, none of them will beat him. She compares herself to a warrior with a strung bow and two arrows in hand. She asks what past, present and future are woven on. Space, he says. Then she asks what space is woven on, and he speaks of the imperishable.",
+      "She gives the verdict herself. Bow to him, she tells the men, and be glad to get away with that."
+    ],
+    "passage": {
+      "original": "यदिदं सर्वमप्स्वोतं च प्रोतं च कस्मिन्नु खल्वाप ओताश्च प्रोताश्चेति",
+      "translit": "yad idaṃ sarvam apsv otaṃ ca protaṃ ca kasmin nu khalv āpa otāś ca protāś ceti",
+      "english": "Since all this is woven on water, warp and weft, on what, then, is water woven, warp and weft?",
+      "translator": "ours",
+      "locus": "Bṛhadāraṇyaka Upaniṣad (Kāṇva) 3.6.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Bṛhadāraṇyaka Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      }
+    ]
+  },
+  {
+    "id": "maitreyi",
+    "name": "Maitreyī",
+    "native": "मैत्रेयी",
+    "kind": "person",
+    "realm": "shruti",
+    "when": "Known only from the Bṛhadāraṇyaka Upaniṣad, perhaps 700 to 500 BCE",
+    "sutra": "Offered her share of the house, she asked for what he knew.",
+    "gloss": [
+      "Yājñavalkya is leaving home and means to divide his property between his two wives. Maitreyī asks whether she would be free of death if the whole earth were hers, full of wealth. No, he says, she would live as the wealthy live. She has no use for it then, and asks him to tell her what he knows.",
+      "He tells her that a husband, a wife, sons and wealth are dear for the sake of the self. Then he says that after death there is no awareness, and she stops him, because he has confused her. So he explains again. Where everything has become the self, there is no second thing left to be aware of.",
+      "The upaniṣad gives the conversation twice. The second telling calls her brahmavādinī, a woman who speaks about brahman."
+    ],
+    "passage": {
+      "original": "येनाहं नामृता स्यां किमहं तेन कुर्याम्",
+      "translit": "yenāhaṃ nāmṛtā syāṃ kim ahaṃ tena kuryām",
+      "english": "What would I do with a thing that would not make me free of death?",
+      "translator": "ours",
+      "locus": "Bṛhadāraṇyaka Upaniṣad (Kāṇva) 2.4.3",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Bṛhadāraṇyaka Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upaniṣads",
+        "url": "https://iep.utm.edu/upanisad/"
+      }
+    ]
+  },
+  {
+    "id": "vedangas",
+    "name": "Vedāṅgas",
+    "native": "वेदाङ्गानि",
+    "kind": "idea",
+    "realm": "shruti",
+    "when": "They took shape between about 700 and 200 BCE. The surviving manuals vary widely in age",
+    "sutra": "To keep one book unchanged, six sciences had to be invented.",
+    "gloss": [
+      "The Vedāṅgas are the six “limbs” of the Veda, the studies that keep it in working order. Śikṣā deals with pronunciation, chandas with metre, vyākaraṇa with grammar, nirukta with the meanings of difficult words, jyotiṣa with the calendar, and kalpa with how to perform the rites.",
+      "Each answers a practical worry. A vowel may be held too long, a word may no longer be understood, a rite may fall on the wrong day. Pāṇini’s grammar became the standard work of one limb, and Piṅgala’s study of metre that of another.",
+      "The verse below comes from the calendar’s own manual, and naturally gives the calendar first place. Other limbs had champions too."
+    ],
+    "passage": {
+      "original": "यथा शिखा मयूराणां नागानां मणयो यथा ।\nतद्वद्वेदाङ्गशास्त्राणां ज्योतिषं मूर्धनि स्थितम् ॥",
+      "translit": "yathā śikhā mayūrāṇāṃ nāgānāṃ maṇayo yathā |\ntadvad vedāṅgaśāstrāṇāṃ jyotiṣaṃ mūrdhani sthitam ||",
+      "english": "Like the crests of peacocks, like the jewels of serpents, so the science of the heavens stands at the head of the Vedāṅga treatises.",
+      "translator": "ours",
+      "locus": "Vedāṅga Jyotiṣa (Ṛk recension) 35",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_lagadha-RgvedavedAGgajyotiSa.htm"
+    },
+    "sources": [
+      {
+        "label": "Vedāṅga Jyotiṣa, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_lagadha-RgvedavedAGgajyotiSa.htm"
+      },
+      {
+        "label": "Jamison and Witzel: Vedic Hinduism",
+        "url": "https://sites.harvard.edu/witzel/?p=419"
+      },
+      {
+        "label": "Wikipedia: Vedanga",
+        "url": "https://en.wikipedia.org/wiki/Vedanga"
+      }
+    ]
+  },
+  {
+    "id": "kalpa-sutras",
+    "name": "Kalpasūtras",
+    "native": "कल्पसूत्राणि",
+    "kind": "text",
+    "realm": "shruti",
+    "when": "Different texts from roughly 800 to 200 BCE",
+    "sutra": "Manuals for a soma rite, a wedding, a day and an altar.",
+    "gloss": [
+      "A Kalpasūtra is a Vedic school’s handbook. A full set has four parts. The Śrautasūtras cover the great public rites, the Gṛhyasūtras the rites of the house, such as weddings and naming a child, the Dharmasūtras conduct, and the Śulbasūtras the measuring of altars with cords. They are written in clipped rules made to be memorised.",
+      "Āpastamba’s book on conduct starts with the source of its own authority. The agreement of those who know dharma comes first. Then it adds the Vedas.",
+      "The same book ranks the four classes by birth in its opening lines and tells the śūdra to serve the others. In its last line it reports that, according to some, the rest of dharma should be learnt from women and from people of every class."
+    ],
+    "passage": {
+      "original": "धर्मज्ञसमयः प्रमाणम् । वेदाश्च",
+      "translit": "dharmajñasamayaḥ pramāṇam | vedāś ca",
+      "english": "The agreement of those who know dharma is the authority. And the Vedas.",
+      "translator": "ours",
+      "locus": "Āpastamba Dharmasūtra 1.1.1.2–3",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_ApastambadharmasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Āpastamba Dharmasūtra, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_ApastambadharmasUtra.htm"
+      },
+      {
+        "label": "Jamison and Witzel: Vedic Hinduism",
+        "url": "https://sites.harvard.edu/witzel/?p=419"
+      },
+      {
+        "label": "MacTutor: Indian Śulbasūtras",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/"
+      }
+    ]
+  },
+  {
+    "id": "vedic-recitation",
+    "name": "Vedic recitation",
+    "native": "वेदपाठः",
+    "kind": "practice",
+    "realm": "parampara",
+    "when": "The word-by-word text is probably older than Pāṇini, who cites Śākalya, its reputed author. So perhaps before the fourth century BCE. Still practised",
+    "sutra": "Say it forwards, say it folded, and the slip will show.",
+    "gloss": [
+      "A pupil learns the same Veda several times over. First it is joined, as verse. Then each word is taken alone, with the joins undone. Then the words go in pairs, ab, bc, cd. Then they are folded back on themselves, ab ba ab.",
+      "A sound misremembered in one pattern will jar in the next. This is how the words, and even the pitch of each syllable, stayed steady for well over two thousand years, much of that time with no book to look at.",
+      "It passed mostly through brāhmaṇa men. The laws of Manu forbid reciting the Veda near śūdras, and say that women’s rites are done without its verses. UNESCO listed the tradition in 2008. The verse below, from a hymn about frogs calling in the rains, shows a lesson being repeated aloud."
+    ],
+    "passage": {
+      "original": "यदेषामन्यो अन्यस्य वाचं शाक्तस्येव वदति शिक्षमाणः",
+      "translit": "yad eṣām anyo anyasya vācaṁ śāktasyeva vadati śikṣamāṇaḥ",
+      "english": "When one of them speaks the other’s words, like a learner repeating the teacher’s.",
+      "translator": "ours",
+      "locus": "Ṛgveda 7.103.5, first half",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      },
+      {
+        "label": "Wikipedia: Vedic chant",
+        "url": "https://en.wikipedia.org/wiki/Vedic_chant"
+      },
+      {
+        "label": "Johannes Bronkhorst: The orthoepic diaskeuasis of the Ṛgveda and the date of Pāṇini",
+        "url": "https://jainqq.org/booktext/Orthoepic_Diaskeuasis_Of_Rgveda_And_Date_Of_Panini_Romanized/269708"
+      },
+      {
+        "label": "Manusmṛti, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm"
+      },
+      {
+        "label": "UNESCO: Tradition of Vedic chanting",
+        "url": "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062"
+      }
+    ]
+  },
+  {
+    "id": "brahmi",
+    "name": "Brāhmī",
+    "native": "𑀩𑁆𑀭𑀸𑀳𑁆𑀫𑀻",
+    "kind": "idea",
+    "realm": "parampara",
+    "when": "Securely from the third century BCE. Earlier dates are disputed",
+    "sutra": "Ka, kha, ga, scratched on rock, and later read again from a coin.",
+    "gloss": [
+      "Most of the scripts of India, and many of Southeast Asia, descend from Brāhmī. Devanāgarī, Tamil, Kannada, Tibetan, Thai and Khmer are all its relations. The first writing in it that can be dated for certain is on the rocks and pillars of Aśoka.",
+      "In time people forgot how to read it. In 1836 Christian Lassen used a coin of King Agathocles, with Greek on one face and Brāhmī on the other, to fix several letters. James Prinsep then noticed that many short inscriptions at Sāñcī ended in the same two signs. He guessed they said dānam, “gift”, and was right. By 1838 he could read Aśoka."
+    ],
+    "dispute": "Many scholars think Brāhmī was modelled on a Semitic script, probably Aramaic, and reworked for Indian sounds. Others argue for an Indian origin, and direct evidence is lacking. Scratched potsherds from Tamil Nadu and Sri Lanka have been dated before Aśoka, and those dates are contested.",
+    "sources": [
+      {
+        "label": "Wikipedia: Brahmi script",
+        "url": "https://en.wikipedia.org/wiki/Brahmi_script"
+      },
+      {
+        "label": "Karan Damodaram Pillai: The hybrid origin of Brāhmī script, 2023",
+        "url": "https://ddd.uab.cat/pub/indialogs/indialogs_a2023v10/indialogs_a2023v10p93.pdf"
+      }
+    ]
+  },
+  {
+    "id": "indus-script",
+    "name": "Indus signs",
+    "native": "सिन्धुलिपिः",
+    "kind": "idea",
+    "realm": "parampara",
+    "when": "About 2600 to 1900 BCE, the period of the large cities",
+    "sutra": "Five signs, a bull, and nobody left who can say them aloud.",
+    "gloss": [
+      "The cities of the Indus left four to five thousand objects marked with signs, most of them small seals with an animal on them. There are over four hundred different signs. The usual inscription has about five.",
+      "Nobody has read them. No text in two languages has turned up, and the inscriptions are too short to give a codebreaker much to hold. The direction is fairly sure. Signs are sometimes squeezed together on the left, where the engraver ran out of room, so they went from right to left.",
+      "The seals tell us nothing yet about what these people spoke. They cannot be used to connect the cities with the Vedas, or to rule that out."
+    ],
+    "dispute": "In 2004 Steve Farmer, Richard Sproat and Michael Witzel argued that the signs are emblems and do not record speech at all. Asko Parpola and others answered that short seal texts in an early script would look just like this. Statistical studies have been claimed by both sides. Announcements of a decipherment appear often, and none has been accepted.",
+    "sources": [
+      {
+        "label": "Wikipedia: Indus script",
+        "url": "https://en.wikipedia.org/wiki/Indus_script"
+      },
+      {
+        "label": "Farmer, Sproat and Witzel: The collapse of the Indus-script thesis, 2004",
+        "url": "https://www.safarmer.com/fsw2.pdf"
+      },
+      {
+        "label": "Rajesh Rao: reply to Sproat, Farmer and others",
+        "url": "https://homes.cs.washington.edu/~rao/IndusResponse.html"
+      }
+    ]
+  },
+  {
+    "id": "indo-aryan",
+    "name": "Where Indo-Aryan came from",
+    "native": "आर्यभाषाः",
+    "kind": "idea",
+    "realm": "parampara",
+    "when": "The languages probably reached India between about 2000 and 1500 BCE",
+    "sutra": "A hymn in India and a treaty in Syria call on the same gods.",
+    "gloss": [
+      "Sanskrit is related to Persian, Greek, Latin and most of the languages of Europe. Most specialists think an early form of it was brought into the north-west of India by herding people, in several movements over some centuries, after the Indus cities had declined.",
+      "Three kinds of evidence meet here. The languages can be compared sound by sound. A treaty of the fourteenth century BCE from Mitanni, in northern Syria, calls on gods known from the Ṛgveda. Ancient DNA shows ancestry from the Eurasian steppe reaching the north-west between about 1900 and 1500 BCE and mixing with people already there. Genes do not record speech, so the DNA supports the linguists’ case and cannot prove it alone.",
+      "The older story of an invasion that destroyed the Indus cities has been given up."
+    ],
+    "dispute": "Many people in India hold that these languages began there, and the view matters in politics. It is often a reply to colonial writing that used the “Aryan race” to belittle Indians. Its supporters also say that digging in India has found no clear trail of newcomers. Linguists, archaeologists and geneticists who work on the question very largely reject the claim itself.",
+    "sources": [
+      {
+        "label": "Wikipedia: Indo-Aryan migrations",
+        "url": "https://en.wikipedia.org/wiki/Indo-Aryan_migrations"
+      },
+      {
+        "label": "Wikipedia: Indigenous Aryanism",
+        "url": "https://en.wikipedia.org/wiki/Indigenous_Aryanism"
+      },
+      {
+        "label": "Narasimhan and others: The formation of human populations in South and Central Asia, 2019",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6822619/"
+      },
+      {
+        "label": "Jamison and Witzel: Vedic Hinduism",
+        "url": "https://sites.harvard.edu/witzel/?p=419"
+      }
+    ]
+  },
+  {
+    "id": "nalanda",
+    "name": "Nālandā",
+    "native": "नालन्दा",
+    "kind": "place",
+    "realm": "parampara",
+    "when": "Fifth to about the thirteenth century CE. Older remains lie nearby",
+    "sutra": "Monks came from Sumatra and China, and villages paid for the rice.",
+    "gloss": [
+      "Nālandā was a great Buddhist monastery in Bihar. Its founding is credited to the Gupta king Kumāragupta, around 427 CE. Kings gave it the income of whole villages, a hundred of them in Xuanzang’s day and two hundred a generation later.",
+      "Xuanzang writes of ten thousand monks. Yijing, who stayed longer, says over three thousand. They studied the Buddhist schools, and with them logic, grammar, medicine and the Vedas. In the ninth century a king of Sumatra built a house there.",
+      "It was attacked around 1200, probably by the troops of Bakhtiyar Khalji. A Tibetan pilgrim who came in about 1235 found it largely in ruins, and a teacher past ninety still holding class for some seventy students."
+    ],
+    "dispute": "Nālandā is often called the first university. It had teachers, students, debate and a long course of study. It was also a monastery, and its members lived under a monk’s rule. The comparison is useful and inexact.",
+    "sources": [
+      {
+        "label": "Wikipedia: Nalanda mahavihara",
+        "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+      },
+      {
+        "label": "K. A. Nilakanta Sastri: Nalanda",
+        "url": "https://archive.org/download/K.A.NilakantaSastriBooks/K.%20A.%20Nilakanta%20Sastri/Nalanda_text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "xuanzang",
+    "name": "Xuanzang",
+    "native": "玄奘",
+    "kind": "person",
+    "realm": "parampara",
+    "when": "602 to 664 CE, by the usual dates. In India about 630 to 643",
+    "sutra": "He broke the emperor’s ban and came home with twenty horses carrying books.",
+    "gloss": [
+      "Xuanzang was a Chinese monk troubled by bad translations. The Buddhist books he had contradicted one another, so he decided to fetch better ones. Travel abroad was forbidden. He left anyway, in 629 by most accounts, and crossed Central Asia to India.",
+      "At Nālandā he studied Yogācāra, the Buddhist philosophy of mind, under the old abbot Śīlabhadra. He came back in 645 with 657 texts, and the emperor who might have punished him asked for a book about the lands to the west. Historians still use it for the India of his time.",
+      "He translated for the rest of his life and finished 75 works. Some of the Sanskrit originals have since been lost, and his Chinese is how we know them."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Xuanzang",
+        "url": "https://en.wikipedia.org/wiki/Xuanzang"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Xuanzang",
+        "url": "https://iep.utm.edu/xuanzang/"
+      }
+    ]
+  },
+  {
+    "id": "al-biruni",
+    "name": "al-Bīrūnī",
+    "native": "البيروني",
+    "kind": "person",
+    "realm": "parampara",
+    "when": "973 to about 1048 CE. His book on India dates from about 1030",
+    "sutra": "He came behind a conqueror and wrote down what the conquered thought.",
+    "gloss": [
+      "Al-Bīrūnī was an astronomer from Khwarazm, south of the Aral Sea. When Mahmud of Ghazna took that country in 1017 he took al-Bīrūnī too, perhaps as a prisoner. Mahmud’s raids into India then brought the scholar to the Punjab, where he learnt Sanskrit.",
+      "His book on India describes its religion and philosophy, caste, marriage, scripts, numbers, geography and astronomy. He sets out what people there say, quoting their own books, before he gives his opinion. He also translated Sanskrit works into Arabic and measured the latitude of eleven towns.",
+      "Mahmud died in 1030, about when the book was finished. It carries no dedication. Al-Bīrūnī could not tell which son would win the throne."
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: al-Bīrūnī",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Biruni/"
+      }
+    ]
+  },
+  {
+    "id": "sayana",
+    "name": "Sāyaṇa",
+    "native": "सायणः",
+    "kind": "person",
+    "realm": "parampara",
+    "when": "Fourteenth century CE. He died in 1387. His birth year is not certain",
+    "sutra": "A minister of state who explained the Veda word by word.",
+    "gloss": [
+      "Sāyaṇa served the first kings of Vijayanagara, in Karnataka, and commentaries on nearly all the Vedic books carry his name. One man could hardly have written so much. It was probably a team, with his brother and his pupils in it.",
+      "He takes the Ṛgveda a word at a time, gives a plain Sanskrit equivalent, and says which rite the hymn is for. Max Müller printed the commentary with the hymns between 1849 and 1875, and European scholars learnt from it and quarrelled with it. Where he guesses, he is some two and a half thousand years from the poets."
+    ],
+    "dispute": "On Ṛgveda 1.50.4 Sāyaṇa quotes an older line that the sun crosses 2,202 yojanas in half a blink. With one choice of units this comes near the speed of light, and it is often presented as ancient physics. The line is about the sun’s movement, the length of a yojana varied a good deal, and no measurement stands behind it.",
+    "sources": [
+      {
+        "label": "Wikipedia: Sayana",
+        "url": "https://en.wikipedia.org/wiki/Sayana"
+      },
+      {
+        "label": "Subhash Kak: The speed of light and Purāṇic cosmology",
+        "url": "https://arxiv.org/abs/physics/9804020"
+      }
+    ]
+  },
+  {
+    "id": "dara-shikoh",
+    "name": "Dārā Shukoh",
+    "native": "دارا شکوه",
+    "kind": "person",
+    "realm": "parampara",
+    "when": "1615 to 1659 CE. The translation was finished in 1657",
+    "sutra": "A Mughal prince looked for the Qur’an’s hidden book and found the upaniṣads.",
+    "gloss": [
+      "Dārā Shukoh was Shah Jahan’s eldest son and expected to be emperor. He was drawn to the Sufis, and he believed that Muslim and Hindu mystics were speaking of the same thing.",
+      "In 1657 he completed a Persian version of about fifty upaniṣads and called it Sirr-i Akbar, “the greatest secret”. The Qur’an speaks of a hidden book. Dārā argued in his preface that the upaniṣads were that book. Two years later he had lost the war for the throne to his brother Aurangzeb and was put to death.",
+      "A Frenchman, Anquetil-Duperron, turned the Persian into Latin and printed it in 1801 and 1802. That is how the upaniṣads first reached most of Europe. Schopenhauer read them in it."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Dara Shikoh",
+        "url": "https://en.wikipedia.org/wiki/Dara_Shikoh"
+      },
+      {
+        "label": "Wikipedia: Sirr-i-Akbar",
+        "url": "https://en.wikipedia.org/wiki/Sirr-i-Akbar"
+      },
+      {
+        "label": "Wikipedia: Anquetil-Duperron",
+        "url": "https://en.wikipedia.org/wiki/Anquetil-Duperron"
+      },
+      {
+        "label": "Urs App: Required reading, Schopenhauer’s favorite book, 2012",
+        "url": "https://download.uni-mainz.de/fb05-philosophie-schopenhauer/files/2020/03/2012_App.pdf"
+      },
+      {
+        "label": "Amit Ranjan: “You may say I’m a dreamer”, on Dara Shikoh’s translations",
+        "url": "https://www.ntm.org.in/download/ttvol/volume13-1/article8.pdf"
+      }
+    ]
+  },
+  {
+    "id": "william-jones",
+    "name": "William Jones",
+    "native": "William Jones",
+    "kind": "person",
+    "realm": "parampara",
+    "when": "1746 to 1794 CE. His address on languages was given on 2 February 1786",
+    "sutra": "A judge learnt Sanskrit to check his advisers, and heard Greek in it.",
+    "gloss": [
+      "William Jones went to Calcutta in 1783 as a judge of the Supreme Court. British courts applied Hindu law on the word of paṇḍits, and Jones found that different paṇḍits gave different rulings. He learnt Sanskrit so that he could read the law books himself.",
+      "In 1786 he told the Asiatic Society, which he had founded, that Sanskrit, Greek and Latin must have a common source, perhaps no longer existing. He was not the first to see the likeness. A French Jesuit in India, Coeurdoux, had written to Paris about it in 1767. Jones was the one people heard.",
+      "He translated Kālidāsa’s Śakuntalā and the laws of Manu. The second became an early basis of the Hindu law that British courts applied. Local custom had counted for more before."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: William Jones",
+        "url": "https://en.wikipedia.org/wiki/William_Jones_(philologist)"
+      },
+      {
+        "label": "Touro International Law Review 13 (2010): essay on codifying Hindu law",
+        "url": "https://www.tourolaw.edu/ilr/uploads/articles/V13/Hindu_law.pdf"
+      },
+      {
+        "label": "Wikipedia: Anglo-Hindu law",
+        "url": "https://en.wikipedia.org/wiki/Anglo-Hindu_law"
+      },
+      {
+        "label": "Wikipedia: Gaston-Laurent Cœurdoux",
+        "url": "https://en.wikipedia.org/wiki/Gaston-Laurent_C%C5%93urdoux"
+      }
+    ]
+  },
+  {
+    "id": "macaulay-minute",
+    "name": "Macaulay’s Minute",
+    "native": "Minute on Indian Education",
+    "kind": "text",
+    "realm": "parampara",
+    "when": "Signed on 2 February 1835",
+    "sutra": "He judged two literatures and could read neither.",
+    "gloss": [
+      "Macaulay’s Minute is a memorandum on how the British should spend their education money in India. He wanted it to go to teaching in English, and to stop most of the spending on Sanskrit and Arabic. The Governor-General, Bentinck, added one line giving his entire agreement.",
+      "Macaulay said openly that he knew no Sanskrit or Arabic, and in the same paragraph held a single shelf of a good European library to be worth their whole literature. Indian medicine would disgrace an English farrier, he wrote, meaning a man who shoes horses. He hoped to form a class of people Indian by blood and English in taste, who would stand between the rulers and the ruled."
+    ],
+    "dispute": "A passage often shared under Macaulay’s name says he crossed India without meeting a beggar or a thief, and planned to break the country by breaking its culture. It is not in the Minute. What he did write is severe enough.",
+    "passage": {
+      "english": "I have no knowledge of either Sanscrit or Arabic. But I have done what I could to form a correct estimate of their value.",
+      "translator": "original English",
+      "locus": "Minute on Education, paragraph 10",
+      "url": "https://franpritchett.com/00generallinks/macaulay/txt_minute_education_1835.html"
+    },
+    "sources": [
+      {
+        "label": "Macaulay’s Minute, full text (Frances Pritchett, Columbia)",
+        "url": "https://franpritchett.com/00generallinks/macaulay/txt_minute_education_1835.html"
+      }
+    ]
+  },
+  {
+    "id": "critical-edition",
+    "name": "The Mahābhārata critical edition",
+    "native": "महाभारतस्य संशोधिता आवृत्तिः",
+    "kind": "text",
+    "realm": "parampara",
+    "when": "1919 to 1966, at Pune",
+    "sutra": "A wavy line runs under the words they could not be sure of.",
+    "gloss": [
+      "For almost fifty years scholars at the Bhandarkar Institute in Pune compared manuscripts of the Mahābhārata, 1,259 of them, in many scripts and from all over India. V. S. Sukthankar, who set the method, wrote that nobody could recover the original poem. There may never have been one. The aim was the oldest text the manuscripts could reach.",
+      "That text is printed in full. The variants that matter are kept, in notes and appendices, so that a reader can overrule the editors. Where a reading is less than certain, a wavy line is printed beneath it.",
+      "Some famous scenes went to the notes because whole branches of the manuscripts lack them. Gaṇeśa writing the poem down at Vyāsa’s dictation is one."
+    ],
+    "sources": [
+      {
+        "label": "Bhandarkar Institute: The Mahabharata",
+        "url": "https://bori.ac.in/department/mahabharata/"
+      },
+      {
+        "label": "V. S. Sukthankar: Prolegomena, 1933 (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil_elib/Suk933__Sukthankar_ProlegomenaMBh1.pdf"
+      },
+      {
+        "label": "Wikipedia: Mahabharata",
+        "url": "https://en.wikipedia.org/wiki/Mahabharata"
+      }
+    ]
+  }
+]

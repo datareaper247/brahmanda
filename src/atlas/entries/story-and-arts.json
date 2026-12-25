@@ -1,0 +1,1021 @@
+[
+  {
+    "id": "mahabharata",
+    "name": "Mahābhārata",
+    "native": "महाभारतम्",
+    "kind": "text",
+    "realm": "katha",
+    "when": "It grew over centuries. The oldest parts may be from about 400 BCE, and the whole was close to its present shape by the fourth century CE",
+    "sutra": "Two sets of cousins go to war, and the winners inherit a field of dead relatives.",
+    "gloss": [
+      "The Mahābhārata is the long Sanskrit epic of the Kuru family, whose five Pāṇḍava brothers fight their hundred cousins for a kingdom. The battle lasts eighteen days. By the traditional count the poem runs to 100,000 verses, and a good part of them are law, philosophy and other people’s stories.",
+      "We hear it at two removes. King Janamejaya is burning the world’s snakes because one of them killed his father, and between rites he is told about his ancestors’ war. Later a travelling storyteller, who was there, repeats it to sages in a forest.",
+      "The poem knows its own size. It says that what is found here may be found elsewhere, and what isn’t here is nowhere."
+    ],
+    "passage": {
+      "original": "धर्मे चार्थे च कामे च मोक्षे च भरतर्षभ ।\nयदिहास्ति तदन्यत्र यन्नेहास्ति न तत्क्वचित् ॥",
+      "translit": "dharme cārthe ca kāme ca mokṣe ca bharatarṣabha\nyad ihāsti tad anyatra yan nehāsti na tat kva cit",
+      "english": "On dharma, on wealth, on desire and on release, bull of the Bharatas, what is here is elsewhere, and what is not here is nowhere.",
+      "translator": "ours",
+      "locus": "Mahābhārata 1.56.33, critical edition",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_01_u.htm"
+    },
+    "sources": [
+      {
+        "label": "Book 1 in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_01_u.htm"
+      },
+      {
+        "label": "Mahabharata, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahabharata"
+      }
+    ]
+  },
+  {
+    "id": "ramayana",
+    "name": "Rāmāyaṇa",
+    "native": "रामायणम्",
+    "kind": "text",
+    "realm": "katha",
+    "when": "The core may be from the middle of the first millennium BCE, though some scholars prefer later dates. Books 1 and 7 are generally thought to be additions",
+    "sutra": "A hunter shoots one bird of a pair, and a sage’s grief comes out in metre.",
+    "gloss": [
+      "The Rāmāyaṇa tells of Prince Rāma’s exile, the abduction of his wife Sītā by Rāvaṇa, and the war to bring her back. It has seven books and nearly 24,000 verses, and tradition gives it to the sage Vālmīki.",
+      "The first book explains where such verse came from. Vālmīki is watching two krauñca birds mate when a hunter kills the male. The female cries, and Vālmīki curses the man. Then he stops, puzzled by what he has just said. It has four equal quarters and could be sung to a lute. He decides that since it came from grief, śoka, it will be called śloka.",
+      "The last book is harder to love. Rāma beheads Śambūka, a śūdra, for practising austerities, and Sītā asks the earth to open for her."
+    ],
+    "passage": {
+      "original": "मा निषाद प्रतिष्ठां त्वमगमः शाश्वतीः समाः ।\nयत्क्रौञ्चमिथुनादेकमवधीः काममोहितम् ॥",
+      "translit": "mā niṣāda pratiṣṭhāṃ tvam agamaḥ śāśvatīḥ samāḥ\nyat krauñcamithunād ekam avadhīḥ kāmamohitam",
+      "english": "Hunter, may you find no rest for endless years, because you killed one of a pair of krauñcas while it was lost in desire.",
+      "translator": "ours",
+      "locus": "Rāmāyaṇa 1.2.14, critical edition",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm"
+    },
+    "sources": [
+      {
+        "label": "The epic in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm"
+      },
+      {
+        "label": "Ramayana, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ramayana"
+      }
+    ]
+  },
+  {
+    "id": "many-ramayanas",
+    "name": "The many Rāmāyaṇas",
+    "native": "रामकथाः",
+    "kind": "idea",
+    "realm": "katha",
+    "when": "Told and retold from before the Common Era to the present. Tulsīdās wrote his in the 1570s",
+    "sutra": "In one telling Rāma never fires the arrow that kills Rāvaṇa.",
+    "gloss": [
+      "There is no single Rāma story. Poets, monks and performers have told it in many languages, and the plot changes with the teller.",
+      "The oldest Jain version we have, by Vimalasūri in Prakrit, gives the killing of Rāvaṇa to Lakṣmaṇa. Rāma becomes a monk and is freed. In the Buddhist Dasaratha Jātaka nobody is abducted and there is no war. Sītā is Rāma’s sister, and he sends his slippers home to rule in his place. The Thai Ramakien makes Sītā the daughter of Rāvaṇa.",
+      "Kampaṉ’s twelfth-century Tamil poem and Tulsīdās’s in Awadhi are read as works in their own right. For many families one of these is the Rāmāyaṇa, and Vālmīki’s is the one they have heard about."
+    ],
+    "sources": [
+      {
+        "label": "Ramayana, with its versions, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ramayana"
+      },
+      {
+        "label": "Rama in Jainism, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rama_in_Jainism"
+      },
+      {
+        "label": "Dasaratha Jataka, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dasaratha_Jataka"
+      }
+    ]
+  },
+  {
+    "id": "bhagavad-gita",
+    "name": "Bhagavadgītā",
+    "native": "भगवद्गीता",
+    "kind": "text",
+    "realm": "katha",
+    "when": "Often put in the last two centuries BCE. Serious estimates run from the fifth century BCE to the first century CE or later",
+    "sutra": "A warrior sits down between two armies, and his charioteer talks him back up.",
+    "gloss": [
+      "The Bhagavadgītā is a conversation of eighteen chapters in the sixth book of the Mahābhārata. Arjuna has his chariot stopped between the armies, sees his teachers and cousins on the other side, and says he won’t fight. Kṛṣṇa, who is driving, answers him.",
+      "The best-known part of the answer is about work. Do what is yours to do and let go of the result. Kṛṣṇa also teaches the way of knowledge and the way of devotion, and late in the talk he shows himself as God.",
+      "The poem says Kṛṣṇa made the four varṇas by quality and work. It promises the highest goal to women, vaiśyas and śūdras too, in a verse that speaks of those born of sin. The commentary ascribed to Śaṅkara takes that phrase to mean them."
+    ],
+    "dispute": "Some scholars think the Gītā was a separate poem set into the epic. Others, van Buitenen among them, think it was composed for the place where it stands. Nothing we have settles it.",
+    "passage": {
+      "original": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
+      "translit": "karmaṇy evādhikāras te mā phaleṣu kadācana\nmā karma-phala-hetur bhūr mā te saṅgo 'stv akarmaṇi",
+      "english": "Your claim is to the action alone, never to its fruits. Do not act for the sake of the fruit, and do not cling to inaction.",
+      "translator": "ours",
+      "locus": "Bhagavadgītā 2.47",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhagavadgItA-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "The text with Śaṅkara’s commentary, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhagavadgItA-comm.htm"
+      },
+      {
+        "label": "Bhagavad Gītā, Internet Encyclopedia of Philosophy",
+        "url": "https://iep.utm.edu/bhagavad-gita/"
+      },
+      {
+        "label": "Bhagavad Gita, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita"
+      }
+    ]
+  },
+  {
+    "id": "draupadi-question",
+    "name": "Draupadī’s question",
+    "native": "द्रौपदीप्रश्नः",
+    "kind": "idea",
+    "realm": "katha",
+    "when": "Part of the second book of the Mahābhārata, so of the same uncertain age, roughly 400 BCE to 400 CE",
+    "sutra": "If he had already lost himself, what did he own to stake?",
+    "gloss": [
+      "Draupadī’s question is a point of law, put by a queen who has just been gambled away. Yudhiṣṭhira has lost his kingdom, his brothers, himself and then her. When a messenger comes to fetch her, she sends him back to ask which her husband lost first, himself or his wife.",
+      "She is dragged into the hall by the hair and asks it again. Bhīṣma, the eldest there, sees both sides. A man who owns nothing can’t stake what belongs to another. Yet wives are held to be under their husbands’ control. Dharma is subtle, he says, and he can’t decide.",
+      "One of the enemy’s own brothers, Vikarṇa, speaks up for her. No ruling comes. The old king offers her wishes, and she uses two of them to free her husbands."
+    ],
+    "passage": {
+      "original": "गच्छ त्वं कितवं गत्वा सभायां पृच्छ सूतज ।\nकिं नु पूर्वं पराजैषीरात्मानं मां नु भारत ॥",
+      "translit": "gaccha tvaṃ kitavaṃ gatvā sabhāyāṃ pṛccha sūtaja\nkiṃ nu pūrvaṃ parājaiṣīr ātmānaṃ māṃ nu bhārata",
+      "english": "Go to the gambler in the hall, charioteer’s son, and ask him: Which did you lose first, Bhārata, yourself or me?",
+      "translator": "ours",
+      "locus": "Mahābhārata 2.60.7, critical edition",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm"
+    },
+    "sources": [
+      {
+        "label": "Book 2 in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_02_u.htm"
+      },
+      {
+        "label": "Mahabharata, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahabharata"
+      }
+    ]
+  },
+  {
+    "id": "sulabha",
+    "name": "Sulabhā",
+    "native": "सुलभा",
+    "kind": "person",
+    "realm": "katha",
+    "when": "A figure in the twelfth book of the Mahābhārata, somewhere between 400 BCE and 400 CE",
+    "sutra": "The king says he is free, then asks whose wife she is.",
+    "gloss": [
+      "Sulabhā is a wandering ascetic who hears it said that King Janaka is free though still on his throne. She doubts it and goes to see. She enters his mind by yoga. The debate that follows happens inside one body.",
+      "Janaka boasts that a man who rubs his right arm with sandal paste and a man who cuts his left with an adze are the same to him. Then he scolds her. He wants to know whose she is, whether her husband is alive, and why she is mixing castes.",
+      "She first sets out what makes a good statement, then takes up his questions. A person is a heap of parts, changing every moment like a flame. A free man wouldn’t ask whose she is. As for his kingdom, at night he sleeps on half of one bed. He has no reply."
+    ],
+    "passage": {
+      "original": "आत्मन्येवात्मनात्मानं यथा त्वमनुपश्यसि ।\nएवमेवात्मनात्मानमन्यस्मिन्किं न पश्यसि ॥",
+      "translit": "ātmany evātmanātmānaṃ yathā tvam anupaśyasi\nevam evātmanātmānam anyasmin kiṃ na paśyasi",
+      "english": "You see the self, by the self, in yourself. Why do you not see the self, by the self, in the same way in another?",
+      "translator": "ours",
+      "locus": "Mahābhārata 12.308.126, critical edition",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_12_u.htm"
+    },
+    "sources": [
+      {
+        "label": "Book 12 in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_12_u.htm"
+      }
+    ]
+  },
+  {
+    "id": "puranas",
+    "name": "Purāṇas",
+    "native": "पुराणानि",
+    "kind": "text",
+    "realm": "katha",
+    "when": "Layered texts. Much of the material was in place by about 500 CE, and additions went on for another thousand years. No purāṇa can be dated as a whole",
+    "sutra": "Old stories kept in books that never stopped taking in new ones.",
+    "gloss": [
+      "The purāṇas, “old accounts”, are the large Sanskrit compendia where most Hindus’ gods have their life stories. Eighteen are called great. The lists don’t quite agree on which eighteen.",
+      "An old definition says a purāṇa covers five things: creation, re-creation after each dissolution, the lines of descent, the ages ruled by the fourteen Manus, and the histories of dynasties. Few readers would guess that from the books themselves, which also take in pilgrimage guides, gifts, fasts, temple building and medicine.",
+      "They were recited aloud and added to by the people who recited them. Ludo Rocher, who surveyed the whole literature, held that no date can be given for any one of them as a whole."
+    ],
+    "passage": {
+      "original": "सर्गश्च प्रतिसर्गश्च वंशो मन्वन्तराणि च ।\nसर्वेष्वेतेषु कथ्यन्ते वंशानुचरितं च यत् ॥",
+      "translit": "sargaś ca pratisargaś ca vaṃśo manvantarāṇi ca\nsarveṣv eteṣu kathyante vaṃśānucaritaṃ ca yat",
+      "english": "Creation and re-creation, descent and the ages of the Manus are told in all of these, and the deeds of the lineages too.",
+      "translator": "ours",
+      "locus": "Viṣṇu Purāṇa 3.6.24",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm"
+    },
+    "sources": [
+      {
+        "label": "Viṣṇu Purāṇa in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm"
+      },
+      {
+        "label": "Puranas, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Puranas"
+      }
+    ]
+  },
+  {
+    "id": "vishnu-purana",
+    "name": "Viṣṇu Purāṇa",
+    "native": "विष्णुपुराणम्",
+    "kind": "text",
+    "realm": "katha",
+    "when": "Wendy Doniger puts it at about 450 CE. Other proposals range widely",
+    "sutra": "It reports the Maurya kings as a prophecy, with their names already filled in.",
+    "gloss": [
+      "The Viṣṇu Purāṇa is one of the tidier purāṇas: six books, in which the sage Parāśara answers the questions of his pupil Maitreya. It keeps close to the five topics a purāṇa is meant to cover.",
+      "The second book measures the world, and the Meru model in this atlas is built from its figures. The mountain is 84,000 yojanas high and goes 16,000 down. It is 32,000 across at the top and half that at the foot.",
+      "Book 4 lists kings to come. It says that the brahmin Kauṭilya will uproot the Nandas and put Candragupta on the throne, and it goes on to Bindusāra and Aśoka. All of this had happened centuries earlier. Historians use such lists to work out when a passage was written."
+    ],
+    "passage": {
+      "original": "कौटिल्य एव चन्द्रगुप्तं राज्येऽभिषेक्ष्यति ।",
+      "translit": "kauṭilya eva candraguptaṃ rājye 'bhiṣekṣyati",
+      "english": "Kauṭilya himself will anoint Candragupta as king.",
+      "translator": "ours",
+      "locus": "Viṣṇu Purāṇa 4.24.6, in prose",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm"
+    },
+    "sources": [
+      {
+        "label": "The critical edition in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm"
+      },
+      {
+        "label": "Puranas, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Puranas"
+      }
+    ],
+    "world": "meru"
+  },
+  {
+    "id": "bhagavata-purana",
+    "name": "Bhāgavata Purāṇa",
+    "native": "भागवतपुराणम्",
+    "kind": "text",
+    "realm": "katha",
+    "when": "Many scholars favour the ninth or tenth century CE for its final form. Others argue for a much older core. Al-Bīrūnī knew of it by about 1030",
+    "sutra": "God steals butter, and the village women leave their cooking to find him.",
+    "gloss": [
+      "The Bhāgavata Purāṇa is a Sanskrit scripture of devotion to Viṣṇu, in twelve books. The tenth is the longest and the most loved. It tells of Kṛṣṇa’s birth, his childhood among cowherds, and the women who go out to him when they hear his flute.",
+      "In the seventh book a demon king asks his small son Prahlāda what he has learned at school. The boy answers with nine ways of loving Viṣṇu, the god his father hates.",
+      "The eleventh book says that in the present age Viṣṇu’s devotees will be numerous in the Tamil country, and names the rivers they drink from, the Kāverī among them. Poets in many languages worked from the tenth book."
+    ],
+    "dispute": "The Tamil verses and the poem’s emotional devotion, close to that of the Āḻvārs, lead many scholars to place its making in the south. Others find the case unproven, and point out that early southern theologians such as Rāmānuja never cite it.",
+    "passage": {
+      "original": "श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम् ।\nअर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम् ॥",
+      "translit": "śravaṇaṃ kīrtanaṃ viṣṇoḥ smaraṇaṃ pādasevanam\narcanaṃ vandanaṃ dāsyaṃ sakhyamātmanivedanam",
+      "english": "Hearing about Viṣṇu, singing of him, remembering him, tending his feet, worship, homage, service, friendship, and the giving of oneself.",
+      "translator": "ours",
+      "locus": "Bhāgavata Purāṇa 7.5.23",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm"
+    },
+    "sources": [
+      {
+        "label": "The text in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm"
+      },
+      {
+        "label": "Bhagavata Purana, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhagavata_Purana"
+      }
+    ]
+  },
+  {
+    "id": "devi-mahatmya",
+    "name": "Devīmāhātmya",
+    "native": "देवीमाहात्म्यम्",
+    "kind": "text",
+    "realm": "katha",
+    "when": "Usually placed between 400 and 600 CE. An inscription generally dated to 608 CE quotes it",
+    "sutra": "The gods’ anger ran together, and when it stood up it was a woman.",
+    "gloss": [
+      "The Devīmāhātmya is the text in which the Goddess is the highest power, in her own right. It fills thirteen chapters of the Mārkaṇḍeya Purāṇa.",
+      "The gods have been beaten by a buffalo demon. Light pours out of their furious faces and gathers into one blaze like a burning mountain. From Śiva’s light comes her face, from Viṣṇu’s her arms, from Yama’s her hair. She laughs, and goes to war.",
+      "Later another demon sneers that she wins with the help of other goddesses. She answers that she is alone in this world and there is no second. The others walk into her body and are gone. The text itself asks to be heard at the great autumn worship, and it still is, at Navarātri."
+    ],
+    "passage": {
+      "original": "या देवी सर्वभूतेषु क्षुधारूपेण संस्थिता ।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः ॥",
+      "translit": "yā devī sarvabhūteṣu kṣudhārūpeṇa saṃsthitā\nnamastasyai namastasyai namastasyai namo namaḥ",
+      "english": "The goddess who dwells in all beings in the form of hunger: homage to her, homage to her, homage to her, homage, homage.",
+      "translator": "ours",
+      "locus": "Mārkaṇḍeya Purāṇa 85.16",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mArkaNDeyapurANa1-93.htm"
+    },
+    "sources": [
+      {
+        "label": "Mārkaṇḍeya Purāṇa in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mArkaNDeyapurANa1-93.htm"
+      },
+      {
+        "label": "Devi Mahatmya, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Devi_Mahatmya"
+      }
+    ]
+  },
+  {
+    "id": "meru",
+    "name": "Meru",
+    "native": "मेरुः",
+    "kind": "place",
+    "realm": "katha",
+    "when": "In the epics, the purāṇas and Buddhist and Jain texts, from the last centuries BCE onward",
+    "sutra": "The purāṇas’ golden mountain is wider at the top than at the foot.",
+    "gloss": [
+      "Meru is the mountain at the middle of the world in Hindu, Buddhist and Jain accounts. The Viṣṇu Purāṇa makes it gold, 84,000 yojanas high, and broadest at the summit. It compares the earth to a lotus and Meru to the seed-cup at its centre.",
+      "In 499 CE the astronomer Āryabhaṭa kept the name and shrank the mountain. His Meru is one yojana high, round and made of jewels, and stands at the north pole. From there the gods see half the sky wheel round them. Those at the southern end see the other half, and each side is sure that the other is underneath.",
+      "Temple builders took the mountain up as well. The tower at Thanjavur was called the Meru of the south."
+    ],
+    "passage": {
+      "original": "जम्बूद्वीपः समस्तानामेतेषां मध्यसंस्थितः ।\nतस्यापि मेरुर्मैत्रेय मध्ये कनकपर्वतः ॥",
+      "translit": "jambūdvīpaḥ samastānām eteṣāṃ madhyasaṃsthitaḥ\ntasyāpi merur maitreya madhye kanakaparvataḥ",
+      "english": "Jambūdvīpa lies in the middle of all these, and in the middle of it, Maitreya, is Meru, the mountain of gold.",
+      "translator": "ours",
+      "locus": "Viṣṇu Purāṇa 2.2.7",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm"
+    },
+    "sources": [
+      {
+        "label": "Viṣṇu Purāṇa in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm"
+      },
+      {
+        "label": "Āryabhaṭīya in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya.htm"
+      }
+    ],
+    "world": "meru"
+  },
+  {
+    "id": "seven-dvipas",
+    "name": "The seven dvīpas",
+    "native": "सप्तद्वीपाः",
+    "kind": "idea",
+    "realm": "katha",
+    "when": "As told in the purāṇas, from about the fourth century CE onward. Part of the scheme is older",
+    "sutra": "Go past the salt sea and there is an ocean of sugarcane juice.",
+    "gloss": [
+      "The seven dvīpas are the continents of the purāṇas, laid out as rings. We live on the round one in the middle, Jambūdvīpa, 100,000 yojanas across. A salt sea of the same breadth goes round it. The next continent is twice as wide, its sea is of cane juice, and so on outward.",
+      "The other seas are of wine, ghee, curds, milk and fresh water. The Viṣṇu Purāṇa puts curds before milk. The Bhāgavata puts milk before curds. The doubling never changes, so the seventh continent is sixty-four times as broad as the first.",
+      "A passage in the Mahābhārata has another map, with four continents set around Meru: Bhadrāśva, Ketumāla, Jambūdvīpa and the land of the northern Kurus."
+    ],
+    "passage": {
+      "original": "एवं द्वीपाः समुद्रैस्तु सप्त सप्तभिरावृताः ।\nद्वीपश्चैव समुद्रश्च समानौ द्विगुणौ परौ ॥",
+      "translit": "evaṃ dvīpāḥ samudrais tu sapta saptabhir āvṛtāḥ\ndvīpaś caiva samudraś ca samānau dviguṇau parau",
+      "english": "So the seven continents are encircled by seven seas. A continent and its sea are equal, and the next pair is double.",
+      "translator": "ours",
+      "locus": "Viṣṇu Purāṇa 2.4.87",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm"
+    },
+    "sources": [
+      {
+        "label": "Viṣṇu Purāṇa in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm"
+      },
+      {
+        "label": "Bhāgavata Purāṇa in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm"
+      },
+      {
+        "label": "Mahābhārata, Book 6, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_06_u.htm"
+      }
+    ],
+    "world": "rings"
+  },
+  {
+    "id": "jain-loka",
+    "name": "The Jain universe",
+    "native": "लोकः",
+    "kind": "idea",
+    "realm": "katha",
+    "when": "Built up in Jain canonical and later texts over more than a thousand years, from the last centuries BCE",
+    "sutra": "The world is shaped like someone standing, legs apart, hands on hips.",
+    "gloss": [
+      "In Jain teaching the inhabited universe, the loka, is enormous and has an edge. Past it is empty space without end. Nobody made it, and it had no beginning.",
+      "The outline is often compared to a person standing with legs apart and hands on the waist. Hells fill the wide lower part and heavens the upper. We live at the narrow middle, on Jambūdvīpa, with Meru at its centre and rings of sea and land around it. Jain texts give Jambūdvīpa two suns and two moons, circling the mountain on opposite sides.",
+      "Two unseen media run all through the loka. One lets things move, as water lets a fish swim, and the other lets them rest. Freed souls rise to the very top and stay there."
+    ],
+    "sources": [
+      {
+        "label": "Jaina philosophy, Stanford Encyclopedia",
+        "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+      },
+      {
+        "label": "Jain cosmology, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jain_cosmology"
+      },
+      {
+        "label": "On the two suns and two moons, Jain eLibrary",
+        "url": "https://jainqq.org/booktext/Some_strange_notitions_in_Jaina_Cosmlogy/250316"
+      }
+    ]
+  },
+  {
+    "id": "jatakas",
+    "name": "Jātakas",
+    "native": "जातक",
+    "kind": "text",
+    "realm": "katha",
+    "when": "Many of the verses are old, perhaps from the last centuries BCE. The Pali prose around them took its present form by about 500 CE",
+    "sutra": "Before he was the Buddha he was a monkey, and a bridge.",
+    "gloss": [
+      "The Jātakas are stories of the Buddha’s earlier lives, as a king, a merchant or a deer. The Pali collection has 547. The verses belong to the Buddhist canon, and the prose that tells the story is counted as commentary.",
+      "In one he is a monkey king whose troop lives in a great mango tree by the Ganges. A human king wants the fruit and rings the tree with archers. The monkey king stretches his body across to the far side, and the rest run to safety over his back. The last to cross breaks it. The human king nurses him until he dies.",
+      "The scene is carved on a gateway at Sanchi and on the railing at Bharhut, where many panels have their titles cut beside them."
+    ],
+    "sources": [
+      {
+        "label": "Jataka tales, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jataka_tales"
+      },
+      {
+        "label": "Mahakapi Jataka, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahakapi_Jataka"
+      },
+      {
+        "label": "Bharhut, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bharhut"
+      }
+    ]
+  },
+  {
+    "id": "buddhacarita",
+    "name": "Buddhacarita",
+    "native": "बुद्धचरितम्",
+    "kind": "text",
+    "realm": "katha",
+    "when": "First or early second century CE, by the usual dating of its author, Aśvaghoṣa",
+    "sutra": "The prince sees an old man and asks his driver what has happened to him.",
+    "gloss": [
+      "The Buddhacarita is a life of the Buddha written as Sanskrit court poetry by the monk Aśvaghoṣa. It had twenty-eight cantos. Only about half survive in Sanskrit, and the rest is read through Chinese and Tibetan translations.",
+      "Its young prince has been kept from the sight of anything sad. Out driving, he sees white hair and a stick for the first time and can’t tell whether this is an accident or the man’s nature. The driver says it is old age, and that it will come to him too.",
+      "In canto 12 the prince, now a wanderer, studies with Arāḍa, who teaches an early form of Sāṃkhya. He objects that a soul which still knows things still has something to be tied to. He finds the teaching incomplete and leaves."
+    ],
+    "passage": {
+      "original": "क एष भोः सूत नरोऽभ्युपेतः केशैः सितैर्यष्टिविषक्तहस्तः ।\nभ्रूसंवृताक्षः शिथिलानताङ्गः किं विक्रियैषा प्रकृतिर्यदृच्छा ॥",
+      "translit": "ka eṣa bhoḥ sūta naro 'bhyupetaḥ keśaiḥ sitair yaṣṭiviṣaktahastaḥ\nbhrūsaṃvṛtākṣaḥ śithilānatāṅgaḥ kiṃ vikriyaiṣā prakṛtir yadṛcchā",
+      "english": "Driver, who is this man who has come up, white-haired, his hand clamped on a stick, his eyes hidden by his brows, his limbs slack and bent? Is this a change in him, or his nature, or chance?",
+      "translator": "ours",
+      "locus": "Buddhacarita 3.28",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_azvaghoSa-buddhacarita.htm"
+    },
+    "sources": [
+      {
+        "label": "The poem in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_azvaghoSa-buddhacarita.htm"
+      },
+      {
+        "label": "Buddhacharita, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Buddhacharita"
+      }
+    ]
+  },
+  {
+    "id": "kalidasa",
+    "name": "Kālidāsa",
+    "native": "कालिदासः",
+    "kind": "person",
+    "realm": "katha",
+    "when": "Probably the fourth or fifth century CE. An inscription of about 473 seems to imitate him, and one of 634 names him",
+    "sutra": "He gives a cloud directions across India, and a message for someone’s wife.",
+    "gloss": [
+      "Kālidāsa wrote three plays, two long narrative poems and the Meghadūta, “The Cloud Messenger”. Nothing reliable is known about his life.",
+      "In the Meghadūta a yakṣa, a minor spirit, has been banished far from his wife. As the rains begin he speaks to a passing cloud and tells it the way to her. The poet stops to admit that this is absurd. A cloud is smoke, light, water and wind, and can’t carry a letter. People in love, he says, don’t notice the difference.",
+      "His play about Śakuntalā turns on a lost ring, without which the king can’t remember that he married her. William Jones published it in English in 1789. A German version followed in 1791, and Goethe wrote a poem in praise of it."
+    ],
+    "passage": {
+      "original": "धूमज्योतिःसलिलमरुतां संनिपातः क्व मेघः संदेशार्थाः क्व पटुकरणैः प्राणिभिः प्रापणीयाः ।\nइत्यौत्सुक्यादपरिगणयन्गुह्यकस्तं ययाचे कामार्ता हि प्रकृतिकृपणाश्चेतनाचेतनेषु ॥",
+      "translit": "dhūmajyotiḥsalilamarutāṃ saṃnipātaḥ kva meghaḥ saṃdeśārthāḥ kva paṭukaraṇaiḥ prāṇibhiḥ prāpaṇīyāḥ\nity autsukyād aparigaṇayan guhyakas taṃ yayāce kāmārtā hi prakṛtikṛpaṇāś cetanācetaneṣu",
+      "english": "What has a cloud, a meeting of smoke, light, water and wind, to do with messages, which need living beings with able senses to carry them? In his longing the yakṣa never weighed this, and begged it. Those sick with love are by nature helpless before the sentient and the insentient alike.",
+      "translator": "ours",
+      "locus": "Meghadūta 5",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-meghadUta.htm"
+    },
+    "sources": [
+      {
+        "label": "Meghadūta in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-meghadUta.htm"
+      },
+      {
+        "label": "Kalidasa, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kalidasa"
+      },
+      {
+        "label": "Shakuntala, the play, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shakuntala_(play)"
+      }
+    ]
+  },
+  {
+    "id": "panchatantra",
+    "name": "Pañcatantra",
+    "native": "पञ्चतन्त्रम्",
+    "kind": "text",
+    "realm": "katha",
+    "when": "About 300 CE, which Patrick Olivelle calls an educated guess. It was put into Middle Persian in the sixth century",
+    "sutra": "Six months to teach three stupid princes, with a lion, a jackal and some crows.",
+    "gloss": [
+      "The Pañcatantra is a book of animal stories about how power works. A king has three sons who will not learn. An old brahmin, Viṣṇuśarman, refuses payment and gives his word: if they don’t know statecraft in six months, he will give up his name.",
+      "He writes five books for them, on splitting allies, winning friends, war between crows and owls, losing what you have, and acting in haste. In the first a jackal talks a lion into killing his best friend, a bull. The jackal does well out of it.",
+      "A Persian version was made in the sixth century, an Arabic one around 750, and from that came most of the older European ones. In Arabic it is called Kalīla wa-Dimna, after the two jackals."
+    ],
+    "passage": {
+      "original": "अजातमृतमूर्खेभ्यो मृताजातौ सुतौ वरम् ।\nयतस्तौ स्वल्पदुःखाय यावज्जीवं जडो दहेत् ॥",
+      "translit": "ajāta-mṛta-mūrkhebhyo mṛtājātau sutau varam\nyatas tau svalpa-duḥkhāya yāvaj-jīvaṃ jaḍo dahet",
+      "english": "Of sons unborn, dead or foolish, better the dead and the unborn. They bring a little grief, but a dolt burns you as long as you live.",
+      "translator": "ours",
+      "locus": "Pañcatantra, opening, verse 3",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNuzarman-paJcatantra.htm"
+    },
+    "sources": [
+      {
+        "label": "The text in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNuzarman-paJcatantra.htm"
+      },
+      {
+        "label": "Panchatantra, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Panchatantra"
+      }
+    ]
+  },
+  {
+    "id": "natyashastra",
+    "name": "Nāṭyaśāstra",
+    "native": "नाट्यशास्त्रम्",
+    "kind": "text",
+    "realm": "kala",
+    "when": "Usually put between 200 BCE and 200 CE, with wider guesses on both sides. Probably the work of many hands",
+    "sutra": "The gods wanted a toy to look at and listen to, and were given theatre.",
+    "gloss": [
+      "The Nāṭyaśāstra is the oldest surviving Indian handbook of theatre. Its thirty-six chapters go under the name of Bharata and cover the playhouse, gesture, gait, verse, costume, make-up and music.",
+      "It begins with a story. Indra and the gods ask Brahmā for something to play with that can be both seen and heard. They add that the Vedas may not be recited in the hearing of śūdras, so let there be a fifth one, open to every class. Brahmā takes speech from the Ṛgveda, song from the Sāmaveda, acting from the Yajurveda and emotion from the Atharvaveda.",
+      "Dancers still work from its fourth chapter. Its account of rasa, the flavour of a play, set critics arguing for centuries."
+    ],
+    "passage": {
+      "original": "न वेदव्यवहारोऽयं संश्राव्यः शूद्रजातिषु ।\nतस्मात्सृजापरं वेदं पञ्चमं सार्ववर्णिकम् ॥",
+      "translit": "na vedavyavahāro 'yaṃ saṃśrāvyaḥ śūdrajātiṣu\ntasmātsṛjāparaṃ vedaṃ pañcamaṃ sārvavarṇikam",
+      "english": "This use of the Vedas may not be heard among those born śūdra. So create another Veda, a fifth, for all the varṇas.",
+      "translator": "ours",
+      "locus": "Nāṭyaśāstra 1.12",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bharata-nATyazAstra-1-1618-303335-37.htm"
+    },
+    "sources": [
+      {
+        "label": "The text in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bharata-nATyazAstra-1-1618-303335-37.htm"
+      },
+      {
+        "label": "Natya Shastra, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Natya_Shastra"
+      }
+    ]
+  },
+  {
+    "id": "rasa",
+    "name": "Rasa",
+    "native": "रसः",
+    "kind": "idea",
+    "realm": "kala",
+    "when": "First set out in the Nāṭyaśāstra, about the turn of the era, and rebuilt by critics in Kashmir between the ninth and eleventh centuries CE",
+    "sutra": "The actor cooks the feeling, and the audience does the tasting.",
+    "gloss": [
+      "Rasa means juice or flavour, and in the theatre it is what an audience tastes when a play works. The Nāṭyaśāstra explains it by a meal. Spices, herbs and other things go into a dish, and someone who knows food enjoys a flavour that none of them has alone. In a play the ingredients are causes, visible reactions and passing moods.",
+      "Bharata counts eight: love, laughter, grief, fury, courage, fear, disgust and wonder. Some copies add a ninth, peace, which the printed edition puts in brackets. Critics argued over it for centuries.",
+      "They argued even more about his one-line recipe, which never says where the rasa is. It might be in the character, the actor or the person watching."
+    ],
+    "passage": {
+      "original": "तत्र विभावानुभावव्यभिचारिसंयोगाद्रसनिष्पत्तिः ।",
+      "translit": "tatra vibhāvānubhāvavyabhicārisaṃyogādrasaniṣpattiḥ",
+      "english": "There, rasa comes about from the joining of causes, reactions and passing states.",
+      "translator": "ours",
+      "locus": "Nāṭyaśāstra 6, prose after verse 31",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bharata-nATyazAstra-1-1618-303335-37.htm"
+    },
+    "sources": [
+      {
+        "label": "Nāṭyaśāstra in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bharata-nATyazAstra-1-1618-303335-37.htm"
+      },
+      {
+        "label": "Rasa, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rasa_(aesthetics)"
+      },
+      {
+        "label": "Shanta rasa, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shanta_Rasa"
+      }
+    ]
+  },
+  {
+    "id": "karanas",
+    "name": "The 108 karaṇas",
+    "native": "करणानि",
+    "kind": "practice",
+    "realm": "kala",
+    "when": "Listed in the Nāṭyaśāstra, about the turn of the era, and carved in Tamil temples from the eleventh century CE",
+    "sutra": "A hundred and eight ways for a hand and a foot to agree.",
+    "gloss": [
+      "A karaṇa is a unit of dance in which hands and feet move together. The sculptures freeze it at one instant, so it is easily taken for a pose. The Nāṭyaśāstra treats it as movement and describes where it begins and what the wrists, chest, hips and feet do.",
+      "Its fourth chapter names 108, from Talapuṣpapuṭa, in which the cupped hands hold flowers at the left side, to Gaṅgāvataraṇa, the descent of the Ganges. Strung together they make longer sequences called aṅgahāras.",
+      "At Thanjavur, eighty-one of them are carved along the corridor wall above the sanctum. Dancers have used such carvings to try to put movement back into the verses. Some scholars doubt it can be done with certainty."
+    ],
+    "passage": {
+      "original": "हस्तपादसमायोगो नृत्यस्य करणं भवेत् ।",
+      "translit": "hastapādasamāyogo nṛtyasya karaṇaṃ bhavet",
+      "english": "The joining of hand and foot in dance is a karaṇa.",
+      "translator": "ours",
+      "locus": "Nāṭyaśāstra 4.30, second half",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bharata-nATyazAstra-1-1618-303335-37.htm"
+    },
+    "sources": [
+      {
+        "label": "Nāṭyaśāstra in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bharata-nATyazAstra-1-1618-303335-37.htm"
+      },
+      {
+        "label": "Karaṇas in Tamil temples, Asianart",
+        "url": "https://asianart.com/articles/karanas/index.html"
+      },
+      {
+        "label": "Brihadisvara Temple, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur"
+      }
+    ]
+  },
+  {
+    "id": "svara-shruti",
+    "name": "Svara and śruti",
+    "native": "स्वरश्रुती",
+    "kind": "idea",
+    "realm": "kala",
+    "when": "Set out in the Nāṭyaśāstra, about the turn of the era. The surviving text was revised later",
+    "sutra": "Seven notes stand on twenty-two steps, unevenly, and the ear does the measuring.",
+    "gloss": [
+      "Svaras are the seven notes of the scale, sa ri ga ma pa dha ni. Śrutis are the smaller steps between them, twenty-two to the octave. In Bharata’s basic scale the notes take four, three, two, four, four, three and two steps.",
+      "To show that the steps can be heard, he takes two vīṇās tuned alike. One is left alone. The other is lowered a step at a time, four times. From the second lowering on, different notes on the two instruments fall together. He gives no ratios.",
+      "Some notes sit in between, and for these he turns to the weather. There is a time of year when you shiver in the shade and sweat in the sun."
+    ],
+    "dispute": "Modern writers have worked out exact ratios for the twenty-two steps. Bharata’s text leaves them open, and each set depends on an added assumption. Whether performers today use twenty-two fixed steps is also doubted.",
+    "passage": {
+      "original": "छायासु भवति शीतं प्रस्वेदो भवति चातपस्थस्य ।\nन च नागतो वसन्तो न च निःशेषः शिशिरकालः ॥",
+      "translit": "chāyāsu bhavati śītaṃ prasvedo bhavati cātapasthasya\nna ca nāgato vasanto na ca niḥśeṣaḥ śiśirakālaḥ",
+      "english": "In the shade it is cold, and whoever stands in the sun sweats. Spring has not failed to come, and winter is not quite over.",
+      "translator": "ours",
+      "locus": "Nāṭyaśāstra 28.34",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bharata-nATyazAstra-1-1618-303335-37.htm"
+    },
+    "sources": [
+      {
+        "label": "Nāṭyaśāstra in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bharata-nATyazAstra-1-1618-303335-37.htm"
+      },
+      {
+        "label": "The two-vīṇā experiment, Bol Processor",
+        "url": "https://bolprocessor.org/two-vina-experiment/"
+      }
+    ]
+  },
+  {
+    "id": "raga",
+    "name": "Rāga",
+    "native": "रागः",
+    "kind": "idea",
+    "realm": "kala",
+    "when": "The first surviving text to discuss it directly is Mataṅga’s Bṛhaddeśī, from between the sixth and ninth centuries CE",
+    "sutra": "Two rāgas can share every note and still be strangers.",
+    "gloss": [
+      "A rāga is a way of moving through a set of notes. It says which notes to lean on, how to climb and how to come down, which phrases give it away. It leaves the tune to the musician. Several rāgas can use the same scale and sound nothing alike.",
+      "The word means colouring or dyeing. Mataṅga, whose Bṛhaddeśī is the first book we have that deals with rāga directly, defines it by its effect: it is made of notes and graces, and it pleases people.",
+      "By the thirteenth century the Saṅgītaratnākara could describe 253 of them and give some their hours of the day. Rāgas change with those who sing them. A modern one with an old name may have little of the old sound."
+    ],
+    "sources": [
+      {
+        "label": "Raga, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raga"
+      },
+      {
+        "label": "Brihaddeshi, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brihaddeshi"
+      },
+      {
+        "label": "Sangita Ratnakara, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sangita_Ratnakara"
+      },
+      {
+        "label": "On rāgas and their hours, Mukund Lath, Sahapedia",
+        "url": "https://www.sahapedia.org/sites/default/files/An%20Enquiry%20into%20the%20Raga-Time%20Association%20-%20Mukund%20Lath.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sangitaratnakara",
+    "name": "Saṅgītaratnākara",
+    "native": "सङ्गीतरत्नाकरः",
+    "kind": "text",
+    "realm": "kala",
+    "when": "Written between 1210 and 1247 CE, in the reign of the Yādava king Siṃhaṇa",
+    "sutra": "An accountant at Devagiri audited the whole of music in seven chapters.",
+    "gloss": [
+      "The Saṅgītaratnākara, “Mine of the Jewels of Music”, is a thirteenth-century Sanskrit treatise that both the northern and the southern traditions look back to. Its author, Śārṅgadeva, kept accounts for the Yādava court at Devagiri in the Deccan. His family had come south from Kashmir.",
+      "He works like a man used to ledgers. One chapter goes to notes and how the body makes them, one to rāgas, of which he describes 253. The rest take performers and their faults, composed songs, tāla or rhythmic cycles, instruments, and dance. He lists 120 tālas from regional practice beside the older ones.",
+      "Two long commentaries followed, by Siṃhabhūpāla in the fourteenth century and Kallinātha in the fifteenth."
+    ],
+    "sources": [
+      {
+        "label": "Sangita Ratnakara, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sangita_Ratnakara"
+      }
+    ]
+  },
+  {
+    "id": "dhvani",
+    "name": "Dhvani",
+    "native": "ध्वनिः",
+    "kind": "idea",
+    "realm": "kala",
+    "when": "Set out by Ānandavardhana in the Dhvanyāloka, Kashmir, ninth century CE",
+    "sutra": "She tells the holy man the path is safe, and he understands he should never come back.",
+    "gloss": [
+      "Dhvani, literally “sound”, is Ānandavardhana’s name for what a poem suggests. Words have a plain meaning and sometimes a figurative one. He argues for a third power, and says the best poetry lives by it.",
+      "His first example is a Prakrit verse. A woman tells a pious man that he can now walk by the river without fear, because the dog that bothered him is dead. A lion killed it, the proud one that lives in the thicket there. She has said “go freely” and meant “keep away”. Commentators explain that she meets her lover in that thicket.",
+      "Rasa, the flavour of a work, can only reach us like this. Naming an emotion doesn’t produce it. Later critics tried to reduce suggestion to inference or to figurative meaning."
+    ],
+    "passage": {
+      "original": "प्रतीयमानं पुनरन्यदेव वस्त्वस्ति वाणीषु महाकवीनाम् ।\nयत्तत्प्रसिद्धावयवातिरिक्तं विभाति लावण्यमिवाङ्गनासु ॥",
+      "translit": "pratīyamānaṃ punar anyad eva vastv asti vāṇīṣu mahā-kavīnām\nyat tat prasiddhāvayavātiriktaṃ vibhāti lāvaṇyam ivāṅganāsu",
+      "english": "But the suggested is something else again in the words of great poets. It shines out beyond the familiar parts, as loveliness does in women.",
+      "translator": "ours",
+      "locus": "Dhvanyāloka 1.4",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Anandavardhana-dhvanyAloka.htm"
+    },
+    "sources": [
+      {
+        "label": "Dhvanyāloka in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Anandavardhana-dhvanyAloka.htm"
+      },
+      {
+        "label": "Literal and nonliteral meaning, Stanford Encyclopedia",
+        "url": "https://plato.stanford.edu/entries/literal-nonliteral-india/"
+      }
+    ]
+  },
+  {
+    "id": "abhinavagupta",
+    "name": "Abhinavagupta",
+    "native": "अभिनवगुप्तः",
+    "kind": "person",
+    "realm": "kala",
+    "when": "Active in Kashmir about 975 to 1025 CE",
+    "sutra": "The grief on stage belongs to nobody, and that is why it can be enjoyed.",
+    "gloss": [
+      "Abhinavagupta was a Kashmiri philosopher, tantric teacher and critic. He studied with fifteen teachers or more, and is credited with over thirty-five works. His is the oldest commentary on the Nāṭyaśāstra to survive. We know the earlier ones mainly because he argues with them.",
+      "He took up an old puzzle, how anyone can enjoy watching sorrow. If the grief were mine I would suffer, and if it were a stranger’s I might not care. A play strips the feeling of owner, place and date. It wakes an emotion already in the spectator, now felt without the usual stake. That tasting is rasa.",
+      "He thought it came close to the experience of release. A Kashmiri legend says he walked into a cave with 1,200 disciples, reciting a hymn to Śiva, and none came out."
+    ],
+    "sources": [
+      {
+        "label": "Kashmiri Śaiva philosophy, Internet Encyclopedia of Philosophy",
+        "url": "https://iep.utm.edu/kashmiri/"
+      },
+      {
+        "label": "On the Abhinavabhāratī, INFLIBNET",
+        "url": "https://ebooks.inflibnet.ac.in/engp11/chapter/abhinavagupta-abhinavabharati/"
+      },
+      {
+        "label": "Abhinavagupta, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abhinavagupta"
+      }
+    ]
+  },
+  {
+    "id": "kavyadarsha",
+    "name": "Kāvyādarśa",
+    "native": "काव्यादर्शः",
+    "kind": "text",
+    "realm": "kala",
+    "when": "By Daṇḍin, seventh or eighth century CE, often put at about 700",
+    "sutra": "Use a word badly and it tells everyone you are a cow.",
+    "gloss": [
+      "The Kāvyādarśa, “Mirror of Poetry”, is Daṇḍin’s handbook for people who want to write well. It sorts poems into kinds, compares regional styles and works through the figures of speech one at a time.",
+      "He is good company. Speech well used is a cow that grants wishes, he says. The same speech badly used announces that the speaker is a cow. He gives Prakrit literature its place beside Sanskrit and calls the Prakrit of Mahārāṣṭra the finest.",
+      "The book travelled. It was reworked or translated in Kannada, Tamil, Sinhala, Pali and Tibetan. The ninth-century Kavirājamārga, the oldest surviving work of its kind in Kannada, leans on it in part."
+    ],
+    "passage": {
+      "original": "आदिराजयशोबिम्बमादर्शं प्राप्य वाङ्मयम् ।\nतेषामसंनिधानेऽपि न स्वयं पश्य नश्यति ॥",
+      "translit": "ādirājayaśobimbam ādarśaṃ prāpya vāṅmayam\nteṣām asaṃnidhāne 'pi na svayaṃ paśya naśyati",
+      "english": "The reflected fame of the first kings found a mirror made of words. Look: though they are gone, it does not perish.",
+      "translator": "ours",
+      "locus": "Kāvyādarśa 1.5",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_daNDin-kAvyAdarza-1-2.htm"
+    },
+    "sources": [
+      {
+        "label": "Chapters 1 and 2 in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_daNDin-kAvyAdarza-1-2.htm"
+      },
+      {
+        "label": "Kavyadarsha, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kavyadarsha"
+      },
+      {
+        "label": "Kavirajamarga, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kavirajamarga"
+      }
+    ]
+  },
+  {
+    "id": "vastushastra",
+    "name": "Vāstuśāstra",
+    "native": "वास्तुशास्त्रम्",
+    "kind": "practice",
+    "realm": "kala",
+    "when": "Varāhamihira’s chapter on it is from the sixth century CE. The southern manuals, such as the Mayamata, are hard to date",
+    "sutra": "Dig a hole, put the same earth back, and see if it fills.",
+    "gloss": [
+      "Vāstuśāstra is the body of rules for choosing a site and laying out houses, towns and temples. The ground is drawn as a grid of 64 or 81 squares, and gods are assigned to them.",
+      "Varāhamihira’s chapter in the Bṛhatsaṃhitā gives sizes for the houses of kings, ministers and generals, and tests for soil. Refill a pit with its own earth. If some is left over, the ground is good. If it falls short, look elsewhere. He also assigns a soil colour to each varṇa: white for brahmins, then red, yellow, and black for śūdras. Having given several tests, he adds that the right place is the one where your mind is happy."
+    ],
+    "dispute": "The consultants who now sell luck and health by moving doors and beds belong to a modern revival. Scientists such as Jayant Narlikar call those claims pseudoscience. Architects who defend the old texts say most of them deal with space, light and proportion.",
+    "passage": {
+      "original": "एकाशीतिविभागे दश दश पूर्वोत्तरायता रेखाः ।\nअन्तस्त्रयोदश सुरा द्वात्रिंशद्बाह्यकोष्ठस्थाः ॥",
+      "translit": "ekāśītivibhāge daśa daśa pūrvottarāyatā rekhāḥ\nantas trayodaśa surā dvātriṃśad bāhyakoṣṭhasthāḥ",
+      "english": "For a division into eighty-one, draw ten lines to the east and ten to the north. Thirteen gods are inside, and thirty-two stand in the outer squares.",
+      "translator": "ours",
+      "locus": "Bṛhatsaṃhitā 52.42 in the e-text’s numbering, editor’s marks removed",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm"
+    },
+    "sources": [
+      {
+        "label": "Bṛhatsaṃhitā in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm"
+      },
+      {
+        "label": "Vastu shastra, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vastu_shastra"
+      }
+    ]
+  },
+  {
+    "id": "brihadishvara",
+    "name": "Bṛhadīśvara, Thanjavur",
+    "native": "தஞ்சைப் பெரிய கோயில்",
+    "kind": "place",
+    "realm": "kala",
+    "when": "Begun perhaps in 1003 or 1004 CE and consecrated in the king’s twenty-fifth year, 1009 or 1010",
+    "sutra": "Its stones list some four hundred temple women by name, with each one’s house number.",
+    "gloss": [
+      "Bṛhadīśvara is the great Śiva temple that the Cōḻa king Rājarāja I built at Thanjavur. He called it after himself, Rājarājēśvaram. Its tower of thirteen storeys rises about sixty metres over the sanctum, and inscriptions call it Dakṣiṇa Meru, the Meru of the south.",
+      "Its walls carry long accounts in Tamil. One, on the outside of the north enclosure, from the king’s twenty-ninth year, transfers some four hundred women from other temples to serve in this one. It gives each woman’s name, the temple she came from, her street and house number, and her pay: a share of land worth 100 kalam of paddy. After them come the dancing masters, drummers, lamp-lighters, washermen, tailors and accountants."
+    ],
+    "sources": [
+      {
+        "label": "Great Living Chola Temples, UNESCO",
+        "url": "https://whc.unesco.org/en/list/250/"
+      },
+      {
+        "label": "Inscription 66, South Indian Inscriptions",
+        "url": "https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_2/no_66_68_outside_of_north_enclosure.html"
+      },
+      {
+        "label": "Brihadisvara Temple, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur"
+      }
+    ]
+  },
+  {
+    "id": "ajanta",
+    "name": "Ajanta",
+    "native": "अजिंठा",
+    "kind": "place",
+    "realm": "kala",
+    "when": "Cut in two phases, the first in the second and first centuries BCE, the second in the fifth century CE and perhaps into the sixth",
+    "sutra": "Whole palaces, painted in rooms that daylight barely reaches.",
+    "gloss": [
+      "Ajanta is a row of Buddhist caves cut into a cliff above the Waghora river in Maharashtra. There are thirty. Five are worship halls with a stūpa at the far end, and the others are mostly monasteries, with cells round a central hall.",
+      "The painters covered the rock with plaster and worked on it dry. Many of the walls tell Jātakas, the Buddha’s earlier lives, and they are crowded with courts, elephants, musicians and trees. In the first phase the Buddha isn’t shown as a figure. By the second he is everywhere.",
+      "On 28 April 1819 a British officer out hunting was shown the caves by a local boy. He scratched his name, John Smith, and the date across a painted figure in Cave 10."
+    ],
+    "dispute": "Walter Spink argued that the whole second phase was cut and painted in about twenty years, 460 to 480 CE. Other scholars let it run into the middle of the sixth century, and the Archaeological Survey’s traditional dating is longer still.",
+    "sources": [
+      {
+        "label": "Ajanta Caves, UNESCO",
+        "url": "https://whc.unesco.org/en/list/242/"
+      },
+      {
+        "label": "Ajanta Caves, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+      }
+    ]
+  },
+  {
+    "id": "iron-pillar",
+    "name": "The Delhi iron pillar",
+    "native": "लौहस्तम्भः",
+    "kind": "place",
+    "realm": "kala",
+    "when": "About 400 CE, judged from the lettering, since the inscription has no date",
+    "sutra": "The film that guards it has grown a twentieth of a millimetre in sixteen centuries.",
+    "gloss": [
+      "The iron pillar in the Qutb complex at Delhi is over six tonnes of iron, hammer-welded from smaller lumps. It stands about six metres clear of the ground, with another metre or so below. It was put up as a standard for Viṣṇu on a hill somewhere else and brought to Delhi later. Its Sanskrit verses praise a king called Candra, usually taken to be Candragupta II.",
+      "People say it never rusts. It does, very slowly. The smelters used charcoal and no lime, which left a good deal of phosphorus in the iron. With Delhi’s cycle of wet and dry, that helps a thin protective film to form.",
+      "There is a dent four metres up where someone fired a cannon at it. The pillar stayed where it was."
+    ],
+    "sources": [
+      {
+        "label": "Iron pillar of Delhi, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"
+      }
+    ]
+  },
+  {
+    "id": "wootz",
+    "name": "Wootz steel",
+    "native": "ಉಕ್ಕು",
+    "kind": "practice",
+    "realm": "kala",
+    "when": "Made in southern India from the first millennium BCE, on present evidence, and still used for blades into the nineteenth century CE",
+    "sutra": "Seal iron and leaves in a clay pot, and keep the fire up all night.",
+    "gloss": [
+      "Wootz is crucible steel from southern India and Sri Lanka. Iron was shut in a small clay pot with something to give it carbon, often wood or leaves, and fired for up to a day. The iron took up carbon, melted, and cooled into a hard cake.",
+      "These cakes were an export. In the late 1600s tens of thousands went by ship from the Coromandel coast to Persia. Forged with care, the steel shows a watery pattern on the blade.",
+      "Samples reached London, where George Pearson published an analysis in 1795. Michael Faraday and the cutler James Stodart tried to copy it around 1820. They put its quality down to aluminium, which was a mistake, and went on to make other alloys of steel."
+    ],
+    "dispute": "The English word is usually traced to ukku, Kannada and Telugu for steel. Some derive it from the related Tamil urukku.",
+    "sources": [
+      {
+        "label": "Wootz: an advanced material, Srinivasan and Ranganathan",
+        "url": "https://www.tf.uni-kiel.de/matwis/amat/def_en/articles/wootz_advanced_material/wootz_steel.html"
+      },
+      {
+        "label": "Crucible steel in South India, UCL",
+        "url": "https://student-journals.ucl.ac.uk/pia/article/164/galley/241/view"
+      },
+      {
+        "label": "Wootz steel, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wootz_steel"
+      }
+    ]
+  },
+  {
+    "id": "rasashastra",
+    "name": "Rasaśāstra (alchemy)",
+    "native": "रसशास्त्रम्",
+    "kind": "practice",
+    "realm": "kala",
+    "when": "Its own literature begins about the tenth century CE. A medical work of the early ninth already treats mercury",
+    "sutra": "The alchemist makes mercury faint, then binds it, then kills it.",
+    "gloss": [
+      "Rasaśāstra is Indian alchemy, the science of mercury. Its first full treatise, the Rasahṛdayatantra, wants more from mercury than gold. It wants a body that doesn’t age, on the argument that release takes long practice and practice needs a body that lasts.",
+      "The metal is handled like a wild creature. The book names eighteen operations, beginning with sweating it, grinding it, making it swoon and raising it again. The last is eating it.",
+      "Parts of this passed into Āyurvedic medicine. Mercury and lead are poisons, and preparations sold today have made people ill. This entry is history. None of it should be tried."
+    ],
+    "passage": {
+      "original": "मूर्छित्वा हरति रुजं बन्धनमनुभूय मुक्तिदो भवति ।\nअमरीकरोति सुमृतः कोऽन्यः करुणाकरः सूतात् ॥",
+      "translit": "mūrchitvā harati rujaṃ bandhanamanubhūya muktido bhavati\namarīkaroti sumṛtaḥ ko 'nyaḥ karuṇākaraḥ sūtāt",
+      "english": "It faints, and takes away disease. It suffers bondage, and gives release. Well killed, it makes others deathless. What but mercury is so full of mercy?",
+      "translator": "ours",
+      "locus": "Rasahṛdayatantra 1.3",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_govindabhagavatpAda-rasahRdayatantra-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Rasahṛdayatantra in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_govindabhagavatpAda-rasahRdayatantra-comm.htm"
+      },
+      {
+        "label": "Rasa shastra, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rasa_shastra"
+      }
+    ]
+  },
+  {
+    "id": "metalwork",
+    "name": "Dhātuśāstra (mines and metals)",
+    "native": "धातुशास्त्रम्",
+    "kind": "practice",
+    "realm": "kala",
+    "when": "Iron was in use at sites in southern India by about 1000 BCE. The instructions here are from the Arthaśāstra, around the turn of the era",
+    "sutra": "To find an old mine, look for slag, broken crucibles, charcoal and ash.",
+    "gloss": [
+      "Dhātuśāstra is the knowledge of ores and metals. The Arthaśāstra, a manual of government, says the superintendent of mines must have it himself or work beside someone who does.",
+      "He is told what to look for. Old workings show by their waste. New ones show by the colour, weight, smell and taste of the ground. Heavier ore means more metal. For brittle metal there is a kitchen recipe: honey, liquorice, goat’s milk, oil, ghee, sugar and yeast with a plant called kandalī, applied three times. It promises to soften what has cracked in a hundred thousand places. Cow’s teeth and horn, powdered, make it hard again."
+    ],
+    "dispute": "Much earlier dates for iron have been announced, about 1800 BCE in the Ganges plain and the fourth millennium BCE at Sivagalai in Tamil Nadu. Archaeologists are still arguing about them.",
+    "sources": [
+      {
+        "label": "Arthaśāstra in Sanskrit, GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauTilya-arthazAstra.htm"
+      },
+      {
+        "label": "Iron Age in India, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iron_Age_in_India"
+      }
+    ]
+  }
+]

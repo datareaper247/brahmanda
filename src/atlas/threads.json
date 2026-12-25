@@ -1,0 +1,302 @@
+[
+  {
+    "id": "mouth-as-instrument",
+    "title": "The mouth as an instrument",
+    "question": "What did people find when they listened to how speech is made?",
+    "steps": [
+      {
+        "entry": "vedic-recitation",
+        "text": "A boy learns a line of the Veda from his teacher, then learns it again word by word, then in pairs that run forward, back and forward. If one syllable slips, the patterns stop agreeing. So every sound had to be known exactly."
+      },
+      {
+        "entry": "shiksha",
+        "text": "Knowing it exactly meant watching the mouth. The teachers of śikṣā sorted consonants by where the tongue touches, from the throat out to the lips: ka, ca, ṭa, ta, pa. That order is a map of the mouth, and it had other uses."
+      },
+      {
+        "entry": "shivasutras",
+        "text": "Pāṇini’s grammar needed a different order. Its sound list is fourteen short strings, each closed by a silent marker. Say one sound and one marker and you have named everything between them. The letter h had to be put in twice to make it work."
+      },
+      {
+        "entry": "ashtadhyayi",
+        "text": "With those names a rule can be two or three syllables long. Nearly four thousand rules build correct Sanskrit from roots and endings. The last says only “a a”. It tells you that the short a, treated as open for convenience, is really spoken closed."
+      },
+      {
+        "entry": "sphota",
+        "text": "The grammarians had taken speech to pieces, and Bhartṛhari asked how it goes back together. Sounds arrive one at a time and each dies before the next. Yet a sentence is understood whole. He called that whole the sphoṭa, and others said letters were enough."
+      },
+      {
+        "entry": "brahmi",
+        "text": "Letters by then were also marks on stone. Brāhmī is securely dated from the third century BCE, in Aśoka’s edicts. Later scripts of the family, from Tamil to Tibetan, still recite their consonants in the reciters’ order, from the throat to the lips."
+      },
+      {
+        "entry": "tolkappiyam",
+        "text": "In the south a Tamil grammarian followed the breath up from the navel and counted what it makes. He found thirty sounds, and three more that never stand alone. For the breath that stays inside the body, he says, ask the brāhmaṇas."
+      }
+    ]
+  },
+  {
+    "id": "altar-to-infinite",
+    "title": "From the altar to the infinite",
+    "question": "What kinds of measuring were done in India between the fire altar and the endless sum?",
+    "steps": [
+      {
+        "entry": "yajna",
+        "text": "These are eight stops, roughly in time order. Nobody handed a single torch from one to the next. The first is a fire on a brick altar, where several priests share the work and each brick and each hour is laid down in advance."
+      },
+      {
+        "entry": "shulbasutras",
+        "text": "To lay the bricks you need square corners, and the tools are a cord and pegs. The Śulbasūtras give the diagonal of a square as the side, plus a third, plus a quarter of that, less a thirty-fourth of the quarter. It is right to five decimal places."
+      },
+      {
+        "entry": "vedanga-jyotisha",
+        "text": "The hours needed a clock and the seasons a calendar. Lagadha’s short manual used a water clock and a cycle of five years. The daylight it allows for midsummer is half as long again as at midwinter, eighteen parts of thirty against twelve."
+      },
+      {
+        "entry": "nakshatras",
+        "text": "Its dates were told by the Moon, which passes a new group of stars each night. There were twenty-seven or twenty-eight of these. Astronomers cut the circle into twenty-seven equal arcs of thirteen degrees and twenty minutes and measured against those."
+      },
+      {
+        "entry": "sine",
+        "text": "Greek astronomy then brought tables of chords, and Indian astronomers halved them. Half a chord sits in a right-angled triangle, where it is easier to use. Āryabhaṭa’s list, from 499, has twenty-four values. In time the word jyā became, through Arabic, our sine."
+      },
+      {
+        "entry": "zero",
+        "text": "Such tables are long columns of figures written by place, and a column may be empty. A dot held it open. In 628 Brahmagupta gave the empty sign its own arithmetic, with rules for zero, for fortunes and for debts."
+      },
+      {
+        "entry": "madhava",
+        "text": "The next step here is more than seven centuries on, in Kerala. Mādhava is credited with writing the arc, and the sine itself, as a sum that never ends. None of his mathematics survives in his own words. We have it from pupils of his pupils, who name him."
+      },
+      {
+        "entry": "yuktibhasha",
+        "text": "One heir of that line, Jyeṣṭhadeva, gave the reasons about 1530, in Malayalam prose. A quarter of the circle over its diameter is one, less a third, plus a fifth, less a seventh. Stop wherever you like, and he shows what to add."
+      }
+    ]
+  },
+  {
+    "id": "anyone-in-there",
+    "title": "Is anyone in there?",
+    "question": "When you say “I”, is there something you are talking about?",
+    "steps": [
+      {
+        "entry": "atman-brahman",
+        "text": "A father tells his son to put salt in water and come back in the morning. The salt can’t be seen, but every sip tastes of it. The self is like that, says the Chāndogya Upaniṣad, and it is what the whole world is made of."
+      },
+      {
+        "entry": "anatman",
+        "text": "The Buddha’s followers looked for the salt. They went through body, feeling, perception, habits and awareness, and each turned out to be changing and outside anyone’s command. They found the parts and no owner. So critics asked who it is that gets reborn."
+      },
+      {
+        "entry": "nyaya",
+        "text": "The Naiyāyikas pressed the point with a plain case. I touch the thing I saw. Eyes can’t touch and skin can’t see, so someone must have done both. Wanting, disliking, trying, pleasure, pain and knowing are the signs by which that someone is inferred."
+      },
+      {
+        "entry": "lokayata",
+        "text": "Inference is just what the Lokāyatas distrusted. Mix flour, sugar and yeast and you get the power to make men drunk, which none of them had before. Mix the elements into a body and you get awareness. Burn the body, and that is that."
+      },
+      {
+        "entry": "samkhya",
+        "text": "Sāṃkhya gave the materialist nearly everything. Mind, ego and intellect all belong to nature. One thing is left over, a witness that does nothing at all. Nature is a dancer who has shown herself to the house, and then she stops."
+      },
+      {
+        "entry": "nagarjuna",
+        "text": "Nāgārjuna would not take either side. If the self were its parts it would come and go with them, he says, and if it were something else it would have none of their marks. The Buddhas taught a self, and no self, and also neither."
+      },
+      {
+        "entry": "kashmir-shaivism",
+        "text": "In Kashmir, Utpaladeva argued with the Buddhists and gave a different answer. The self is Śiva and is always in plain view. A girl in love with a man she knows only by report may have him standing beside her and feel nothing, until someone tells her who he is."
+      }
+    ]
+  },
+  {
+    "id": "she-asked",
+    "title": "She asked",
+    "question": "What happens in these texts when a woman puts the question?",
+    "steps": [
+      {
+        "entry": "gargi",
+        "text": "In King Janaka’s assembly Gārgī stands up and says she has two questions, like a fighter with two arrows in his hand. On what are sky and earth and all time woven? When Yājñavalkya answers, it is she who tells the other scholars that he has won."
+      },
+      {
+        "entry": "maitreyi",
+        "text": "The same Yājñavalkya, leaving home, offers to divide his property between his two wives. Maitreyī asks whether the whole earth, full of wealth, would make her immortal. He says no. Then what use is it to her, she says, and asks him what he knows."
+      },
+      {
+        "entry": "draupadi-question",
+        "text": "Draupadī has no such listener. Her husband has gambled her away, and she sends a question back to the hall. Whom did he lose first, himself or me? If he had already lost himself, what was left for him to stake? Old Bhīṣma says dharma is subtle, and cannot answer."
+      },
+      {
+        "entry": "sulabha",
+        "text": "Sulabhā picks her own hall. A wandering ascetic, she tests King Janaka’s claim to be free, and he complains that she is a woman, alone and out of place. If you see the self in yourself, she asks, why do you not see it in someone else?"
+      },
+      {
+        "entry": "therigatha",
+        "text": "The nun Somā hears the same complaint from Māra, under a tree at midday. No woman, he says, reaches that place with her two fingers’ worth of wit. She answers that when a mind is settled and seeing clearly, being a woman has nothing to do with it."
+      },
+      {
+        "entry": "avvaiyar",
+        "text": "Auvaiyār’s hall was an armoury. A rival chief showed her his weapons, oiled and garlanded. She was there as an envoy, so she admired them, and added that her own lord’s were away at the smith’s, broken from use."
+      },
+      {
+        "entry": "andal",
+        "text": "Āṇṭāḷ’s question was whom to marry, and she settled it herself. She would not live, she sang, if there was talk of giving her to a mortal. In the story she went to the temple at Śrīraṅgam dressed as a bride and was not seen again."
+      },
+      {
+        "entry": "akka-mahadevi",
+        "text": "Akka Mahādēvi had made the same choice when she came to Kalyāṇa, covered only by her hair. In a fifteenth-century telling Allama asks why, if she has given up shame, she covers herself at all. For your sake, she says, in case the sight should hurt you."
+      }
+    ]
+  },
+  {
+    "id": "who-may-listen",
+    "title": "Who may listen?",
+    "question": "Who was allowed to hear, and who said otherwise?",
+    "steps": [
+      {
+        "entry": "purusha-sukta",
+        "text": "A late hymn of the Ṛgveda tells how the gods cut up a cosmic man to make the world. The brāhmaṇa was his mouth, the ruler his arms, the commoner his thighs, and from his feet the śūdra was born. The mouth is what recites."
+      },
+      {
+        "entry": "varna",
+        "text": "From that verse four classes were read into the order of things. Āpastamba’s law book ranks them by birth. In the Mahābhārata the sage Bhṛgu is asked about it and says there is no difference between them. Both statements were copied and handed down."
+      },
+      {
+        "entry": "exclusion",
+        "text": "The law books went further. Gautama says that if a śūdra listens to the Veda his ears are to be filled with molten tin and lac. We don’t know that it was ever done. The rule was kept, and whole communities were later placed below even the śūdras."
+      },
+      {
+        "entry": "natyashastra",
+        "text": "The book on theatre knows about the shut door. Because the Vedas are not to be heard by śūdras, it says, the gods asked Brahmā for a fifth one that every class could see and hear. He took words, song, gesture and feeling, and made drama."
+      },
+      {
+        "entry": "vajrasuchi",
+        "text": "A Buddhist writer took the brāhmaṇas’ own books and argued from them. If birth from a brāhmaṇa mother is what counts, he says, look up the mothers of your sages. One, by the old stories, was a fisherman’s daughter. The author may be Aśvaghoṣa, though many doubt it."
+      },
+      {
+        "entry": "tirukkural",
+        "text": "In Tamil, Tiruvaḷḷuvar put it in one couplet. All that lives is alike in birth, he says, and what differs is the work done. Any child who learned the Kuṟaḷ learned that line. It opened no temple doors."
+      },
+      {
+        "entry": "chokhamela",
+        "text": "Cokhāmeḷā, a Mahār, sang to the god of Paṇḍharpūr from outside the temple. About 1338 a town wall fell on him as he worked on it. By tradition his bones were buried at the outer door, where everyone going in still passes them."
+      },
+      {
+        "entry": "annihilation-of-caste",
+        "text": "In 1936 B. R. Ambedkar, born a Mahār, was asked to speak in Lahore and then told he could not. The hosts had read the speech. It said that caste would last as long as the scriptures behind it were obeyed. He printed it at his own expense."
+      }
+    ]
+  },
+  {
+    "id": "tasting-a-feeling",
+    "title": "Tasting a feeling",
+    "question": "Why is it a pleasure to watch someone else’s grief?",
+    "steps": [
+      {
+        "entry": "natyashastra",
+        "text": "The Nāṭyaśāstra is a manual for putting on plays. Its thirty-six chapters cover the size of the hall, the paint on the faces, the movements of the eyebrows and the tuning of the vīṇā. All of it is for one purpose, which the sixth chapter names."
+      },
+      {
+        "entry": "rasa",
+        "text": "The purpose is rasa, juice or flavour. A cook mixes spices and sour things and someone at the table enjoys the taste. Actors mix causes, gestures and passing moods, and someone in the seats tastes love, grief, terror or laughter. Bharata lists eight flavours."
+      },
+      {
+        "entry": "svara-shruti",
+        "text": "Music feeds it too, and there the measuring gets fine. Bharata takes two vīṇās tuned alike and lowers one by the smallest step the ear can catch, then again, until its notes fall in with the other’s. He counts twenty-two steps to the octave."
+      },
+      {
+        "entry": "dhvani",
+        "text": "Poems have no vīṇā and no actors. In ninth-century Kashmir Ānandavardhana asked how they do it. A woman tells a holy man that he may walk by the river safely now, since a lion has killed the dog. What she means is keep away."
+      },
+      {
+        "entry": "abhinavagupta",
+        "text": "A century or so later Abhinavagupta turned from the poem to the person listening. My own grief hurts. On stage it belongs to nobody, neither the actor nor me, and so it can be tasted. He wrote this in the main surviving commentary on Bharata."
+      },
+      {
+        "entry": "karanas",
+        "text": "Feeling also has to be danced. Bharata’s fourth chapter describes 108 karaṇas, short phrases in which hand and foot move together. Words leave much of the movement to be guessed. A sculptor who wants to show one has to choose a single moment of it."
+      },
+      {
+        "entry": "brihadishvara",
+        "text": "At Thanjavur sculptors tried. Rājarāja’s great temple was consecrated about 1010, and in a passage round the sanctum, on the upper floor, a four-armed Śiva dances the karaṇas in Bharata’s order. Eighty-one are finished. After that the blocks are blank."
+      }
+    ]
+  },
+  {
+    "id": "rules-that-run",
+    "title": "Rules that run",
+    "question": "What can a rule do if you follow it without stopping to think?",
+    "steps": [
+      {
+        "entry": "ashtadhyayi",
+        "text": "Pāṇini’s grammar is meant to be run. You put in a root and an ending, and rules fire one after another until a word comes out. Two may claim the same spot, so there is a rule for that as well: the later one wins."
+      },
+      {
+        "entry": "pingala",
+        "text": "Piṅgala did for verse what Pāṇini did for words. A Sanskrit syllable is either light or heavy, and a metre is a string of them. In a few very short sūtras he sets out to list every string there could be."
+      },
+      {
+        "entry": "prastara",
+        "text": "The listing is called prastāra, the spreading out. Start with all heavy. Change the first heavy to light, copy what follows it, and fill in heavies before it. Go on until all are light. Three syllables give eight lines, and you can’t miss one."
+      },
+      {
+        "entry": "hemachandra",
+        "text": "Then someone counted by length, with a light syllable as one beat and a heavy as two. Every line ends in one or the other, so each total is the sum of the two before. About 1150 Hemacandra gives them: 1, 2, 3, 5, 8, 13."
+      },
+      {
+        "entry": "kuttaka",
+        "text": "Astronomers had rules of their own to run. They needed to know when two cycles of different length would next come round together. Āryabhaṭa divides one number by the other, then the divisor by the remainder, and keeps going until the numbers are small. It was called the pulveriser."
+      },
+      {
+        "entry": "chakravala",
+        "text": "The cyclic method also goes round until it stops. Asked for a square which, times 61 and plus one, is again a square, Bhāskara II ran it and got 226,153,980 for the smaller root. Fermat set the same problem to Europe in 1657."
+      },
+      {
+        "entry": "five-part-argument",
+        "text": "Debate got its own procedure. State the claim, give the reason, show a known case, apply it, conclude. There is fire on the hill, because there is smoke, as in a kitchen. Leave out the kitchen and your opponent may stop you there."
+      },
+      {
+        "entry": "infinite-series",
+        "text": "And some rules never stop. The Kerala astronomers knew that one, less a third, plus a fifth creeps towards its answer very slowly. So they worked out a correction to add when you give up. From a faster sum Mādhava got π right to eleven decimal places."
+      }
+    ]
+  },
+  {
+    "id": "how-it-reached-us",
+    "title": "How it reached us",
+    "question": "By whose hands did any of this come down?",
+    "steps": [
+      {
+        "entry": "vedic-recitation",
+        "text": "The oldest part came by mouth. Fathers and teachers gave the Veda to boys, who learned it in several interlocking orders so that a mistake would show. For most of three thousand years the text that mattered was the one in the head."
+      },
+      {
+        "entry": "ashoka-edicts",
+        "text": "Aśoka wanted to be read. In the third century BCE he had his words cut into rock from Afghanistan to Karnataka, in the languages people used. Later the script was forgotten, and for centuries nobody could say what the stones said, or whose they were."
+      },
+      {
+        "entry": "xuanzang",
+        "text": "Paper went further than stone. The monk Xuanzang left China in 629, studied at Nālandā and brought home 657 texts. He spent nearly twenty years, the rest of his life, translating. Some of the Indian originals are gone, and the Chinese is what we have."
+      },
+      {
+        "entry": "al-biruni",
+        "text": "Al-Bīrūnī came in the train of an army. Mahmud of Ghazni’s raids had wrecked the towns, and the scholars, he wrote, had fled where his hand could not reach. He learned Sanskrit anyway and set down what Hindus thought, in their own terms, before he judged."
+      },
+      {
+        "entry": "dara-shikoh",
+        "text": "Six centuries on, a Mughal prince sat with paṇḍits from Banaras and had some fifty upaniṣads put into Persian. Dārā Shukoh finished in 1657. Two years later his brother had him killed. A Latin version made from the Persian carried the upaniṣads to Europe."
+      },
+      {
+        "entry": "william-jones",
+        "text": "In Calcutta a British judge learned Sanskrit so that he need not trust his paṇḍits on Hindu law. In 1786 William Jones told a learned society that it was too like Greek and Latin for chance. All three, he thought, had sprung from one source, perhaps now lost."
+      },
+      {
+        "entry": "macaulay-minute",
+        "text": "The same government asked, in 1835, whether such learning deserved its money. Macaulay wrote that it did not. He admitted that he knew no Sanskrit and no Arabic, and said a single shelf of a good European library outweighed them both. English got the funds."
+      },
+      {
+        "entry": "critical-edition",
+        "text": "In 1919 scholars in Pune began comparing manuscripts of the Mahābhārata, more than twelve hundred of them, and finished in 1966. They printed what the oldest reachable text would bear. The famous scene in which Gaṇeśa writes the poem down is not in it. It is in the notes."
+      }
+    ]
+  }
+]

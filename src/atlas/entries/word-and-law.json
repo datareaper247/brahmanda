@@ -1,0 +1,1211 @@
+[
+  {
+    "id": "shiksha",
+    "name": "Śikṣā",
+    "native": "शिक्षा",
+    "kind": "practice",
+    "realm": "vak",
+    "when": "Named in the Taittirīya Upaniṣad, perhaps the sixth century BCE. The manuals that carry the name are mostly later and hard to date",
+    "sutra": "Say ka, then pa, and feel the sound move from throat to lips.",
+    "gloss": [
+      "Śikṣā is the study of how speech is made: which part of the mouth, how much breath, how long, at what pitch. It was the first training of anyone who had to recite the Veda without changing it.",
+      "Its teachers sorted the stops by the place where the mouth closes. The k-row comes first, at the back. Then the palate, the roof, the teeth and the lips. Each row has five sounds, always in the same order: unvoiced, unvoiced with breath, voiced, voiced with breath, nasal.",
+      "Children across India still learn their letters in that order."
+    ],
+    "passage": {
+      "original": "शीक्षां व्याख्यास्यामः । वर्णः स्वरः । मात्रा बलम् । साम सन्तानः । इत्युक्तः शीक्षाध्यायः",
+      "translit": "śīkṣāṃ vyākhyāsyāmaḥ / varṇaḥ svaraḥ / mātrā balam / sāma santānaḥ / ityuktaḥ śīkṣādhyāyaḥ",
+      "english": "We shall explain śikṣā: sound, pitch, length, force, evenness, joining. So the lesson on śikṣā has been told.",
+      "translator": "ours",
+      "locus": "Taittirīya Upaniṣad 1.2.1 (opening oṃ omitted)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_taittirIyopaniSad-zaMkarabhASya.htm"
+    },
+    "sources": [
+      {
+        "label": "Taittirīya Upaniṣad with Śaṅkara (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_taittirIyopaniSad-zaMkarabhASya.htm"
+      },
+      {
+        "label": "Wikipedia: Brāhmī script",
+        "url": "https://en.wikipedia.org/wiki/Brahmi_script"
+      },
+      {
+        "label": "Wikipedia: Shiksha",
+        "url": "https://en.wikipedia.org/wiki/Shiksha"
+      }
+    ],
+    "world": "sound"
+  },
+  {
+    "id": "nirukta",
+    "name": "Nirukta",
+    "native": "निरुक्तम्",
+    "kind": "text",
+    "realm": "vak",
+    "when": "Perhaps between the sixth and third centuries BCE",
+    "sutra": "If every runner earned the name, half the village would be called horse.",
+    "gloss": [
+      "Yāska’s Nirukta explains hard words in the Veda by looking for the verb inside each noun. No older Indian work on etymology survives.",
+      "He reports a quarrel. Śākaṭāyana said that all nouns come from verbs. Gārgya said that some don’t. Suppose aśva, horse, comes from a verb for covering the road. Then, says the objector, anyone who covers the road ought to be called aśva, and anything that pricks ought to be called tṛṇa, grass.",
+      "Yāska sides with Śākaṭāyana. We see, he answers, that of people who do the same work some get the name and some don’t. Many men cut wood. One is called the carpenter."
+    ],
+    "passage": {
+      "original": "तत्र नामान्याख्यातजानि इति शाकटायनो नैरुक्तसमयश्च",
+      "translit": "tatra nāmāny ākhyātajāni iti śākaṭāyano nairuktasamayaś ca",
+      "english": "On this, nouns are born from verbs: so says Śākaṭāyana, and so the etymologists agree.",
+      "translator": "ours",
+      "locus": "Nirukta 1.12 (dots between words removed)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yAska-nirukta.htm"
+    },
+    "sources": [
+      {
+        "label": "Yāska, Nirukta (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yAska-nirukta.htm"
+      },
+      {
+        "label": "Stanford Encyclopedia: Literal and nonliteral meaning in India",
+        "url": "https://plato.stanford.edu/entries/literal-nonliteral-india/"
+      }
+    ]
+  },
+  {
+    "id": "panini",
+    "name": "Pāṇini",
+    "native": "पाणिनिः",
+    "kind": "person",
+    "realm": "vak",
+    "when": "Not certain. Many recent scholars say the fourth century BCE. Others go back to the fifth or earlier",
+    "sutra": "A man from Śalātura worked out how his own language makes its words.",
+    "gloss": [
+      "Pāṇini made the grammar that fixed Sanskrit. Later inscriptions and a Chinese pilgrim connect him with Śalātura in Gandhāra, near the Indus in what is now Pakistan. Beyond that we know almost nothing about his life.",
+      "The grammar shows how he listened. He notes what easterners say and what northerners say. He names ten grammarians before him and records where they differ, so a rule may read “elision, according to Śākalya”. Their books are gone.",
+      "He also teaches how to form a word from yavana, the name for Ionians or Greeks. Someone in Gandhāra could have heard of them long before Alexander."
+    ],
+    "dispute": "Oskar von Hinüber and Harry Falk argue from the coins he mentions that he worked around 350 BCE or a little after. George Cardona thinks the evidence hardly allows a date later than the early to middle fourth century. Others, going by his language, prefer the sixth or fifth.",
+    "sources": [
+      {
+        "label": "Wikipedia: Pāṇini",
+        "url": "https://en.wikipedia.org/wiki/P%C4%81%E1%B9%87ini"
+      },
+      {
+        "label": "Pāṇini, Aṣṭādhyāyī (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+      },
+      {
+        "label": "MacTutor: Pāṇini",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Panini/"
+      }
+    ]
+  },
+  {
+    "id": "ashtadhyayi",
+    "name": "Aṣṭādhyāyī",
+    "native": "अष्टाध्यायी",
+    "kind": "text",
+    "realm": "vak",
+    "when": "With Pāṇini, somewhere in the fifth or fourth century BCE on most views",
+    "sutra": "Where i meets a vowel it becomes y, and one short rule says so.",
+    "gloss": [
+      "The Aṣṭādhyāyī, “eight chapters”, is Pāṇini’s grammar. Nearly four thousand rules, most of them a few syllables long, build Sanskrit words out of roots and endings.",
+      "Take rule 6.1.77, iko yaṇ aci. It says that i, u, ṛ and ḷ turn into y, v, r and l before a vowel. So dadhi atra, “curds here”, is spoken dadhy atra. A later rule, 6.1.101, covers the case where the two vowels are alike: they merge into one long vowel.",
+      "Two rules can both apply, so there are rules about rules. The last one of all is “a a”. For convenience the grammar had treated short a as an open sound like ā. Its final act is to put the real one back."
+    ],
+    "dispute": "Tradition reads rule 1.4.2 as saying that the rule placed later in the book wins. In 2022 Rishi Rajpopat argued that it means the rule acting on the later part of the word. Other specialists hold that Pāṇini meant it for one section only, and have not been persuaded.",
+    "passage": {
+      "original": "विप्रतिषेधे परं कार्यम्",
+      "translit": "vipratiṣedhe paraṃ kāryam",
+      "english": "When there is a conflict, the later is to be done.",
+      "translator": "ours",
+      "locus": "Aṣṭādhyāyī 1.4.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+    },
+    "sources": [
+      {
+        "label": "Pāṇini, Aṣṭādhyāyī (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+      },
+      {
+        "label": "Cambridge: Rishi Rajpopat on Pāṇini",
+        "url": "https://www.cam.ac.uk/stories/solving-grammars-greatest-puzzle"
+      },
+      {
+        "label": "Jan Houben’s reply, INDOLOGY list",
+        "url": "https://list.indology.info/pipermail/indology/attachments/20221218/bc473148/attachment.htm"
+      }
+    ]
+  },
+  {
+    "id": "shivasutras",
+    "name": "Śivasūtras (sound list)",
+    "native": "माहेश्वरसूत्राणि",
+    "kind": "text",
+    "realm": "vak",
+    "when": "As old as Pāṇini’s grammar in its present form, so perhaps the fifth or fourth century BCE",
+    "sutra": "Two sounds, aC, are enough to call every vowel by name.",
+    "gloss": [
+      "The Śivasūtras are fourteen short strings of sounds that stand at the head of Pāṇini’s grammar. Each string ends in a marker, a consonant that is there only as a label.",
+      "Name a sound and a later marker, and you have named everything between them. From a to the marker c is aC, all the vowels. From h to the final l is haL, all the consonants. A rule that needs “before any vowel” can say it in one syllable.",
+      "This is why the order looks strange beside the alphabet. Sounds that are treated alike in the rules have been put next to one another."
+    ],
+    "dispute": "A well-loved story says that Śiva beat the fourteen strings on his drum for Pāṇini. Patañjali discusses the list at length, around 150 BCE, and says nothing of a drum. He calls it the recital of sounds.",
+    "passage": {
+      "original": "अ इ उ ण् । ऋ ऌ क् । ए ओ ङ् । ऐ औ च्",
+      "translit": "a i u ṇ / ṛ ḷ k / e o ṅ / ai au c",
+      "english": "a, i, u, marker ṇ. ṛ, ḷ, marker k. e, o, marker ṅ. ai, au, marker c.",
+      "translator": "ours",
+      "locus": "Śivasūtras 1–4",
+      "url": "https://learnsanskrit.org/panini/shivasutras"
+    },
+    "sources": [
+      {
+        "label": "Learn Sanskrit: the Śivasūtras",
+        "url": "https://learnsanskrit.org/panini/shivasutras"
+      },
+      {
+        "label": "Patañjali, Mahābhāṣya (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-vyAkaraNamahAbhASya.htm"
+      }
+    ],
+    "world": "sound"
+  },
+  {
+    "id": "katyayana",
+    "name": "Kātyāyana",
+    "native": "कात्यायनः",
+    "kind": "person",
+    "realm": "vak",
+    "when": "About the third century BCE, after Pāṇini and before Patañjali",
+    "sutra": "People already know how to talk, he said, so what grammar adds is merit.",
+    "gloss": [
+      "Kātyāyana went through Pāṇini’s grammar rule by rule and asked of each one whether it was enough, or too much. His short notes are called vārttikas. We have them because Patañjali quoted them in order to argue with them.",
+      "The first vārttika asks what a grammar can do for people who speak already. Words, meanings and the tie between them are settled by use. Grammar only limits the choice, and the reward for speaking correctly is religious merit.",
+      "He explained the everyday languages around him as Sanskrit spoiled by low-born speakers who could not manage it. That judgement had a long life."
+    ],
+    "dispute": "A Śulbasūtra, a manual of altar geometry, also goes under the name Kātyāyana. Some accounts treat the two as one man. The shared name is weak evidence, and we keep them apart.",
+    "passage": {
+      "original": "सिद्धे शब्दार्थसम्बन्धे",
+      "translit": "siddhe śabdārthasambandhe",
+      "english": "The word, its meaning and the tie between them being settled.",
+      "translator": "ours",
+      "locus": "First vārttika, in Mahābhāṣya, Paspaśā",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-vyAkaraNamahAbhASya.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Language and testimony in India",
+        "url": "https://plato.stanford.edu/entries/language-india/"
+      },
+      {
+        "label": "Patañjali, Mahābhāṣya (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-vyAkaraNamahAbhASya.htm"
+      }
+    ]
+  },
+  {
+    "id": "mahabhashya",
+    "name": "Mahābhāṣya",
+    "native": "महाभाष्यम्",
+    "kind": "text",
+    "realm": "vak",
+    "when": "Around 150 BCE, one of the firmer dates in early Sanskrit",
+    "sutra": "You order a pot from the potter, but nobody orders words from a grammarian.",
+    "gloss": [
+      "Voices object, answer and change the subject all through the Mahābhāṣya, Patañjali’s “great commentary” on Pāṇini’s rules and Kātyāyana’s notes. It reads like a classroom.",
+      "It opens with the word “cow”. The thing with dewlap, tail, hump, hooves and horns can’t be the word, because that is a substance. Its movement is an action. Its white or brown is a quality. The word is what, once spoken, brings the animal to mind.",
+      "Then it asks what grammar is for. The first answer is to protect the Vedas. Someone who knows how sounds drop, appear and change will keep the text safe."
+    ],
+    "passage": {
+      "original": "अथ गौः इति अत्र कः शब्दः",
+      "translit": "atha gauḥ iti atra kaḥ śabdaḥ",
+      "english": "Now, in “cow”, which is the word?",
+      "translator": "ours",
+      "locus": "Mahābhāṣya, Paspaśā (Kielhorn I, 1)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-vyAkaraNamahAbhASya.htm"
+    },
+    "sources": [
+      {
+        "label": "Patañjali, Mahābhāṣya (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-vyAkaraNamahAbhASya.htm"
+      },
+      {
+        "label": "Stanford Encyclopedia: Language and testimony in India",
+        "url": "https://plato.stanford.edu/entries/language-india/"
+      }
+    ]
+  },
+  {
+    "id": "bhartrihari",
+    "name": "Bhartṛhari",
+    "native": "भर्तृहरिः",
+    "kind": "person",
+    "realm": "vak",
+    "when": "Fifth century CE, perhaps about 450 to 510",
+    "sutra": "Take the words away, he said, and the thought goes with them.",
+    "gloss": [
+      "Bhartṛhari was a grammarian who made grammar into philosophy. He argued that we never meet a bare thing first and name it afterwards. Whatever we notice, we notice as something, and words are already at work in that.",
+      "He distrusted cleverness that runs ahead of what has been handed down. A thinker who relies on inference alone is like a blind man running on rough ground, feeling his way with one hand.",
+      "His name reached China. The pilgrim Yijing wrote about him in the seventh century and took him for a Buddhist. He wrote as a follower of the Veda."
+    ],
+    "dispute": "Three hundred famous Sanskrit verses on conduct, love and renunciation carry the same name. In legend their poet swings between pleasure and the monastery. Whether he and the grammarian are one man has never been settled.",
+    "passage": {
+      "original": "हस्तस्पर्शादिवान्धेन विषमे पथि धावता । अनुमानप्रधानेन विनिपातो न दुर्लभः",
+      "translit": "hastasparśād ivāndhena viṣame pathi dhāvatā / anumānapradhānena vinipāto na durlabhaḥ",
+      "english": "For one who relies chiefly on inference a fall is not hard to come by, as for a blind man running on a rough path by the touch of his hand.",
+      "translator": "ours",
+      "locus": "Vākyapadīya 1.42 (GRETIL numbering)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhartRhari-vAkyapadIya.htm"
+    },
+    "sources": [
+      {
+        "label": "Internet Encyclopedia of Philosophy: Bhartrihari",
+        "url": "https://iep.utm.edu/bhartrihari/"
+      },
+      {
+        "label": "Bhartṛhari, Vākyapadīya (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhartRhari-vAkyapadIya.htm"
+      }
+    ]
+  },
+  {
+    "id": "vakyapadiya",
+    "name": "Vākyapadīya",
+    "native": "वाक्यपदीयम्",
+    "kind": "text",
+    "realm": "vak",
+    "when": "Fifth century CE",
+    "sutra": "Its first verse says the world unfolds out of the word.",
+    "gloss": [
+      "Bhartṛhari’s main work, the Vākyapadīya, “on sentence and word”, runs to three books of verse. It opens by naming brahman, the ultimate reality, as the word itself, without beginning or end, turning into the things of the world.",
+      "From that height it comes down to ordinary talk. It asks whether a hearer takes in letters, words or the whole sentence. The sentence, says Bhartṛhari. We take it whole, and afterwards cut it into words for the sake of teaching, much as a grammarian cuts a word into root and ending.",
+      "Mīmāṃsakas, Vedāntins and Buddhists all had to reply to it."
+    ],
+    "passage": {
+      "original": "न सोऽस्ति प्रत्ययो लोके यः शब्दानुगमादृते । अनुविद्धमिव ज्ञानं सर्वं शब्देन भासते",
+      "translit": "na so ’sti pratyayo loke yaḥ śabdānugamād ṛte / anuviddham iva jñānaṃ sarvaṃ śabdena bhāsate",
+      "english": "There is no awareness in the world without words following along with it. All knowing shines as if threaded through with the word.",
+      "translator": "ours",
+      "locus": "Vākyapadīya 1.131 (GRETIL numbering)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhartRhari-vAkyapadIya.htm"
+    },
+    "sources": [
+      {
+        "label": "Bhartṛhari, Vākyapadīya (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhartRhari-vAkyapadIya.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Bhartrihari",
+        "url": "https://iep.utm.edu/bhartrihari/"
+      }
+    ]
+  },
+  {
+    "id": "sphota",
+    "name": "Sphoṭa",
+    "native": "स्फोटः",
+    "kind": "idea",
+    "realm": "vak",
+    "when": "The word is in Patañjali, about 150 BCE. Bhartṛhari developed the idea in the fifth century CE",
+    "sutra": "By the time you hear the t of “cat”, the c is gone.",
+    "gloss": [
+      "Sphoṭa, “bursting open”, is the grammarians’ name for the word as a whole, apart from the string of noises that carries it. The noises vanish one by one. The meaning comes all at once.",
+      "Patañjali used the term for something smaller. One drumbeat carries twenty paces, another thirty, another forty, and the stroke is the same. A sound spoken fast or slowly is likewise one sound. Bhartṛhari went further and gave the sentence the same wholeness.",
+      "Kumārila, of the Mīmāṃsā school, thought this was one thing too many. The hearer remembers the earlier sounds when the last one arrives, and memory is enough."
+    ],
+    "passage": {
+      "original": "स्फोटः शब्दः ध्वनिः शब्दगुणः",
+      "translit": "sphoṭaḥ śabdaḥ dhvaniḥ śabdaguṇaḥ",
+      "english": "The sphoṭa is the word. The sound is a quality of the word.",
+      "translator": "ours",
+      "locus": "Mahābhāṣya on Pāṇini 1.1.70",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-vyAkaraNamahAbhASya.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Language and testimony in India",
+        "url": "https://plato.stanford.edu/entries/language-india/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Kumārila",
+        "url": "https://plato.stanford.edu/entries/kumaarila/"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Bhartrihari",
+        "url": "https://iep.utm.edu/bhartrihari/"
+      }
+    ]
+  },
+  {
+    "id": "pingala",
+    "name": "Piṅgala",
+    "native": "पिङ्गलः",
+    "kind": "person",
+    "realm": "vak",
+    "when": "About the third or second century BCE",
+    "sutra": "He asked how many rhythms a line could have, including those nobody had used.",
+    "gloss": [
+      "Piṅgala wrote the oldest surviving treatise on Sanskrit metre. Other teachers described the metres poets use. He also asked how many there could be.",
+      "Each syllable is light or heavy, so a line of six has sixty-four patterns. His rules find that number without listing them. Halve the length when it is even, take one away when it is odd, and so on down to nothing. Then go back up, squaring for every halving and doubling for every one removed. For six that is double, square, double, square: two, four, eight, sixty-four.",
+      "Tradition calls him Pāṇini’s younger brother, or Patañjali under another name. Nothing supports either."
+    ],
+    "sources": [
+      {
+        "label": "Amba Kulkarni on Piṅgala’s algorithms",
+        "url": "https://arxiv.org/pdf/math/0703658"
+      },
+      {
+        "label": "Wikipedia: Pingala",
+        "url": "https://en.wikipedia.org/wiki/Pingala"
+      }
+    ],
+    "world": "metre"
+  },
+  {
+    "id": "chandahshastra",
+    "name": "Chandaḥśāstra",
+    "native": "छन्दःशास्त्रम्",
+    "kind": "text",
+    "realm": "vak",
+    "when": "About the third or second century BCE. Usually read with Halāyudha’s commentary of the tenth century",
+    "sutra": "Eight chapters on metre, and the last one is mathematics.",
+    "gloss": [
+      "The Chandaḥśāstra is Piṅgala’s book on metre, counted as one of the six limbs of Vedic study. Most of it defines particular metres by their light and heavy syllables.",
+      "The eighth chapter ends with sixteen tiny sūtras on patterns in general. One says “two, heavy, light”. The next says “and mixed”. A teacher has to unpack that: write the two choices, then write them out again beside a heavy and again beside a light, and you have every pattern of two syllables.",
+      "So a good deal of what is said about Piṅgala comes from his commentators. The triangle of numbers known in Europe as Pascal’s is set out by Halāyudha, more than a thousand years after the sūtras."
+    ],
+    "sources": [
+      {
+        "label": "Amba Kulkarni on Piṅgala’s algorithms",
+        "url": "https://arxiv.org/pdf/math/0703658"
+      },
+      {
+        "label": "Wikipedia: Pingala",
+        "url": "https://en.wikipedia.org/wiki/Pingala"
+      },
+      {
+        "label": "Wikipedia: Halāyudha",
+        "url": "https://en.wikipedia.org/wiki/Halayudha"
+      }
+    ],
+    "world": "metre"
+  },
+  {
+    "id": "prastara",
+    "name": "Prastāra",
+    "native": "प्रस्तारः",
+    "kind": "practice",
+    "realm": "vak",
+    "when": "From Piṅgala, about the third or second century BCE. The clearest statements are medieval",
+    "sutra": "Under the first heavy write a light, copy the rest, and begin again.",
+    "gloss": [
+      "Prastāra, “spreading out”, is a rule for writing every pattern of light and heavy syllables, each one made from the line above.",
+      "Begin with all heavy, G G G. Under the first heavy write a light, and copy what stands to its right: L G G. Do it again. The first heavy is now second, so a light goes there, and the gap to its left is filled with a heavy: G L G. Then L L G. After eight lines all three are light and the rule stops by itself.",
+      "Companion rules find the pattern in any row, or the row of any pattern, without writing the list."
+    ],
+    "dispute": "The rows match counting in twos, read left to right, and this is often called the invention of binary numbers. Piṅgala was listing rhythms. He had rules for turning a row into its number and back, but no sums are done in rows.",
+    "passage": {
+      "original": "पादे सर्वगुरावाद्याल्लघुं न्यस्य गुरोरधः । यथोपरि तथा शेषं भूयः कुर्यादमुं विधिम्",
+      "translit": "pāde sarvagurāvādyāllaghuṃ nyasya guroradhaḥ / yathopari tathā śeṣaṃ bhūyaḥ kuryādamuṃ vidhim",
+      "english": "In a line all of heavies, set a light beneath the first heavy. Let the rest be as it is above. Then carry out this procedure again.",
+      "translator": "ours",
+      "locus": "Vṛttaratnākara 6.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kedArabhaTTa-vRttaratnAkara.htm"
+    },
+    "sources": [
+      {
+        "label": "Kedārabhaṭṭa, Vṛttaratnākara (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kedArabhaTTa-vRttaratnAkara.htm"
+      },
+      {
+        "label": "Amba Kulkarni on Piṅgala’s algorithms",
+        "url": "https://arxiv.org/pdf/math/0703658"
+      }
+    ],
+    "world": "metre"
+  },
+  {
+    "id": "hemachandra",
+    "name": "Hemacandra",
+    "native": "हेमचन्द्रः",
+    "kind": "person",
+    "realm": "vak",
+    "when": "1089 to 1173 CE",
+    "sutra": "Five ways to fill four beats, eight to fill five, and he gave the rule.",
+    "gloss": [
+      "Hemacandra was a Jain monk who advised two kings of Gujarat and wrote on almost everything: grammars of Sanskrit and Prakrit, logic, metre, an epic of Jain lives.",
+      "About 1150 he took up a poet’s question. A light syllable lasts one beat and a heavy one two. He wanted to know how many lines there are of each length. For four beats there are five. His rule is to add the last number and the one before it, and he lists 1, 2, 3, 5, 8, 13, 21, 34.",
+      "It works because a line must end in a light or a heavy. Take that away and you have a line one beat shorter, or two. Virahāṅka had given the rule some centuries earlier. Fibonacci wrote in 1202."
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: Hemchandra",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hemchandra/"
+      },
+      {
+        "label": "Parmanand Singh, Historia Mathematica 1985 (PDF)",
+        "url": "https://courses.cs.cornell.edu/cs2110/2017fa/L25-Fibonacci/Singh-so-called-Fibs.pdf"
+      }
+    ],
+    "world": "metre"
+  },
+  {
+    "id": "nyaya",
+    "name": "Nyāya",
+    "native": "न्यायः",
+    "kind": "school",
+    "realm": "vak",
+    "when": "Its sūtras are placed in the second or third century CE. The school is active into modern times",
+    "sutra": "The scale weighs the gold, and the gold can test the scale.",
+    "gloss": [
+      "Nyāya is the school of reasoning. It accepts four ways of coming to know something: perception, inference, comparison and the word of a reliable person. It holds that the world is there whether or not anyone is thinking about it.",
+      "An opponent asks how the ways of knowing are themselves known. If by another way of knowing, the chain never ends. The sūtras answer with things from a market and a house. A scale measures, and can also be checked. A lamp shows the room, and shows itself.",
+      "Later Nyāya authors used the same tools to argue for a self that lasts and for a God who made the world. Buddhists were their chief opponents for centuries."
+    ],
+    "sources": [
+      {
+        "label": "Internet Encyclopedia of Philosophy: Nyāya",
+        "url": "https://iep.utm.edu/nyaya/"
+      },
+      {
+        "label": "Nyāyasūtra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_gautama-nyAyasUtra.htm"
+      },
+      {
+        "label": "Stanford Encyclopedia: Epistemology in India",
+        "url": "https://plato.stanford.edu/entries/epistemology-india/"
+      }
+    ],
+    "world": "reason"
+  },
+  {
+    "id": "nyayasutra",
+    "name": "Nyāyasūtra",
+    "native": "न्यायसूत्रम्",
+    "kind": "text",
+    "realm": "vak",
+    "when": "Perhaps the second century CE, with the final form in the third",
+    "sutra": "It lists twenty-two ways to lose, and saying nothing is one of them.",
+    "gloss": [
+      "Five short books ascribed to Gautama, also called Akṣapāda, are the root text of the school of reasoning. The first sentence names sixteen topics, from the means of knowing to the grounds of defeat.",
+      "Many of them belong to the debating hall. There is honest discussion, there is arguing to win, and there is attacking without a position of one’s own. There is quibbling, where you seize on a meaning the speaker plainly didn’t intend.",
+      "There are also five kinds of false reason. One is the reason that wanders, present where the conclusion is true and also where it is false. Another needs proving as much as the thing it was brought in to prove."
+    ],
+    "passage": {
+      "original": "विप्रतिपत्तिः अप्रतिपत्तिः च निग्रहस्थानम्",
+      "translit": "vipratipattiḥ apratipattiḥ ca nigrahasthānam",
+      "english": "Misunderstanding and failing to understand are the grounds of defeat.",
+      "translator": "ours",
+      "locus": "Nyāyasūtra 1.2.19",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_gautama-nyAyasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Nyāyasūtra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_gautama-nyAyasUtra.htm"
+      },
+      {
+        "label": "Stanford Encyclopedia: Logic in India",
+        "url": "https://plato.stanford.edu/entries/logic-india/"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Nyāya",
+        "url": "https://iep.utm.edu/nyaya/"
+      }
+    ],
+    "world": "reason"
+  },
+  {
+    "id": "pramana",
+    "name": "Pramāṇa",
+    "native": "प्रमाणम्",
+    "kind": "idea",
+    "realm": "vak",
+    "when": "A shared subject for all the schools from the early centuries CE",
+    "sutra": "Devadatta is fat and never eats by day, so he dines at night.",
+    "gloss": [
+      "A pramāṇa is a means of knowing. Before two schools could argue about the soul or the Veda they had to agree on what would count as evidence, and they agreed on very little.",
+      "The Cārvākas, as their critics report them, accept perception alone. Buddhists after Dignāga add inference. Nyāya has four, with comparison and testimony. Kumārila’s Mīmāṃsā has six.",
+      "Fat Devadatta is an argument for the fifth, which is supposing what must be so for the facts to fit. Nyāya says he is an ordinary inference in disguise. The sixth is for absences. You look at the table and know that your cup isn’t on it. The schools argued for centuries over whether you see that, infer it, or know it in some other way."
+    ],
+    "passage": {
+      "original": "प्रत्यक्षानुमानोपमानशब्दाः प्रमाणानि",
+      "translit": "pratyakṣānumānopamānaśabdāḥ pramāṇāni",
+      "english": "The means of knowing are perception, inference, comparison and word.",
+      "translator": "ours",
+      "locus": "Nyāyasūtra 1.1.3",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_gautama-nyAyasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Epistemology in India",
+        "url": "https://plato.stanford.edu/entries/epistemology-india/"
+      },
+      {
+        "label": "Nyāyasūtra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_gautama-nyAyasUtra.htm"
+      },
+      {
+        "label": "Stanford Encyclopedia: Dharmakīrti",
+        "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+      }
+    ]
+  },
+  {
+    "id": "five-part-argument",
+    "name": "The five-part argument",
+    "native": "पञ्चावयववाक्यम्",
+    "kind": "idea",
+    "realm": "vak",
+    "when": "Set out in the Caraka Saṃhitā and the Nyāyasūtra in the early centuries CE",
+    "sutra": "Smoke on the hill, smoke in the kitchen, and so fire on the hill.",
+    "gloss": [
+      "This is the standard form of a public argument in India, in five steps: claim, reason, example, application, conclusion.",
+      "The hill has fire. Because it has smoke. Whatever has smoke has fire, like a kitchen. The hill is like that. So the hill has fire. Everything leans on the example, which has to be a case that both sides already accept.",
+      "The oldest worked specimen is in a medical book, the Caraka Saṃhitā, where doctors are taught to debate. It argues that the soul is eternal because nothing made it, like space. The Buddhist logicians later dropped the last two steps and asked for a stricter tie between reason and claim."
+    ],
+    "passage": {
+      "original": "प्रतिज्ञाहेतूदाहरणोपनयनिगमनानि अवयवाः",
+      "translit": "pratijñāhetūdāharaṇopanayanigamanāni avayavāḥ",
+      "english": "The parts are claim, reason, example, application and conclusion.",
+      "translator": "ours",
+      "locus": "Nyāyasūtra 1.1.32",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_gautama-nyAyasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Logic in India",
+        "url": "https://plato.stanford.edu/entries/logic-india/"
+      },
+      {
+        "label": "Nyāyasūtra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_gautama-nyAyasUtra.htm"
+      },
+      {
+        "label": "Stanford Encyclopedia: Analytic philosophy in early modern India",
+        "url": "https://plato.stanford.edu/entries/early-modern-india/"
+      }
+    ],
+    "world": "reason"
+  },
+  {
+    "id": "dignaga",
+    "name": "Dignāga",
+    "native": "दिग्नागः",
+    "kind": "person",
+    "realm": "vak",
+    "when": "About 480 to 540 CE",
+    "sutra": "He put every possible reason in a square of nine and kept two.",
+    "gloss": [
+      "Dignāga was the Buddhist who gave Indian logic its strict form. He allowed two sources of knowledge. Perception meets the single thing in front of you. Inference deals in general ideas.",
+      "A good reason, he said, has to pass three tests. It is found in the thing you are talking about. It is found in at least some similar cases. It is never found in a dissimilar one. Sound is impermanent because it is made by effort, like a pot, and unlike space.",
+      "He then laid out the ways a reason can fall across similar and dissimilar cases: in all, some or none of each. That makes nine boxes, called the wheel of reasons. Two hold. His main works are read today in Tibetan and Chinese translation."
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Logic in India",
+        "url": "https://plato.stanford.edu/entries/logic-india/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Dharmakīrti",
+        "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+      }
+    ]
+  },
+  {
+    "id": "dharmakirti",
+    "name": "Dharmakīrti",
+    "native": "धर्मकीर्तिः",
+    "kind": "person",
+    "realm": "vak",
+    "when": "Sixth or seventh century CE. Scholars differ by up to a century",
+    "sutra": "If it holds water, you really did see a jar.",
+    "gloss": [
+      "Knowledge, for the Buddhist philosopher Dharmakīrti, is awareness that doesn’t let you down when you act on it. You think you see a jar. Pour water in, and you will find out. He set this down in a long commentary on Dignāga.",
+      "Perception, he says, has no concepts in it and is free of error. He names what can spoil it: an eye disease, something whirled fast, the banks sliding past a moving boat, a disturbance in the body.",
+      "He ended that book by predicting that nobody would grasp it and that it would grow old unrecognised. Friends and opponents were still answering him centuries later, in India and even more in Tibet."
+    ],
+    "dispute": "Erich Frauwallner put him at 600 to 660. Helmut Krasser and others now argue for the middle of the sixth century. The question is open.",
+    "passage": {
+      "original": "तत्र प्रत्यक्षं कल्पनापोढमभ्रान्तम्",
+      "translit": "tatra pratyakṣaṃ kalpanāpoḍham abhrāntam",
+      "english": "Of these, perception is free of concepts and not mistaken.",
+      "translator": "ours",
+      "locus": "Nyāyabindu 1.4 (sandhi restored)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_dharmakIrti-nyAyabindu.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Dharmakīrti",
+        "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+      },
+      {
+        "label": "Dharmakīrti, Nyāyabindu (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_dharmakIrti-nyAyabindu.htm"
+      }
+    ]
+  },
+  {
+    "id": "apoha",
+    "name": "Apoha",
+    "native": "अपोहः",
+    "kind": "idea",
+    "realm": "vak",
+    "when": "Introduced by Dignāga in the early sixth century CE and argued over for as long as Buddhist philosophy lasted in India",
+    "sutra": "“Cow” means whatever is left when you set aside all that isn’t one.",
+    "gloss": [
+      "One word covers many things, and apoha, “exclusion”, is the Buddhist account of how it does so. Other schools said that every cow shares a real universal, cowness. The Buddhists said there are only particular animals, no two alike. The word works by shutting out everything else.",
+      "Kumārila thought this went in a circle. To shut out non-cows you must know what a non-cow is, and for that you must already know cows.",
+      "Dharmakīrti shifted the ground. Several different herbs bring down a fever, he said, though they share no common essence. Different animals can prompt the same judgement in us in the same way, and the word follows the judgement."
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Dharmakīrti",
+        "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+      }
+    ]
+  },
+  {
+    "id": "navya-nyaya",
+    "name": "Navya-Nyāya",
+    "native": "नव्यन्यायः",
+    "kind": "school",
+    "realm": "vak",
+    "when": "Takes shape in the eleventh and twelfth centuries CE and runs into the colonial period",
+    "sutra": "The monkey touches the tree at the branch and not at the root.",
+    "gloss": [
+      "Navya-Nyāya, “new reasoning”, is the late form of the Nyāya school. It built a technical Sanskrit in which a relation can be stated so exactly that two people can’t read it differently.",
+      "A monkey sits on a branch. The tree is in contact with the monkey. The roots are not, so the tree is also not in contact with the monkey. The new logicians remove the contradiction by saying exactly where each holds. Contact is in the tree as limited by the branch. Its absence is in the same tree as limited by the root.",
+      "Writers on law, poetics and grammar borrowed this language. By the seventeenth century it had grown so dense that teachers wrote beginners’ handbooks to it."
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Analytic philosophy in early modern India",
+        "url": "https://plato.stanford.edu/entries/early-modern-india/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Gaṅgeśa",
+        "url": "https://plato.stanford.edu/entries/gangesa/"
+      }
+    ]
+  },
+  {
+    "id": "gangesha",
+    "name": "Gaṅgeśa",
+    "native": "गङ्गेशः",
+    "kind": "person",
+    "realm": "vak",
+    "when": "First half of the fourteenth century CE",
+    "sutra": "He threw out more than twenty definitions of one word before he offered his own.",
+    "gloss": [
+      "Gaṅgeśa taught in Mithilā, in the north-east of India, and is known for one book, the Tattvacintāmaṇi, “jewel of reflection on the truth”. Its four parts take the four means of knowing in turn. Later Nyāya largely consists of commentary on it.",
+      "The word was vyāpti, the tie between smoke and fire that lets you infer one from the other. The obvious definition is that smoke never occurs where fire is absent. Now try it on “this can be named, because it can be known”. Everything can be named. There is no place where nameability is absent, so the definition has nothing to say about a perfectly good inference.",
+      "Family records in Mithilā give him a wife, three sons and a daughter. One son, Vardhamāna, became a philosopher too."
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Gaṅgeśa",
+        "url": "https://plato.stanford.edu/entries/gangesa/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Analytic philosophy in early modern India",
+        "url": "https://plato.stanford.edu/entries/early-modern-india/"
+      }
+    ]
+  },
+  {
+    "id": "dharma",
+    "name": "Dharma",
+    "native": "धर्मः",
+    "kind": "idea",
+    "realm": "dharma",
+    "when": "The word is Vedic. As the name for a whole way of living it grows from the last centuries BCE",
+    "sutra": "Right and wrong don’t walk about introducing themselves.",
+    "gloss": [
+      "Dharma can mean law, duty, custom, or simply what is right. Buddhists used the same word for what the Buddha taught. No single English word covers it.",
+      "The people who wrote rulebooks about it knew that it was hard to find. Āpastamba, one of the earliest, says that no god or ancestor comes to tell you which act is which. His test is a social one. What respectable people, the āryas, praise when it is done is dharma. What they blame is not.",
+      "That test leaves open who counts as respectable. His book has an answer to that too, and it ranks people by birth."
+    ],
+    "passage": {
+      "original": "न धर्माधर्मौ चरत आवं स्व इति",
+      "translit": "na dharmādharmau carata āvaṃ sva iti",
+      "english": "Dharma and adharma do not go about saying, “Here we are.”",
+      "translator": "ours",
+      "locus": "Āpastamba Dharmasūtra 1.7.20.6 (sandhi marks removed)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_ApastambadharmasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Āpastamba Dharmasūtra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_ApastambadharmasUtra.htm"
+      },
+      {
+        "label": "Wikipedia: Dharmaśāstra",
+        "url": "https://en.wikipedia.org/wiki/Dharma%C5%9B%C4%81stra"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Hindu philosophy",
+        "url": "https://iep.utm.edu/hindu-ph/"
+      }
+    ]
+  },
+  {
+    "id": "purusharthas",
+    "name": "The four aims of life",
+    "native": "पुरुषार्थाः",
+    "kind": "idea",
+    "realm": "dharma",
+    "when": "Three aims appear in the last centuries BCE. The fourth, release, joins the list later",
+    "sutra": "Right, wealth and pleasure, and none of them at the others’ cost.",
+    "gloss": [
+      "The puruṣārthas are the things a human life is for. The usual list has four. Dharma is right conduct, artha is wealth and power, kāma is pleasure and mokṣa is release from rebirth. Older texts speak of the first three.",
+      "The Kāmasūtra spreads them over a lifetime. Learning belongs to childhood, pleasure to youth, dharma and release to old age. Then it adds that life is uncertain, so take each as it comes. When they conflict, dharma outweighs wealth and wealth outweighs pleasure. For a king wealth comes first, since everyone’s living depends on it. For a courtesan too.",
+      "Kauṭilya, writing for kings, puts wealth first and calls it the root of the other two."
+    ],
+    "passage": {
+      "original": "शतायुर्वै पुरुषो विभज्य कालमन्योन्यानुबद्धं परस्परस्यानुपघातकं त्रिवर्गं सेवेत",
+      "translit": "śatāyur vai puruṣo vibhajya kālam anyonyānubaddhaṃ parasparasyānupaghātakaṃ trivargaṃ seveta",
+      "english": "A person has a hundred years to live. Dividing the time, one should pursue the three aims so that they are bound to each other and do no harm to one another.",
+      "translator": "ours",
+      "locus": "Kāmasūtra 1.2.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vAtsyAyana-kAmasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Vātsyāyana, Kāmasūtra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vAtsyAyana-kAmasUtra.htm"
+      },
+      {
+        "label": "Kauṭilya, Arthaśāstra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauTilya-arthazAstra.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Hindu philosophy",
+        "url": "https://iep.utm.edu/hindu-ph/"
+      }
+    ]
+  },
+  {
+    "id": "ahimsa",
+    "name": "Ahiṃsā",
+    "native": "अहिंसा",
+    "kind": "idea",
+    "realm": "dharma",
+    "when": "A rule of life among Jains and Buddhists by about the fifth century BCE. Brahmanical texts take it up more widely after that",
+    "sutra": "Strain the water before you drink, because something is living in it.",
+    "gloss": [
+      "Ahiṃsā means doing no harm. For Jains it is the first vow, and it reaches a long way down. Earth, water and plants hold living beings with a single sense, touch. A monk is asked to think of them at every step.",
+      "One of the oldest Jain books, the Ācārāṅga, says that a monk goes wrong if he hurts the beings in the earth, or has someone else do it, or approves when it is done. All three count.",
+      "The Yogasūtra puts ahiṃsā first among its restraints and allows no exception for birth, place, time or occasion. It adds a promise about the person who has mastered it."
+    ],
+    "passage": {
+      "original": "अहिंसाप्रतिष्ठायां तत्संनिधौ वैरत्यागः",
+      "translit": "ahiṃsāpratiṣṭhāyāṃ tatsaṃnidhau vairatyāgaḥ",
+      "english": "When non-harming is firmly settled, hostility is given up in its presence.",
+      "translator": "ours",
+      "locus": "Yogasūtra 2.35",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Jaina philosophy",
+        "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+      },
+      {
+        "label": "Patañjali, Yogasūtra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra.htm"
+      }
+    ]
+  },
+  {
+    "id": "dharmasutras",
+    "name": "Dharmasūtras",
+    "native": "धर्मसूत्राणि",
+    "kind": "text",
+    "realm": "dharma",
+    "when": "Between about 600 and 100 BCE. Patrick Olivelle takes Āpastamba’s to be the oldest, others Gautama’s",
+    "sutra": "One of them ends by sending the reader to women for the rest.",
+    "gloss": [
+      "The Dharmasūtras are the oldest Indian books on how to live and what the law is. Four survive, under the names Āpastamba, Gautama, Baudhāyana and Vasiṣṭha. They are mostly in terse prose and cover study, food, marriage, inheritance, penance and the duties of a king.",
+      "Their reader is a brāhmaṇa man. In Āpastamba’s book nearly nine rules in ten concern him. Yet its closing line says that some would have you learn the rest of dharma from women and from people of every class.",
+      "“Some say” is typical. These authors report opinions they don’t share, so their quarrels are on record. They tell us what they thought people ought to do. What people did is another question."
+    ],
+    "passage": {
+      "original": "स्त्रीभ्यः सर्ववर्णेभ्यश्च धर्मशेषान्प्रतीयादित्येके",
+      "translit": "strībhyaḥ sarvavarṇebhyaś ca dharmaśeṣān pratīyād ity eke",
+      "english": "Some say that one should learn the remaining dharmas from women and from all the classes.",
+      "translator": "ours",
+      "locus": "Āpastamba Dharmasūtra 2.11.29.15 (sandhi marks removed)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_ApastambadharmasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Āpastamba Dharmasūtra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_ApastambadharmasUtra.htm"
+      },
+      {
+        "label": "Wikipedia: Dharmaśāstra",
+        "url": "https://en.wikipedia.org/wiki/Dharma%C5%9B%C4%81stra"
+      }
+    ]
+  },
+  {
+    "id": "manusmriti",
+    "name": "Manusmṛti",
+    "native": "मनुस्मृतिः",
+    "kind": "text",
+    "realm": "dharma",
+    "when": "Patrick Olivelle argues for the second or third century CE. Many scholars allow 200 BCE to 200 CE",
+    "sutra": "For an insult one man pays a fine and another loses his tongue.",
+    "gloss": [
+      "The best-known Sanskrit law book is the Manusmṛti, “Manu’s tradition”, twelve chapters of verse. It covers creation, marriage, kingship, courts and penance.",
+      "Its penalties go by birth. For insulting a kṣatriya a brāhmaṇa pays fifty, for a vaiśya twenty-five, for a śūdra twelve. A śūdra who abuses the twice-born is to have his tongue cut out. A woman is to be guarded all her life by father, husband and sons.",
+      "It was one of many dharma texts, and the British, who needed a code for Hindus, leaned on it. William Jones’s English version came out in 1794. In 1927 B. R. Ambedkar took part in a public burning of the book."
+    ],
+    "passage": {
+      "original": "पिता रक्षति कौमारे भर्ता रक्षति यौवने । रक्षन्ति स्थविरे पुत्रा न स्त्री स्वातन्त्र्यमर्हति",
+      "translit": "pitā rakṣati kaumāre bhartā rakṣati yauvane / rakṣanti sthavire putrā na strī svātantryam arhati",
+      "english": "Her father guards her in childhood, her husband guards her in youth, her sons guard her in old age. A woman does not merit independence.",
+      "translator": "ours",
+      "locus": "Manusmṛti 9.3",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm"
+    },
+    "sources": [
+      {
+        "label": "Manusmṛti (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm"
+      },
+      {
+        "label": "Wikipedia: Manusmṛti",
+        "url": "https://en.wikipedia.org/wiki/Manusmriti"
+      }
+    ]
+  },
+  {
+    "id": "yajnavalkya-smriti",
+    "name": "Yājñavalkya Smṛti",
+    "native": "याज्ञवल्क्यस्मृतिः",
+    "kind": "text",
+    "realm": "dharma",
+    "when": "Perhaps the fourth or fifth century CE",
+    "sutra": "Show the deed, prove possession, bring witnesses, or else face the ordeal.",
+    "gloss": [
+      "Shorter than Manu and better arranged, the Yājñavalkya Smṛti is a law book in verse. Its three parts deal with conduct, legal procedure and penance.",
+      "The middle part reads like a manual for a court. A claim has to be proved by document, possession or witnesses. Only where all three are missing does it turn to ordeals. If two authorities conflict, reasoning from actual practice decides. Where a text on policy conflicts with a text on dharma, dharma wins.",
+      "Vijñāneśvara’s commentary, the Mitākṣarā, written in the Deccan around 1100, became the leading authority on inheritance over most of India, and British courts used it. The third part says that a master of the vīṇā, a stringed instrument, reaches the road to release without strain."
+    ],
+    "passage": {
+      "original": "प्रमाणं लिखितं भुक्तिः साक्षिणश्चेति कीर्तितम् । एषामन्यतमाभावे दिव्यान्यतममुच्यते",
+      "translit": "pramāṇaṃ likhitaṃ bhuktiḥ sākṣiṇaś ceti kīrtitam / eṣām anyatamābhāve divyānyatamam ucyate",
+      "english": "Proof is declared to be document, possession and witnesses. Where there is not any one of these, one of the ordeals is prescribed.",
+      "translator": "ours",
+      "locus": "Yājñavalkya Smṛti 2.22",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yAjJavalkyasmRti.htm"
+    },
+    "sources": [
+      {
+        "label": "Yājñavalkya Smṛti (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yAjJavalkyasmRti.htm"
+      },
+      {
+        "label": "Wikipedia: Mitākṣarā",
+        "url": "https://en.wikipedia.org/wiki/Mit%C4%81k%E1%B9%A3ar%C4%81"
+      },
+      {
+        "label": "Wikipedia: Yājñavalkya Smṛti",
+        "url": "https://en.wikipedia.org/wiki/Yajnavalkya_Smriti"
+      }
+    ]
+  },
+  {
+    "id": "varna",
+    "name": "Varṇa",
+    "native": "वर्णः",
+    "kind": "idea",
+    "realm": "dharma",
+    "when": "First listed as four in a late hymn of the Ṛgveda. How far it ever described real society is debated",
+    "sutra": "Everyone sweats, Bharadvāja says, so sweat won’t tell the classes apart.",
+    "gloss": [
+      "Varṇa is the division of people into four ranked classes: brāhmaṇa, kṣatriya, vaiśya and śūdra. Jāti is something else, the thousands of birth groups in which people actually marry and live.",
+      "The Dharmasūtra of Āpastamba states the ranking flatly. There are four, each higher by birth than the next, and the śūdra’s duty is to serve the other three.",
+      "In the Mahābhārata the sage Bhṛgu explains the classes by colour, and Bharadvāja objects. Desire, anger, fear and hunger come to all of us. Sweat, bile and blood run from every body. Bhṛgu then grants that there is no difference between them, and that all began as one. People became different by what they did. He still says that those who took to violence and lies became śūdras."
+    ],
+    "passage": {
+      "original": "न विशेषोऽस्ति वर्णानां सर्वं ब्राह्ममिदं जगत् । ब्रह्मणा पूर्वसृष्टं हि कर्मभिर्वर्णतां गतम्",
+      "translit": "na viśeṣo ’sti varṇānāṃ sarvaṃ brāhmam idaṃ jagat / brahmaṇā pūrvasṛṣṭaṃ hi karmabhir varṇatāṃ gatam",
+      "english": "There is no distinction between the classes. This whole world is of Brahmā. First created by Brahmā, it came to be divided into classes through deeds.",
+      "translator": "ours",
+      "locus": "Mahābhārata 12.181.10 (critical edition)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_12_u.htm"
+    },
+    "sources": [
+      {
+        "label": "Mahābhārata 12, critical edition (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_12_u.htm"
+      },
+      {
+        "label": "Āpastamba Dharmasūtra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_ApastambadharmasUtra.htm"
+      },
+      {
+        "label": "Wikipedia: Varna",
+        "url": "https://en.wikipedia.org/wiki/Varna_(Hinduism)"
+      }
+    ]
+  },
+  {
+    "id": "exclusion",
+    "name": "Exclusion by birth",
+    "native": "अस्पृश्यता",
+    "kind": "idea",
+    "realm": "dharma",
+    "when": "Rules against śūdras hearing the Veda are in the Dharmasūtras, before the common era. Untouchability hardens in the first millennium CE. India outlawed it in 1950, and it is still practised",
+    "sutra": "Some of what this atlas shows, many people were forbidden to learn.",
+    "gloss": [
+      "Some people were shut out of learning, temples and wells because of the family they were born into. The texts say so openly. Gautama’s Dharmasūtra prescribes mutilation for a śūdra who listens to the Veda or recites it. If he keeps it in memory his body is to be split. Āpastamba stops recitation near a śūdra, as he does near a cremation ground.",
+      "We don’t know whether Gautama’s penalties were ever carried out. The exclusion itself was real, and it fell hardest on those called untouchable, who were placed below all four classes. Later law books keep women from the Veda too.",
+      "The excluded answered. Cokhāmeḷā, a Mahar poet barred from the temple at Paṇḍharpur, sang to its god from outside. Article 17 of India’s constitution abolished untouchability."
+    ],
+    "passage": {
+      "original": "अथ हास्य वेदमुपशृण्वतस्त्रपुजतुभ्यां श्रोत्रप्रतिपूरणम् । उदाहरणे जिह्वाच्छेदो । धारणे शरीरभेदः",
+      "translit": "atha hāsya vedam upaśṛṇvatas trapujatubhyāṃ śrotrapratipūraṇam / udāharaṇe jihvācchedo / dhāraṇe śarīrabhedaḥ",
+      "english": "Now if he [a śūdra] listens to the Veda, his ears are to be filled with tin and lac. If he recites it, his tongue is to be cut out. If he retains it, his body is to be split.",
+      "translator": "ours",
+      "locus": "Gautama Dharmasūtra 12.4–6",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_gautama-dharmasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Gautama Dharmasūtra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_gautama-dharmasUtra.htm"
+      },
+      {
+        "label": "Constitution of India: Article 17",
+        "url": "https://www.constitutionofindia.net/read/article-17-abolition-of-untouchability/"
+      },
+      {
+        "label": "Wikipedia: Chokhamela",
+        "url": "https://en.wikipedia.org/wiki/Chokhamela"
+      }
+    ]
+  },
+  {
+    "id": "vajrasuchi",
+    "name": "Vajrasūcī",
+    "native": "वज्रसूची",
+    "kind": "text",
+    "realm": "dharma",
+    "when": "Uncertain. Probably some time in the first millennium CE",
+    "sutra": "Vyāsa’s mother was a fisherwoman, so ask again what makes a brāhmaṇa.",
+    "gloss": [
+      "The Vajrasūcī, “diamond needle”, is a short Buddhist tract against rank by birth. Its method is to accept the brāhmaṇas’ own scriptures as evidence and see where they lead.",
+      "They say that Vyāsa was born of a fisherwoman, Vasiṣṭha of a heavenly courtesan and Viśvāmitra of a caṇḍāla woman. None had a brāhmaṇa mother, and all are honoured as brāhmaṇas. So birth can’t be the cause. Learning, family and ritual go the same way. What remains is character: truth, restraint and compassion for all beings.",
+      "An upaniṣad of nearly the same name, the Vajrasūcikā, makes a similar case from inside the Vedic tradition."
+    ],
+    "dispute": "The manuscript names Aśvaghoṣa, the poet of about 100 CE. The Chinese translation, probably of the tenth century, names Dharmakīrti. Vincent Eltschinger finds the style unlike Aśvaghoṣa’s, and Matthew Kapstein suggests the second half of the first millennium.",
+    "passage": {
+      "original": "शूद्रोऽपि शीलसम्पन्नो गुणवान्ब्राह्मणो भवेत् । ब्राह्मणोऽपि क्रियाहीनः शूद्रात्प्रत्यवरो भवेत्",
+      "translit": "śūdro ’pi śīlasampanno guṇavān brāhmaṇo bhavet / brāhmaṇo ’pi kriyāhīnaḥ śūdrātpratyavaro bhavet",
+      "english": "Even a śūdra who has character and virtues may be a brāhmaṇa. Even a brāhmaṇa who fails in conduct may be lower than a śūdra.",
+      "translator": "ours",
+      "locus": "Vajrasūcī 43 (GRETIL numbering)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_azvaghoSa-vajrasUcI.htm"
+    },
+    "sources": [
+      {
+        "label": "Vajrasūcī (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_azvaghoSa-vajrasUcI.htm"
+      },
+      {
+        "label": "Vincent Eltschinger on its authorship, INDOLOGY list",
+        "url": "https://list.indology.info/pipermail/indology/2020-January/051642.html"
+      },
+      {
+        "label": "Wikipedia: Vajrasūchi Upanishad",
+        "url": "https://en.wikipedia.org/wiki/Vajrasuchi_Upanishad"
+      }
+    ]
+  },
+  {
+    "id": "arthashastra",
+    "name": "Arthaśāstra",
+    "native": "अर्थशास्त्रम्",
+    "kind": "text",
+    "realm": "dharma",
+    "when": "In layers, from about 150 BCE to 300 CE in Patrick Olivelle’s view",
+    "sutra": "The holy man fasting outside the city eats well in secret, on the king’s pay.",
+    "gloss": [
+      "Taxes, mines, law courts, spies, alliances and the taking of forts fill the fifteen books of the Arthaśāstra, a manual for running a kingdom and enlarging it.",
+      "It is exact about deceit. A spy may pose as an ascetic, camp near a city with a crowd of disciples, and be seen to eat only greens or a handful of barley, once in a month or two. He eats what he likes in secret. The pupils of a sham merchant come and pay him honour.",
+      "The same book tells the king that his happiness lies in his subjects’ happiness. It was known only from quotations until a palm-leaf copy reached the library at Mysore, where R. Shamasastry recognised it in 1905."
+    ],
+    "passage": {
+      "original": "प्रजासुखे सुखं राज्ञः प्रजानां च हिते हितम् । नात्मप्रियं हितं राज्ञः प्रजानां तु प्रियं हितम्",
+      "translit": "prajāsukhe sukhaṃ rājñaḥ prajānāṃ ca hite hitam / nātmapriyaṃ hitaṃ rājñaḥ prajānāṃ tu priyaṃ hitam",
+      "english": "In the happiness of the subjects is the king’s happiness, and in their good his good. What pleases himself is not the king’s good. What pleases the subjects is his good.",
+      "translator": "ours",
+      "locus": "Arthaśāstra 1.19.34 (sandhi marks removed)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauTilya-arthazAstra.htm"
+    },
+    "sources": [
+      {
+        "label": "Kauṭilya, Arthaśāstra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauTilya-arthazAstra.htm"
+      },
+      {
+        "label": "Wikipedia: Arthashastra",
+        "url": "https://en.wikipedia.org/wiki/Arthashastra"
+      }
+    ]
+  },
+  {
+    "id": "kautilya",
+    "name": "Kauṭilya",
+    "native": "कौटिल्यः",
+    "kind": "person",
+    "realm": "dharma",
+    "when": "If he compiled the main version of the text, about 50 to 125 CE in Patrick Olivelle’s dating",
+    "sutra": "Others count three sciences, or two, or one, and Kauṭilya says four.",
+    "gloss": [
+      "Kauṭilya is the name of the author in the Arthaśāstra. We know him as a voice that lets others speak and then disagrees.",
+      "He opens with a dispute over how many sciences there are to learn. The school of Manu says three: the Vedas, economics and government. The school of Bṛhaspati says two, since the Vedas are only a cover for a man who knows the world. The school of Uśanas says government alone. Four, says Kauṭilya, and he puts reasoned inquiry first.",
+      "He does this dozens of times. Some readers hear one strong-minded teacher. Others hear a later editor arranging a debate and giving his hero the last word."
+    ],
+    "dispute": "Later tradition makes him Cāṇakya, the minister who put Candragupta Maurya on the throne around 320 BCE. R. P. Kangle accepted that. Thomas Trautmann, Patrick Olivelle and most recent specialists do not, because the text shows several hands and describes things later than the Mauryas.",
+    "passage": {
+      "original": "चतस्र एव विद्या इति कौटिल्यः",
+      "translit": "catasra eva vidyā iti kauṭilyaḥ",
+      "english": "The sciences are four, says Kauṭilya.",
+      "translator": "ours",
+      "locus": "Arthaśāstra 1.2.8",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauTilya-arthazAstra.htm"
+    },
+    "sources": [
+      {
+        "label": "Kauṭilya, Arthaśāstra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauTilya-arthazAstra.htm"
+      },
+      {
+        "label": "Wikipedia: Arthashastra",
+        "url": "https://en.wikipedia.org/wiki/Arthashastra"
+      }
+    ]
+  },
+  {
+    "id": "ashoka",
+    "name": "Aśoka",
+    "native": "अशोकः",
+    "kind": "person",
+    "realm": "dharma",
+    "when": "Ruled about 268 to 232 BCE. His birth year isn’t recorded",
+    "sutra": "He counted the dead of Kaliṅga and had the number cut in rock.",
+    "gloss": [
+      "Aśoka was the third Maurya emperor and ruled most of the subcontinent. Eight years after his consecration he conquered Kaliṅga, on the east coast. In an inscription he gives the count of the deported and the killed, and says that he is sorry.",
+      "He took up the Buddha’s teaching, but slowly. By his own account he was a lay follower for a year or more before he made much effort. He also gave rock-cut caves to the Ājīvikas, a rival order.",
+      "His remorse had limits. The people of Kaliṅga were not told of it. In the inscriptions cut in their country the confession is left out and two other edicts take its place. The people of the forest were reminded that he could still punish."
+    ],
+    "passage": {
+      "english": "One hundred and fifty thousand in number were the men who were deported thence, one hundred thousand in number were those who were slain there, and many times as many those who died.",
+      "translator": "E. Hultzsch, 1925",
+      "locus": "Rock Edict XIII, Kalsi",
+      "url": "https://archive.org/stream/InscriptionsOfAsoka.NewEditionByE.Hultzsch/HultzschCorpusAsokaSearchable_djvu.txt"
+    },
+    "sources": [
+      {
+        "label": "Hultzsch, Inscriptions of Asoka (1925)",
+        "url": "https://archive.org/stream/InscriptionsOfAsoka.NewEditionByE.Hultzsch/HultzschCorpusAsokaSearchable_djvu.txt"
+      },
+      {
+        "label": "Wikipedia: Ashoka",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      },
+      {
+        "label": "Wikipedia: Ājīvika",
+        "url": "https://en.wikipedia.org/wiki/%C4%80j%C4%ABvika"
+      }
+    ]
+  },
+  {
+    "id": "ashoka-edicts",
+    "name": "Aśoka’s edicts",
+    "native": "धम्मलिपि",
+    "kind": "text",
+    "realm": "dharma",
+    "when": "Third century BCE. The main pillar edicts date themselves to his 26th and 27th years, about 242 BCE",
+    "sutra": "A king tells his subjects, on a boulder, that the palace is giving up meat.",
+    "gloss": [
+      "Aśoka had public notices cut into boulders, pillars and cave walls from Afghanistan to Karnataka. They are the oldest Indian writing that can be both read and dated. Most are in Prakrit, the spoken language. In the north-west some are in Greek and Aramaic.",
+      "They are oddly personal. Thousands of animals used to be killed for his kitchen, he says. Now it is two peacocks and a deer, and the deer not always, and soon none. He reports medical care for people and for animals.",
+      "He asks the sects of his empire to stop praising themselves and running one another down. When James Prinsep worked out the script in the 1830s, nobody living knew whose words these were."
+    ],
+    "passage": {
+      "english": "But concord is meritorious, (i.e.) that they should both hear and obey each other’s morals.",
+      "translator": "E. Hultzsch, 1925",
+      "locus": "Rock Edict XII, Kalsi",
+      "url": "https://archive.org/stream/InscriptionsOfAsoka.NewEditionByE.Hultzsch/HultzschCorpusAsokaSearchable_djvu.txt"
+    },
+    "sources": [
+      {
+        "label": "Hultzsch, Inscriptions of Asoka (1925)",
+        "url": "https://archive.org/stream/InscriptionsOfAsoka.NewEditionByE.Hultzsch/HultzschCorpusAsokaSearchable_djvu.txt"
+      },
+      {
+        "label": "Wikipedia: Edicts of Ashoka",
+        "url": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka"
+      }
+    ]
+  },
+  {
+    "id": "kamasutra",
+    "name": "Kāmasūtra",
+    "native": "कामसूत्रम्",
+    "kind": "text",
+    "realm": "dharma",
+    "when": "Probably the third century CE",
+    "sutra": "Seven books on pleasure, and the positions take up part of one.",
+    "gloss": [
+      "Vātsyāyana wrote the Kāmasūtra to treat kāma, pleasure, as a subject to be studied like any other. Its seven books cover the life of a man about town, sex, finding a bride, wives, other men’s wives, courtesans, and charms and potions. Sexual positions are part of the second.",
+      "Earlier teachers saw no point in teaching it to women, who don’t learn treatises. Vātsyāyana answers that they know the practice, and that practice rests on a science even when the science is far away. Priests who are no grammarians still rely on grammar.",
+      "His permission has its bounds. A married woman, he says, should study with her husband’s consent."
+    ],
+    "passage": {
+      "original": "अस्ति व्याकरणमित्यवैयाकरणा अपि याज्ञिका ऊहं क्रतुषु प्रयुञ्जते",
+      "translit": "asti vyākaraṇam ity avaiyākaraṇā api yājñikā ūhaṃ kratuṣu prayuñjate",
+      "english": "Because grammar exists, even priests who are not grammarians adapt the wording in their rites.",
+      "translator": "ours",
+      "locus": "Kāmasūtra 1.3.7",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vAtsyAyana-kAmasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Vātsyāyana, Kāmasūtra (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vAtsyAyana-kAmasUtra.htm"
+      },
+      {
+        "label": "Wikipedia: Kama Sutra",
+        "url": "https://en.wikipedia.org/wiki/Kama_Sutra"
+      }
+    ]
+  },
+  {
+    "id": "annihilation-of-caste",
+    "name": "Annihilation of Caste",
+    "kind": "text",
+    "realm": "dharma",
+    "when": "1936 CE. A modern work, included because it answers the older texts around it",
+    "sutra": "They asked him to cut the speech, and he would not change a comma.",
+    "gloss": [
+      "Annihilation of Caste is a speech that B. R. Ambedkar was never allowed to give. A Hindu reform society in Lahore invited him to preside over its conference of 1936. It read the text in advance, asked for cuts, and then cancelled the meeting. He printed fifteen hundred copies at his own expense.",
+      "People keep caste, he argues, because they are devout and their scriptures teach it. Shared meals will not end it. Marriage across caste would, but few will marry so while they hold those books sacred. The authority of the books has to go.",
+      "Gandhi objected in print that Ambedkar had picked doubtful texts and judged Hinduism by its worst followers. Ambedkar put his reply in the next edition."
+    ],
+    "sources": [
+      {
+        "label": "Annihilation of Caste, section 20 (Columbia University)",
+        "url": "https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/section_20.html"
+      },
+      {
+        "label": "Wikipedia: Annihilation of Caste",
+        "url": "https://en.wikipedia.org/wiki/Annihilation_of_Caste"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1286 @@
+[
+  {
+    "id": "shulbasutras",
+    "name": "Śulbasūtras",
+    "native": "शुल्बसूत्राणि",
+    "kind": "text",
+    "realm": "ganita",
+    "when": "Perhaps 800 to 200 BCE. None of the dates is firm",
+    "sutra": "A cord, two pegs and a mark at fifteen make a square corner.",
+    "gloss": [
+      "The Śulbasūtras are manuals for laying out Vedic altars with a measuring cord. Śulba means cord. Several survive, and the oldest carries the name of Baudhāyana.",
+      "To square the corners of the great soma ground, Āpastamba takes a line 36 paces long. He ties a cord of 54 to its two ends and marks it 15 from one of them. Pull the mark sideways until both parts are tight. They measure 15 and 39, the corner is true, and a peg goes in. The reason is that 15 and 36 squared, 225 and 1,296, add up to 1,521, which is 39 squared.",
+      "The books state the general rule for the diagonal too. They give no proofs."
+    ],
+    "dispute": "These sūtras are often said to have had Pythagoras’ theorem before Pythagoras, and they do state it. Babylonian scribes worked with the same relation earlier still.",
+    "passage": {
+      "original": "दीर्घस्याक्ष्णयारज्जुः पार्श्वमानी तिर्यङ्मानी च यत्पृथग्भूते कुरुतस्तदुभयं करोति",
+      "translit": "dīrghasyākṣṇayārajjuḥ pārśvamānī tiryaṅmānī ca yat pṛthagbhūte kurutas tad ubhayaṃ karoti",
+      "english": "The cord across an oblong makes both of the areas that the side cord and the cross cord make separately.",
+      "translator": "ours",
+      "locus": "Āpastamba Śulbasūtra 1.4 (e-text pṛthagbhute emended to pṛthagbhūte)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_ApastambazulbasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: The Indian Śulbasūtras",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/"
+      },
+      {
+        "label": "Āpastamba Śulbasūtra, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_ApastambazulbasUtra.htm"
+      }
+    ],
+    "world": "altar"
+  },
+  {
+    "id": "baudhayana",
+    "name": "Baudhāyana",
+    "native": "बौधायनः",
+    "kind": "person",
+    "realm": "ganita",
+    "when": "Often put about 800 BCE, which is a guess",
+    "sutra": "His rules for the altar cord survive, and nothing of his life does.",
+    "gloss": [
+      "Baudhāyana is the name on the oldest surviving Śulbasūtra, a manual of altar measurement. Ritual and law books of the same Vedic school carry it too. Of the man we know nothing else. He was very probably a priest.",
+      "His book needs the diagonal of a square, because the square built on it has twice the area. Take a side of 1, he says. Add a third. Add a quarter of that third. Take away one thirty-fourth of the last piece. The first three steps give 17/12, or 1.41667. The last brings it to 577/408, or 1.414216. The true value begins 1.414214.",
+      "He does not say how he found it. Āpastamba and Kātyāyana give the same rule."
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: Baudhāyana",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Baudhayana/"
+      },
+      {
+        "label": "MacTutor: The Indian Śulbasūtras",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/"
+      }
+    ]
+  },
+  {
+    "id": "place-value",
+    "name": "Decimal place value",
+    "native": "दशगुणोत्तराः",
+    "kind": "idea",
+    "realm": "ganita",
+    "when": "In use by the sixth century CE, and perhaps some centuries older",
+    "sutra": "Move a sign one place along and it is worth ten times more.",
+    "gloss": [
+      "Decimal place value is the way we still write numbers. A 3 is three, thirty or three hundred according to where it stands, so ten signs are enough for any number at all.",
+      "Āryabhaṭa names ten places in one verse, from one up to a thousand million, and ends with the rule that each is ten times the one before. Babylonian scribes had used position more than two thousand years earlier, counting in sixties.",
+      "From India the decimal figures went to the Arab world, and from there to Europe. That is why they were long called Arabic numerals."
+    ],
+    "dispute": "A land charter dated 594 CE is often cited as the oldest dated Indian document to use place value. Some historians think the date was forged or added later. The first inscription in India that nobody disputes is at Gwalior, from 876.",
+    "passage": {
+      "original": "स्थानात्स्थानं दशगुणं स्यात्",
+      "translit": "sthānāt sthānaṃ daśaguṇaṃ syāt",
+      "english": "From place to place, let each be ten times the last.",
+      "translator": "ours",
+      "locus": "Āryabhaṭīya 2.2, last words",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: Indian numerals",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_numerals/"
+      },
+      {
+        "label": "Āryabhaṭīya, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya.htm"
+      }
+    ]
+  },
+  {
+    "id": "zero",
+    "name": "Śūnya (zero)",
+    "native": "शून्यम्",
+    "kind": "idea",
+    "realm": "ganita",
+    "when": "The dot is hard to date. Brahmagupta’s rules are from 628 CE",
+    "sutra": "Leave a place empty, mark it, and the mark can be counted.",
+    "gloss": [
+      "Zero, śūnya in Sanskrit, began as a sign that kept a column open. In a number written by place, 205 and 25 differ only by the thing that isn’t there, so a scribe needs a mark for it.",
+      "In 628 Brahmagupta treated that mark as a number. He calls positive numbers fortunes and negative ones debts, and gives rules for adding, subtracting and multiplying each of them with zero. Take a debt of 5 from zero and you have a fortune of 5. He also divided zero by zero and said the answer was zero, which later mathematics does not accept."
+    ],
+    "dispute": "Zero is often credited to Āryabhaṭa. His book uses place value and has no sign for zero. Babylonian and Maya scribes had zero signs of their own, and no single inventor is known.",
+    "passage": {
+      "original": "शून्यविहीनमृणमृणं धनं धनं भवति शून्यमाकाशम्",
+      "translit": "śūnyavihīnam ṛṇam ṛṇaṃ dhanaṃ dhanaṃ bhavati śūnyam ākāśam",
+      "english": "Less zero, a debt is a debt, a fortune is a fortune, and zero is zero.",
+      "translator": "ours",
+      "locus": "Brāhmasphuṭasiddhānta 18.32, first half",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmagupta-brAhmasphuTasiddhAnta.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: A history of zero",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/"
+      },
+      {
+        "label": "MacTutor: Brahmagupta",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/"
+      },
+      {
+        "label": "Brāhmasphuṭasiddhānta, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmagupta-brAhmasphuTasiddhAnta.htm"
+      }
+    ]
+  },
+  {
+    "id": "bakhshali",
+    "name": "Bakhshālī manuscript",
+    "native": "बख्शाली हस्तलेखः",
+    "kind": "text",
+    "realm": "ganita",
+    "when": "The bark is from about 800 to 1100 CE. The text may be older, and how much older is disputed",
+    "sutra": "On seventy leaves of birch bark, a dot stands for whatever is missing.",
+    "gloss": [
+      "A tenant digging, by one account in a ruined enclosure, near the village of Bakhshālī, in what was then the Peshawar district and is now in Pakistan, turned up this manuscript in 1881. About seventy leaves of birch bark are left, some of them scraps. They are kept in Oxford.",
+      "It is a book of rules with worked examples, about wages, horses, travellers and debts. A dot marks the empty place in a number. The same dot also marks the quantity you are looking for.",
+      "One rule finds square roots. For 41, take 6, whose square is 36. Five is left over, so add 5/12. A small correction follows, and the result is 6.40314. The true root is 6.40312."
+    ],
+    "dispute": "In 2017 Oxford announced that one leaf was from the third or fourth century, and the dot was reported as the oldest zero. A second test of that leaf showed the first was wrong. The revised study puts the start of the manuscript between 799 and 892 and its end between 900 and 1102.",
+    "sources": [
+      {
+        "label": "MacTutor: The Bakhshālī manuscript",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Bakhshali_manuscript/"
+      },
+      {
+        "label": "Chivall and others, Radiocarbon dating of the Bakhshālī manuscript",
+        "url": "https://ora.ox.ac.uk/objects/uuid:5a6d1dd7-f20c-4209-adb6-33849f5b08f4/files/snp193c210"
+      }
+    ]
+  },
+  {
+    "id": "aryabhata",
+    "name": "Āryabhaṭa",
+    "native": "आर्यभटः",
+    "kind": "person",
+    "realm": "ganita",
+    "when": "Born 476 CE",
+    "sutra": "At twenty-three he counted the age of the world and gave his own.",
+    "gloss": [
+      "Āryabhaṭa was an astronomer who worked at Kusumapura, usually taken to be near modern Patna. One short book of his survives, and it tells us when he was born.",
+      "He says that sixty times sixty years of the present age had gone by, and twenty-three since his birth. The astronomers’ Kali age opens in 3102 BCE. Add 3,600 years and you reach 499 CE, so he was born in 476.",
+      "In the same book the Earth turns, and eclipses are shadows. The Moon covers the Sun, he writes, and the Earth’s great shadow covers the Moon. He invented a code that packs large numbers into syllables, so that a table could be learnt by heart."
+    ],
+    "dispute": "He is sometimes credited with inventing zero and with putting the Sun at the centre. His book has no sign for zero, and in it the planets go round the Earth.",
+    "passage": {
+      "original": "षष्ट्यब्दानां षष्टिर्यदा व्यतीतास्त्रयश्च युगपादाः । त्र्यधिका विंशतिरब्दास्तदेह मम जन्मनोऽतीताः ॥",
+      "translit": "ṣaṣṭyabdānāṃ ṣaṣṭir yadā vyatītās trayaś ca yugapādāḥ / tryadhikā viṃśatir abdās tadeha mama janmano ’tītāḥ //",
+      "english": "When sixty sixties of years had passed, and three quarters of the yuga, then twenty-three years had passed since my birth.",
+      "translator": "ours",
+      "locus": "Āryabhaṭīya 3.10",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: Āryabhaṭa",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+      },
+      {
+        "label": "Āryabhaṭīya, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya.htm"
+      }
+    ]
+  },
+  {
+    "id": "aryabhatiya",
+    "name": "Āryabhaṭīya",
+    "native": "आर्यभटीयम्",
+    "kind": "text",
+    "realm": "ganita",
+    "when": "499 CE or soon after",
+    "sutra": "The circle is measured to four decimal places, and the answer is called approximate.",
+    "gloss": [
+      "The Āryabhaṭīya covers arithmetic, time and the sphere of the sky in about 120 verses. Each verse is packed tight enough to memorise, and gives a rule without its reason.",
+      "Here is the one for the circle. Four and a hundred make 104. Eight times that is 832. Add 62,000 and you have 62,832, the distance round a circle 20,000 across. Divide, and π is 3.1416. The verse adds the word āsanna, “near”.",
+      "The book also has a table of sines and a method for equations in whole numbers. Astronomers went on writing commentaries on it for a thousand years."
+    ],
+    "passage": {
+      "original": "चतुरधिकं शतमष्टगुणं द्वाषष्टिस्तथा सहस्राणाम् । अयुतद्वयविष्कम्भस्यासन्नो वृत्तपरिणाहः ॥",
+      "translit": "caturadhikaṃ śatam aṣṭaguṇaṃ dvāṣaṣṭis tathā sahasrāṇām / ayutadvayaviṣkambhasyāsanno vṛttapariṇāhaḥ //",
+      "english": "A hundred and four, times eight, and sixty-two thousand: this is the near circumference of a circle whose diameter is twenty thousand.",
+      "translator": "ours",
+      "locus": "Āryabhaṭīya 2.10",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: Āryabhaṭa",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+      },
+      {
+        "label": "Āryabhaṭīya, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya.htm"
+      },
+      {
+        "label": "Clark, The Āryabhaṭīya of Āryabhaṭa (1930)",
+        "url": "https://archive.org/details/The_Aryabhatiya_of_Aryabhata_Clark_1930"
+      }
+    ]
+  },
+  {
+    "id": "earth-rotation",
+    "name": "The turning Earth",
+    "native": "भूभ्रमणम्",
+    "kind": "idea",
+    "realm": "ganita",
+    "when": "Stated in 499 CE. Most later Indian astronomers rejected it",
+    "sutra": "From a moving boat the bank slides backwards, and so do the stars.",
+    "gloss": [
+      "In 499 Āryabhaṭa wrote that the Earth turns, and that this is why the stars seem to cross the sky.",
+      "He put a number on it. The Earth moves one minute of arc in one prāṇa, the time of a breath. There are 21,600 minutes in a circle, and his day has 21,600 breaths. The two counts match, and one day is one turn.",
+      "Brahmagupta answered him in 628. If the Earth turns, he asked, why do tall things not fall over? It was a fair question, and most later astronomers sided with him."
+    ],
+    "dispute": "The verse after the boat says that a wind drives the stars westward, and commentators used it to explain the turning Earth away. In another verse the printed text says the sky moves. Brahmagupta quotes the same line with “Earth”, so it seems that a later hand changed it.",
+    "passage": {
+      "original": "अनुलोमगतिर्नौस्थः पश्यत्यचलं विलोमगं यद्वत् । अचलानि भानि तद्वत् समपश्चिमगानि लङ्कायाम् ॥",
+      "translit": "anulomagatir nausthaḥ paśyaty acalaṃ vilomagaṃ yadvat / acalāni bhāni tadvat samapaścimagāni laṅkāyām //",
+      "english": "As someone in a boat going forward sees a still thing going backward, so at Laṅkā the still stars are seen going due west.",
+      "translator": "ours",
+      "locus": "Āryabhaṭīya 4.9",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya.htm"
+    },
+    "sources": [
+      {
+        "label": "Clark, The Āryabhaṭīya of Āryabhaṭa (1930)",
+        "url": "https://archive.org/details/The_Aryabhatiya_of_Aryabhata_Clark_1930"
+      },
+      {
+        "label": "MacTutor: Āryabhaṭa",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+      },
+      {
+        "label": "Āryabhaṭīya, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya.htm"
+      }
+    ]
+  },
+  {
+    "id": "sine",
+    "name": "The sine (jyā)",
+    "native": "ज्या",
+    "kind": "idea",
+    "realm": "ganita",
+    "when": "Tables survive from about the fifth century CE",
+    "sutra": "Halve the bowstring, and the arithmetic of the sky gets shorter.",
+    "gloss": [
+      "Draw an arc and join its ends, and you have a bow with its string. Greek astronomers made tables of the whole string. Indian astronomers built on that work and tabulated half of it, and they kept the name jyā, bowstring. Half the string, set against half the arc, is what we call the sine.",
+      "The Sūrya Siddhānta’s table takes a circle whose radius is 3,438, since that makes one minute of arc almost exactly one unit long. Its first value is 225. Its eighth, for thirty degrees, is 1,719, which is exactly half the radius.",
+      "The name wandered. Arabic writers copied jyā by sound as jiba, a word with no meaning. Later it was written jaib, a fold. Latin translators put that into Latin as sinus."
+    ],
+    "passage": {
+      "original": "राशिलिप्ताष्टमो भागः प्रथमं ज्यार्धमुच्यते",
+      "translit": "rāśiliptāṣṭamo bhāgaḥ prathamaṃ jyārdham ucyate",
+      "english": "The eighth part of the minutes in a sign is called the first half-chord.",
+      "translator": "ours",
+      "locus": "Sūrya Siddhānta 2.15, first half",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: The trigonometric functions",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Trigonometric_functions/"
+      },
+      {
+        "label": "Sūrya Siddhānta, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm"
+      }
+    ]
+  },
+  {
+    "id": "brahmagupta",
+    "name": "Brahmagupta",
+    "native": "ब्रह्मगुप्तः",
+    "kind": "person",
+    "realm": "ganita",
+    "when": "598 to about 670 CE",
+    "sutra": "He did sums with debts and with nothing, and got nearly all of them right.",
+    "gloss": [
+      "Brahmagupta finished his great book in 628, when he was thirty, at Bhillamāla, now Bhinmal in Rajasthan. He could be rude about other astronomers. He names Āryabhaṭa some sixty times, mostly to say that he had left tradition or did not know his subject.",
+      "His rule for four-sided figures is still in use. Take half the sum of the sides. Subtract each side from it in turn, multiply the four results, and take the root. An oblong of 3 by 4 has a half-sum of 7. That leaves 4, 3, 4 and 3, whose product is 144. The root is 12, as it should be."
+    ],
+    "dispute": "The rule for area holds only when all four corners lie on one circle, and Brahmagupta does not say so. Some historians call that a mistake. Others think he took it as understood.",
+    "passage": {
+      "original": "स्थूलफलं त्रिचतुर्भुजबाहुप्रतिबाहुयोगदलघातः । भुजयोगार्धचतुष्टयभुजोनघातात्पदं सूक्ष्मम् ॥",
+      "translit": "sthūlaphalaṃ tricaturbhujabāhupratibāhuyogadalaghātaḥ / bhujayogārdhacatuṣṭayabhujonaghātāt padaṃ sūkṣmam //",
+      "english": "The rough area of a three-sided or four-sided figure is the product of half the sums of opposite sides. Set down half the sum of the sides four times, each less one side. The root of the product is the exact area.",
+      "translator": "ours",
+      "locus": "Brāhmasphuṭasiddhānta 12.21",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmagupta-brAhmasphuTasiddhAnta.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: Brahmagupta",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/"
+      },
+      {
+        "label": "Clark, The Āryabhaṭīya of Āryabhaṭa (1930), preface",
+        "url": "https://archive.org/details/The_Aryabhatiya_of_Aryabhata_Clark_1930"
+      },
+      {
+        "label": "Brāhmasphuṭasiddhānta, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmagupta-brAhmasphuTasiddhAnta.htm"
+      }
+    ]
+  },
+  {
+    "id": "brahmasphutasiddhanta",
+    "name": "Brāhmasphuṭasiddhānta",
+    "native": "ब्राह्मस्फुटसिद्धान्तः",
+    "kind": "text",
+    "realm": "ganita",
+    "when": "628 CE",
+    "sutra": "Take an answer that misses by two, combine it with itself, and it lands.",
+    "gloss": [
+      "This is Brahmagupta’s book of astronomy, whose title means roughly the corrected treatise of Brahmā. Most of its twenty-five chapters deal with planets and eclipses. Two are on calculation, and those made it famous.",
+      "Chapter 18 has rules for zero, for debts and for unknown quantities. It also asks when a square, multiplied by some number and increased by one, is again a square. For 83 he starts from a near miss. 83 times 1 is 81 and 2 over. Combining that attempt with itself by his rule gives 9 and 82. Check it: 83 times 81 is 6,723, and one more is 6,724, which is 82 squared.",
+      "The cakravāla was later built on this step."
+    ],
+    "passage": {
+      "original": "कुट्टकखर्णधनाव्यक्तमध्यहरणैकवर्णभावितकैः । आचार्यस्तन्त्रविदां ज्ञातैर्वर्गप्रकृत्या च ॥",
+      "translit": "kuṭṭakakharṇadhanāvyaktamadhyaharaṇaikavarṇabhāvitakaiḥ / ācāryas tantravidāṃ jñātair vargaprakṛtyā ca //",
+      "english": "By knowing the pulveriser, zero, debts and fortunes, unknowns, the removal of the middle term, one colour, products of colours and the square-nature, one becomes a teacher among those who know the treatises.",
+      "translator": "ours",
+      "locus": "Brāhmasphuṭasiddhānta 18.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmagupta-brAhmasphuTasiddhAnta.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: Pell’s equation",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Pell/"
+      },
+      {
+        "label": "MacTutor: Brahmagupta",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/"
+      },
+      {
+        "label": "Brāhmasphuṭasiddhānta, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmagupta-brAhmasphuTasiddhAnta.htm"
+      }
+    ]
+  },
+  {
+    "id": "bhaskara-1",
+    "name": "Bhāskara I",
+    "native": "भास्करः (प्रथमः)",
+    "kind": "person",
+    "realm": "ganita",
+    "when": "About 600 to 680 CE. His commentary is dated 629",
+    "sutra": "Away from his tables, he could get a sine out of one fraction.",
+    "gloss": [
+      "Bhāskara I wrote the oldest commentary we have on the Āryabhaṭīya, in 629. Āryabhaṭa’s verses are so compressed that much of what we understand of them comes from readers like him. The number in his name is ours. It tells him apart from the Bhāskara who wrote the Līlāvatī five centuries later.",
+      "In another work he gives a sine without a table. For an angle in degrees, multiply it by what it lacks of 180. Four times that product goes on top. Underneath goes 40,500 less the product. For 30 degrees the product is 4,500, so the fraction is 18,000 over 36,000. That is one half, exactly right. At other angles it is out by less than 0.002."
+    ],
+    "dispute": "He says the sine formula goes back to Āryabhaṭa. It is not in the Āryabhaṭīya as we have it.",
+    "sources": [
+      {
+        "label": "MacTutor: Bhāskara I",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_I/"
+      }
+    ]
+  },
+  {
+    "id": "bhaskara-2",
+    "name": "Bhāskara II",
+    "native": "भास्कराचार्यः",
+    "kind": "person",
+    "realm": "ganita",
+    "when": "1114 to about 1185 CE",
+    "sutra": "Divide by zero, he said, and nothing you add will change the result.",
+    "gloss": [
+      "Bhāskara II, called Bhāskarācārya, Bhāskara the teacher, wrote on arithmetic in the Līlāvatī and on algebra in the Bījagaṇita. They go with his large work on astronomy.",
+      "He liked to set a hard question lightly. Which square, multiplied by 61 and increased by one, is a square? The smallest answer is the square of 226,153,980, and he reached it with the method called the cakravāla.",
+      "Brahmagupta had left division by zero as a fraction with zero beneath. Bhāskara gave that quantity a name, khahara, “zero-divided”, and compared it to God. Modern arithmetic leaves the division undefined."
+    ],
+    "passage": {
+      "original": "अस्मिन्विकारः खहरे न राशावपि प्रविष्टेष्वपि निःसृतेषु । बहुष्वपि स्याल्लयसृष्टिकालेऽनन्तेऽच्युते भूतगणेषु यद्वत् ॥",
+      "translit": "asmin vikāraḥ khahare na rāśāv api praviṣṭeṣv api niḥsṛteṣu / bahuṣv api syāl layasṛṣṭikāle ’nante ’cyute bhūtagaṇeṣu yadvat //",
+      "english": "In this quantity divided by zero there is no change, even when many things enter it or leave it, just as there is none in the infinite, unfailing Viṣṇu when hosts of beings enter or leave him as worlds dissolve and are made.",
+      "translator": "ours",
+      "locus": "Bījagaṇita 20 (GRETIL numbering; e-text khahareṇa rāśāv emended to khahare na rāśāv, and one misprint corrected)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAskara-bIjagaNita.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: Bhāskara II",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_II/"
+      },
+      {
+        "label": "MacTutor: Pell’s equation",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Pell/"
+      },
+      {
+        "label": "Bījagaṇita, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAskara-bIjagaNita.htm"
+      }
+    ]
+  },
+  {
+    "id": "lilavati",
+    "name": "Līlāvatī",
+    "native": "लीलावती",
+    "kind": "text",
+    "realm": "ganita",
+    "when": "About 1150 CE",
+    "sutra": "One bee is left in the air, and from it the whole swarm can be counted.",
+    "gloss": [
+      "The Līlāvatī is a book of arithmetic in verse, and many of its problems are spoken to a girl. Geese quarrel on a lake. The wind pushes a lotus under, and you must say how deep the water is.",
+      "Here is one. A fifth of a swarm of bees flew to a kadamba flower and a third to a śilīndhra. Three times the difference went to a kuṭaja. One bee was left, called to by two scents at once. How many bees? Try fifteen. Three went to the first and five to the second. The difference is two, so six went to the third. Fourteen are accounted for, and one is still in the air."
+    ],
+    "dispute": "Līlāvatī is said to have been Bhāskara’s daughter, who lost her wedding hour when a pearl blocked the water clock. The story comes from a Persian translation of 1587. Nothing older is known to support it.",
+    "passage": {
+      "translit": "pañcāṃśo ’likulāt kadambam agamat tryaṃśaḥ śilīndhraṃ tayor viśleṣas triguṇo mṛgākṣi kuṭajaṃ dolāyamāno ’paraḥ / kānte ketakamālatīparimalaprāptaikakālapriyādūtāhūta itas tato bhramati khe bhṛṅgo ’lisaṃkhyāṃ vada //",
+      "english": "Of a swarm of bees a fifth went to a kadamba, a third to a śilīndhra, and three times their difference, doe-eyed girl, to a kuṭaja. The one that is left swings this way and that in the sky, my dear, called at one moment by the scents of ketaka and jasmine as if by messengers from two loves. Say how many bees there were.",
+      "translator": "ours",
+      "locus": "Līlāvatī 55 (GRETIL numbering)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: Bhāskara II",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_II/"
+      },
+      {
+        "label": "Līlāvatī, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm"
+      }
+    ]
+  },
+  {
+    "id": "kuttaka",
+    "name": "Kuṭṭaka",
+    "native": "कुट्टकः",
+    "kind": "practice",
+    "realm": "ganita",
+    "when": "First in the Āryabhaṭīya, 499 CE",
+    "sutra": "Grind two large numbers against each other until the answer is small enough to see.",
+    "gloss": [
+      "Kuṭṭaka, the pulveriser, is a method for finding whole numbers that satisfy two divisions at once. Which number leaves 3 when divided by 7, and 5 when divided by 11?",
+      "You can find 38 by trying. Astronomers could not, because their divisors ran to billions. They wanted the number of days since all the planets had last stood together, and they knew only what each planet had left over from its last full round. So the method divides the larger number by the smaller, then the smaller by the remainder, and goes on until what is left can be solved by eye. Then it climbs back up.",
+      "Āryabhaṭa gives it in two dense verses. Brahmagupta opens his chapter on algebra with it."
+    ],
+    "passage": {
+      "original": "प्रायेण यतः प्रश्नाः कुट्टाकारादृते न शक्यन्ते । ज्ञातुं वक्ष्यामि ततः कुट्टाकारं सह प्रश्नैः ॥",
+      "translit": "prāyeṇa yataḥ praśnāḥ kuṭṭākārād ṛte na śakyante / jñātuṃ vakṣyāmi tataḥ kuṭṭākāraṃ saha praśnaiḥ //",
+      "english": "Since most questions cannot be worked out without the pulveriser, I shall now explain the pulveriser, with questions.",
+      "translator": "ours",
+      "locus": "Brāhmasphuṭasiddhānta 18.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmagupta-brAhmasphuTasiddhAnta.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: Āryabhaṭa",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+      },
+      {
+        "label": "Brāhmasphuṭasiddhānta, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmagupta-brAhmasphuTasiddhAnta.htm"
+      },
+      {
+        "label": "Āryabhaṭīya, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya.htm"
+      }
+    ]
+  },
+  {
+    "id": "chakravala",
+    "name": "Cakravāla",
+    "native": "चक्रवालम्",
+    "kind": "practice",
+    "realm": "ganita",
+    "when": "Known from Jayadeva, quoted in a work of about 1073, and from Bhāskara II, about 1150 CE",
+    "sutra": "Keep the miss small and go round again, and the squares will meet.",
+    "gloss": [
+      "The cakravāla, or wheel, is a method for finding a square which, multiplied by a given number and increased by one, is a square again. It starts from a near miss and turns it into a better one, round after round.",
+      "Bhāskara tries it on 61. Start with 1: 61 and 3 more make 64, which is 8 squared, a miss of 3. One turn of the wheel gives 5. Then 61 times 25 is 1,525, and 4 less is 1,521, which is 39 squared. From a miss of four, Brahmagupta’s older rule leads to the exact answer, whose root is 226,153,980.",
+      "In 1657 Fermat sent the same problem, with the same 61, to the mathematicians of Europe."
+    ],
+    "passage": {
+      "original": "गुणलब्धिः पदं ह्रस्वं ततो ज्येष्ठमतोऽसकृत् । त्यक्त्वा पूर्वपदक्षेपांश्चक्रवालमिदं जगुः ॥",
+      "translit": "guṇalabdhiḥ padaṃ hrasvaṃ tato jyeṣṭham ato ’sakṛt / tyaktvā pūrvapadakṣepāṃś cakravālam idaṃ jaguḥ //",
+      "english": "The quotient that goes with the multiplier is the lesser root, and from it comes the greater. Then again and again, leaving behind the earlier roots and additives. This they have called the wheel.",
+      "translator": "ours",
+      "locus": "Bījagaṇita 75 (GRETIL numbering), in part",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAskara-bIjagaNita.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: Pell’s equation",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Pell/"
+      },
+      {
+        "label": "Bījagaṇita, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAskara-bIjagaNita.htm"
+      },
+      {
+        "label": "Wikipedia: Jayadeva (mathematician)",
+        "url": "https://en.wikipedia.org/wiki/Jayadeva_(mathematician)"
+      }
+    ]
+  },
+  {
+    "id": "madhava",
+    "name": "Mādhava of Saṅgamagrāma",
+    "native": "माधवः",
+    "kind": "person",
+    "realm": "ganita",
+    "when": "About 1350 to 1425 CE",
+    "sutra": "His sums never end, and we know them because other men wrote down his name.",
+    "gloss": [
+      "Mādhava lived near Cochin around 1400 and found that a circle can be measured by a sum that goes on for ever. All his mathematical writing is lost. Some of his astronomy survives, and later teachers in Kerala quote the rest and say whose it was.",
+      "The simplest of his sums says that four times 1 − ⅓ + ⅕ − ⅐ and so on is the circumference of a circle one across. Work it as far as you like: 4, then 2.67, 3.47, 2.90. Each step overshoots by less. The approach is very slow, and he had better series for real work. One of them gave him π to eleven decimal places.",
+      "James Gregory and Leibniz found the same series in Europe in the 1670s."
+    ],
+    "dispute": "It is often said that he had calculus before Newton. He had series that became a central part of it. A general method for curves of many kinds came later, in Europe.",
+    "sources": [
+      {
+        "label": "MacTutor: Mādhava",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/"
+      },
+      {
+        "label": "MacTutor: Nīlakaṇṭha",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Nilakantha/"
+      }
+    ]
+  },
+  {
+    "id": "kerala-school",
+    "name": "The Kerala school",
+    "native": "केरलीयगणितम्",
+    "kind": "school",
+    "realm": "ganita",
+    "when": "From Mādhava in the fourteenth century to the late sixteenth",
+    "sutra": "Teacher to pupil to son, one line in Kerala summed endless series and watched eclipses.",
+    "gloss": [
+      "The Kerala school is the modern name for a chain of teachers near the Malabar coast. Mādhava taught Parameśvara. Parameśvara’s son Dāmodara taught Nīlakaṇṭha, and Jyeṣṭhadeva belonged to the same circle. Parameśvara and Nīlakaṇṭha were both Nambudiri brahmins.",
+      "They worked at two things together. They found infinite series for the circle and its sines, and they checked their tables against the sky. Parameśvara recorded eclipses from 1393 to 1432 and corrected his numbers by them.",
+      "Charles Whish described their series in English in 1835. Historians of mathematics paid little attention for another hundred years."
+    ],
+    "dispute": "Some writers suggest that Jesuits or merchants carried these results to Europe. The ports and the contacts existed. No manuscript or letter showing it has been found.",
+    "sources": [
+      {
+        "label": "MacTutor: Parameśvara",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Paramesvara/"
+      },
+      {
+        "label": "MacTutor: Indian mathematics",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/"
+      },
+      {
+        "label": "Wikipedia: Kerala school",
+        "url": "https://en.wikipedia.org/wiki/Kerala_school_of_astronomy_and_mathematics"
+      }
+    ]
+  },
+  {
+    "id": "nilakantha",
+    "name": "Nīlakaṇṭha Somayājī",
+    "native": "नीलकण्ठसोमयाजी",
+    "kind": "person",
+    "realm": "ganita",
+    "when": "1444 to about 1544 CE. His Tantrasaṅgraha is from 1500",
+    "sutra": "Trust the old tables until an eclipse comes at the wrong hour.",
+    "gloss": [
+      "Nīlakaṇṭha Somayājī was an astronomer in Kerala, taught by the son of Parameśvara. His Tantrasaṅgraha has 432 verses. Its first and last phrases, read in a code that turns syllables into digits, give two dates five days apart: 22 and 27 March 1500.",
+      "Older astronomers had treated Mercury and Venus differently from the other planets. He gave each of the two its own circle. In shorter works he drew the whole picture, with five planets moving round the Sun and the Sun moving round the Earth. Tycho Brahe proposed much the same nearly a century later.",
+      "Each of the old systems had been right in its day, he wrote, and one must look for the system that agrees with what is seen."
+    ],
+    "sources": [
+      {
+        "label": "Ramasubramanian and Sriram, Tantrasaṅgraha (2011), introduction",
+        "url": "https://www.ms.uky.edu/~sohum/ma330/files/chennai_talks/Tantrasangraha%20%20-%20Ramasubramanian_Sriram%20(2011).pdf"
+      },
+      {
+        "label": "MacTutor: Nīlakaṇṭha",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Nilakantha/"
+      }
+    ]
+  },
+  {
+    "id": "yuktibhasha",
+    "name": "Yuktibhāṣā",
+    "native": "യുക്തിഭാഷ",
+    "kind": "text",
+    "realm": "ganita",
+    "when": "Usually put about 1530 to 1550 CE",
+    "sutra": "The reasons were written out in Malayalam, for people who wanted to know why.",
+    "gloss": [
+      "Most Sanskrit mathematics gives the rule and leaves the reason to the teacher. Jyeṣṭhadeva’s Yuktibhāṣā gives the reason. It is prose, in Malayalam, the everyday language of Kerala, and it works through the results of Mādhava and Nīlakaṇṭha step by step.",
+      "It is careful about when a rule holds. The series for an arc uses the ratio of its sine to its cosine. If the sine is the larger, the book says, use the other part of the quarter circle, or the terms will never shrink away. Try a ratio of 2 and you see it. The terms are 2, then 8/3, then 32/5, and they grow.",
+      "That warning is what a modern student learns as the condition for convergence."
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: Jyeṣṭhadeva",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Jyesthadeva/"
+      },
+      {
+        "label": "MacTutor: Mādhava",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/"
+      },
+      {
+        "label": "Wikipedia: Yuktibhāṣā",
+        "url": "https://en.wikipedia.org/wiki/Yuktibh%C4%81%E1%B9%A3%C4%81"
+      }
+    ]
+  },
+  {
+    "id": "infinite-series",
+    "name": "Infinite series",
+    "native": "अनन्तश्रेणी",
+    "kind": "idea",
+    "realm": "ganita",
+    "when": "Late fourteenth century CE, by attribution to Mādhava",
+    "sutra": "Stop adding wherever you like, then pay a small correction for stopping.",
+    "gloss": [
+      "An infinite series reaches a quantity by adding pieces without end, each smaller than the last. In Kerala the quantity was the arc of a circle.",
+      "The plainest one gives a quarter of π as 1 − ⅓ + ⅕ − ⅐ and so on. It is hopelessly slow. So Mādhava’s followers record a correction to use when you stop. After two terms you have two thirds, and the correction is one eighth, or one over four times the number of terms. Together they make 19/24, and four times that is 3⅙. Two terms alone would have given 2⅔.",
+      "There were two finer corrections as well. With them a few terms do the work of many thousands."
+    ],
+    "dispute": "These results are close to parts of the calculus, and historians compare the reasoning to integrating term by term. The Kerala work stayed with the circle and did not become a general method.",
+    "sources": [
+      {
+        "label": "MacTutor: Mādhava",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/"
+      },
+      {
+        "label": "MacTutor: Nīlakaṇṭha",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Nilakantha/"
+      }
+    ]
+  },
+  {
+    "id": "vedanga-jyotisha",
+    "name": "Vedāṅga Jyotiṣa",
+    "native": "वेदाङ्गज्योतिषम्",
+    "kind": "text",
+    "realm": "ganita",
+    "when": "Disputed. The sky it describes fits about 1200 BCE. The surviving text may be from the last centuries BCE",
+    "sutra": "Between one solstice and the next, the day changes by six parts in thirty.",
+    "gloss": [
+      "The Vedāṅga Jyotiṣa is the oldest surviving Indian book on reckoning time, about thirty-five verses credited to Lagadha. It was written so that sacrifices fell on the right day.",
+      "It counts in cycles of five years. It measures the day with water, and gives a rule for any date. Take the days since the winter solstice, or after midsummer the days left until the next one. Double them, divide by sixty-one and add twelve. That is the length of daylight in muhūrtas, thirty of which make a day and night. After 61 days the answer is 14. At midsummer, after 183, it is 18.",
+      "Another verse lists the nakṣatras in a string of single syllables, for people who had to carry them in their heads."
+    ],
+    "dispute": "The text puts the winter solstice at the start of the nakṣatra Śraviṣṭhā, which was true some time around 1400 to 1150 BCE. Some scholars date the book by that. Others say the wording is much later, and that an old observation may have been handed down.",
+    "passage": {
+      "original": "यथा शिखा मयूराणां नागानां मणयो यथा । तद्वद्वेदाङ्गशास्त्राणां ज्योतिषं मूर्धनि स्थितम् ॥",
+      "translit": "yathā śikhā mayūrāṇāṃ nāgānāṃ maṇayo yathā / tadvad vedāṅgaśāstrāṇāṃ jyotiṣaṃ mūrdhani sthitam //",
+      "english": "Like the crest on peacocks, like the jewel on serpents, the science of the lights stands at the head of the sciences that are limbs of the Veda.",
+      "translator": "ours",
+      "locus": "Vedāṅga Jyotiṣa (Ṛk recension) 35",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_lagadha-RgvedavedAGgajyotiSa.htm"
+    },
+    "sources": [
+      {
+        "label": "Vedāṅga Jyotiṣa, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_lagadha-RgvedavedAGgajyotiSa.htm"
+      },
+      {
+        "label": "Wikipedia: Vedanga Jyotisha",
+        "url": "https://en.wikipedia.org/wiki/Vedanga_Jyotisha"
+      }
+    ]
+  },
+  {
+    "id": "nakshatras",
+    "name": "Nakṣatras",
+    "native": "नक्षत्राणि",
+    "kind": "idea",
+    "realm": "ganita",
+    "when": "Listed in the Atharvaveda and the Yajurveda, whose dates are uncertain",
+    "sutra": "The Moon passes about one station a night, and there are twenty-seven.",
+    "gloss": [
+      "Nakṣatras are the star groups along the Moon’s path. The Moon goes round the sky in a little over twenty-seven days, so each night finds it beside a new one. A hymn of the Atharvaveda greets them in order and asks something kind of each.",
+      "That hymn has twenty-eight. The extra one is Abhijit. Astronomers later wanted equal steps, so they cut the circle into twenty-seven arcs of 13⅓ degrees and dropped Abhijit from the count. Twenty-seven times 13⅓ is 360.",
+      "Months take their names from them. Caitra is the month whose full moon stands near Citrā."
+    ],
+    "dispute": "China and the Arab world also mark the Moon’s path with twenty-eight stations. How the lists are related is not settled. One suggestion is a common source in Babylonia.",
+    "passage": {
+      "translit": "suhavam agne kṛttikā rohiṇī cāstu bhadraṃ mṛgaśiraḥ śam ārdrā / punarvasū sūnṛtā cāru puṣyo bhānur āśleṣā ayanaṃ maghā me //",
+      "english": "May Kṛttikā and Rohiṇī be easy to call, O Agni. May Mṛgaśiras be good to me and Ārdrā a blessing, the two Punarvasus kindness, Puṣya a delight, Āśleṣā light, and Maghā a way forward.",
+      "translator": "ours",
+      "locus": "Atharvaveda (Śaunaka) 19.7.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+    },
+    "sources": [
+      {
+        "label": "Atharvaveda, Śaunaka recension (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+      },
+      {
+        "label": "Sūrya Siddhānta, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm"
+      },
+      {
+        "label": "Wikipedia: Lunar station",
+        "url": "https://en.wikipedia.org/wiki/Lunar_station"
+      }
+    ],
+    "world": "sky"
+  },
+  {
+    "id": "panchanga",
+    "name": "Tithi and pañcāṅga",
+    "native": "पञ्चाङ्गम्",
+    "kind": "practice",
+    "realm": "ganita",
+    "when": "Tithis are in the Vedāṅga Jyotiṣa. The later astronomical form is from about the fifth century CE",
+    "sutra": "When the Moon has gained twelve degrees on the Sun, one tithi is over.",
+    "gloss": [
+      "A pañcāṅga, “five limbs”, is the Hindu almanac. For each day it gives the tithi, the weekday, the nakṣatra, and two other divisions called yoga and karaṇa. Festivals, fasts and weddings are still fixed by it.",
+      "The tithi is a lunar day. From one new moon to the next, the Moon pulls away from the Sun by a full circle of 360 degrees. Cut that into thirty and each tithi is twelve degrees. The fifteenth ends at 180, when the Moon stands opposite the Sun and is full.",
+      "The Moon does not keep an even pace, so some tithis are longer than a day and some shorter. Now and then a date on the calendar is skipped, or comes twice."
+    ],
+    "passage": {
+      "original": "अर्काद्विनिःसृतः प्राचीं यद्यात्यहरहः शशी । तच्चान्द्रमानमंशैस्तु ज्ञेया द्वादशभिस्तिथिः ॥",
+      "translit": "arkād viniḥsṛtaḥ prācīṃ yad yāty aharahaḥ śaśī / tac cāndramānam aṃśais tu jñeyā dvādaśabhis tithiḥ //",
+      "english": "What the Moon covers eastward, day after day, once it has left the Sun is the lunar measure. Twelve degrees of it are to be known as a tithi.",
+      "translator": "ours",
+      "locus": "Sūrya Siddhānta 14.12",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm"
+    },
+    "sources": [
+      {
+        "label": "Sūrya Siddhānta 14, tr. Burgess",
+        "url": "https://www.swaveda.com/texts/surya-siddhanta/14/"
+      },
+      {
+        "label": "Sūrya Siddhānta, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm"
+      },
+      {
+        "label": "Wikipedia: Panchangam",
+        "url": "https://en.wikipedia.org/wiki/Panchangam"
+      }
+    ],
+    "world": "sky"
+  },
+  {
+    "id": "surya-siddhanta",
+    "name": "Sūrya Siddhānta",
+    "native": "सूर्यसिद्धान्तः",
+    "kind": "text",
+    "realm": "ganita",
+    "when": "A first version by about 500 CE. The text we have was revised until about 800 to 1000",
+    "sutra": "On a ball in open space, everyone stands on top.",
+    "gloss": [
+      "The Sūrya Siddhānta is a textbook of astronomy in fourteen chapters. In its story the asura Maya wins the Sun’s favour by hard penance. The Sun says that nobody can bear his heat and that he has no time to talk, and sends a man made from part of himself to do the teaching.",
+      "It covers mean and true positions, eclipses, shadows and the calendar. The geometry of circles on circles owes much to Greek astronomy. The causes are its own. Invisible forms of Time stand in the zodiac and pull each planet by cords of air. The text counts eight kinds of planetary motion, and running backwards comes first."
+    ],
+    "passage": {
+      "original": "सर्वत्रैव महीगोले स्वस्थानमुपरि स्थितम् । मन्यन्ते खे यतो गोलस्तस्य क्वोर्ध्वं क्व वाधः ॥",
+      "translit": "sarvatraiva mahīgole svasthānam upari sthitam / manyante khe yato golas tasya kvordhvaṃ kva vādhaḥ //",
+      "english": "Everywhere on the globe of the earth, people think their own place is on top. It is a ball in space. Where is its above, and where its below?",
+      "translator": "ours",
+      "locus": "Sūrya Siddhānta 12.53 (e-text kvordhavaṃ emended to kvordhvaṃ)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm"
+    },
+    "sources": [
+      {
+        "label": "Sūrya Siddhānta, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm"
+      },
+      {
+        "label": "Sūrya Siddhānta 12, tr. Burgess",
+        "url": "https://www.swaveda.com/texts/surya-siddhanta/12/"
+      },
+      {
+        "label": "Wikipedia: Surya Siddhanta",
+        "url": "https://en.wikipedia.org/wiki/Surya_Siddhanta"
+      }
+    ],
+    "world": "mars"
+  },
+  {
+    "id": "cosmic-time",
+    "name": "Yugas and kalpas",
+    "native": "युगकल्पाः",
+    "kind": "idea",
+    "realm": "ganita",
+    "when": "In the Mahābhārata and Manu by the early centuries CE. Astronomers made it a system of cycles",
+    "sutra": "A thousand rounds of the four ages make one day for Brahmā.",
+    "gloss": [
+      "Yugas are ages of the world, and there are four. They last 4,000, 3,000, 2,000 and 1,000 years of the gods. Each has a dawn and a dusk, a tenth of its length apiece, and the whole round comes to 12,000. One year of the gods is 360 of ours, so a round is 4,320,000 human years.",
+      "A kalpa is a thousand rounds, and the Sūrya Siddhānta shows how it fills. Fourteen Manus rule in turn for seventy-one rounds each. That makes 994. Fifteen twilights, each as long as a Kṛta age, make up the other six.",
+      "Astronomers liked such numbers for a practical reason. Over so long a span every planet could be given a whole number of circuits."
+    ],
+    "dispute": "Āryabhaṭa seems to have made the four ages equal in length. Brahmagupta scolded him for it, saying that not one of them matched what tradition teaches.",
+    "passage": {
+      "original": "इत्थं युगसहस्रेण भूतसंहारकारकः । कल्पो ब्राह्ममहः प्रोक्तं शर्वरी तस्य तावती ॥",
+      "translit": "itthaṃ yugasahasreṇa bhūtasaṃhārakārakaḥ / kalpo brāhmam ahaḥ proktaṃ śarvarī tasya tāvatī //",
+      "english": "So a thousand ages make a kalpa, which brings the dissolution of beings. It is called a day of Brahmā, and his night is as long.",
+      "translator": "ours",
+      "locus": "Sūrya Siddhānta 1.20",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm"
+    },
+    "sources": [
+      {
+        "label": "Sūrya Siddhānta, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm"
+      },
+      {
+        "label": "Clark, The Āryabhaṭīya of Āryabhaṭa (1930)",
+        "url": "https://archive.org/details/The_Aryabhatiya_of_Aryabhata_Clark_1930"
+      }
+    ],
+    "world": "time"
+  },
+  {
+    "id": "varahamihira",
+    "name": "Varāhamihira",
+    "native": "वराहमिहिरः",
+    "kind": "person",
+    "realm": "ganita",
+    "when": "Sixth century CE. The dates 505 and 587 are often given but rest on little",
+    "sutra": "He set five astronomies side by side and gave the Greeks their due.",
+    "gloss": [
+      "Varāhamihira worked at Ujjain and wrote on the sky in every sense, as astronomer and as reader of omens. His Pañcasiddhāntikā sums up five older systems. Two have foreign names, the Romaka and the Pauliśa. For most of these systems his summary is the best evidence left.",
+      "His other large book, the Bṛhatsaṃhitā, goes from comets to rain, wells, houses, gems and the blending of perfumes. The perfumer’s chapter does some counting. Choose four scents out of sixteen, it says, and there are 1,820 ways to do it. To work out such numbers he built a table by adding neighbours, the pattern now called Pascal’s triangle."
+    ],
+    "dispute": "His line on the Greeks is quoted as praise. It is, and it also calls them mlecchas, a scornful word for people outside the brahmin order, and uses them to raise the brahmin astrologer higher.",
+    "passage": {
+      "original": "म्लेच्छा हि यवनास्तेषु सम्यक्शास्त्रमिदं स्थितम् । ऋषिवत्तेऽपि पूज्यन्ते किं पुनर्दैवविद्द्विजः ॥",
+      "translit": "mlecchā hi yavanās teṣu samyak śāstram idaṃ sthitam / ṛṣivat te ’pi pūjyante kiṃ punar daivavid dvijaḥ //",
+      "english": "The Greeks are mlecchas, yet this science is well established among them. Even they are honoured like seers. How much more, then, a twice-born man who knows the stars.",
+      "translator": "ours",
+      "locus": "Bṛhatsaṃhitā 2.14 (GRETIL numbering)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm"
+    },
+    "sources": [
+      {
+        "label": "MacTutor: Varāhamihira",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Varahamihira/"
+      },
+      {
+        "label": "Bṛhatsaṃhitā, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm"
+      }
+    ]
+  },
+  {
+    "id": "jantar-mantar",
+    "name": "Jantar Mantar, Jaipur",
+    "native": "जन्तर मन्तर",
+    "kind": "place",
+    "realm": "ganita",
+    "when": "First half of the eighteenth century CE",
+    "sutra": "Make the sundial large enough, and two seconds become a step you can see.",
+    "gloss": [
+      "Jantar Mantar in Jaipur is an observatory built of masonry, with some twenty large instruments for the naked eye. Prince Jai Singh II had it made, and its observations were meant to serve new astronomical tables.",
+      "One of them is a sundial of enormous size, the Samrat Yantra. Its gnomon is a sloping wall set parallel to the Earth’s axis, and its shadow falls on a curved scale marked in steps of two seconds. At that size the edge of the shadow is blurred. So the observer holds a thin stick or a taut string just above the scale and notes where its own shadow vanishes.",
+      "The instruments follow the astronomy of Ptolemy as it was developed in the Islamic world."
+    ],
+    "sources": [
+      {
+        "label": "UNESCO: The Jantar Mantar, Jaipur",
+        "url": "https://whc.unesco.org/en/list/1338/"
+      },
+      {
+        "label": "Jantar Mantar project: Samrat Yantra",
+        "url": "https://jantarmantar.org/learn/observatories/instruments/samrat/index.html"
+      }
+    ]
+  },
+  {
+    "id": "ayurveda",
+    "name": "Āyurveda",
+    "native": "आयुर्वेदः",
+    "kind": "practice",
+    "realm": "deha",
+    "when": "Its main books took shape between the last centuries BCE and the middle of the first millennium CE",
+    "sutra": "It asks what makes a life long, and also what makes it a good one.",
+    "gloss": [
+      "Āyurveda means knowledge of āyus, the span of a life. It is the classical medicine of India, and it is concerned with the healthy person as much as the sick one: food, sleep, season, conduct, drugs and the knife.",
+      "The old books divide it into eight branches. General medicine and surgery are two of them. Others deal with children, with possession by spirits, with the eyes and head, with poisons, with old age and with virility.",
+      "It is still practised, and it has changed a great deal over two thousand years. This page is about its history. Nothing here is medical advice."
+    ],
+    "passage": {
+      "original": "हिताहितं सुखं दुःखमायुस्तस्य हिताहितम् । मानं च तच्च यत्रोक्तमायुर्वेदः स उच्यते ॥",
+      "translit": "hitāhitaṃ sukhaṃ duḥkham āyus tasya hitāhitam / mānaṃ ca tac ca yatroktam āyurvedaḥ sa ucyate //",
+      "english": "Good life and bad, happy life and unhappy, what helps and harms it, its measure, and life itself: where these are told is called Āyurveda.",
+      "translator": "ours",
+      "locus": "Caraka Saṃhitā, Sūtrasthāna 1.41",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agniveza-carakasaMhitA-parts-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Caraka Saṃhitā, parts, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agniveza-carakasaMhitA-parts-comm.htm"
+      },
+      {
+        "label": "Aṣṭāṅgahṛdaya, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vAgbhaTa-aSTAGgahRdayasUtra.htm"
+      },
+      {
+        "label": "Wikipedia: Charaka Samhita",
+        "url": "https://en.wikipedia.org/wiki/Charaka_Samhita"
+      }
+    ]
+  },
+  {
+    "id": "charaka-samhita",
+    "name": "Caraka Saṃhitā",
+    "native": "चरकसंहिता",
+    "kind": "text",
+    "realm": "deha",
+    "when": "Mostly about 100 BCE to 200 CE, on older material. Completed between the fourth and sixth centuries",
+    "sutra": "A physician is trained to argue with friends, and also with enemies.",
+    "gloss": [
+      "The Caraka Saṃhitā is the great book of internal medicine in Sanskrit, 120 chapters long. It passed through several hands. Ātreya is said to have taught it and Agniveśa to have written it down. Caraka revised it. Centuries later Dṛḍhabala found a third of it missing and wrote that part himself. He says so in the book.",
+      "One chapter teaches physicians to debate. It separates the friendly kind, where both sides learn, from the hostile kind. It also lists the slips by which a speaker loses. The practice argument it offers is about whether the soul is eternal.",
+      "That chapter is one of the earliest accounts of formal reasoning in India."
+    ],
+    "passage": {
+      "original": "शरीरेन्द्रियसत्त्वात्मसंयोगो धारि जीवितम् । नित्यगश्चानुबन्धश्च पर्यायैरायुरुच्यते ॥",
+      "translit": "śarīrendriyasattvātmasaṃyogo dhāri jīvitam / nityagaś cānubandhaś ca paryāyair āyur ucyate //",
+      "english": "The joining of body, senses, mind and self is āyus. It is also called the holder, the living, the ever-moving and the continuing.",
+      "translator": "ours",
+      "locus": "Caraka Saṃhitā, Sūtrasthāna 1.42",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agniveza-carakasaMhitA-parts-comm.htm"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Charaka Samhita",
+        "url": "https://en.wikipedia.org/wiki/Charaka_Samhita"
+      },
+      {
+        "label": "Stanford Encyclopedia: Logic in classical India",
+        "url": "https://plato.stanford.edu/entries/logic-india/"
+      },
+      {
+        "label": "Caraka Saṃhitā, parts, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agniveza-carakasaMhitA-parts-comm.htm"
+      }
+    ]
+  },
+  {
+    "id": "sushruta-samhita",
+    "name": "Suśruta Saṃhitā",
+    "native": "सुश्रुतसंहिता",
+    "kind": "text",
+    "realm": "deha",
+    "when": "Built up by several hands, perhaps from the last centuries BCE to about 500 CE. The oldest dated copy is from 878",
+    "sutra": "The first incision is made in a gourd.",
+    "gloss": [
+      "The Suśruta Saṃhitā is the Sanskrit book of surgery, in 186 chapters. It classifies operations and instruments, and it expects a surgeon to have practised before touching anyone.",
+      "Each skill has its stand-in. Deep cuts are tried on pumpkins and cucumbers, lancing on leather bags filled with slush. A student opens veins on dead animals or on the stalk of a water lily, and sews two thick pieces of cloth. Bandages go on a dummy. Another chapter describes how to study a dead body.",
+      "However much theory a student has, the book says, without this there is no skill."
+    ],
+    "dispute": "The date of 600 BCE often given for Suśruta goes back to a proposal by Rudolf Hoernle in 1907. Later scholars have not found good support for it. The book grew over centuries, and one date for all of it makes little sense.",
+    "passage": {
+      "english": "An intelligent physician who acquires a practical knowledge of surgery by operating on these and similar suitable objects, in the manner above explained, will never go wrong in any of his operations.",
+      "translator": "A. F. Rudolf Hoernle, 1897",
+      "locus": "Suśruta Saṃhitā, Sūtrasthāna 9",
+      "url": "https://archive.org/details/b21468746"
+    },
+    "sources": [
+      {
+        "label": "Hoernle, The Suśruta Saṃhitā, part 1 (1897)",
+        "url": "https://archive.org/details/b21468746"
+      },
+      {
+        "label": "Wikipedia: Sushruta Samhita",
+        "url": "https://en.wikipedia.org/wiki/Sushruta_Samhita"
+      }
+    ]
+  },
+  {
+    "id": "rhinoplasty",
+    "name": "Rebuilding the nose",
+    "native": "नासासन्धानम्",
+    "kind": "practice",
+    "realm": "deha",
+    "when": "Described in the Suśruta Saṃhitā. The forehead operation was seen by Europeans in the 1790s",
+    "sutra": "A leaf is cut to the lost shape, and the cheek is cut to the leaf.",
+    "gloss": [
+      "The Suśruta Saṃhitā describes how a lost nose was rebuilt. The surgeon measures the gap with a leaf and cuts skin of that size from the cheek. He joins it to the face and sets two tubes to keep the nostrils open.",
+      "In 1794 a London magazine told of an operation near Poona. A bullock driver named Cowasjee had lost his nose and a hand as a prisoner of Tipu Sultan. A man of the brickmakers’ caste made him a new nose out of skin from his forehead. In 1814 Joseph Carpue, a London surgeon, did the same."
+    ],
+    "dispute": "Translators differ on whether the cheek skin was cut free or left attached at one edge. The old text uses the cheek. The surgeon near Poona used the forehead. Nobody knows when the change was made, or whether his craft came from the book or was handed down in families without it.",
+    "sources": [
+      {
+        "label": "Review article on Suśruta and plastic surgery, PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11000756/"
+      },
+      {
+        "label": "Royal College of Physicians: A singular operation",
+        "url": "https://history.rcp.ac.uk/blog/singular-operation-history-indian-rhinoplastic-surgical-technique"
+      },
+      {
+        "label": "Suśruta 1.16 in Bhishagratna’s English, 1907",
+        "url": "https://chestofbooks.com/health/india/Sushruta-Samhita/Piercing-And-Bandaging-Of-The-Lobules-Of-Ears-Part-3.html"
+      }
+    ]
+  },
+  {
+    "id": "doshas",
+    "name": "The three doṣas",
+    "native": "त्रिदोषाः",
+    "kind": "idea",
+    "realm": "deha",
+    "when": "Central in the medical books from about the turn of the era",
+    "sutra": "Three things keep the body going, and the same three can wreck it.",
+    "gloss": [
+      "The doṣas are wind, bile and phlegm: vāta, pitta and kapha. In classical Indian medicine they are present in everyone. In their proper state they hold the body up. Disturbed, they are how illness starts.",
+      "Vāgbhaṭa puts phlegm mainly above the heart, bile in the middle and wind below the navel. He gives each its hour. In a day, a night, a meal and a lifetime, phlegm rules the beginning, bile the middle and wind the end. So the same theory could speak of childhood, noon and old age.",
+      "It gave physicians one way to connect food, weather, temperament and disease."
+    ],
+    "dispute": "Modern physiology finds no three such substances governing the body. Some practitioners treat the doṣas as a framework for noticing patterns. Historians read them as a theory, as they read the four humours of Greek medicine.",
+    "passage": {
+      "original": "वायुः पित्तं कफश्चेति त्रयो दोषाः समासतः । विकृताविकृता देहं घ्नन्ति ते वर्तयन्ति च ॥",
+      "translit": "vāyuḥ pittaṃ kaphaś ceti trayo doṣāḥ samāsataḥ / vikṛtāvikṛtā dehaṃ ghnanti te vartayanti ca //",
+      "english": "Wind, bile and phlegm: these, in brief, are the three doṣas. Disturbed, they destroy the body. Undisturbed, they keep it going.",
+      "translator": "ours",
+      "locus": "Aṣṭāṅgahṛdaya, Sūtrasthāna 1.6–7",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vAgbhaTa-aSTAGgahRdayasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Aṣṭāṅgahṛdaya, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vAgbhaTa-aSTAGgahRdayasUtra.htm"
+      },
+      {
+        "label": "Wikipedia: Charaka Samhita",
+        "url": "https://en.wikipedia.org/wiki/Charaka_Samhita"
+      },
+      {
+        "label": "Wikipedia: Dosha",
+        "url": "https://en.wikipedia.org/wiki/Dosha"
+      }
+    ]
+  },
+  {
+    "id": "ashtangahridaya",
+    "name": "Aṣṭāṅgahṛdaya",
+    "native": "अष्टाङ्गहृदयम्",
+    "kind": "text",
+    "realm": "deha",
+    "when": "Around 600 CE",
+    "sutra": "Read what is well said, even if no ancient seer said it.",
+    "gloss": [
+      "Vāgbhaṭa’s Aṣṭāṅgahṛdaya, “the heart of the eight branches”, is a digest of Indian medicine in verse. He says that the older books had become scattered, and that he has taken the best of each and made something neither too short nor too long.",
+      "He knew what the objection would be: he was no ancient sage. At the end he meets it with some heat. A drug does its work whoever names it, he says. And people who want only seers ought to be reading old Bheḍa, yet they read Caraka and Suśruta.",
+      "More manuscripts of it are known than of any other Sanskrit medical work. It was translated into Tibetan and Arabic, and physicians in Kerala still treat it as their chief authority."
+    ],
+    "passage": {
+      "original": "ऋषिप्रणीते प्रीतिश्चेन्मुक्त्वा चरकसुश्रुतौ । भेडाद्याः किं न पठ्यन्ते तस्माद्ग्राह्यं सुभाषितम् ॥",
+      "translit": "ṛṣipraṇīte prītiś cen muktvā carakasuśrutau / bheḍādyāḥ kiṃ na paṭhyante tasmād grāhyaṃ subhāṣitam //",
+      "english": "If it is works by seers that people love, why do they not set aside Caraka and Suśruta and read Bheḍa and the others? So accept whatever is well said.",
+      "translator": "ours",
+      "locus": "Aṣṭāṅgahṛdaya, Uttarasthāna 40.88",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vAgbhaTa-aSTAGgahRdayasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Aṣṭāṅgahṛdaya, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vAgbhaTa-aSTAGgahRdayasUtra.htm"
+      },
+      {
+        "label": "Wikipedia: Vagbhata",
+        "url": "https://en.wikipedia.org/wiki/Vagbhata"
+      }
+    ]
+  },
+  {
+    "id": "bower-manuscript",
+    "name": "Bower Manuscript",
+    "native": "बावर-हस्तलेखः",
+    "kind": "text",
+    "realm": "deha",
+    "when": "Fifth or sixth century CE, judging by the script",
+    "sutra": "A demon lost his head, and garlic grew where the drops fell.",
+    "gloss": [
+      "The Bower Manuscript is a bundle of birch-bark leaves holding seven short Sanskrit works. It was found near Kucha, on the northern Silk Road. Lieutenant Hamilton Bower bought it in 1890 while he was hunting a murderer. Three of the works are medical, two tell fortunes by dice, and two are protective spells, one of them against snakes.",
+      "The first is in praise of garlic. Suśruta finds a plant with sapphire leaves and a white bulb, and asks the king of Kāśi what it is. The king tells him of a demon who drank the nectar of the gods. Viṣṇu cut off his head, and the drops that fell from his throat became garlic. For that reason, the poem says, brahmins will not eat it."
+    ],
+    "passage": {
+      "translit": "munim upagataḥ suśrutaḥ kāśirājaṃ kinv etat syād atha sa bhagavān āha tasmai yathāvat",
+      "english": "Suśruta went to the sage, the king of Kāśi: “What can this be?” Then the revered one told him just how it was.",
+      "translator": "ours",
+      "locus": "Bower Manuscript, Part I, from verse 9",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bower-manuscript.htm"
+    },
+    "sources": [
+      {
+        "label": "Bower Manuscript, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bower-manuscript.htm"
+      },
+      {
+        "label": "Wikipedia: Bower Manuscript",
+        "url": "https://en.wikipedia.org/wiki/Bower_Manuscript"
+      }
+    ]
+  },
+  {
+    "id": "yogasutra",
+    "name": "Yogasūtra",
+    "native": "योगसूत्रम्",
+    "kind": "text",
+    "realm": "deha",
+    "when": "Perhaps 300 to 450 CE. Others prefer the first or second century",
+    "sutra": "Yoga is defined in four words, and none of them is about posture.",
+    "gloss": [
+      "The Yogasūtra is a set of about 195 very short sentences on how the mind can be brought to rest. It gives its definition in the second. Once the mind’s movements stop, it goes on, the one who sees stands in their own nature. At other times they take on the shape of the movements.",
+      "Posture gets three sentences. The first says only that the seat should be steady and comfortable. Most of the book is about attention, habit and memory, and about how someone who practises comes to see the difference between awareness and everything it is aware of.",
+      "It takes that division from Sāṃkhya, and adds a lord, a self whom no action has ever touched."
+    ],
+    "dispute": "Philipp Maas dates the work to about 400 CE from its links with the Buddhist thinker Vasubandhu. Edwin Bryant finds the arguments for so late a date open to question, and says most scholars prefer the first or second century. Tradition identifies the author with Patañjali the grammarian, of the second century BCE. Many scholars doubt it.",
+    "passage": {
+      "original": "योगश्चित्तवृत्तिनिरोधः",
+      "translit": "yogaś cittavṛttinirodhaḥ",
+      "english": "Yoga is the stilling of the movements of the mind.",
+      "translator": "ours",
+      "locus": "Yogasūtra 1.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Yogasūtra, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Yoga Sutras",
+        "url": "https://iep.utm.edu/yoga/"
+      },
+      {
+        "label": "Wikipedia: Yoga Sutras of Patanjali",
+        "url": "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali"
+      }
+    ]
+  },
+  {
+    "id": "eight-limbs",
+    "name": "The eight limbs",
+    "native": "अष्टाङ्गयोगः",
+    "kind": "practice",
+    "realm": "deha",
+    "when": "In the Yogasūtra, perhaps 300 to 450 CE",
+    "sutra": "Before the seat and the breath comes a promise to harm nobody.",
+    "gloss": [
+      "The eight limbs are the parts of yoga as the Yogasūtra lists them: restraints, observances, seat, control of breath, drawing in the senses, fixing the mind, meditation and absorption.",
+      "The list starts with conduct towards others. There are five restraints: not harming, truth, not stealing, chastity, and not grasping at things. Together they are called the great vow. The oldest commentary explains what that rules out. A fisherman might harm fish and nothing else. Someone else might refuse to kill at a place of pilgrimage, or on a holy day. A warrior might kill only in battle. The great vow makes no such exceptions.",
+      "Jaina monks have the same five as their vows. Later haṭha books list ten restraints."
+    ],
+    "passage": {
+      "original": "जातिदेशकालसमयानवच्छिन्नाः सार्वभौमा महाव्रतम्",
+      "translit": "jātideśakālasamayānavacchinnāḥ sārvabhaumā mahāvratam",
+      "english": "Not limited by birth, place, time or circumstance, and holding everywhere, they are the great vow.",
+      "translator": "ours",
+      "locus": "Yogasūtra 2.31",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Yogasūtra, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra.htm"
+      },
+      {
+        "label": "Yogasūtra with its oldest commentary (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pataJjali-yogasUtra-with-bhASya.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Yoga Sutras",
+        "url": "https://iep.utm.edu/yoga/"
+      }
+    ]
+  },
+  {
+    "id": "satipatthana",
+    "name": "Mindfulness (satipaṭṭhāna)",
+    "native": "सतिपट्ठान",
+    "kind": "practice",
+    "realm": "deha",
+    "when": "In the early Buddhist discourses. The present wording may be some generations later than the Buddha",
+    "sutra": "Watch the breath as a wood-turner watches the cut.",
+    "gloss": [
+      "Satipaṭṭhāna is the Buddhist practice of keeping the mind present to what is there. The discourse on it names four things to watch: the body, feelings, the state of the mind, and the patterns the teaching describes.",
+      "It begins with a monk who sits down at the foot of a tree and breathes. Then comes an image from a workshop. A skilled turner, or his apprentice, knows when he is making a long turn and when a short one. The monk is to know each breath in that way.",
+      "The end of the discourse sets a term. Seven years of this will bear fruit. Then the figure drops, to six years, to one, to seven months, to a fortnight, and stops at seven days."
+    ],
+    "dispute": "Versions preserved in Chinese differ from the Pali. Scholars including Johannes Bronkhorst and Bhikkhu Sujato argue that the earliest form was shorter, and Bhikkhu Anālayo suggests that the section on breathing was added.",
+    "passage": {
+      "translit": "Dīghaṃ vā assasanto: dīghaṃ assasāmīti pajānāti, dīghaṃ vā passasanto: dīghaṃ passasāmīti pajānāti",
+      "english": "Breathing in long, he knows, “I am breathing in long.” Breathing out long, he knows, “I am breathing out long.”",
+      "translator": "ours",
+      "locus": "Majjhima Nikāya 10 (PTS I 56)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/2_majjh/majjn1ou.htm"
+    },
+    "sources": [
+      {
+        "label": "Majjhima Nikāya 10, Pali text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/2_majjh/majjn1ou.htm"
+      },
+      {
+        "label": "Wikipedia: Satipatthana Sutta",
+        "url": "https://en.wikipedia.org/wiki/Satipatthana_Sutta"
+      }
+    ]
+  },
+  {
+    "id": "hatha-yoga",
+    "name": "Haṭhayoga",
+    "native": "हठयोगः",
+    "kind": "practice",
+    "realm": "deha",
+    "when": "From about the eleventh century CE, with the word itself older",
+    "sutra": "The mind is hard to hold, so take hold of the breath.",
+    "gloss": [
+      "Haṭhayoga works on the mind by way of the body. Its means are posture, long control of the breath, and “seals”, which are locks and holds meant to keep the body’s energies from draining away. The word haṭha means force.",
+      "The earliest substantial text to teach such methods is the Amṛtasiddhi, of about the eleventh century. It comes from tantric Buddhists, and it does not call them haṭha. Śaiva yogis took them up. Their best-known handbook calls haṭha a ladder to rājayoga, the royal yoga of the mind."
+    ],
+    "dispute": "Yoga classes today are often called thousands of years old. Seated postures and breath control are old. The style centred on postures for health took shape in the twentieth century, when teachers such as Krishnamacharya and Kuvalayananda joined āsanas to the gymnastics of their day.",
+    "passage": {
+      "original": "श्रीआदिनाथाय नमोऽस्तु तस्मै येनोपदिष्टा हठयोगविद्या । विभ्राजते प्रोन्नतराजयोगमारोढुमिच्छोरधिरोहिणीव ॥",
+      "translit": "śrī-ādi-nāthāya namo’stu tasmai yenopadiṣṭā haṭha-yoga-vidyā / vibhrājate pronnata-rāja-yogam āroḍhum icchor adhirohiṇīva //",
+      "english": "Homage to the revered Ādinātha, who taught the knowledge of haṭhayoga. It shines like a ladder for one who wishes to climb to the high rājayoga.",
+      "translator": "ours",
+      "locus": "Haṭhayogapradīpikā 1.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_svAtmArAma-haThayogapradIpikA.htm"
+    },
+    "sources": [
+      {
+        "label": "Haṭhayogapradīpikā, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_svAtmArAma-haThayogapradIpikA.htm"
+      },
+      {
+        "label": "Wikipedia: Hatha yoga",
+        "url": "https://en.wikipedia.org/wiki/Hatha_yoga"
+      }
+    ]
+  },
+  {
+    "id": "hathapradipika",
+    "name": "Haṭhayogapradīpikā",
+    "native": "हठयोगप्रदीपिका",
+    "kind": "text",
+    "realm": "deha",
+    "when": "Fifteenth century CE",
+    "sutra": "Eighty-four postures are claimed, fifteen are taught, and one is lying like a corpse.",
+    "gloss": [
+      "Svātmārāma put this handbook together from older works. In its own verses it is called the Haṭhapradīpikā, the lamp of haṭha. It became the best-known book on the subject.",
+      "Śiva taught eighty-four postures, it says, and then it describes about fifteen. Most are ways of sitting. One is lying flat on the ground like a dead man, to rest. The book spends far longer on breath and the seals, and on listening to a sound within.",
+      "It is particular about surroundings. The yogi’s hut should be small, clean, with a small door and no holes. Among the things that ruin yoga it lists eating too much, talking too much and keeping too much company."
+    ],
+    "passage": {
+      "original": "चले वाते चलं चित्तं निश्चले निश्चलं भवेत्",
+      "translit": "cale vāte calaṃ cittaṃ niścale niścalaṃ bhavet",
+      "english": "When the breath moves, the mind moves. When it is still, the mind is still.",
+      "translator": "ours",
+      "locus": "Haṭhayogapradīpikā 2.2, first half",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_svAtmArAma-haThayogapradIpikA.htm"
+    },
+    "sources": [
+      {
+        "label": "Haṭhayogapradīpikā, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_svAtmArAma-haThayogapradIpikA.htm"
+      },
+      {
+        "label": "Wikipedia: Hatha yoga",
+        "url": "https://en.wikipedia.org/wiki/Hatha_yoga"
+      }
+    ]
+  }
+]

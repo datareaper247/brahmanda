@@ -1,0 +1,72 @@
+[
+  {
+    "id": "shruti",
+    "name": "Veda",
+    "native": "श्रुति",
+    "about": "The Vedas, the ritual they served, and the questions the Upaniṣads asked of it.",
+    "color": "#e0602f"
+  },
+  {
+    "id": "katha",
+    "name": "Story",
+    "native": "कथा",
+    "about": "Epics, Purāṇas and court poems, and the places their stories happen in.",
+    "color": "#c98a1c"
+  },
+  {
+    "id": "darshana",
+    "name": "Philosophy",
+    "native": "दर्शन",
+    "about": "Hindu, Buddhist, Jain, Lokāyata and Ājīvika thinkers, arguing on equal terms.",
+    "color": "#7f3fb8"
+  },
+  {
+    "id": "vak",
+    "name": "Word and reason",
+    "native": "वाक्",
+    "about": "Sound, grammar, metre, meaning, and what makes an argument good.",
+    "color": "#1f9e8c"
+  },
+  {
+    "id": "ganita",
+    "name": "Number and sky",
+    "native": "गणित",
+    "about": "Cords, zero, sines and series, and the reckoning of time.",
+    "color": "#2f55cc"
+  },
+  {
+    "id": "deha",
+    "name": "Body and mind",
+    "native": "देह",
+    "about": "Medicine, yoga and meditation.",
+    "color": "#3f9e4d"
+  },
+  {
+    "id": "dharma",
+    "name": "Law and dissent",
+    "native": "धर्म",
+    "about": "Law, kingship, the aims of life, rank by birth, and those who objected.",
+    "color": "#b02545"
+  },
+  {
+    "id": "kala",
+    "name": "Arts",
+    "native": "कला",
+    "about": "Theatre, music, dance, poetics, building and metal.",
+    "color": "#d6568a"
+  },
+  {
+    "id": "vani",
+    "name": "Many tongues",
+    "native": "वाणी",
+    "about": "Tamil, Kannada, Pali, Marathi, Hindi and Kashmiri, and the songs of devotion.",
+    "color": "#2b8fc4"
+  },
+  {
+    "id": "parampara",
+    "name": "How it reached us",
+    "native": "परम्परा",
+    "about": "Memory, script, travellers and empire, and what is still argued over.",
+    "color": "#9a6a3a"
+  }
+]

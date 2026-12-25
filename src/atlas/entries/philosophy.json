@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "samkhya",
+    "name": "Sāṃkhya",
+    "native": "साङ्ख्यम्",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "Early forms appear in the epics and later upaniṣads. The classical system was fixed by about 350 CE",
+    "sutra": "Nature does all the work, and someone who does nothing is watching.",
+    "gloss": [
+      "Sāṃkhya counts up what exists and arrives at two. There is nature, prakṛti, single and always busy, which makes bodies and also minds, moods and decisions. And there are persons, puruṣas, many of them, each a witness who does nothing. The classical account has no creator god.",
+      "One argument for the witness starts from a bed. Anything put together out of parts is put together for someone. Body and mind are put together out of parts. So there is someone they are for, who is no part of them. Suffering lasts as long as the two are confused.",
+      "The Brahmasūtra objects that a thing without awareness could never have laid out a world. Sāṃkhya points to the cow. Milk knows nothing of the calf, and it flows."
+    ],
+    "passage": {
+      "original": "रङ्गस्य दर्शयित्वा निवर्तते नर्तकी यथा नृत्यात् ।\nपुरुषस्य तथात्मानं प्रकाश्य विनिवर्तते प्रकृतिः ॥",
+      "translit": "raṅgasya darśayitvā nivartate nartakī yathā nṛtyāt /\npuruṣasya tathātmānaṃ prakāśya vinivartate prakṛtiḥ //",
+      "english": "As a dancer stops dancing once she has shown herself to the audience, so nature stops once she has made herself plain to the person.",
+      "translator": "ours",
+      "locus": "Sāṃkhyakārikā 59",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_IzvarakRSNa-sAMkhyakArikA.htm"
+    },
+    "sources": [
+      {
+        "label": "Internet Encyclopedia of Philosophy: Sankhya",
+        "url": "https://iep.utm.edu/sankhya/"
+      },
+      {
+        "label": "Sāṃkhyakārikā, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_IzvarakRSNa-sAMkhyakArikA.htm"
+      },
+      {
+        "label": "Brahmasūtra, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra.htm"
+      }
+    ],
+    "world": "samkhya"
+  },
+  {
+    "id": "samkhyakarika",
+    "name": "Sāṃkhyakārikā",
+    "native": "साङ्ख्यकारिका",
+    "kind": "text",
+    "realm": "darshana",
+    "when": "About 350 CE, and certainly before 569, when a Chinese version existed",
+    "sutra": "Sixty topics went into seventy verses, and the stories were left out.",
+    "gloss": [
+      "The Sāṃkhyakārikā is the oldest book of the Sāṃkhya school that still exists. Its author, Īśvarakṛṣṇa, says he is condensing a larger work, the Ṣaṣṭitantra or ‘sixty topics’. We have his verses and have lost the original.",
+      "He argues in pictures. Nature and the person are like a blind man and a lame man who travel together, since one can walk and the other can see. Nature is also a dancer who leaves the stage after she has been seen.",
+      "The monk Paramārtha put the verses into Chinese, with a commentary, between 557 and 569. That fixes the latest date the book can have."
+    ],
+    "dispute": "How many verses are original is unsettled. Paramārtha already remarked that the verse quoted here was a later addition, and another verse is missing from his Chinese.",
+    "passage": {
+      "original": "सप्तत्यां किल येऽर्थास्तेऽर्थाः कृत्स्नस्य षष्टितन्त्रस्य ।\nआख्यायिकाविरहिताः परवादविवर्जिताश्चापि ॥",
+      "translit": "saptatyāṃ kila ye ’rthās te ’rthāḥ kṛtsnasya ṣaṣṭitantrasya /\nākhyāyikāvirahitāḥ paravādavivarjitāś cāpi //",
+      "english": "The topics in the seventy, they say, are the topics of the whole Ṣaṣṭitantra, without its stories and leaving out the views of others.",
+      "translator": "ours",
+      "locus": "Sāṃkhyakārikā 72",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_IzvarakRSNa-sAMkhyakArikA.htm"
+    },
+    "sources": [
+      {
+        "label": "Sāṃkhyakārikā, Sanskrit text with variants (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_IzvarakRSNa-sAMkhyakArikA.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Sankhya",
+        "url": "https://iep.utm.edu/sankhya/"
+      },
+      {
+        "label": "Wikipedia: Samkhyakarika",
+        "url": "https://en.wikipedia.org/wiki/Samkhyakarika"
+      }
+    ],
+    "world": "samkhya"
+  },
+  {
+    "id": "vaisheshika",
+    "name": "Vaiśeṣika",
+    "native": "वैशेषिकम्",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "Its sūtras are placed around the first century BCE or CE. From about the eleventh century it merges with Nyāya",
+    "sutra": "A pot, its red, its wobble, and whatever keeps the red in the pot.",
+    "gloss": [
+      "Vaiśeṣika is an inventory of everything. Each item goes under one of six heads: substance, quality, motion, universal, individuator and inherence. A red pot rocking on a shelf is a substance with a quality and a motion. That it is a pot at all is a universal, shared with every other pot. Inherence is the tie that holds the red in the pot.",
+      "The odd one is the individuator, viśeṣa, from which the school takes its name. Two atoms of earth are alike in every respect, and still they are two. Something must make each of them this one.",
+      "Buddhist logicians thought the list mistook words for things. For them ‘cow’ names nothing that cows share. It only shuts out what is not a cow."
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Analytic Philosophy in Early Modern India",
+        "url": "https://plato.stanford.edu/entries/early-modern-india/"
+      },
+      {
+        "label": "Vaiśeṣikasūtra, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kaNAda-vaizeSikasUtra.htm"
+      }
+    ]
+  },
+  {
+    "id": "atomism",
+    "name": "Atoms (paramāṇu)",
+    "native": "परमाणुः",
+    "kind": "idea",
+    "realm": "darshana",
+    "when": "Atomic theories were held in several schools by the early centuries CE",
+    "sutra": "Keep halving for ever, and a mustard seed is as big as a mountain.",
+    "gloss": [
+      "Indian atoms came out of an argument about cutting things up. A mote of dust in a sunbeam can be seen, so it has parts, and those have parts as well. If the cutting never ended, a mustard seed and Mount Meru would each have endlessly many parts, and so be the same size. So it ends, at the paramāṇu, the smallest size there is.",
+      "Vaiśeṣika had four kinds of eternal atom, for earth, water, fire and air. The Jains had one kind of material atom, able to take on any of those characters.",
+      "The Buddhist Vasubandhu went for the joints. An atom with neighbours touches one on this side and another on that. Sides are parts. And an atom without sides could never add up to anything."
+    ],
+    "dispute": "These atoms were reached by reasoning, with no experiment, and they are not the atoms of chemistry. The Ājīvikas are said to have had a theory too. Who came first is not known.",
+    "passage": {
+      "original": "सदकारणवत्तन्नित्यम् ।\nतस्य कार्यं लिङ्गम् ।",
+      "translit": "sad akāraṇavat tan nityam /\ntasya kāryaṃ liṅgam /",
+      "english": "What exists and has no cause is eternal. Its effect is the sign of it.",
+      "translator": "ours",
+      "locus": "Vaiśeṣikasūtra 4.1.1–2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kaNAda-vaizeSikasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Analytic Philosophy in Early Modern India",
+        "url": "https://plato.stanford.edu/entries/early-modern-india/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Jaina Philosophy",
+        "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Vasubandhu",
+        "url": "https://plato.stanford.edu/entries/vasubandhu/"
+      }
+    ]
+  },
+  {
+    "id": "mimamsa",
+    "name": "Mīmāṃsā",
+    "native": "मीमांसा",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "Jaimini’s sūtras are placed near the start of the first millennium CE. The school was strongest in the seventh and eighth centuries",
+    "sutra": "A command that nobody gave is the only kind that cannot be a lie.",
+    "gloss": [
+      "Mīmāṃsā is the study of what Vedic commands require and why they bind. ‘One who wants heaven should sacrifice.’ The school asks who is being told, what exactly to do, and what comes of it.",
+      "It holds that the Veda has no author, human or divine. Falsehood in speech comes from speakers, who err or cheat. Words that never had a speaker have nobody to spoil them. Perception can’t refute them either, since nobody has ever watched a sacrificer fail to reach heaven.",
+      "The Buddhist Dharmakīrti replied that words nobody meant would be words nobody could understand. The school’s other legacy is practical. Its rules for reading a sentence were taken up by writers on law."
+    ],
+    "passage": {
+      "original": "चोदनालक्षणोऽर्थो धर्मः ।",
+      "translit": "codanālakṣaṇo ’rtho dharmaḥ /",
+      "english": "Dharma is a good that is made known by a command.",
+      "translator": "ours",
+      "locus": "Mīmāṃsāsūtra 1.1.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Kumārila",
+        "url": "https://plato.stanford.edu/entries/kumaarila/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Dharmakīrti",
+        "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+      },
+      {
+        "label": "Mīmāṃsāsūtra, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaimini-mImAMsAsUtra.htm"
+      }
+    ]
+  },
+  {
+    "id": "kumarila",
+    "name": "Kumārila Bhaṭṭa",
+    "native": "कुमारिलभट्टः",
+    "kind": "person",
+    "realm": "darshana",
+    "when": "Seventh century CE, perhaps around 660",
+    "sutra": "Trust the jar you see until it fails to hold water.",
+    "gloss": [
+      "Kumārila Bhaṭṭa turned the burden of proof round. Others said that a way of knowing must be shown to be reliable before anyone relies on it. He asked what would do the showing. It could only be another piece of knowledge, and that one would need its own guarantee, and so on without end.",
+      "So a cognition stands by itself until something overturns it. You see a jar. If it turns out that it can’t carry water, you were wrong. Until then you are entitled to your jar.",
+      "He built this to protect the Veda, whose commands nothing in experience could overturn. The Buddhist Dharmakīrti, his contemporary, rejected the whole defence. He reworked the ideas of his own predecessor Dignāga partly in order to answer Kumārila."
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Kumārila",
+        "url": "https://plato.stanford.edu/entries/kumaarila/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Dharmakīrti",
+        "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+      }
+    ]
+  },
+  {
+    "id": "vedanta",
+    "name": "Vedānta",
+    "native": "वेदान्तः",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "Its root text is dated anywhere from 200 BCE to 200 CE. The named schools begin around the seventh and eighth centuries",
+    "sutra": "Three words from an upaniṣad, and three schools that cannot agree on them.",
+    "gloss": [
+      "Vedānta means the end of the Veda, which is to say the upaniṣads. The school reads them as a single teaching about brahman, the ground of everything, and rests on two more texts beside them, the Bhagavadgītā and the Brahmasūtra. On what brahman is, its branches part company.",
+      "One sentence shows how. Tat tvam asi, a father tells his son: you are that. Śaṅkara takes it as plain identity, self and brahman. Rāmānuja says that ‘you’ reaches through the person to God, whose body the person is. Madhva attaches a vowel from the word before and reads atat tvam asi, you are not that.",
+      "Rāmānuja and Madhva both call brahman Viṣṇu, and for them worship is the way to freedom. In Śaṅkara’s Advaita it is knowledge that frees."
+    ],
+    "sources": [
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upanisads",
+        "url": "https://iep.utm.edu/upanisad/"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Madhva",
+        "url": "https://iep.utm.edu/madhva/"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Ramanuja",
+        "url": "https://iep.utm.edu/ramanuja/"
+      }
+    ]
+  },
+  {
+    "id": "brahmasutra",
+    "name": "Brahmasūtra",
+    "native": "ब्रह्मसूत्रम्",
+    "kind": "text",
+    "realm": "darshana",
+    "when": "Between about 200 BCE and 200 CE",
+    "sutra": "A few words at a time, and every Vedānta found itself in them.",
+    "gloss": [
+      "The Brahmasūtra, attributed to Bādarāyaṇa, tries to make the upaniṣads say one consistent thing. It is so clipped that many lines mean nothing without a commentary, and each school’s commentary makes them say something else.",
+      "Its second chapter takes on opponents. Against Sāṃkhya it says that nature without awareness could not have designed a world. Against Buddhists who hold that everything is awareness, it says that waking is unlike dreaming.",
+      "One passage, 1.3.34 to 38, bars śūdras from Vedic study. Śaṅkara’s commentary there cites rules under which a śūdra who listens to the Veda has his ears filled with molten metal and lac. He leaves śūdras the epics and purāṇas."
+    ],
+    "passage": {
+      "original": "अथातो ब्रह्मजिज्ञासा ।\nजन्माद्यस्य यतः ।",
+      "translit": "athāto brahmajijñāsā /\njanmādyasya yataḥ /",
+      "english": "Now, then, the wish to know brahman. It is that from which this world has its birth and the rest.",
+      "translator": "ours",
+      "locus": "Brahmasūtra 1.1.1–2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra.htm"
+    },
+    "sources": [
+      {
+        "label": "Brahmasūtra, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra.htm"
+      },
+      {
+        "label": "Śaṅkara’s commentary, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra-comm.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Upanisads",
+        "url": "https://iep.utm.edu/upanisad/"
+      }
+    ]
+  },
+  {
+    "id": "advaita",
+    "name": "Advaita Vedānta",
+    "native": "अद्वैतवेदान्तः",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "The oldest complete work, Gauḍapāda’s verses, is from about the sixth century CE",
+    "sutra": "The snake was never there, and the rope never did anything.",
+    "gloss": [
+      "Advaita means ‘not two’. It teaches that brahman alone is finally real. In its stock example a man takes a rope for a snake. The rope has not turned into a snake, and when he sees it properly no snake has gone away.",
+      "The world stands to brahman like that. It is no mere nothing, since the man was really frightened. It isn’t fully real either, since knowing better removes it. Advaitins call it indeterminable, and later ones named its source māyā. Freedom brings nothing new. A person recognises what was so all along.",
+      "Rāmānuja asked whose mistake it is. Brahman is pure knowledge and can’t be ignorant. The individual can’t be ignorant before there are individuals, and those are supposed to be the mistake’s result."
+    ],
+    "passage": {
+      "original": "आदावन्ते च यन्नास्ति वर्तमानेऽपि तत्तथा ।",
+      "translit": "ādāvante ca yan nāsti vartamāne ’pi tat tathā /",
+      "english": "What is not there at the beginning and at the end is not there in the present either.",
+      "translator": "ours",
+      "locus": "Māṇḍūkyakārikā 2.6, first half",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mANDUkyopaniSatkArikA.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Śaṅkara",
+        "url": "https://plato.stanford.edu/entries/shankara/"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Advaita Vedanta",
+        "url": "https://iep.utm.edu/advaita-vedanta/"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Ramanuja",
+        "url": "https://iep.utm.edu/ramanuja/"
+      }
+    ]
+  },
+  {
+    "id": "gaudapada",
+    "name": "Gauḍapāda",
+    "native": "गौडपादः",
+    "kind": "person",
+    "realm": "darshana",
+    "when": "Around the sixth century CE",
+    "sutra": "Whirl a torch and there is a ring of fire that nobody made.",
+    "gloss": [
+      "Gauḍapāda taught that nothing is ever really born. His verses are built round the short Māṇḍūkya Upaniṣad, and they are the oldest complete work of Advaita we have.",
+      "His best image is a stick with a glowing end. Swing it and there are lines and circles of light. They don’t come out of the stick, and they don’t go back into it when it stops. Knower and known, he says, are awareness seeming to move.",
+      "Buddhists had argued in much the same way, and the last of his four chapters is full of their vocabulary. It opens by saluting one who is ‘awakened’ and ‘best of those who walk on two feet’."
+    ],
+    "dispute": "The commentary handed down under Śaṅkara’s name takes the one saluted as Nārāyaṇa, and some modern scholars as the Buddha. Most recent writers accept that he drew on Buddhist arguments, and many of them still call his conclusion Vedānta. Whether one person wrote all four chapters is also debated.",
+    "passage": {
+      "original": "ऋजुवक्रादिकाभासमलातस्पन्दितं यथा ।\nग्रहणग्राहकाभासं विज्ञानस्पन्दितं तथा ॥",
+      "translit": "ṛjuvakrādikābhāsam alātaspanditaṃ yathā /\ngrahaṇagrāhakābhāsaṃ vijñānaspanditaṃ tathā //",
+      "english": "As the movement of a firebrand looks straight or curved, so the movement of awareness looks like perceiving and perceiver.",
+      "translator": "ours",
+      "locus": "Māṇḍūkyakārikā 4.47",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mANDUkyopaniSatkArikA.htm"
+    },
+    "sources": [
+      {
+        "label": "Gauḍapāda’s verses, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mANDUkyopaniSatkArikA.htm"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Advaita Vedanta",
+        "url": "https://iep.utm.edu/advaita-vedanta/"
+      },
+      {
+        "label": "Wikipedia: Gaudapada",
+        "url": "https://en.wikipedia.org/wiki/Gaudapada"
+      }
+    ],
+    "world": "mandukya"
+  },
+  {
+    "id": "shankara",
+    "name": "Śaṅkara",
+    "native": "शङ्करः",
+    "kind": "person",
+    "realm": "darshana",
+    "when": "Eighth century CE, perhaps active around 710",
+    "sutra": "Break the pot and you still have every bit of the clay.",
+    "gloss": [
+      "Śaṅkara gave Advaita its lasting form and wrote the oldest complete commentary we have on the Brahmasūtra. He tests what is real by what lasts. Clay becomes a lump, a pot, a heap of shards. The shapes come and go and the clay stays, so the clay has the better claim. He carries the test upwards until only bare existence is left, and that is brahman.",
+      "He was firm about ordinary things. A Buddhist who denies outer objects, he says, is like a man who eats, feels full, and announces that he is neither eating nor full.",
+      "His teaching manual, the Upadeśasāhasrī, tells the pupil that the self has no caste. It also says the pupil should be a brahmin."
+    ],
+    "dispute": "The dates 788 to 820 in older books are no longer relied on. Hundreds of works carry his name, and most are probably later. The stories of his travels come from lives written centuries after him.",
+    "passage": {
+      "original": "तस्माज्जात्यन्वयसंस्कारवर्जितस्त्वमिति सिद्धम् ।",
+      "translit": "tasmāj jātyanvayasaṃskāravarjitas tvam iti siddham /",
+      "english": "So it is settled that you are without caste, family or rites.",
+      "translator": "ours",
+      "locus": "Upadeśasāhasrī, prose part 1.24",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zaMkara-upadezasAhasrI.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Śaṅkara",
+        "url": "https://plato.stanford.edu/entries/shankara/"
+      },
+      {
+        "label": "Upadeśasāhasrī, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zaMkara-upadezasAhasrI.htm"
+      },
+      {
+        "label": "Commentary on the Brahmasūtra, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra-comm.htm"
+      }
+    ]
+  },
+  {
+    "id": "vishishtadvaita",
+    "name": "Viśiṣṭādvaita",
+    "native": "विशिष्टाद्वैतम्",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "Takes shape with Yāmuna and Rāmānuja, tenth to twelfth centuries CE",
+    "sutra": "Souls and stones are real, the way your hand is really yours.",
+    "gloss": [
+      "Viśiṣṭādvaita holds that reality is one and has real parts. The name means the non-duality of something qualified. Selves and matter exist and always will. They stand to Viṣṇu as a body stands to the self inside it: he holds them up, directs them, and is what they are for.",
+      "This lets the school keep both kinds of upaniṣad passage, those that say all is one and those that speak of many. It also has two scriptures. The Tamil hymns of the Āḻvārs are revered beside the Sanskrit.",
+      "Madhva, a century or so after Rāmānuja, thought it still gave too much away. Any sharing of nature between souls and God, he said, lowers God."
+    ],
+    "sources": [
+      {
+        "label": "Internet Encyclopedia of Philosophy: Ramanuja",
+        "url": "https://iep.utm.edu/ramanuja/"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Madhva",
+        "url": "https://iep.utm.edu/madhva/"
+      },
+      {
+        "label": "Vedārthasaṃgraha, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAnuja-vedArthasaMgraha.htm"
+      }
+    ]
+  },
+  {
+    "id": "ramanuja",
+    "name": "Rāmānuja",
+    "native": "रामानुजः",
+    "kind": "person",
+    "realm": "darshana",
+    "when": "Traditionally 1017 to 1137. Recent scholarship prefers about 1077 to 1157",
+    "sutra": "If the world is a mistake, somebody had to be there to make it.",
+    "gloss": [
+      "Rāmānuja, born at Śrīperumbūdūr near present-day Chennai, was the Vedāntin who took Advaita apart from inside. An ignorance that produces all individuals needs someone to be ignorant, he said. Brahman can’t be, since brahman is knowledge. Individuals can’t be, since they are meant to come after it.",
+      "In place of a brahman without qualities he put a personal God, reached by devotion. Bhakti, for him, is itself a way of knowing. At its height it is as direct as sight.",
+      "The traditional story of his life gives him a śūdra, Kāñcīpūrṇa, as his first guide. It says he sent his wife back to her family after her pride of caste had cost him a teacher."
+    ],
+    "passage": {
+      "original": "तस्मात्परभक्तिरूपापन्नमेव वेदनं तत्त्वतो भगवत्प्राप्तिसाधनम् ।",
+      "translit": "tasmāt parabhaktirūpāpannam eva vedanaṃ tattvato bhagavatprāptisādhanam /",
+      "english": "So only a knowing that has taken the form of the highest devotion is truly the means of reaching the Lord.",
+      "translator": "ours",
+      "locus": "Vedārthasaṃgraha, near the end",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAnuja-vedArthasaMgraha.htm"
+    },
+    "sources": [
+      {
+        "label": "Internet Encyclopedia of Philosophy: Ramanuja",
+        "url": "https://iep.utm.edu/ramanuja/"
+      },
+      {
+        "label": "Vedārthasaṃgraha, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAnuja-vedArthasaMgraha.htm"
+      }
+    ]
+  },
+  {
+    "id": "dvaita",
+    "name": "Dvaita Vedānta",
+    "native": "द्वैतवेदान्तः",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "Founded in the thirteenth century CE",
+    "sutra": "One stone is not another stone, and neither of them is God.",
+    "gloss": [
+      "Dvaita, the dualist Vedānta of Madhva, says that difference is real and permanent. It counts five kinds: between God and selves, God and matter, selves and matter, one self and another, one bit of matter and another. Liberation closes none of them.",
+      "The five are far from equal partners. Only Viṣṇu is independent. Everything else exists because he wills it.",
+      "The case begins with experience. We meet a world of separate things every day. If that is an illusion, so is our hearing and reading of the scripture that is supposed to tell us so. Advaitins answer that everyday knowledge holds good for everyday life, and is overturned only at the end, as a dream is by waking."
+    ],
+    "passage": {
+      "original": "पञ्चभेदा इमे नित्याः सर्वावस्थासु सर्वशः ।",
+      "translit": "pañcabhedā ime nityāḥ sarvāvasthāsu sarvaśaḥ /",
+      "english": "These five differences are eternal, in every state and in every way.",
+      "translator": "ours",
+      "locus": "Madhva, Mahābhāratatātparyanirṇaya 1.71, first half",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAdhva-mahAbhAratatAtparyanirNaya.htm"
+    },
+    "sources": [
+      {
+        "label": "Internet Encyclopedia of Philosophy: Madhva",
+        "url": "https://iep.utm.edu/madhva/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Śaṅkara",
+        "url": "https://plato.stanford.edu/entries/shankara/"
+      },
+      {
+        "label": "Mahābhāratatātparyanirṇaya, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAdhva-mahAbhAratatAtparyanirNaya.htm"
+      }
+    ]
+  },
+  {
+    "id": "madhva",
+    "name": "Madhva",
+    "native": "मध्वः",
+    "kind": "person",
+    "realm": "darshana",
+    "when": "Either 1238 to 1317 or 1199 to 1278 CE",
+    "sutra": "He found a ‘not’ inside the upaniṣad’s ‘you are that’.",
+    "gloss": [
+      "Madhva founded the dualist school of Vedānta. He was born near Uḍupi on the Karnataka coast, where his community still has its centre, and is said to have begun in an Advaita monastery and quarrelled with his teacher.",
+      "The upaniṣad’s sentence is tat tvam asi, you are that. Madhva took the vowel that ends the word before it as part of the phrase, and got atat tvam asi, you are not that. Run together in recitation, the sounds are the same. Śaṅkara and Rāmānuja both read it as tat, ‘that’.",
+      "He also held that souls differ by nature and are bound for different ends, which their deeds only carry out. Most Hindu thinkers explain such differences by past deeds alone. He regarded himself as an incarnation of Vāyu, the wind."
+    ],
+    "dispute": "His dates rest on conflicting evidence. Both pairs are in use, and the gap between them is about forty years.",
+    "sources": [
+      {
+        "label": "Internet Encyclopedia of Philosophy: Madhva",
+        "url": "https://iep.utm.edu/madhva/"
+      },
+      {
+        "label": "Wikipedia: Madhvacharya",
+        "url": "https://en.wikipedia.org/wiki/Madhvacharya"
+      }
+    ]
+  },
+  {
+    "id": "buddha",
+    "name": "Gautama Buddha",
+    "native": "बुद्धः",
+    "kind": "person",
+    "realm": "darshana",
+    "when": "He may have died around 405 BCE. Older books give about 560 to 480 BCE",
+    "sutra": "A man who has crossed the river leaves the raft on the bank.",
+    "gloss": [
+      "Gautama Buddha was a wandering teacher of the Ganges plain, born among the Śākyas near what is now the border of India and Nepal. Tradition says he left a wife and small son to look for an end to suffering, and lived to eighty.",
+      "He compared his own teaching to a raft. A traveller ties branches together, paddles across with his hands and feet, and gets over safely. It would be foolish to carry the raft away on his head out of gratitude.",
+      "He was as strict with questions. Asked whether a freed person exists after death, he turned down every possible answer, because having one would free nobody. He called his way a middle path between ‘the person lasts for ever’ and ‘the person is cut off’."
+    ],
+    "dispute": "Everything we have was passed on by memory before it was written. Scholars disagree about his dates by as much as eighty years.",
+    "passage": {
+      "translit": "Kullūpamaṃ vo bhikkhave dhammaṃ desissāmi nittharaṇatthāya no gahaṇatthāya.",
+      "english": "I will teach you, monks, that the dhamma is like a raft, for crossing over and not for holding on to.",
+      "translator": "ours",
+      "locus": "Majjhima Nikāya 22, Alagaddūpama Sutta",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/2_majjh/majjn1ou.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Buddha",
+        "url": "https://plato.stanford.edu/entries/buddha/"
+      },
+      {
+        "label": "Majjhima Nikāya, Pali text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/2_majjh/majjn1ou.htm"
+      }
+    ]
+  },
+  {
+    "id": "buddhist-dharma",
+    "name": "Early Buddhist teaching",
+    "native": "धम्म",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "From the fifth century BCE. Divisions into schools began within about two centuries",
+    "sutra": "Find out what the pain is living on, and stop feeding it.",
+    "gloss": [
+      "The first Buddhist teaching has four steps. There is suffering. It has a cause. It can end. There is a way to end it. The cause is traced to not seeing that whatever we call ‘mine’ is passing, and to the craving that follows.",
+      "Everything turns on the second step. If suffering depends on conditions, it goes when they go. No god has to be asked and no sacrifice paid for.",
+      "Buddhists set aside the authority of the Veda. They said that conduct makes a brahmin, whatever the birth, though they left many customs of their day alone. Mīmāṃsā answered that no human teacher, however wise, is in a position to see what dharma is. Only the Veda can say."
+    ],
+    "passage": {
+      "translit": "sabbapāpassa akaraṇaṃ kusalassa upasampadā /\nsacittapariyodapanaṃ etaṃ Buddhāna sāsanaṃ //",
+      "english": "To do no evil, to take up what is good, to clean one’s own mind: this is the teaching of the buddhas.",
+      "translator": "ours",
+      "locus": "Dhammapada 183",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/dhampdou.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Buddha",
+        "url": "https://plato.stanford.edu/entries/buddha/"
+      },
+      {
+        "label": "Dhammapada, Pali text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/dhampdou.htm"
+      },
+      {
+        "label": "Stanford Encyclopedia: Kumārila",
+        "url": "https://plato.stanford.edu/entries/kumaarila/"
+      }
+    ]
+  },
+  {
+    "id": "anatman",
+    "name": "No-self (anātman)",
+    "native": "अनात्मा",
+    "kind": "idea",
+    "realm": "darshana",
+    "when": "Central from the earliest layers of the discourses that can be reached",
+    "sutra": "If this body were you, you could tell it not to fall ill.",
+    "gloss": [
+      "Anātman is the Buddhist claim that there is no self to be found. The search goes through five things: body, feeling, perception, habits of will, and awareness.",
+      "The argument is about control. If the body were my self, I could say ‘be like this’ and it would obey. It falls ill without asking me. Feelings and thoughts are no better. All of them change, and none of them has an owner who is in charge.",
+      "Nyāya philosophers gave the strongest reply. I want a mango because I remember the last one, so whoever wants it now must be the one who tasted it then. Buddhists answered that a chain of causes can carry a memory with nobody carrying it. The argument went on for centuries."
+    ],
+    "passage": {
+      "translit": "rūpañca hidaṃ bhikkhave, attā abhavissa nayidaṃ rūpaṃ ābādhāya saṃvatteyya, labbhetha ca rūpe evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti.",
+      "english": "If body were self, monks, this body would not lead to illness, and one could have it of the body: let my body be like this, let my body not be like that.",
+      "translator": "ours",
+      "locus": "Saṃyutta Nikāya 22.59",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyut3u.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Personhood in Classical Indian Philosophy",
+        "url": "https://plato.stanford.edu/entries/personhood-india/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Vasubandhu",
+        "url": "https://plato.stanford.edu/entries/vasubandhu/"
+      },
+      {
+        "label": "Saṃyutta Nikāya 22, Pali text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyut3u.htm"
+      }
+    ]
+  },
+  {
+    "id": "dependent-origination",
+    "name": "Dependent arising",
+    "native": "प्रतीत्यसमुत्पादः",
+    "kind": "idea",
+    "realm": "darshana",
+    "when": "In the early discourses. Nāgārjuna gave it a new reading around the second century CE",
+    "sutra": "Every fire is burning on something, so every fire can go out.",
+    "gloss": [
+      "Dependent arising, pratītyasamutpāda, says that whatever happens does so on conditions and stops when they stop. The discourses apply it to suffering, usually as a chain of twelve links that runs from ignorance through craving to old age and death. A chain can be broken. Fate can’t.",
+      "Nāgārjuna took it further. A thing that depends on others to be what it is has no nature of its own, and that lack is what he means by emptiness.",
+      "Other Buddhists protested. If everything is empty, nothing arises or ends, and the Buddha’s own four truths collapse. He turned the charge round. A thing with a fixed nature could never begin or end. Only what is empty can change."
+    ],
+    "dispute": "The twelve-link list was probably put together after the Buddha. Shorter and slightly different versions also appear in the discourses.",
+    "passage": {
+      "translit": "imasmiṃ sati idaṃ hoti. Imassuppādā idaṃ uppajjati. Imasmiṃ asati idaṃ na hoti. Imassa nirodhā idaṃ nirujjhati.",
+      "english": "When this is, that is. When this arises, that arises. When this is not, that is not. When this ends, that ends.",
+      "translator": "ours",
+      "locus": "Saṃyutta Nikāya 12.21",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyut2u.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Buddha",
+        "url": "https://plato.stanford.edu/entries/buddha/"
+      },
+      {
+        "label": "Nāgārjuna’s verses, chapter 24, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-mUlamadhyamakakArikA.htm"
+      },
+      {
+        "label": "Saṃyutta Nikāya 12, Pali text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/3_samyu/samyut2u.htm"
+      }
+    ]
+  },
+  {
+    "id": "pali-canon",
+    "name": "Pali Canon",
+    "native": "तिपिटक",
+    "kind": "text",
+    "realm": "darshana",
+    "when": "Passed on by memory from about the fourth century BCE. By tradition written down in Sri Lanka in the first century BCE",
+    "sutra": "Monks learned it by heart for centuries, rival teachers’ speeches and all.",
+    "gloss": [
+      "The Pali Canon is the scripture of the Theravāda Buddhists, the fullest collection of any early Buddhist school in an Indian language. Its own name is Tipiṭaka, the three baskets: rules for monks and nuns, discourses, and analysis.",
+      "It gives its opponents the floor. In one discourse King Ajātasattu recalls the six rival teachers he has questioned. A fatalist and a materialist are among them, and each gets a speech. Those speeches are some of our best evidence for schools whose own books are lost. They were preserved by people who thought them wrong.",
+      "The verses of the early Buddhist nuns, the Therīgāthā, are here too."
+    ],
+    "dispute": "The date of the writing down rests on two verses in the Sri Lankan chronicles, composed centuries later. The first century BCE is the date usually repeated. Some scholars call it little more than a guess.",
+    "sources": [
+      {
+        "label": "Dīgha Nikāya 1, Pali text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighn1ou.htm"
+      },
+      {
+        "label": "Stanford Encyclopedia: Abhidharma",
+        "url": "https://plato.stanford.edu/entries/abhidharma/"
+      },
+      {
+        "label": "Wikipedia: Pali Canon",
+        "url": "https://en.wikipedia.org/wiki/Pali_Canon"
+      }
+    ]
+  },
+  {
+    "id": "abhidharma",
+    "name": "Abhidharma",
+    "native": "अभिधर्मः",
+    "kind": "idea",
+    "realm": "darshana",
+    "when": "Texts from the third century BCE. Vasubandhu’s digest is from the fourth or fifth century CE",
+    "sutra": "Slow the mind down until each moment can be named and counted.",
+    "gloss": [
+      "Abhidharma is Buddhist analysis taken down to the single moment. Someone looking out of a window is resolved into passing events, called dharmas: a flash of seeing, a patch of colour, a feeling, an intention. Each is gone as soon as it has come, and helps to bring about the next.",
+      "The schools drew up lists. The Theravāda counted eighty-two kinds of event, the Sarvāstivāda seventy-five. ‘Chariot’ and ‘person’ are handy names for bundles of them.",
+      "Then came the quarrels. The Sarvāstivādins, whose name means ‘those who say everything exists’, held that past and future events exist too. The Sautrāntikas said that what is over is over. Nāgārjuna denied that even a dharma has a nature of its own."
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Abhidharma",
+        "url": "https://plato.stanford.edu/entries/abhidharma/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Nāgārjuna",
+        "url": "https://plato.stanford.edu/entries/nagarjuna/"
+      }
+    ]
+  },
+  {
+    "id": "madhyamaka",
+    "name": "Madhyamaka",
+    "native": "मध्यमकम्",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "From the second century CE. Still studied, chiefly in Tibetan traditions",
+    "sutra": "Emptiness is the cure for opinions, and some people make an opinion of it.",
+    "gloss": [
+      "Madhyamaka, the Buddhist school of the middle, says that nothing has a nature of its own, and says the same of emptiness.",
+      "Its method is to follow the other side’s belief until it trips. Suppose causes produce effects. If the effect was already there in its cause, it had no need to be produced. If it was something wholly separate, anything could come from anything.",
+      "Critics have always called this nihilism. The school’s reply is that a cart exists, by depending on its parts and its users, and that nothing exists in any other way. Mādhyamikas also fell out among themselves. In the sixth century Bhāvaviveka said that they must argue for their view. Candrakīrti said that showing up everyone else’s was enough."
+    ],
+    "passage": {
+      "original": "शून्यता सर्वदृष्टीनां प्रोक्ता निःसरणं जिनैः ।\nयेषां तु शून्यतादृष्टिस्तानसाध्यान्बभाषिरे ॥",
+      "translit": "śūnyatā sarvadṛṣṭīnāṃ proktā niḥsaraṇaṃ jinaiḥ /\nyeṣāṃ tu śūnyatādṛṣṭis tān asādhyān babhāṣire //",
+      "english": "The victors have declared emptiness to be the way out of all views. Those for whom emptiness is a view, they called incurable.",
+      "translator": "ours",
+      "locus": "Mūlamadhyamakakārikā 13.8",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-mUlamadhyamakakArikA.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Madhyamaka",
+        "url": "https://plato.stanford.edu/entries/madhyamaka/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Nāgārjuna",
+        "url": "https://plato.stanford.edu/entries/nagarjuna/"
+      },
+      {
+        "label": "Nāgārjuna’s verses, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-mUlamadhyamakakArikA.htm"
+      }
+    ]
+  },
+  {
+    "id": "nagarjuna",
+    "name": "Nāgārjuna",
+    "native": "नागार्जुनः",
+    "kind": "person",
+    "realm": "darshana",
+    "when": "Usually second or early third century CE",
+    "sutra": "Take away the walking and see whether you still have a walker.",
+    "gloss": [
+      "Nāgārjuna was a Buddhist monk, probably of southern India, who took apart cause, motion, self and time, giving a chapter to each. Of his life we have only legends.",
+      "Consider someone walking. The walking needs a walker. But without the walking there is no walker either. So they can’t be two finished things that happen to meet. Each is what it is because of the other, and neither has a nature of its own. He runs versions of that argument on nearly everything.",
+      "The best objection is one he records himself. If all things are empty, so are his words, and empty words can’t refute anyone. A cart is empty too, he answers, and it still carries wood."
+    ],
+    "dispute": "Works on alchemy and medicine also carry this name, and are usually given to other people. Several other works are credited to the philosopher, and scholars disagree about which are his.",
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Nāgārjuna",
+        "url": "https://plato.stanford.edu/entries/nagarjuna/"
+      },
+      {
+        "label": "Vigrahavyāvartanī, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm"
+      }
+    ]
+  },
+  {
+    "id": "mulamadhyamakakarika",
+    "name": "Mūlamadhyamakakārikā",
+    "native": "मूलमध्यमककारिका",
+    "kind": "text",
+    "realm": "darshana",
+    "when": "Second or early third century CE",
+    "sutra": "Twenty-seven chapters, and by the last one no view is left standing.",
+    "gloss": [
+      "The Mūlamadhyamakakārikā, the root verses on the middle way, is Nāgārjuna’s main work, some 450 verses in 27 short chapters. Each takes a thing that people rely on, such as cause, time, the self or the Buddha, and asks whether it could exist by itself.",
+      "The twenty-fifth chapter reaches nirvāṇa. Between it and saṃsāra, the round of birth and death, it finds not the slightest difference. One way to take this is that neither is a separate place or thing, since neither has a nature of its own.",
+      "The closing verse salutes Gautama, who taught ‘for the giving up of every view’. The school’s later quarrels were largely fought out in commentaries on this book."
+    ],
+    "passage": {
+      "original": "न संसारस्य निर्वाणात्किंचिदस्ति विशेषणम् ।\nन निर्वाणस्य संसारात्किंचिदस्ति विशेषणम् ॥",
+      "translit": "na saṃsārasya nirvāṇāt kiṃcid asti viśeṣaṇam /\nna nirvāṇasya saṃsārāt kiṃcid asti viśeṣaṇam //",
+      "english": "There is nothing that marks saṃsāra off from nirvāṇa. There is nothing that marks nirvāṇa off from saṃsāra.",
+      "translator": "ours",
+      "locus": "Mūlamadhyamakakārikā 25.19",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-mUlamadhyamakakArikA.htm"
+    },
+    "sources": [
+      {
+        "label": "Nāgārjuna’s verses, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-mUlamadhyamakakArikA.htm"
+      },
+      {
+        "label": "Stanford Encyclopedia: Nāgārjuna",
+        "url": "https://plato.stanford.edu/entries/nagarjuna/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Madhyamaka",
+        "url": "https://plato.stanford.edu/entries/madhyamaka/"
+      }
+    ]
+  },
+  {
+    "id": "two-truths",
+    "name": "Two truths",
+    "native": "सत्यद्वयम्",
+    "kind": "idea",
+    "realm": "darshana",
+    "when": "Discussed in Abhidharma, and made central by Nāgārjuna around the second century CE",
+    "sutra": "The pot is there until the hammer comes down.",
+    "gloss": [
+      "The two truths are two ways of being right. ‘There is a pot on the shelf’ is true for everyday dealings. Look harder and there is clay, in a shape we have agreed to call a pot.",
+      "Vasubandhu gives a test. If the idea of a thing is lost when you smash it, or take it apart in thought, the thing is real by convention. Whatever survives is ultimately real. In his Abhidharma some things did survive. Nāgārjuna said that nothing does, and still kept the everyday level, because there is no other language to teach in.",
+      "The Mīmāṃsaka Kumārila would have none of it. A ‘conventional truth’ is not a truth, he said, and truth doesn’t come in two kinds."
+    ],
+    "passage": {
+      "original": "व्यवहारमनाश्रित्य परमार्थो न देश्यते ।\nपरमार्थमनागम्य निर्वाणं नाधिगम्यते ॥",
+      "translit": "vyavahāram anāśritya paramārtho na deśyate /\nparamārtham anāgamya nirvāṇaṃ nādhigamyate //",
+      "english": "Without relying on everyday usage the highest truth cannot be taught. Without coming to the highest truth nirvāṇa is not reached.",
+      "translator": "ours",
+      "locus": "Mūlamadhyamakakārikā 24.10",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-mUlamadhyamakakArikA.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: The Theory of Two Truths in India",
+        "url": "https://plato.stanford.edu/entries/twotruths-india/"
+      },
+      {
+        "label": "Nāgārjuna’s verses, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-mUlamadhyamakakArikA.htm"
+      },
+      {
+        "label": "Kumārila with Sucarita’s commentary, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_sucaritamizra-mImAMsAzlokavArttika.htm"
+      }
+    ]
+  },
+  {
+    "id": "yogacara",
+    "name": "Yogācāra",
+    "native": "योगाचारः",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "Systematised by Asaṅga and Vasubandhu, fourth to fifth century CE",
+    "sutra": "You have never met the tree, only your seeing of it.",
+    "gloss": [
+      "Yogācāra is the Buddhist school which says that what we take for outer objects is the working of awareness. A dream has places, hours and people, and nothing outside it. On this view waking is not so different.",
+      "Something has to explain why experience holds together. The school proposes a store consciousness, ālayavijñāna, that runs beneath the rest. Deeds leave seeds in it, and the seeds ripen later as experience. That does much of the work a self did in other schools.",
+      "Śaṅkara, from the Vedānta side, appealed to what people report. Nobody who looks at a post or a wall says that he is looking at a perception."
+    ],
+    "dispute": "Many scholars call this idealism, the denial of a material world. Others think the claim is narrower, that we only ever have access to our own cognitions, whatever may lie beyond them.",
+    "passage": {
+      "original": "विज्ञानपरिणामोऽयं विकल्पो यद्विकल्प्यते ।\nतेन तन्नास्ति तेनेदं सर्वं विज्ञप्तिमात्रकम् ॥",
+      "translit": "vijñānapariṇāmo ’yaṃ vikalpo yadvikalpyate /\ntena tannāsti tenedaṃ sarvaṃ vijñaptimātrakam //",
+      "english": "This transformation of awareness is a constructing. What it constructs does not exist. So all this is cognition only.",
+      "translator": "ours",
+      "locus": "Vasubandhu, Triṃśikā 17",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-triMzikAvijJaptikArikA.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Yogācāra",
+        "url": "https://plato.stanford.edu/entries/yogacara/"
+      },
+      {
+        "label": "Triṃśikā, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-triMzikAvijJaptikArikA.htm"
+      },
+      {
+        "label": "Śaṅkara on the Brahmasūtra, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra-comm.htm"
+      }
+    ]
+  },
+  {
+    "id": "vasubandhu",
+    "name": "Vasubandhu",
+    "native": "वसुबन्धुः",
+    "kind": "person",
+    "realm": "darshana",
+    "when": "Fourth to fifth century CE",
+    "sutra": "He summed up his teachers in verse and argued with them in prose.",
+    "gloss": [
+      "Vasubandhu wrote the standard digest of Abhidharma, the Abhidharmakośa. The story goes that the masters of Kashmir were delighted with the verses, until his own commentary arrived and criticised their system.",
+      "Two of his arguments travelled far. There is no self, because all we find is a run of passing events, each causing the next, and memory is one of the things they cause. And there are no outer objects, because those would have to be built of atoms. Atoms with neighbours have sides, and so have parts.",
+      "Critics said that dream objects are private and have no effects. He replied that beings in hell all see the same tormentors, and that an erotic dream has a physical result."
+    ],
+    "dispute": "In the 1950s Erich Frauwallner argued that two men called Vasubandhu had been merged into one. Some scholars still think so. Others see one author whose views shifted gradually.",
+    "passage": {
+      "original": "काश्मीरवैभाषिकनीतिसिद्धः प्रायो मयाऽयं कथितोऽभिधर्मः ।",
+      "translit": "kāśmīravaibhāṣikanītisiddhaḥ prāyo mayā ’yaṃ kathito ’bhidharmaḥ /",
+      "english": "The Abhidharma I have told here is mostly the one established in the system of the Kashmiri Vaibhāṣikas.",
+      "translator": "ours",
+      "locus": "Abhidharmakośa 8.40, first half",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-abhidharmakozabhASya.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Vasubandhu",
+        "url": "https://plato.stanford.edu/entries/vasubandhu/"
+      },
+      {
+        "label": "Abhidharmakośabhāṣya, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-abhidharmakozabhASya.htm"
+      }
+    ]
+  },
+  {
+    "id": "shantideva",
+    "name": "Śāntideva",
+    "native": "शान्तिदेवः",
+    "kind": "person",
+    "realm": "darshana",
+    "when": "Probably eighth century CE",
+    "sutra": "The foot hurts, and the hand goes to it.",
+    "gloss": [
+      "Śāntideva wrote the Bodhicaryāvatāra, a little over nine hundred verses on becoming a person who lives for others. Tibetan histories make him a monk of Nālandā.",
+      "His argument in the eighth chapter begins from something nobody disputes, that pain is bad. I guard myself from it because it is mine. Yet I also guard the person I will be later, who isn’t here to feel anything now. And the foot’s pain isn’t the hand’s, but the hand helps. So ‘mine’ was never a good reason. Pain is to be stopped because it is pain.",
+      "The modern scholar Paul Williams objects that pain makes no sense without someone in pain, so that the argument removes what it needs. Others have defended Śāntideva."
+    ],
+    "dispute": "Legend says he rose into the air and vanished while reciting the book. Of his actual life almost nothing is known.",
+    "passage": {
+      "original": "यदा मम परेषां च भयं दुःखं च न प्रियम् ।\nतदात्मनः को विशेषो यत्तं रक्षामि नेतरम् ॥",
+      "translit": "yadā mama pareṣāṃ ca bhayaṃ duḥkhaṃ ca na priyam /\ntadātmanaḥ ko viśeṣo yattaṃ rakṣāmi netaram //",
+      "english": "When fear and pain are unwelcome to me and to others alike, what is so special about myself that I protect it and not the other?",
+      "translator": "ours",
+      "locus": "Bodhicaryāvatāra 8.96",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm"
+    },
+    "sources": [
+      {
+        "label": "Internet Encyclopedia of Philosophy: Santideva",
+        "url": "https://iep.utm.edu/santideva/"
+      },
+      {
+        "label": "Bodhicaryāvatāra, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm"
+      }
+    ]
+  },
+  {
+    "id": "jainism",
+    "name": "Jaina darśana",
+    "native": "जैनदर्शनम्",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "Without beginning in its own account. Mahāvīra taught in the sixth or fifth century BCE",
+    "sutra": "There are souls in the water jug and in the clay it is made of.",
+    "gloss": [
+      "Jaina darśana is the philosophy of the Jains, and it finds selves nearly everywhere. Humans and animals have them. So do plants, and so do beings with bodies of earth, water, fire or air, whose only sense is touch. All of them can be hurt.",
+      "Karma, here, is a material thing. It is a fine dust that fills space, and passion is the glue that makes it stick to a self. Restraint keeps new dust off. Austerity clears the old. A self with none left knows everything and is free.",
+      "The difficulty: to breathe or drink is to kill. Jain teachers came to give weight to intention. They also set two standards. Lay people spare creatures with two or more senses, and monks and nuns spare the one-sensed as well."
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Jaina Philosophy",
+        "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+      }
+    ]
+  },
+  {
+    "id": "mahavira-jina",
+    "name": "Mahāvīra",
+    "native": "महावीरः",
+    "kind": "person",
+    "realm": "darshana",
+    "when": "Traditionally born in 599 BCE. Many historians place him up to a century later",
+    "sutra": "His followers call him the twenty-fourth, and the last for this age.",
+    "gloss": [
+      "Mahāvīra, ‘great hero’, was an ascetic of Magadha and an older contemporary of the Buddha. To Jains he is the last of this age’s twenty-four Jinas, who renewed a path and did not invent it. His parents are said to have followed an earlier Jina, Pārśva.",
+      "Tradition has him leave a princely house at about thirty and spend twelve years in hard penance before he knew everything there is to know. The rule against harm that is handed down as his goes a long way. An ascetic must not injure even beings whose body is earth, nor have it done, nor approve when someone does it.",
+      "The two branches of Jains differ about his life. Śvetāmbaras say he married and had a daughter. Digambaras say he refused to marry."
+    ],
+    "dispute": "His dates hang on the Buddha’s. Historians who bring the Buddha’s death down to about 400 BCE move Mahāvīra’s to around 425. The ninth-century mathematician Mahāvīra is someone else.",
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Jaina Philosophy",
+        "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+      },
+      {
+        "label": "Wikipedia: Mahavira",
+        "url": "https://en.wikipedia.org/wiki/Mahavira"
+      }
+    ]
+  },
+  {
+    "id": "anekantavada",
+    "name": "Anekāntavāda",
+    "native": "अनेकान्तवादः",
+    "kind": "idea",
+    "realm": "darshana",
+    "when": "Roots in the Jain canon. Worked out in detail from about the sixth century CE",
+    "sutra": "Melt a gold pot into a crown: one man mourns, one cheers, one shrugs.",
+    "gloss": [
+      "Anekāntavāda is the Jain view that a thing really has many sides, so that any flat statement about it says too much.",
+      "Samantabhadra tells it with a goldsmith’s work. A gold pot is made into a crown. The man who wanted the pot is sad. The man who wanted a crown is glad. The man who wanted gold feels nothing either way. All of them are right, because something perished, something arose and something stayed.",
+      "So Jains put syāt, ‘in some respect’, in front of a claim, and set out seven ways of completing it. Vedāntins protested that one thing can’t both be and not be. It can, the Jains said, in different respects: as gold it lasts, as a pot it is gone."
+    ],
+    "dispute": "Today this is often presented as tolerance of every opinion. Jain philosophers meant something stricter. They classed rival schools as errors, each of which had taken one side of things for the whole.",
+    "passage": {
+      "original": "पयोव्रतो न दध्यत्ति न पयोऽत्ति दधिव्रतः ।\nअगोरसव्रतो नोभे तस्मात्तत्त्वं त्रयात्मकम् ॥",
+      "translit": "payovrato na dadhyatti na payo ’tti dadhivrataḥ /\nagorasavrato nobhe tasmāttattvaṃ trayātmakam //",
+      "english": "One under a vow to take only milk does not eat curds. One under a vow to take only curds does not drink milk. One under a vow to take no milk foods takes neither. So what is real is threefold.",
+      "translator": "ours",
+      "locus": "Samantabhadra, Āptamīmāṃsā 60",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_samantabhadra-AptamImAMsA.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Jaina Philosophy",
+        "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+      },
+      {
+        "label": "Āptamīmāṃsā, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_samantabhadra-AptamImAMsA.htm"
+      },
+      {
+        "label": "Brahmasūtra, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra.htm"
+      }
+    ]
+  },
+  {
+    "id": "tattvarthasutra",
+    "name": "Tattvārthasūtra",
+    "native": "तत्त्वार्थसूत्रम्",
+    "kind": "text",
+    "realm": "darshana",
+    "when": "About 150 to 400 CE",
+    "sutra": "Ten chapters, from what a soul is to how it gets out.",
+    "gloss": [
+      "The Tattvārthasūtra is the oldest Jain treatise in Sanskrit and the first to set out the teaching as a system. Digambaras and Śvetāmbaras both accept it, with some differences in the text.",
+      "It hangs on a list of seven: the self, what is not self, the inflow of karmic matter, bondage, the stopping of the inflow, the wearing off, and release. Read in order they make a plan. Find the leak, stop it, bail out the boat.",
+      "Chapter eight sorts karma into eight kinds. Chapter five, on what each sort of thing does for the others, says that space gives room and that souls help one another. That last line is now the motto of the Jains."
+    ],
+    "dispute": "Tradition names one author, Umāsvāti or Umāsvāmin. Scholars think that more than one hand was probably involved.",
+    "passage": {
+      "original": "परस्परोपग्रहो जीवानाम्",
+      "translit": "parasparopagraho jīvānām",
+      "english": "What souls do is help one another.",
+      "translator": "ours",
+      "locus": "Tattvārthasūtra 5.21",
+      "url": "https://sa.wikisource.org/wiki/%E0%A4%A4%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%AE%E0%A5%8B%E0%A4%BD%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Jaina Philosophy",
+        "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+      },
+      {
+        "label": "Tattvārthasūtra 5, Sanskrit text (Wikisource)",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%A4%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%AE%E0%A5%8B%E0%A4%BD%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83"
+      },
+      {
+        "label": "Wikipedia: Tattvartha Sutra",
+        "url": "https://en.wikipedia.org/wiki/Tattvartha_Sutra"
+      }
+    ]
+  },
+  {
+    "id": "lokayata",
+    "name": "Lokāyata (Cārvāka)",
+    "native": "लोकायतम्",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "Materialist teachers are reported from about the fifth century BCE. The named school is clearest from the sixth to twelfth centuries CE",
+    "sutra": "Nothing in the brewer’s mash is drunk-making until it is mixed.",
+    "gloss": [
+      "Lokāyata, also called Cārvāka, is the materialist school of India. Earth, water, fire and air are all there is. Awareness appears when they combine in a body, as the power to intoxicate appears in a brew, and it ends with the body.",
+      "So there is no next life for a sacrifice to buy. If a beast killed in the rite goes straight to heaven, runs one verse, the sacrificer might as well offer his own father.",
+      "Perception is the school’s test of knowledge. Inference leans on an ‘always’ that nobody has seen: no one has inspected all smoke. Nyāya replied that the sceptic leans on the same ‘always’ whenever he opens his mouth and expects to be understood."
+    ],
+    "dispute": "The school’s root sūtras are lost, and nearly all we know was written down by opponents. Most of them say it rejected inference altogether. Other reports have it accept inference about everyday things and refuse it only for gods and an afterlife.",
+    "passage": {
+      "translit": "Cātum-mahābhūtiko ayaṃ puriso, yadā kālaṃ karoti paṭhavī paṭhavi-kāyaṃ anupeti anupagacchati",
+      "english": "A person here is made of the four great elements. When he dies, the earth in him goes back and returns to the mass of earth.",
+      "translator": "ours",
+      "locus": "Dīgha Nikāya 2.23, the view of Ajita Kesakambalī as Buddhists report it",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighn1ou.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Epistemology in Classical Indian Philosophy",
+        "url": "https://plato.stanford.edu/entries/epistemology-india/"
+      },
+      {
+        "label": "Sarvadarśanasaṃgraha, chapter 1, tr. Cowell and Gough (Gutenberg)",
+        "url": "https://www.gutenberg.org/files/34125/34125-h/34125-h.htm"
+      },
+      {
+        "label": "Dīgha Nikāya 2, Pali text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighn1ou.htm"
+      }
+    ]
+  },
+  {
+    "id": "jayarashi",
+    "name": "Jayarāśi Bhaṭṭa",
+    "native": "जयराशिभट्टः",
+    "kind": "person",
+    "realm": "darshana",
+    "when": "Probably about 800 CE, judging by whom he quotes and who quotes him",
+    "sutra": "First define knowledge, he said, and then broke every definition he was given.",
+    "gloss": [
+      "Jayarāśi Bhaṭṭa wrote the Tattvopaplavasiṃha, whose title means roughly ‘the lion that lays waste all principles’. It is the only work of his that survives.",
+      "His plan is simple. We claim to know things through perception, inference and the like. To rely on those we need a sound definition of each. He takes the definitions offered by Nyāya, Mīmāṃsā, the Buddhists and others, one by one, and shows that none holds. Without definitions there are no settled ways of knowing, and without those, no settled objects.",
+      "Daily life goes on regardless, he says, and there the wise man has no advantage. Nyāya had a name for debate that only wrecks and never builds, vitaṇḍā, and did not count it as honest argument."
+    ],
+    "dispute": "He quotes the materialists’ lost sūtras with respect, and some scholars class him with them. Others say that a man who doubts everything can’t be a materialist, and call him a sceptic.",
+    "passage": {
+      "original": "लोकव्यवहारं प्रति सदृशौ बालपण्डितौ ॥",
+      "translit": "lokavyavahāraṃ prati sadṛśau bālapaṇḍitau //",
+      "english": "In the business of the world, the fool and the wise man are alike.",
+      "translator": "ours",
+      "locus": "Tattvopaplavasiṃha, introduction, a line he quotes",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jayarAzi-tattvopaplavasiMha.htm"
+    },
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Jayarāśi",
+        "url": "https://plato.stanford.edu/entries/jayaraasi/"
+      },
+      {
+        "label": "Tattvopaplavasiṃha, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jayarAzi-tattvopaplavasiMha.htm"
+      }
+    ]
+  },
+  {
+    "id": "ajivikas",
+    "name": "Ājīvikas",
+    "native": "आजीविकाः",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "From about the fifth century BCE. The last inscription thought to mention them is dated 1346 CE",
+    "sutra": "A ball of thread, once thrown, runs out to its end and no further.",
+    "gloss": [
+      "The Ājīvikas were ascetics who taught that niyati, fate, settles everything. Their teacher Makkhali Gosāla lived in the Buddha’s time. In the Buddhist report he says that there is no power in a person, no effort, no strength. Fool and wise man pass through the same fixed course of lives, and then their suffering is over.",
+      "The king who tells the Buddha this complains that he had asked about the fruits of a holy life. It was like asking about a mango, he says, and being told about a breadfruit.",
+      "They lasted. In the third century BCE Aśoka gave them caves cut in granite in the Barābar hills and polished smooth inside. Someone later took a chisel to their name in several of the inscriptions."
+    ],
+    "dispute": "None of their own books survive, so every account comes from rivals. Some scholars think that the late inscriptions in southern India use the name for Jains.",
+    "passage": {
+      "translit": "Seyyathā pi nāma sutta-guḷe khitte nibbeṭhiyamānam eva paleti, evam eva bāle ca paṇḍite ca sandhāvitvā saṃsaritvā dukkhass’ antaṃ karissantīti.",
+      "english": "Just as a ball of thread, when it is thrown, runs on only as it unwinds, so fools and wise men alike will run on, wander through their lives, and make an end of suffering.",
+      "translator": "ours",
+      "locus": "Dīgha Nikāya 2.20, the view of Makkhali Gosāla as Buddhists report it",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighn1ou.htm"
+    },
+    "sources": [
+      {
+        "label": "Dīgha Nikāya 2, Pali text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/1_digh/dighn1ou.htm"
+      },
+      {
+        "label": "Wikipedia: Ājīvika",
+        "url": "https://en.wikipedia.org/wiki/%C4%80j%C4%ABvika"
+      },
+      {
+        "label": "Wikipedia: Barabar Caves",
+        "url": "https://en.wikipedia.org/wiki/Barabar_Caves"
+      }
+    ]
+  },
+  {
+    "id": "kashmir-shaivism",
+    "name": "Pratyabhijñā Śaivism",
+    "native": "प्रत्यभिज्ञा",
+    "kind": "school",
+    "realm": "darshana",
+    "when": "From about 900 CE, with its main works in the tenth and eleventh centuries",
+    "sutra": "The man she longs for is beside her, and she takes him for a stranger.",
+    "gloss": [
+      "Pratyabhijñā means recognition. It is the philosophy worked out by Śaiva thinkers in Kashmir, above all Utpaladeva and then Abhinavagupta. Each of us, they say, is Śiva, the one awareness from which the world comes, and has failed to notice.",
+      "Utpaladeva ends his book with a woman in love. The man she has longed for stands right beside her and brings no joy, because she thinks he is just anyone. She needs only to be told. The book means to do the telling.",
+      "His opponents were the Buddhist logicians, for whom there are only separate moments and no one to whom they belong. He answered from memory. Moments that know nothing of each other could never add up to ‘I saw this before’. One awareness has to hold them both."
+    ],
+    "passage": {
+      "original": "कर्तरि ज्ञातरि स्वात्मन्यादिसिद्धे महेश्वरे ।\nअजडात्मा निषेधं वा सिद्धिं वा विदधीत कः ॥",
+      "translit": "kartari jñātari svātmany ādisiddhe maheśvare /\najaḍātmā niṣedhaṃ vā siddhiṃ vā vidadhīta kaḥ //",
+      "english": "One’s own self, which acts and knows, is the great lord, established from the first. Who that is not insentient would try to disprove him, or to prove him?",
+      "translator": "ours",
+      "locus": "Utpaladeva, Īśvarapratyabhijñākārikā 1.1.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_utpaladeva-IzvarapratyabhijJAkArikA-with-vRtti.htm"
+    },
+    "sources": [
+      {
+        "label": "Internet Encyclopedia of Philosophy: Kashmiri Shaiva Philosophy",
+        "url": "https://iep.utm.edu/kashmiri/"
+      },
+      {
+        "label": "Utpaladeva’s verses with his notes, Sanskrit text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_utpaladeva-IzvarapratyabhijJAkArikA-with-vRtti.htm"
+      }
+    ]
+  }
+]
