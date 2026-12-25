@@ -23,11 +23,14 @@ it('meets people halfway on spelling', () => {
   expect(search(list, 'shiva')[0]?.id).toBe('shiva');
   expect(search(list, 'rita')[0]?.id).toBe('rta');
   expect(search(list, 'sunya')[0]?.id).toBe('zero');
+  expect(fold('sankhya')).toBe(fold('Sāṃkhya'));
 });
 
 it('finds by script and by meaning, and ranks names first', () => {
   expect(search(list, 'शून्य')[0]?.id).toBe('zero');
   expect(search(list, 'order').map((e) => e.id)).toEqual(['rta']);
   expect(search(list, 'xyzzy')).toEqual([]);
+  expect(search(list, 'order xyzzy')).toEqual([]);
+  expect(search(list, 'xyzzy order')).toEqual([]);
   expect(search(list, '  ')).toEqual([]);
 });

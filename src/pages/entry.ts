@@ -11,7 +11,8 @@ export function renderEntry(entry: Entry): HTMLElement[] {
     el('p', { className: 'place' }, el('a', { href: `#/net?realm=${realm.id}` }, realm.name)),
     el('h1', {}, entry.name),
   ];
-  if (entry.native) parts.push(el('p', { className: 'native' }, entry.native));
+  if (entry.native)
+    parts.push(el('p', { className: 'native', lang: entry.lang ?? 'sa' }, entry.native));
   if (entry.when) parts.push(el('p', { className: 'when' }, sentence(entry.when)));
   parts.push(
     el('p', { className: 'sutra' }, entry.sutra),
@@ -44,8 +45,8 @@ function renderPassage(p: Passage) {
   return el(
     'figure',
     { className: 'passage' },
-    p.original && el('blockquote', {}, p.original),
-    p.translit && el('p', { className: 'translit', lang: 'sa-Latn' }, p.translit),
+    p.original && el('blockquote', { lang: p.lang ?? 'sa' }, p.original),
+    p.translit && el('p', { className: 'translit', lang: `${p.lang ?? 'sa'}-Latn` }, p.translit),
     el('p', {}, p.english),
     el(
       'figcaption',

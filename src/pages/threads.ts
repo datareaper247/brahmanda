@@ -33,7 +33,9 @@ export function renderStep(thread: Thread, index: number): HTMLElement[] {
       `, ${index + 1} of ${thread.steps.length}`,
     ),
     el('h1', {}, here.name),
-    here.native ? el('p', { className: 'native' }, here.native) : el('p', {}),
+    ...(here.native
+      ? [el('p', { className: 'native', lang: here.lang ?? 'sa' }, here.native)]
+      : []),
     el('p', { className: 'telling' }, step.text),
     el(
       'div',

@@ -12,6 +12,8 @@ export interface Realm {
 export interface Passage {
   /** In the original script. Only what has been seen in the edition linked. */
   original?: string;
+  /** Language of the original, when it isn't Sanskrit. */
+  lang?: string;
   translit?: string;
   english: string;
   /** Who made the English. "ours" for the atlas's own. */
@@ -29,6 +31,8 @@ export interface Entry {
   id: string;
   name: string;
   native?: string;
+  /** Language of `native`, when it isn't Sanskrit. */
+  lang?: string;
   kind: Kind;
   realm: string;
   /** Plain words, uncertainty included: "between 200 BCE and 200 CE". */

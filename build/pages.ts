@@ -30,6 +30,7 @@ function page(title: string, about: string, path: string, body: string) {
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escape(title)} · Brahmāṇḍa</title>
 <meta name="description" content="${escape(about)}">
@@ -57,12 +58,13 @@ function entryPage(entry: Entry, atlas: Atlas) {
   });
   const p = entry.passage;
   const passage = p
-    ? `<h2>The passage</h2>${p.original ? `<blockquote>${escape(p.original)}</blockquote>` : ''}${p.translit ? `<p><em>${escape(p.translit)}</em></p>` : ''}<p>${escape(p.english)}</p><p class="dim"><a href="${escape(p.url)}">${escape(p.locus)}</a>. ${p.translator === 'ours' ? 'Our translation' : `Translated by ${escape(p.translator)}`}.</p>`
+    ? `<h2>The passage</h2>${p.original ? `<blockquote lang="${p.lang ?? 'sa'}">${escape(p.original)}</blockquote>` : ''}${p.translit ? `<p lang="${p.lang ?? 'sa'}-Latn"><em>${escape(p.translit)}</em></p>` : ''}<p>${escape(p.english)}</p><p class="dim"><a href="${escape(p.url)}">${escape(p.locus)}</a>. ${p.translator === 'ours' ? 'Our translation' : `Translated by ${escape(p.translator)}`}.</p>`
     : '';
   const realm = atlas.realms.find((r) => r.id === entry.realm)!;
   const body = `<p class="dim"><a href="../#/e/${entry.id}">Open this in the 3D atlas</a> · <a href="./index.html">All entries</a></p>
 <h1>${escape(entry.name)}</h1>
-<p class="dim">${[entry.native, realm.name, entry.when]
+${entry.native ? `<p class="dim" lang="${entry.lang ?? 'sa'}">${escape(entry.native)}</p>` : ''}
+<p class="dim">${[realm.name, entry.when]
     .filter(Boolean)
     .map((x) => escape(x!))
     .join(' · ')}</p>
