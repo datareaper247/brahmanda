@@ -56,6 +56,8 @@ def devanagari(title):
     for poem in re.findall(r'<poem>(.*?)</poem>', page, re.S):
         parts = re.split(r'(?:॥|।।)\s*([०-९0-9]+)\s*(?:॥|।।)', clean(poem))
         for a, n in zip(parts[::2], parts[1::2]):
+            # Drop editors' links and stray marks left in the wikitext.
+            a = re.sub(r'\[https?://[^\]]*\]|\(\.\.\.\)|[*$!]', '', a)
             verses.setdefault(int(n.translate(DIGITS)), re.sub(r'^ॐ\s*', '', a.strip()))
     note = re.search(r'\|\s*notes\s*=(.*?)\n(?:\}\}|\|)', page, re.S)
     note = re.sub(r'\s+', ' ', clean(note.group(1))).strip(' .।') if note else ''
@@ -98,6 +100,8 @@ def english(b, h, count):
     if body is None:
         body = re.sub(r'\{\{header.*?\n\}\}', '', page, flags=re.S)
     body = clean(body).replace('}}', '')
+    # Scanning slips in the transcription: a digit for "I", a bracket for "l".
+    body = re.sub(r'(?<=[ ,])1 (?=[a-z])', 'I ', body).replace(']owing', 'lowing')
     chunks, preamble = [], []
     for line in body.split('\n'):
         m = re.match(r'^\s*[:*]*\s*(\d+)(?:\s*[.,]|§)?\s+(.*)', line)

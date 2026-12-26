@@ -23,6 +23,13 @@ describe('the Ṛgveda data', () => {
     }
   });
 
+  it('carries no leftover markup or scanning slips', () => {
+    for (const v of books.flat().flatMap((h) => h.v)) {
+      expect(v.d).not.toMatch(/[a-z*$!%]/i);
+      expect(v.e ?? '').not.toMatch(/[{}<>|]|\]owing| 1 [a-z]|&#/);
+    }
+  });
+
   it('lacks English only where Griffith left verses out', () => {
     const missing = books.flatMap((hymns, b) =>
       hymns.flatMap((h) =>
