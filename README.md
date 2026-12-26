@@ -9,7 +9,7 @@ A 3D atlas of ancient Indian thought. It runs in the browser at
 
 There are two ways in.
 
-**The net** joins 257 short entries by 459 connections: texts, people, ideas, schools and practices, from
+**The net** joins 279 short entries by 481 connections: texts, people, ideas, schools and practices, from
 the Vedas to the Tamil and Kannada poets, with Buddhist, Jain and materialist thinkers beside the
 Hindu ones. Each entry says what the thing is, what people disagree about, and where to read more.
 Many quote a passage and link to it. Ten threads walk through the net, each following one question.

@@ -23,6 +23,7 @@ If a statement could go in two groups, it goes in the weaker one.
 
 ## Things to keep in mind
 
+- **Vedic hymns.** The hymn entries quote a single verse or line from the GRETIL e-texts of the Ṛgveda and Atharvaveda (without accent marks), Sanskrit Wikisource for the Yajurveda, and give our own translation. They have not been checked against a printed edition or by a Vedic specialist.
 - **Translations.** Most passages were read in published English translations beside a Sanskrit
   e-text. No manuscripts were compared. Different editions number verses differently.
 - **What each reading rests on.** Rings uses the Bhaktivedanta and Wilson translations. Sky and Mars
