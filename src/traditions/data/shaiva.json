@@ -1,0 +1,1784 @@
+{
+  "traditions": [
+    {
+      "id": "pashupata",
+      "name": "Pāśupata",
+      "native": "पाशुपत",
+      "family": "shaiva",
+      "when": "In evidence from an inscription of 380 CE at Mathura. The founder is put about the second century. The order fades by about 1500",
+      "from": 380,
+      "where": "Begun, by its own account, at Kāyāvataraṇa in western India, near Broach. Strong in the south from the seventh century to the fourteenth",
+      "line": "Let them despise him. What they throw at him, he is rid of.",
+      "account": [
+        "Its teacher is Lakulīśa, “the lord with the club”. The Purāṇas say Śiva entered a human body at Kāyāvataraṇa and taught four disciples, among them Kuśika. Historians work from a pillar at Mathura, dated 380 CE, whose Śaiva teacher counts himself ten generations after a Kuśika. If that is the same man, Lakulīśa lived in the early second century.",
+        "A Pāśupata began in a temple, bathing in ash and worshipping with laughter, song and muttered prayer. Then he took off the marks of his order and went among strangers. He limped, feigned sickness, talked nonsense and let them think him a fool or a lecher. They spoke ill of him, and by the teaching his bad karma went to them and their good karma came to him.",
+        "After that he withdrew to a lonely place, and at last to a cremation ground, keeping Rudra in mind until death. The books that teach this were for initiated brahmin men only."
+      ],
+      "practice": "Bathing in ash, worship in the temple, a period of courting contempt in disguise, then solitude and unbroken attention to Rudra.",
+      "dispute": "Lakulīśa’s date is an inference from one inscription. The Purāṇas’ Pāśupata teaching differs a good deal from that of the order’s own two surviving books, the Pāśupatasūtra and the Gaṇakārikā. Scholars also number the stages of the practice differently.",
+      "answers": {
+        "real": {
+          "text": "God, the cause, and everything that depends on him, the effect. The two stay distinct. This is worship of one lord, and it does not say that all is one.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "A paśu, a bound creature, tied like cattle. Gods, people and animals all are. The self is unborn and lasting, but powerless while it is bound.",
+          "sources": [0, 2]
+        },
+        "world": {
+          "text": "It is the effect, and the Lord is its cause. He makes and unmakes it at will, as play, and isn’t compelled even by the karma of creatures.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "One Lord, Rudra, called Paśupati, master of the bound. He was not born and doesn’t end. His will is free of karma.",
+          "sources": [0]
+        },
+        "trouble": {
+          "text": "Sorrow, and dependence. Even souls that reach the isolation prized by Sāṃkhya and Yoga are still counted among the bound.",
+          "sources": [2, 0]
+        },
+        "freedom": {
+          "text": "Duḥkhānta, the end of sorrow. The soul is joined to Rudra and shares his powers, yet doesn’t become him.",
+          "sources": [0, 1, 3]
+        },
+        "path": {
+          "text": "Ash, worship, restraint, the courting of contempt, and constant contact of the self with God, which is what this school means by yoga. None of it compels release. That comes by Rudra’s grace.",
+          "sources": [0, 3, 1]
+        },
+        "authority": {
+          "text": "Teaching handed down from Maheśvara himself through a line of disciples. Perception, inference and testimony are the means of knowing. Only a brahmin could be a pupil.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Lakulīśa",
+          "when": "perhaps second century CE"
+        },
+        {
+          "name": "Kuśika"
+        },
+        {
+          "name": "Kauṇḍinya",
+          "when": "commentator on the Pāśupatasūtra"
+        },
+        {
+          "name": "Bhāsarvajña",
+          "when": "tenth century CE"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Pāśupatasūtra"
+        },
+        {
+          "name": "Pañcārthabhāṣya of Kauṇḍinya"
+        },
+        {
+          "name": "Gaṇakārikā"
+        }
+      ],
+      "entries": ["shiva", "puranas", "shvetashvatara-upanishad"],
+      "sources": [
+        {
+          "label": "Dasgupta, A History of Indian Philosophy 5, on the Pāśupatas",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-5/d/doc210070.html"
+        },
+        {
+          "label": "Lorenzen, “Śaivism: Pāśupatas” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-pasupatas"
+        },
+        {
+          "label": "Kher, Lakulisha-Pashupata, on the Pañcārthabhāṣya",
+          "url": "https://www.wisdomlib.org/hinduism/essay/lakulisha-pashupata-philosophy-and-practice/d/doc1085548.html"
+        },
+        {
+          "label": "Sanderson, “Śaivism and the Tantric Traditions”",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        }
+      ],
+      "until": 1500
+    },
+    {
+      "id": "kalamukha",
+      "name": "Kālāmukha",
+      "native": "कालामुख",
+      "family": "shaiva",
+      "when": "In inscriptions from 807 CE. Best attested in the eleventh and twelfth centuries",
+      "from": 807,
+      "until": 1350,
+      "where": "Karnataka and Āndhra, above all Baḷḷigāve in Shimoga district, and Śrīśaila",
+      "line": "In their rivals’ books, skulls and wine. On their own stones, a college, a kitchen and medicine for the sick.",
+      "account": [
+        "No complete book of theirs survives. We know the Kālāmukhas from temple inscriptions, which are grateful, and from the writings of opponents, which are not. The two hardly seem to describe the same people.",
+        "Rāmānuja says they ate from skulls and kept wine. Historians have suggested that he mixed them up with the Kāpālikas. The inscriptions show heads of monasteries. At the Kōḍiya maṭha of Baḷḷigāve, a record of 1162 lists the four Vedas, grammar, logic, Sāṃkhya, Mīmāṃsā, even Buddhist thought, and commentaries on their own Lākula teaching. It adds that food was always given there to the poor, the lame, the blind and the deaf, and that the sick were treated.",
+        "They traced their line to Lakulīśa, as the Pāśupatas did. Alexis Sanderson places them in the Lākula branch, whose ascetics went further from Vedic rules than the Pāśupatas had."
+      ],
+      "practice": "Running temples, colleges and almshouses. Their ascetic observance is described as bathing in the ash of the dead and worshipping Rudra with liquor, probably under strict celibacy.",
+      "dispute": "R. G. Bhandarkar thought them more extreme than the Kāpālikas. David Lorenzen answered that this trusted their opponents over their inscriptions. When they ended is unsettled: they are said to have gone by the middle of the thirteenth century, yet the Kriyāśakti teachers of the Vijayanagara kings are counted as theirs.",
+      "answers": {
+        "world": {
+          "text": "Their own books are lost. The Lākula teaching they professed is described as a ladder of worlds, each ruled by a Rudra, with that of Rudra Dhruveśa at the top.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "Rudra-Śiva, who came to earth as Lakulīśa. Their temples at Baḷḷigāve honoured him as Dakṣiṇa Kedāreśvara, the Kedāra of the south.",
+          "sources": [1, 2]
+        },
+        "freedom": {
+          "text": "In Lākula teaching the soul rises to the world of Dhruveśa and is freed there, knowing everything and doing nothing. How far each Kālāmukha house held to this, the inscriptions don’t say.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Initiation, ascetic vows and the worship of Rudra, with study beside them. One monastery taught its own Lākula doctrine and Patañjali’s yoga together.",
+          "sources": [0, 3]
+        },
+        "authority": {
+          "text": "They claimed the line of Lakulīśa and a Lākula canon of which hardly anything survives. They also taught the Vedas with their auxiliaries and were known for logic, so they weren’t simply outside the Vedic world.",
+          "sources": [1, 3, 4, 5]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Kedāraśakti",
+          "when": "founder of the line at Baḷḷigāve"
+        },
+        {
+          "name": "Śrīkaṇṭha",
+          "when": "named in 1094 CE"
+        },
+        {
+          "name": "Vāmaśakti",
+          "when": "named in 1158 CE"
+        },
+        {
+          "name": "Rāmeśvara Paṇḍita",
+          "when": "Śrīśaila, teacher to the early Kākatīyas"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Lākulasiddhānta",
+          "when": "lost, but named in inscriptions"
+        }
+      ],
+      "entries": ["shiva", "ramanuja"],
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism and the Tantric Traditions”",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        },
+        {
+          "label": "Kher, Lakulisha-Pashupata, on the Kālāmukhas",
+          "url": "https://www.wisdomlib.org/hinduism/essay/lakulisha-pashupata-philosophy-and-practice/d/doc1085525.html"
+        },
+        {
+          "label": "Handiqui, Yaśastilaka and Indian Culture, on the maṭhas of Baḷḷigāve",
+          "url": "https://jainqq.org/pagetext/Yasastilaka_and_Indian_Culture/001609/367"
+        },
+        {
+          "label": "Fleet on the Kōḍiya maṭha (Epigraphia Indica 5)",
+          "url": "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_05/032559/275"
+        },
+        {
+          "label": "Fisher on the earliest Vīraśaiva scriptures (Religions, 2021)",
+          "url": "https://www.mdpi.com/2077-1444/12/3/222/htm"
+        },
+        {
+          "label": "Wikipedia: Kalamukha",
+          "url": "https://en.wikipedia.org/wiki/Kalamukha"
+        }
+      ]
+    },
+    {
+      "id": "kapalika",
+      "name": "Kāpālika",
+      "native": "कापालिक",
+      "family": "shaiva",
+      "when": "From about the fifth or sixth century CE to perhaps the fifteenth",
+      "from": 500,
+      "until": 1500,
+      "where": "Reported across India, with Ujjain and Śrīparvata among the places named. Two western Indian inscriptions record gifts to them",
+      "line": "The god once begged with a skull for his bowl. They held out theirs after him.",
+      "account": [
+        "Almost everything written about the Kāpālikas was written by people who disliked or mocked them. They walk on in comedies as drunkards and lechers, and in lives of Śaṅkara as villains to be beaten. David Lorenzen, who wrote the standard book, grants that a playwright might have made such a figure up. He still concludes that they existed. Two inscriptions of the seventh and eleventh centuries record gifts to them, and lists of the Śaiva orders name them regularly.",
+        "The myth explains the vow. Śiva cut off one of Brahmā’s five heads. That was the murder of a brahmin, and the skull stuck to his hand. He wandered as a beggar for twelve years with the skull for a bowl, until it dropped at Kapālamocana in Banaras. This penance is the Great Vow, the mahāvrata. The Kāpālika took it on without having killed anyone, and so took on the likeness of the god.",
+        "He wore ash, bone ornaments and matted hair, and carried a skull bowl and a skull-topped staff. Sexual rites and wine belong to some tantric worship. The charge of human sacrifice comes from hostile and literary sources."
+      ],
+      "practice": "Begging with a skull bowl in imitation of Śiva, and worship of Bhairava on cremation grounds, with offerings that ordinary purity forbids.",
+      "dispute": "It is unclear how far they were one organised order. Their teaching was called Soma, and the usual gloss, “with Umā”, is doubted, because women among them bore the name too. No explanation is settled. Whether their skull rites shaped those of tantric Buddhism, or the other way round, is also argued over.",
+      "answers": {
+        "world": {
+          "text": "We have it only from a satire. In Kṛṣṇamiśra’s play the Kāpālika says that the parts of the world differ from one another, but the whole isn’t different from God.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "Śiva as Bhairava, bearer of the skull. The Kāpālika on the stage calls on him as the powerful lord of Bhavānī, who makes, keeps and destroys the fourteen worlds.",
+          "sources": [1, 2, 0]
+        },
+        "freedom": {
+          "text": "By report, bliss like that of Śiva with Pārvatī, and not an escape from feeling. “Who has enjoyed happiness independent of sensible objects?” asks the Kāpālika of the play. Tantric texts of the cremation ground speak of sharing the powers of the Yoginīs.",
+          "sources": [1, 0, 3]
+        },
+        "path": {
+          "text": "The Great Vow: to live as Śiva lived while he carried the skull, with ash, bone, bowl and staff, and to worship him with what others call impure.",
+          "sources": [1, 3]
+        },
+        "authority": {
+          "text": "No book has come down that is certainly the order’s own. Their opponents call the teaching Somasiddhānta, the Soma doctrine. Sanderson uses the name for the cremation-ground side of the tantras, which do survive.",
+          "sources": [1, 4, 3]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Somaśarman",
+          "when": "legendary founder"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Somasiddhānta",
+          "when": "a teaching known only by report"
+        }
+      ],
+      "entries": ["shiva"],
+      "sources": [
+        {
+          "label": "Kṛṣṇamiśra, Prabodhacandrodaya, act 3, tr. J. Taylor",
+          "url": "https://www.gurmatveechar.com/books/English_Books/Vedant/Prabodh.Chandrodya.by.J.Taylor.(GurmatVeechar.com).pdf"
+        },
+        {
+          "label": "Lorenzen, “Śaivism: Kāpālikas” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-kapalikas"
+        },
+        {
+          "label": "Wikipedia: Kapalika",
+          "url": "https://en.wikipedia.org/wiki/Kapalika"
+        },
+        {
+          "label": "Sanderson, “Śaivism and the Tantric Traditions”",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        },
+        {
+          "label": "Śaivism and the Tantric Traditions (Brill, 2020), introduction, on Törzsök’s chapter",
+          "url": "https://library.oapen.org/bitstream/20.500.12657/42543/1/9789004432802.pdf"
+        }
+      ]
+    },
+    {
+      "id": "shaiva-siddhanta",
+      "name": "Śaiva Siddhānta",
+      "native": "சைவ சித்தாந்தம்",
+      "lang": "ta",
+      "family": "shaiva",
+      "when": "Scriptures and first theologians by the seventh century CE. The Tamil doctrinal works belong to the thirteenth and fourteenth",
+      "from": 600,
+      "where": "Once from Kashmir to the Deccan, in Sanskrit. For most of the last thousand years the Tamil country, and Sri Lanka",
+      "line": "The soul comes to be as Śiva is. It does not come to be Śiva.",
+      "account": [
+        "Three things have always been: the lord, pati; the soul, paśu; and the bond, pāśa. No one of them made the others. The whole teaching is about how the first frees the second from the third.",
+        "It has two histories. The older one is in Sanskrit, resting on twenty-eight Āgamas. Sadyojyotis, about 700, is the earliest named philosopher of tantric Śaivism whose works survive, and Rāmakaṇṭha of Kashmir gave the system its classic form in the tenth century. The later one is in Tamil. It honours the hymns of the saints as scripture and builds on Meykaṇṭār, whom the tradition remembers as a śūdra, and whose twelve sūtras became the ground of its theology.",
+        "It is living religion. Priests in Tamil temples work from the manual of Aghoraśiva, and monasteries such as Tiruvāvaṭutuṟai and Tarumapuram still teach."
+      ],
+      "practice": "Initiation, daily worship of the liṅga, temple service, the five syllables of Śiva’s name, and the singing of the Tēvāram.",
+      "dispute": "Members and scholars differ over how separate the freed soul is. Meykaṇṭār’s school says “not two” means inseparable, and other Tamil readers have been closer to oneness. The older Siddhānta claimed to fit brahmanical duty and caste purity.",
+      "answers": {
+        "real": {
+          "text": "Three things without beginning: the lord, souls and bonds. All three are real, and souls are many.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "A conscious soul, in truth infinite, held since before time by a stain that makes it feel small. It takes on the nature of what it is joined to: the body while bound, Śiva when free.",
+          "sources": [1, 0]
+        },
+        "world": {
+          "text": "Real, and made for the soul’s sake. Śiva fashions it out of māyā by his power, as clay needs a potter to become a pot. It gives souls bodies and experience in which their karma can ripen, like a lamp in the dark.",
+          "sources": [1]
+        },
+        "divine": {
+          "text": "Śiva alone, in everything and beyond everything. He makes, keeps, unmakes, hides and gives grace, and the other four acts serve the last. He takes no birth as an avatāra.",
+          "sources": [1, 0]
+        },
+        "trouble": {
+          "text": "Three bonds. Āṇava is the inborn darkness that shrinks the soul. Karma binds by deeds. Māyā gives the material. None had a beginning, but they can end.",
+          "sources": [1]
+        },
+        "freedom": {
+          "text": "To be rid of the stain and share Śiva’s knowledge and bliss while remaining oneself. The freed soul doesn’t take over his five acts.",
+          "sources": [1, 0, 2]
+        },
+        "path": {
+          "text": "Service, worship, yoga and then knowledge, given by a guru in whom Śiva himself acts. When the stain is ripe, grace descends. The older Sanskrit school put the weight on ritual and initiation.",
+          "sources": [1, 0, 3]
+        },
+        "authority": {
+          "text": "The Veda as the general scripture and the twenty-eight Āgamas as the special one. The Tamil school adds the twelve Tirumuṟai and the fourteen works of Meykaṇṭār and his successors.",
+          "sources": [1, 0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Sadyojyotis",
+          "when": "about 675–725 CE"
+        },
+        {
+          "name": "Rāmakaṇṭha",
+          "when": "about 950–1000 CE"
+        },
+        {
+          "name": "Aghoraśiva",
+          "when": "twelfth century CE"
+        },
+        {
+          "name": "Meykaṇṭār",
+          "when": "thirteenth century CE"
+        },
+        {
+          "name": "Aruṇanti"
+        },
+        {
+          "name": "Umāpati"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Raurava Āgama"
+        },
+        {
+          "name": "Śivajñānabodham (Civañāṉapōtam)",
+          "when": "thirteenth century CE"
+        },
+        {
+          "name": "Civañāṉacittiyār"
+        },
+        {
+          "name": "Tirumuṟai"
+        }
+      ],
+      "entries": ["shiva", "nataraja", "brihadishvara", "karaikkal-ammaiyar"],
+      "worlds": ["pillar"],
+      "sources": [
+        {
+          "label": "Dhavamony, “Śaivism: Śaiva Siddhānta” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-saiva-siddhanta"
+        },
+        {
+          "label": "INFLIBNET course chapter: Śaiva Siddhānta",
+          "url": "https://ebooks.inflibnet.ac.in/icp03/chapter/77/"
+        },
+        {
+          "label": "Wallis, To Enter, to Be Entered, to Merge (Berkeley, 2014)",
+          "url": "https://escholarship.org/content/qt4p0666qj/qt4p0666qj.pdf?t=ny5v04"
+        },
+        {
+          "label": "Sanderson, “Śaivism in Kashmir” (Encyclopedia of Religion)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-saivism-kashmir"
+        },
+        {
+          "label": "Wikipedia: Shaiva Siddhanta",
+          "url": "https://en.wikipedia.org/wiki/Shaiva_Siddhanta"
+        },
+        {
+          "label": "Hamburg: Sadyojyotis’s Paramokṣanirāsakārikā with Rāmakaṇṭha’s commentary",
+          "url": "https://www.tantric-studies.uni-hamburg.de/research/publications/paramoksanirasakarikavrtti.html"
+        }
+      ]
+    },
+    {
+      "id": "nayanar-bhakti",
+      "name": "The Nāyaṉārs",
+      "native": "நாயன்மார்",
+      "lang": "ta",
+      "family": "shaiva",
+      "when": "The saints are placed about 500 to 750 CE. Their hymns were collected later, by tradition in the tenth or eleventh century",
+      "from": 550,
+      "where": "The Tamil country, at some 260 shrines the poets visited",
+      "line": "Bring him a song, or a handful of leaves, or your own eyes. He looks at the love.",
+      "account": [
+        "There are sixty-three of them: kings, brahmins and farmers, and also a hunter, a low-caste musician and a man counted untouchable. What they share is that they could not do things by halves for Śiva.",
+        "Three of them, Campantar, Appar and Cuntarar, walked from shrine to shrine and sang. Their hymns, the Tēvāram, are among the first religious poems in a spoken Indian language, and they are still sung in Tamil temples. Kāraikkāl Ammaiyār sang before them, from the burning ground.",
+        "Cēkkiḻār told all their lives in the twelfth century, in the Periya Purāṇam. Some are hard to read. Kaṇṇappar the hunter digs out his own eyes for a bleeding liṅga. Ciṟuttoṇṭar cooks his son for a guest who turns out to be Śiva, and gets him back alive. Tamil Śaivas tell these as measures of love."
+      ],
+      "practice": "Pilgrimage, singing, work in the temple (Appar scraped the courtyard stones clean), and service to other devotees as to Śiva himself.",
+      "dispute": "The lives were written some four centuries after the poets, and are legend as much as history. The poems attack Jains and Buddhists, and later tradition tells of Jain persecution and Śaiva victory. Most of the sixty-three came from high or land-owning groups, so how far the movement opposed caste is argued.",
+      "answers": {
+        "self": {
+          "text": "A servant of Śiva. In one hymn Appar asks who he really is, and finds family and self no lasting ground. In another he finds the Lord within his own soul.",
+          "sources": [0, 1]
+        },
+        "world": {
+          "text": "It is full of him. Appar sees a pair of elephants mating and knows that he has seen God. Śiva’s dance makes, keeps and destroys it.",
+          "sources": [0, 2]
+        },
+        "divine": {
+          "text": "Śiva, a person who can be loved, scolded and begged. Brahmā after Brahmā dies and he wears their skulls. He hid from the gods who went looking for his ends, and shows himself to the humble.",
+          "sources": [2, 0]
+        },
+        "trouble": {
+          "text": "Forgetting him. Without his favour wealth and power are nothing, and a town without devotion is a wilderness.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "To be at his feet, with a joy that doesn’t change and no fear of death or hell.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Love, and calling his name. Appar says that rivers, pilgrimage, fasting and scripture don’t free anyone, and that calling on the Lord does. Service to his devotees counts as service to him.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "The hymns themselves, which Tamil Śaivas hold equal to the Veda. The Tēvāram makes up the first seven books of their canon, the Tirumuṟai.",
+          "sources": [1, 3]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Kāraikkāl Ammaiyār",
+          "when": "about the sixth century CE",
+          "entry": "karaikkal-ammaiyar"
+        },
+        {
+          "name": "Appar (Tirunāvukkaracar)",
+          "when": "about the seventh century CE"
+        },
+        {
+          "name": "Ñāṉacampantar",
+          "when": "seventh century CE"
+        },
+        {
+          "name": "Cuntarar",
+          "when": "seventh, eighth or ninth century CE"
+        },
+        {
+          "name": "Māṇikkavācakar",
+          "when": "about the ninth century CE, honoured beside them but not one of the sixty-three"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Tēvāram"
+        },
+        {
+          "name": "Tiruvācakam"
+        },
+        {
+          "name": "Periya Purāṇam of Cēkkiḻār",
+          "when": "twelfth century CE"
+        }
+      ],
+      "entries": [
+        "karaikkal-ammaiyar",
+        "bhakti",
+        "shiva",
+        "nataraja",
+        "lingodbhava",
+        "alvars",
+        "brihadishvara"
+      ],
+      "worlds": ["pillar"],
+      "sources": [
+        {
+          "label": "Kingsbury and Phillips, Hymns of the Tamil Śaivite Saints: Appar",
+          "url": "https://sacred-texts.com/hin/htss/htss04.htm"
+        },
+        {
+          "label": "Peterson, “Śaivism: Nāyaṉārs” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-nayanars"
+        },
+        {
+          "label": "Kingsbury and Phillips, Hymns of the Tamil Śaivite Saints: introduction",
+          "url": "https://sacred-texts.com/hin/htss/htss02.htm"
+        },
+        {
+          "label": "Dorai Rangaswamy, The Religion and Philosophy of Tēvāram, on the collecting of the hymns",
+          "url": "https://www.wisdomlib.org/hinduism/essay/tevaram-religion-and-philosophy/d/doc421124.html"
+        }
+      ]
+    },
+    {
+      "id": "trika",
+      "name": "Trika",
+      "native": "त्रिक",
+      "family": "shaiva",
+      "also": ["shakta"],
+      "when": "Its early goddess cult is probably older than 800 CE. The form Abhinavagupta gave it dates from about 1000. It dwindled in Kashmir after the fourteenth century, and Lakshman Joo revived it in the twentieth",
+      "from": 800,
+      "where": "Known chiefly from Kashmir, though perhaps not first from there. Later in the Tamil country",
+      "line": "Goddess, god and the one who bows: one light in three positions.",
+      "account": [
+        "Trika means the triad. At first that was three goddesses: Parā, who is gentle, and Parāparā and Aparā, who are not. Their worshippers sought power, through offerings of blood, flesh and wine, and kinship with the clans of the Yoginīs.",
+        "By about 900 the circle had moved to a teaching of pure consciousness. Abhinavagupta gave it its great form in the Tantrāloka. The triad is now the individual, the power, and Śiva, and the three share one nature. The rites remain but are turned inward, and one who no longer needs them can leave them.",
+        "He wrote as a scholar for householders as well as adepts, and offered the Trika as the key to all the other Śaiva teachings, the strict and the scandalous alike."
+      ],
+      "practice": "Initiation, visualised worship of the three goddesses, and meditation. An inner circle also used forbidden substances and ritual union, which Abhinavagupta describes and turns into a discipline of awareness.",
+      "dispute": "“Kashmir Śaivism” is a modern name that runs several traditions together, and Sanderson doubts that the Trika began in Kashmir. The early scriptures do not yet teach that the world is a projection of consciousness.",
+      "answers": {
+        "real": {
+          "text": "One consciousness, Śiva, never apart from his power, Śakti. Individual, power and lord are three faces of it.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "That consciousness, drawn in on itself. By seven steps of contraction it has come to feel like a single person.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Real, and not outside him. Śiva sends it forth through his Śakti, and it stays one with him.",
+          "sources": [1]
+        },
+        "divine": {
+          "text": "Śiva, with his Śakti, who is worshipped as three goddesses and, in a later phase, as Kālī in whom the three are gathered.",
+          "sources": [0]
+        },
+        "trouble": {
+          "text": "Contraction. We take the narrow self for the whole and live as though things stood outside us.",
+          "sources": [0, 2]
+        },
+        "freedom": {
+          "text": "To know oneself as the consciousness in which the world appears.",
+          "sources": [0, 2]
+        },
+        "path": {
+          "text": "Three means, for different people: action, with rite and yoga; thought, refined until it needs no words; and direct awakening without thought. Grace opens each. Ritual is the lowest, and may be left behind.",
+          "sources": [0, 3, 4]
+        },
+        "authority": {
+          "text": "Tantras held to be Śiva’s own word, among them the Siddhayogeśvarīmata and the Mālinīvijayottara. The Trika respects the other Śaiva scriptures, and counts itself their summation.",
+          "sources": [0, 5]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Abhinavagupta",
+          "when": "about 975–1025 CE",
+          "entry": "abhinavagupta"
+        },
+        {
+          "name": "Kṣemarāja",
+          "when": "about 1000–1050 CE"
+        },
+        {
+          "name": "Lakshman Joo",
+          "when": "twentieth century CE"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Siddhayogeśvarīmata"
+        },
+        {
+          "name": "Mālinīvijayottara"
+        },
+        {
+          "name": "Tantrāloka of Abhinavagupta",
+          "when": "about 1000 CE"
+        },
+        {
+          "name": "Parātriṃśikāvivaraṇa"
+        }
+      ],
+      "entries": ["kashmir-shaivism", "abhinavagupta", "shiva", "devi", "lal-ded"],
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism: Trika Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-trika-saivism"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy: Kashmiri Shaiva Philosophy",
+          "url": "https://iep.utm.edu/kashmiri/"
+        },
+        {
+          "label": "Sanderson, “Śaivism in Kashmir” (Encyclopedia of Religion)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-saivism-kashmir"
+        },
+        {
+          "label": "Sanderson, “Śaivism and the Tantric Traditions”",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        },
+        {
+          "label": "Wallis, To Enter, to Be Entered, to Merge (Berkeley, 2014)",
+          "url": "https://escholarship.org/content/qt4p0666qj/qt4p0666qj.pdf?t=ny5v04"
+        },
+        {
+          "label": "Wikipedia: Kashmir Shaivism",
+          "url": "https://en.wikipedia.org/wiki/Kashmir_Shaivism"
+        }
+      ]
+    },
+    {
+      "id": "krama",
+      "name": "Krama",
+      "native": "क्रम",
+      "family": "shaiva",
+      "also": ["shakta"],
+      "when": "Older than the ninth century. Its Kashmiri line begins with Jñānanetra, about 850",
+      "from": 850,
+      "where": "Uḍḍiyāna, in Swat, and Kashmir. By the twelfth century the far south. A related worship of Guhyakālī goes on in the Kathmandu valley",
+      "line": "Every glance is born, stays, sinks and goes dark. Watch it, and you are watching Kālī.",
+      "account": [
+        "Krama means sequence. Its goddess is Kālī, and what she goes through is the life of a single moment of knowing. Something appears, holds you, draws back into a trace, and dissolves. Some teachers add a fifth, the light in which all this takes place.",
+        "The rite lays that sequence out where it can be seen. Circle after circle of goddesses is worshipped in the order in which a cognition opens and closes, until the worshipper stops standing outside it.",
+        "The tradition says Jñānanetra was taught by the Goddess herself in Uḍḍiyāna. Several of its Kashmiri teachers were skull-bearing ascetics. Others were men of letters, and the philosophers of the Recognition school took their initiation in his line."
+      ],
+      "practice": "Worship of the Kālīs in sequence, and instruction by aphorism. The rites included wine, flesh and union without regard to caste, meant to break the hold of outward rules of purity.",
+      "dispute": "Scholars place it among Śaiva and among Śākta traditions, with reason on both sides: its texts belong to the Śaiva tantras, and its highest power is a goddess. Dates for Jñānanetra vary from the early to the later ninth century.",
+      "answers": {
+        "real": {
+          "text": "Consciousness, free and without edge, called Kālī. She takes the form of the universe and loses nothing by it.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "Kālī. What feels like a private person is the play of her powers, opening and closing.",
+          "sources": [1]
+        },
+        "world": {
+          "text": "What she projects within herself and takes back. The same turning goes on in the least act of seeing or thinking.",
+          "sources": [1]
+        },
+        "divine": {
+          "text": "The Goddess, as Kālī and the ring of powers that come from her. Nothing is set above her.",
+          "sources": [1, 0]
+        },
+        "trouble": {
+          "text": "The belief that powers stand outside us, and fear of what is impure. These keep up the small self.",
+          "sources": [1]
+        },
+        "freedom": {
+          "text": "To be free in the midst of seeing, hearing and wanting. The gap between release and the round of births closes.",
+          "sources": [1, 0]
+        },
+        "path": {
+          "text": "Worship in sequence, until insight comes all at once and out of sequence. A teacher may also give it by a saying, or by a glance.",
+          "sources": [0, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Jñānanetranātha",
+          "when": "ninth century CE"
+        },
+        {
+          "name": "Arṇasiṃha",
+          "when": "about 1050–1100 CE"
+        },
+        {
+          "name": "Maheśvarānanda",
+          "when": "Cidambaram, about 1200 CE"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Kramasadbhāva"
+        },
+        {
+          "name": "Devīpañcaśataka"
+        },
+        {
+          "name": "Jayadrathayāmala"
+        },
+        {
+          "name": "Mahānayaprakāśa",
+          "when": "three works of this name"
+        },
+        {
+          "name": "Mahārthamañjarī of Maheśvarānanda",
+          "when": "about 1200 CE"
+        }
+      ],
+      "entries": ["devi", "kashmir-shaivism", "abhinavagupta"],
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism and the Tantric Traditions”",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        },
+        {
+          "label": "Sanderson, “Śaivism: Krama Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-krama-saivism"
+        },
+        {
+          "label": "Sanderson, “Śaivism in Kashmir” (Encyclopedia of Religion)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-saivism-kashmir"
+        }
+      ]
+    },
+    {
+      "id": "pratyabhijna",
+      "name": "Pratyabhijñā",
+      "native": "प्रत्यभिज्ञा",
+      "family": "shaiva",
+      "also": ["darshana"],
+      "when": "From the early tenth century CE, with its main works by about 1050",
+      "from": 925,
+      "where": "Kashmir, and later the Tamil country",
+      "line": "Nothing new is gained. He is told who he is.",
+      "account": [
+        "Pratyabhijñā means recognition. Its founders were tantric initiates who chose to argue in public, by the rules other philosophers accepted. Somānanda began it. His pupil Utpaladeva gave it its verses, and Abhinavagupta and Kṣemarāja explained them.",
+        "Their hardest opponents were the Buddhist logicians Dignāga and Dharmakīrti, for whom experience is a run of separate moments and recognition something the mind adds later. Utpaladeva replied that recognition is there from the start. No experience holds together, and no word has a meaning, unless one awareness joins its parts.",
+        "That awareness is also a doer. To know is already to act, and the one who acts in every knower is Śiva. The argument is meant to work on the reader. Whoever follows it to the end should find it is about him."
+      ],
+      "practice": "Study, reasoning and contemplation of one’s own awareness, by people who were also initiates in the Trika and Krama.",
+      "dispute": "It is sometimes given as the philosophy of all “Kashmir Śaivism”, but Kashmir had dualist Śaivas too, who rejected it. Dates for Somānanda vary between the ninth and tenth centuries.",
+      "answers": {
+        "real": {
+          "text": "One consciousness, Śiva, that shines by itself and is free. It shows the universe on itself, as on a screen.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "Śiva. “I” means the same awareness in everyone, though it is hidden.",
+          "sources": [0, 1]
+        },
+        "world": {
+          "text": "An appearance that isn’t false. It is made of consciousness and never leaves it, as the lord’s act of recognising himself.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "Yes, and he is no one else. The great lord is the self that knows and acts in each of us.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Failure to recognise. Śiva’s own power of māyā veils him from himself, and we live as though small.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Recognition, lasting and complete, of oneself as Śiva. It can be had in this life, with the world still in view.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Argument that clears away mistakes, steady contemplation, and grace, the descent of Śiva’s power.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "Reason, open to anyone’s test, set out by the standards of the logicians. Behind it stand Śaiva scripture and a line of gurus.",
+          "sources": [1, 2]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Somānanda",
+          "when": "about 900–950 CE"
+        },
+        {
+          "name": "Utpaladeva",
+          "when": "about 925–975 CE"
+        },
+        {
+          "name": "Abhinavagupta",
+          "when": "about 975–1025 CE",
+          "entry": "abhinavagupta"
+        },
+        {
+          "name": "Kṣemarāja",
+          "when": "about 1000–1050 CE"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Śivadṛṣṭi of Somānanda"
+        },
+        {
+          "name": "Īśvarapratyabhijñākārikā of Utpaladeva"
+        },
+        {
+          "name": "Īśvarapratyabhijñāvimarśinī of Abhinavagupta"
+        },
+        {
+          "name": "Pratyabhijñāhṛdaya of Kṣemarāja"
+        }
+      ],
+      "entries": [
+        "kashmir-shaivism",
+        "abhinavagupta",
+        "dharmakirti",
+        "dignaga",
+        "apoha",
+        "bhartrihari"
+      ],
+      "sources": [
+        {
+          "label": "Padoux, “Śaivism: Pratyabhijñā” (Encyclopedia of Religion)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-pratyabhijna"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy: Kashmiri Shaiva Philosophy",
+          "url": "https://iep.utm.edu/kashmiri/"
+        },
+        {
+          "label": "Sanderson, “Śaivism: Krama Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-krama-saivism"
+        },
+        {
+          "label": "Sanderson, “Śaivism in Kashmir” (Encyclopedia of Religion)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-saivism-kashmir"
+        }
+      ]
+    },
+    {
+      "id": "virashaiva-lingayat",
+      "name": "Liṅgāyat and Vīraśaiva",
+      "native": "ಲಿಂಗಾಯತ · ವೀರಶೈವ",
+      "lang": "kn",
+      "family": "shaiva",
+      "when": "From the twelfth century CE",
+      "from": 1150,
+      "where": "Karnataka above all, then Maharashtra and Telangana. Many millions of people",
+      "line": "The temple stands and falls. This one walks, and he wears it.",
+      "account": [
+        "A Liṅgāyat wears Śiva on the body: a small liṅga, the iṣṭaliṅga, given at initiation and held in the palm for worship. With that, no temple or priest has to stand between a person and God.",
+        "The tradition looks to Basavaṇṇa, minister at Kalyāṇa in the twelfth century, and to the Śaraṇas around him, Allama, Akka Mahādēvi and many more, who came from many castes and trades. Their vacanas, in plain Kannada, set aside caste, sacrifice and pilgrimage. Work is worship, says the line ascribed to Basava, and what one earns is to be shared.",
+        "Another account, that of the Vīraśaivas who follow five ancient seats, holds that five teachers brought the faith in earlier ages of the world, that Basava revived it, and that it belongs with the Vedas and Āgamas. Historians today tend to see neither a sudden founding nor an unbroken antiquity. Elaine Fisher traces the early texts to older tantric Śaivism, with Śrīśaila as one of the places where it took shape."
+      ],
+      "practice": "Daily worship of the liṅga worn on the body, honour to the guru and to the wandering jaṅgama, ash and rudrākṣa, shared work and giving. The dead are buried, not burned.",
+      "dispute": "Is it Hindu? Its own members are divided. Many Liṅgāyats seek recognition as a separate religion, founded by Basava. Many Vīraśaivas say the two are one community and Hindu. Karnataka’s government backed separate status in 2018, and the central government declined. Positions have shifted: the Vīraśaiva Mahāsabhā itself once asked for the two together to be listed apart from Hindus. The first Śaraṇas rejected caste, yet caste distinctions came back within the community.",
+      "answers": {
+        "real": {
+          "text": "Śiva, with his power. Souls and world come through that power. Some of the vacana poets call the last reality śūnya, the void in which seeker and Śiva are no longer two.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "Aṅga, a part or limb whose whole is Śiva. The body that carries the liṅga is itself the temple.",
+          "sources": [0, 1]
+        },
+        "world": {
+          "text": "It comes from Śiva’s power, by way of māyā. It is also the place of work, and work done rightly is worship.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "Śiva alone, worshipped as the liṅga one wears. Honour to other gods, and temple rites done for heaven, are set aside.",
+          "sources": [2, 1]
+        },
+        "freedom": {
+          "text": "Aikya, union with Śiva. One reading stops short of complete identity, and another says that soul and Śiva were never different. Many hold that a person who lives rightly is in his last birth.",
+          "sources": [0, 1]
+        },
+        "path": {
+          "text": "Six stages, from devotee to union, within eight coverings that protect: guru, liṅga, jaṅgama, sacred water, shared food, ash, rudrākṣa and mantra. With them go honest work and service.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "Here the community divides. For many Liṅgāyats the vacanas are the scripture and the Veda has no authority. Vīraśaiva authors, from Somanātha in the thirteenth century, present the faith as the essence of the Veda, and draw on the Āgamas.",
+          "sources": [2, 3, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Basavaṇṇa",
+          "when": "twelfth century CE",
+          "entry": "basava"
+        },
+        {
+          "name": "Allama Prabhu",
+          "when": "twelfth century CE",
+          "entry": "allama-prabhu"
+        },
+        {
+          "name": "Akka Mahādēvi",
+          "when": "twelfth century CE",
+          "entry": "akka-mahadevi"
+        },
+        {
+          "name": "Pālkuriki Somanātha",
+          "when": "thirteenth century CE"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Vacanas",
+          "when": "twelfth century CE and after",
+          "entry": "vachanas"
+        },
+        {
+          "name": "Basavapurāṇamu of Somanātha",
+          "when": "thirteenth century CE"
+        },
+        {
+          "name": "Śūnyasampādane"
+        },
+        {
+          "name": "Śrīkarabhāṣya of Śrīpati"
+        }
+      ],
+      "entries": ["basava", "allama-prabhu", "akka-mahadevi", "vachanas", "exclusion", "shiva"],
+      "sources": [
+        {
+          "label": "“Śaivism: Vīraśaivas” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-virasaivas"
+        },
+        {
+          "label": "Wikipedia: Lingayatism",
+          "url": "https://en.wikipedia.org/wiki/Lingayatism"
+        },
+        {
+          "label": "Ruchika Sharma on the demand for a separate religion (The Wire, 2017)",
+          "url": "https://m.thewire.in/article/religion/lingayat-viraishaiva-hinduism-religion/amp"
+        },
+        {
+          "label": "Fisher on the earliest Vīraśaiva scriptures (Religions, 2021)",
+          "url": "https://www.mdpi.com/2077-1444/12/3/222/htm"
+        },
+        {
+          "label": "Devadevan on the Kalburgi thesis (LSE, 2018)",
+          "url": "https://blogs.lse.ac.uk/southasia/2018/04/18/examining-the-kalburgi-thesis-on-the-origin-of-the-lingayats"
+        }
+      ]
+    },
+    {
+      "id": "natha",
+      "name": "Nātha",
+      "native": "नाथ",
+      "family": "shaiva",
+      "also": ["many"],
+      "when": "Its first teachers are placed between the ninth and twelfth centuries. The order is organised by about 1600, and the name is later still",
+      "from": 1200,
+      "where": "All over India and Nepal, with early traces in the Deccan and a great centre at Gorakhpur",
+      "line": "Everyone carries a sky and a river inside. He has gone to look.",
+      "account": [
+        "The Nāths are yogis who trace themselves to Śiva as Ādinātha, the first lord. In the story, Śiva was teaching Pārvatī the secret of yoga when Matsyendra, in the body of a fish, overheard. Later he forgot it all among the women of Kadalī. His pupil Gorakh came disguised as a dancing girl and sang him awake.",
+        "Historians put Matsyendra in the ninth or tenth century and Gorakh in the eleventh or twelfth, probably in the Deccan, and say that nothing sure is known of either life. The earliest books of haṭhayoga, of the thirteenth century, are linked with Gorakh’s name. James Mallinson adds that few Nāths practise it seriously today.",
+        "Twelve branches, or panths, are named by about 1600. The ascetics wear a small horn on a black thread, and many wear heavy earrings through split ears. Householder Nāths are far more numerous and mostly form castes of their own, some of them Muslim."
+      ],
+      "practice": "Yoga of breath and body, devotion to the guru and to Śiva, often as Bhairava, a tended fire, and wandering between monasteries and festivals.",
+      "dispute": "Members of the order were simply called yogis until about the eighteenth century, so “the Nāths” is partly a late name for older and more various groups. The ascetics say householders descend from monks who broke their vows. The householders may in fact keep the older traditions.",
+      "answers": {
+        "real": {
+          "text": "A nameless one, anāman, which is Śiva and Śakti not yet two or no longer two. The vernacular songs speak of a lord without form or attribute.",
+          "sources": [0, 1, 2]
+        },
+        "self": {
+          "text": "A body that holds the whole universe in small, with Śakti as its support. In the songs, mind itself is Śakti and mind is Śiva.",
+          "sources": [0, 3]
+        },
+        "world": {
+          "text": "It comes from brahman through Śakti and then the elements, and the same order can be found within the body. So says the Siddhasiddhāntapaddhati, a late book under Gorakh’s name.",
+          "sources": [2, 0]
+        },
+        "divine": {
+          "text": "Śiva, the first guru. In devotion he may be Bhairava, with the goddess Bālā beside him. In the songs God has no form.",
+          "sources": [2, 4]
+        },
+        "trouble": {
+          "text": "Death. The body wastes and Yama comes for it. The stories admire the yogi who has beaten him.",
+          "sources": [2]
+        },
+        "freedom": {
+          "text": "Freedom while alive, and for some a body that doesn’t die. After twelve years’ practice, says one text, the yogi is the equal of Śiva.",
+          "sources": [2, 0]
+        },
+        "path": {
+          "text": "A guru’s guidance and yoga: posture, breath, the seals, inward attention. Some texts prefer the easy way, sahaja, which may be no more than repeating the name of God.",
+          "sources": [0, 2]
+        },
+        "authority": {
+          "text": "The guru before any book. Works in Sanskrit, Hindi and Marathi go under the names of Matsyendra and Gorakh. The early yogis had little regard for brahmanical rule or caste rank, though some Nāths now sponsor Vedic rites.",
+          "sources": [2]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Matsyendranātha",
+          "when": "probably ninth or tenth century CE"
+        },
+        {
+          "name": "Gorakhnāth (Gorakṣa)",
+          "when": "probably eleventh or twelfth century CE"
+        },
+        {
+          "name": "Jālandharī"
+        },
+        {
+          "name": "Kāṇhapā",
+          "when": "about the tenth century CE"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Kaulajñānanirṇaya",
+          "when": "ascribed to Matsyendra"
+        },
+        {
+          "name": "Gorakṣaśataka",
+          "when": "thirteenth century CE"
+        },
+        {
+          "name": "Vivekamārtaṇḍa",
+          "when": "thirteenth century CE"
+        },
+        {
+          "name": "Gorakhbānī"
+        },
+        {
+          "name": "Siddhasiddhāntapaddhati",
+          "when": "perhaps eighteenth century CE"
+        }
+      ],
+      "entries": ["hatha-yoga", "hathapradipika", "jnaneshvar", "kabir", "rasashastra"],
+      "sources": [
+        {
+          "label": "Lorenzen, “Gorakhnāth” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/gorakhnath"
+        },
+        {
+          "label": "Mallinson, “Yogi Insignia in Mughal Painting and Avadhi Romances”",
+          "url": "https://soas-repository.worktribe.com/OutputFile/411851"
+        },
+        {
+          "label": "Mallinson, “Nāth Saṃpradāya” (Brill’s Encyclopedia of Hinduism 3, 2011)",
+          "url": "https://core.ac.uk/download/19597199.pdf"
+        },
+        {
+          "label": "Vijay Mishra, “Nath-Yogis and Indian Literary Texts”",
+          "url": "https://openjournals.library.sydney.edu.au/RT/article/view/13000/11782"
+        },
+        {
+          "label": "Wikipedia: Natha Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Natha_Sampradaya"
+        }
+      ]
+    },
+    {
+      "id": "shivadvaita",
+      "name": "Śivādvaita",
+      "native": "शिवाद्वैत",
+      "family": "shaiva",
+      "also": ["darshana"],
+      "when": "Śrīkaṇṭha is placed anywhere from the eleventh to the fifteenth century CE. Appayya Dīkṣita revived him in the sixteenth",
+      "from": 1300,
+      "where": "South India. Appayya worked at the court of Vellore",
+      "line": "The Upaniṣads speak of one. The one they speak of is Śiva.",
+      "account": [
+        "Śrīkaṇṭha did for Śiva what Rāmānuja had done for Viṣṇu. He wrote a commentary on the Brahmasūtra to show that the brahman of the Upaniṣads is a person, full of every good quality, and that his name is Śiva. By the sixteenth century his line was almost dead, and his book was little known.",
+        "Appayya Dīkṣita, one of the great scholars of sixteenth-century India, took it up under Cinnabomma, the Nāyaka of Vellore, and wrote a long commentary, the Śivārkamaṇidīpikā. He was himself an Advaitin. He argued that worship of Śiva with form and knowledge of brahman without form are two levels of one teaching, and that the first leads to the second.",
+        "An inscription of 1580 calls him sole emperor of Śaiva Advaita."
+      ],
+      "practice": "Vedic duties done without wish for reward, study of the Upaniṣads, and lifelong meditation on Śiva as one’s own self.",
+      "dispute": "Śrīkaṇṭha’s date is open. So is what Appayya did with him. Lawrence McCrea calls it the invention of Śrīkaṇṭha’s Vedānta, since the commentary draws conclusions the original nowhere endorses. Whether the school ever had many followers, the sources opened here don’t show.",
+      "answers": {
+        "real": {
+          "text": "Brahman, who is Śiva: being, consciousness and bliss, with no limit of time, place or quality. His power of consciousness, cit-śakti, isn’t separate from him.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A knower, a doer and an enjoyer of what it has done. Each soul is minute, and as beginningless as God. It wasn’t made from him.",
+          "sources": [1]
+        },
+        "world": {
+          "text": "A real change, but in Śiva’s power and not in Śiva. He is both what the world is made from and the one who makes it.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "Śiva, the supreme brahman, known from the Veda and not by reasoning alone. His rule is just, because he gives each being the fruit of its own acts.",
+          "sources": [1, 0]
+        },
+        "trouble": {
+          "text": "Beginningless karma, and stains that cover the soul’s wisdom and power to act.",
+          "sources": [1]
+        },
+        "freedom": {
+          "text": "To be opened out into Śiva’s own nature, sharing his bliss and knowledge, but not his work of creation. Appayya goes on: beyond this lies brahman without attributes, and full release comes only when all are released.",
+          "sources": [0, 1, 2]
+        },
+        "path": {
+          "text": "Duties done without desire clear the mind. Devotion and meditation on Śiva as oneself follow, and his grace completes them.",
+          "sources": [1, 0, 2]
+        },
+        "authority": {
+          "text": "The Veda and the Śaiva Āgamas, which are held to be one because Śiva spoke both. Study of the Veda was for the upper three varṇas. Other Āgamas were given for those shut out of it.",
+          "sources": [1, 0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Śrīkaṇṭha",
+          "when": "between the eleventh and fifteenth centuries CE"
+        },
+        {
+          "name": "Appayya Dīkṣita",
+          "when": "1520–1593 CE"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Brahmasūtrabhāṣya of Śrīkaṇṭha"
+        },
+        {
+          "name": "Śivārkamaṇidīpikā of Appayya",
+          "when": "sixteenth century CE"
+        },
+        {
+          "name": "Śivādvaitanirṇaya of Appayya",
+          "when": "sixteenth century CE"
+        }
+      ],
+      "entries": ["brahmasutra", "vedanta", "vishishtadvaita", "advaita", "shiva"],
+      "sources": [
+        {
+          "label": "Dasgupta, A History of Indian Philosophy 5, Śrīkaṇṭha: introduction",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-5/d/doc210065.html"
+        },
+        {
+          "label": "Dasgupta, A History of Indian Philosophy 5, Śrīkaṇṭha: responsibility and grace",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-5/d/doc210067.html"
+        },
+        {
+          "label": "Shevchenko on Appayya’s pluralist theology",
+          "url": "https://neemerc.huji.ac.il/sites/default/files/ercproject/files/shevchenko_appayya_pluralist_theology.pdf"
+        },
+        {
+          "label": "Wikipedia: Appayya Dikshita",
+          "url": "https://en.wikipedia.org/wiki/Appayya_Dikshita"
+        },
+        {
+          "label": "McCrea, “Appayyadīkṣita’s Invention of Śrīkaṇṭha’s Vedānta” (abstract)",
+          "url": "https://link.springer.com/10.1007/s10781-014-9229-4"
+        },
+        {
+          "label": "Wikipedia: Shiva Advaita",
+          "url": "https://en.wikipedia.org/wiki/Shiva_Advaita"
+        }
+      ]
+    },
+    {
+      "id": "aghori",
+      "name": "Aghorī",
+      "native": "अघोरी",
+      "family": "shaiva",
+      "when": "The living lineage goes back to Kīnā Rām, who died in 1771 by its own list. Ascetics of a like kind are reported from about the eleventh century",
+      "from": 1700,
+      "where": "Krīṁ Kuṇḍ in Banaras, with ashrams across north India and some abroad",
+      "line": "If God is in everything, let him show you the thing he would leave out.",
+      "account": [
+        "Aghora means not terrible. The tradition explains it as a natural state of mind with no fear, hatred, disgust or discrimination in it. If the divine is everywhere, then calling one thing pure and another foul is a mistake. The old Aghorī went to where that is hardest to believe, the cremation ground, and lived there.",
+        "The reports of eating from skulls, and of eating human flesh, have something behind them, though popular talk runs well ahead of what has been described. The point, as the anthropologist Ron Barrett was told, was to have no hatred or fear of anything or anyone.",
+        "From 1961 Bhagwan Ram turned the Kīnā Rām lineage another way. In place of untouchable things, he asked his followers to take up people treated as untouchable. The ashrams at Banaras are now known for treating leprosy, and for opposing dowry and caste prejudice."
+      ],
+      "practice": "Service to the sick and rejected, a guru’s guidance, meditation and a sacred fire. For some ascetics still, discipline on the cremation ground.",
+      "dispute": "They are often called heirs of the Kāpālikas. The practices are alike, but the lineage itself names Dattātreya as its first teacher, and an unbroken descent isn’t documented. The legends place Kīnā Rām’s birth about 1601, which would give him a life of 170 years, so his early dates are uncertain.",
+      "answers": {
+        "real": {
+          "text": "One reality present in everything, without exception. Pure and impure, high and low, are divisions we make.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "Divine, says the lineage: whole, clear and free of fear by nature. The rest is learned.",
+          "sources": [2]
+        },
+        "divine": {
+          "text": "Śiva, the all-pervading consciousness from whom Aghor came. The lineage calls itself both Śaiva and Śākta, and its modern society is named for the Mother of all, Sarveśvarī.",
+          "sources": [2, 3]
+        },
+        "trouble": {
+          "text": "Fear, disgust and the habit of dividing. From these come caste, untouchability and the dread of death.",
+          "sources": [2, 0, 4]
+        },
+        "freedom": {
+          "text": "A state in which nothing and no one is hated or feared.",
+          "sources": [4, 2]
+        },
+        "path": {
+          "text": "To go toward what one turns away from. Once that meant the burning ground. In the reformed lineage it means caring for people whom others won’t touch.",
+          "sources": [4, 3]
+        },
+        "authority": {
+          "text": "The guru, in a line reckoned from Dattātreya through Kīnā Rām. His Viveksār is the lineage’s book, though the Aghorīs published very little before the reform.",
+          "sources": [5, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Dattātreya",
+          "when": "the first teacher, in the lineage’s account"
+        },
+        {
+          "name": "Kīnā Rām",
+          "when": "died 1771 CE by the lineage’s list"
+        },
+        {
+          "name": "Bhagwan Ram",
+          "when": "1937–1992 CE"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Viveksār of Kīnā Rām",
+          "when": "dated 1755 CE"
+        }
+      ],
+      "entries": ["shiva", "exclusion"],
+      "sources": [
+        {
+          "label": "Parry, foreword to Barrett, Aghor Medicine",
+          "url": "https://muse.jhu.edu/books/9780520941014/9780520941014-5.pdf"
+        },
+        {
+          "label": "Jishnu Shankar, “Aghor Master Kinaram and His Viveksār”",
+          "url": "https://edizionicafoscari.unive.it/media/pdf/books/978-88-6969-892-7/978-88-6969-892-7-ch-03.pdf"
+        },
+        {
+          "label": "Sonoma Ashram: Lineage Teachings (the tradition’s own account)",
+          "url": "https://sonomaashram.org/lineage-teachings"
+        },
+        {
+          "label": "Shri Aghoreshwar: life of Bhagwan Ram (the tradition’s own account)",
+          "url": "https://www.shriaghoreshwar.org/en/?p=272"
+        },
+        {
+          "label": "Emory Report on Ron Barrett’s fieldwork among the Aghoris (2008)",
+          "url": "https://emory.edu/EMORY_REPORT/erarchive/2008/August/Aug4/DisBarrettAghori.htm"
+        },
+        {
+          "label": "Barrett, Aghor Medicine, on the Kina Ram lineage",
+          "url": "https://muse.jhu.edu/books/9780520941014/9780520941014-11.pdf"
+        },
+        {
+          "label": "Wikipedia: Aghori",
+          "url": "https://en.wikipedia.org/wiki/Aghori"
+        }
+      ]
+    },
+    {
+      "id": "siddhar",
+      "name": "The Tamil Siddhars",
+      "native": "சித்தர்",
+      "lang": "ta",
+      "family": "shaiva",
+      "also": ["many"],
+      "when": "Uncertain. The Tirumantiram is put anywhere from the fifth to the twelfth century CE. Many of the poems and medical books are from the fifteenth century and later",
+      "from": 1000,
+      "where": "The Tamil country. In living belief, the hill of Caturakiri",
+      "line": "You ask if the stone is God. Ask who it is that is asking.",
+      "account": [
+        "A cittar is one who has arrived, who has the siddhis, the powers. Tamil tradition counts eighteen. No two of the old lists agree, and they take in gods and sages, a Matsyendra and a Gorakh. Scholars treat the number as a sacred one and not a head count.",
+        "The poems that go under their names are blunt. They are in everyday Tamil. Civavākkiyar asks whether Śiva lives in brick, granite or copper, and tells the worshipper to study himself first. He asks what bone or skin tells a Paṟaiyar woman from a brahmin one.",
+        "Others wrote on medicine and mercury, and the healers of Siddha medicine look back to them. The body is the only place this work can be done, so it is worth keeping alive. Tirumūlar stands at the head of the line. Śaiva Siddhānta honours him too, as one of its sixty-three saints."
+      ],
+      "practice": "Breath and kuṇḍalinī yoga, alchemy, healing with herbs and minerals, and song. Siddha medicine is still practised, and the Siddhars themselves are worshipped.",
+      "dispute": "The dates are fought over by centuries, and one name may cover several men. At least one work under an old name has parts from the nineteenth century. How far the Siddhars stood against Śaiva religion or belonged to it is also disputed. The Tirumantiram itself defends temple ritual in some places and questions it in others.",
+      "answers": {
+        "real": {
+          "text": "Śiva, beyond form or description, with Śakti as his power at work in every body.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "The temple. God lives in the soul, says Civavākkiyar, so know yourself before you go looking in stone.",
+          "sources": [1, 2]
+        },
+        "world": {
+          "text": "The body holds all of it. What is outside is mirrored within, with the spine for its axis.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "One God. “One clan, one God” is a line of Tirumūlar’s (Tirumantiram 2104), often read as one caste. Many of the later poets refuse to find him in images.",
+          "sources": [2, 0, 6]
+        },
+        "trouble": {
+          "text": "Death and decay, which cut the work short. For the poets also caste, and worship and recitation done without understanding.",
+          "sources": [3, 2, 1]
+        },
+        "freedom": {
+          "text": "To become Śiva here, in a body made fit for it: free, healthy and, some say, deathless.",
+          "sources": [4, 0]
+        },
+        "path": {
+          "text": "Yoga of the breath and the inner channels, and medicines made from herbs and mercury.",
+          "sources": [4, 3, 0]
+        },
+        "authority": {
+          "text": "What a person finds within, more than any book or priest. Several of the poets mock the learned who chant the Veda without understanding it.",
+          "sources": [2, 4]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Tirumūlar",
+          "when": "between the fifth and twelfth centuries CE"
+        },
+        {
+          "name": "Civavākkiyar"
+        },
+        {
+          "name": "Pōkar (Bhogar)",
+          "when": "perhaps several men, tenth to eighteenth century CE"
+        },
+        {
+          "name": "Pāmpāṭṭi"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Tirumantiram",
+          "when": "between the fifth and twelfth centuries CE"
+        },
+        {
+          "name": "Civavākkiyam"
+        },
+        {
+          "name": "Captakāṇṭam",
+          "when": "seventeenth to nineteenth century CE, ascribed to Pōkar"
+        }
+      ],
+      "entries": ["rasashastra", "hatha-yoga", "exclusion"],
+      "sources": [
+        {
+          "label": "Layne Little on the Tamil Siddhas",
+          "url": "https://alchemywebsite.com/tamil_si.html"
+        },
+        {
+          "label": "Two poems of Civavākkiyar, Tamil with English (Karka Nirka)",
+          "url": "https://karkanirka.org/2008/05/17/civakaviyam2/"
+        },
+        {
+          "label": "Philosophy Institute: Tamil Siddhas and social reform",
+          "url": "https://philosophy.institute/dalit-philosophy/tamil-siddhas-dalit-socio-religious-reform"
+        },
+        {
+          "label": "Kędzia on the medical and alchemical books of the Tamil Siddhas (2016)",
+          "url": "https://journals.akademicka.pl/cis/article/download/1566/1858/5276"
+        },
+        {
+          "label": "Mena, The Hermeneutics of the Tirumantiram (Berkeley, 2009)",
+          "url": "https://escholarship.org/content/qt47z3v24m/qt47z3v24m_noSplash_e59d8e451418b26f48558ad865dfd0f0.pdf"
+        },
+        {
+          "label": "Wikipedia: Siddhar",
+          "url": "https://en.wikipedia.org/wiki/Siddhar"
+        },
+        {
+          "label": "Tirumantiram 2104, Tamil with English",
+          "url": "https://pallassanas.blogspot.com/2011/11/on-name-of-religion-or-caste-let-us-not.html"
+        }
+      ]
+    }
+  ],
+  "ties": [
+    {
+      "from": "kalamukha",
+      "to": "pashupata",
+      "type": "grew-from",
+      "note": "Both trace their line to Lakulīśa. The Lākulas, to whom the Kālāmukhas belonged, came out of the older Pāśupata order.",
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism and the Tantric Traditions”",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        },
+        {
+          "label": "Lorenzen, “Śaivism: Pāśupatas” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-pasupatas"
+        }
+      ]
+    },
+    {
+      "from": "pashupata",
+      "to": "nyaya",
+      "type": "shares",
+      "note": "Several Pāśupata theologians were known as logicians.",
+      "sources": [
+        {
+          "label": "Lorenzen, “Śaivism: Pāśupatas” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-pasupatas"
+        }
+      ]
+    },
+    {
+      "from": "pashupata",
+      "to": "samkhya",
+      "type": "argues-with",
+      "note": "Kauṇḍinya’s commentary says that souls released by Sāṃkhya are still bound creatures, and that their isolation falls short of the end of sorrow.",
+      "sources": [
+        {
+          "label": "Kher, Lakulisha-Pashupata, on the Pañcārthabhāṣya",
+          "url": "https://www.wisdomlib.org/hinduism/essay/lakulisha-pashupata-philosophy-and-practice/d/doc1085548.html"
+        }
+      ]
+    },
+    {
+      "from": "pashupata",
+      "to": "yoga",
+      "type": "argues-with",
+      "note": "For the Pāśupata, yoga is the joining of the self with God. Stilling the mind, as in Patañjali, is not enough.",
+      "sources": [
+        {
+          "label": "Dasgupta, A History of Indian Philosophy 5, on the Pāśupatas",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-5/d/doc210070.html"
+        },
+        {
+          "label": "Kher, Lakulisha-Pashupata, on the Pañcārthabhāṣya",
+          "url": "https://www.wisdomlib.org/hinduism/essay/lakulisha-pashupata-philosophy-and-practice/d/doc1085548.html"
+        }
+      ]
+    },
+    {
+      "from": "kapalika",
+      "to": "kalamukha",
+      "type": "shares",
+      "note": "Skull, staff and the penance of Rudra belong to the Lākula vow and to the Kāpālika’s alike, and outsiders confused the two orders.",
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism and the Tantric Traditions”",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        },
+        {
+          "label": "Wikipedia: Kalamukha",
+          "url": "https://en.wikipedia.org/wiki/Kalamukha"
+        }
+      ]
+    },
+    {
+      "from": "kapalika",
+      "to": "vajrayana",
+      "type": "shares",
+      "note": "Skull bowls, bone ornaments and rites of the cremation ground appear in both. Scholars disagree about who took them from whom.",
+      "sources": [
+        {
+          "label": "Wikipedia: Kapalika",
+          "url": "https://en.wikipedia.org/wiki/Kapalika"
+        }
+      ]
+    },
+    {
+      "from": "shaiva-siddhanta",
+      "to": "pashupata",
+      "type": "reworks",
+      "note": "The tantric path took over the Lākula ladder of worlds and set higher ones above it, and it opened to householders.",
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism and the Tantric Traditions”",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        }
+      ]
+    },
+    {
+      "from": "shaiva-siddhanta",
+      "to": "nayanar-bhakti",
+      "type": "reworks",
+      "note": "The Tamil school made the saints’ hymns part of its scripture.",
+      "sources": [
+        {
+          "label": "Dhavamony, “Śaivism: Śaiva Siddhānta” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-saiva-siddhanta"
+        },
+        {
+          "label": "Peterson, “Śaivism: Nāyaṉārs” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-nayanars"
+        }
+      ]
+    },
+    {
+      "from": "shaiva-siddhanta",
+      "to": "trika",
+      "type": "argues-with",
+      "note": "In Kashmir the two disputed the same scriptures. For the Siddhānta souls stay many and are freed by rite. For the Trika there is one consciousness, and knowing it is enough.",
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism in Kashmir” (Encyclopedia of Religion)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-saivism-kashmir"
+        },
+        {
+          "label": "Sanderson, “Śaivism and the Tantric Traditions”",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        }
+      ]
+    },
+    {
+      "from": "nayanar-bhakti",
+      "to": "alvar-bhakti",
+      "type": "shares",
+      "note": "The Śaiva and Vaiṣṇava poet-saints of the Tamil country sang in the same centuries and were among the first to make such devotion in a spoken language.",
+      "sources": [
+        {
+          "label": "Peterson, “Śaivism: Nāyaṉārs” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-nayanars"
+        }
+      ]
+    },
+    {
+      "from": "trika",
+      "to": "krama",
+      "type": "reworks",
+      "note": "The Kālīs of the Krama were taken into the heart of Trika worship, and Abhinavagupta read the Trika as containing them.",
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism: Krama Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-krama-saivism"
+        },
+        {
+          "label": "Sanderson, “Śaivism: Trika Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-trika-saivism"
+        }
+      ]
+    },
+    {
+      "from": "trika",
+      "to": "kaula",
+      "type": "shares",
+      "note": "The Trika’s inner circle worshipped by the Kaula way, which it connected with the saint Macchanda.",
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism: Trika Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-trika-saivism"
+        }
+      ]
+    },
+    {
+      "from": "trika",
+      "to": "srividya",
+      "type": "shares",
+      "note": "The metaphysics worked out in Kashmir went south and underlies much of Śrīvidyā.",
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism: Trika Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-trika-saivism"
+        },
+        {
+          "label": "Sanderson, “Śaivism: Krama Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-krama-saivism"
+        }
+      ]
+    },
+    {
+      "from": "pratyabhijna",
+      "to": "krama",
+      "type": "grew-from",
+      "note": "Its tenth-century teachers were initiated in Jñānanetra’s Krama line, which Sanderson thinks inspired their idealism.",
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism: Krama Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-krama-saivism"
+        }
+      ]
+    },
+    {
+      "from": "pratyabhijna",
+      "to": "trika",
+      "type": "shares",
+      "note": "Abhinavagupta used the ideas of Recognition to put the whole of the Trika in order.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Kashmiri Shaiva Philosophy",
+          "url": "https://iep.utm.edu/kashmiri/"
+        },
+        {
+          "label": "Sanderson, “Śaivism: Trika Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-trika-saivism"
+        }
+      ]
+    },
+    {
+      "from": "pratyabhijna",
+      "to": "buddhist-logic",
+      "type": "argues-with",
+      "note": "Utpaladeva answers Dignāga and Dharmakīrti: recognition is not added to experience afterwards, but holds it together from the start.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Kashmiri Shaiva Philosophy",
+          "url": "https://iep.utm.edu/kashmiri/"
+        }
+      ]
+    },
+    {
+      "from": "pratyabhijna",
+      "to": "grammarians",
+      "type": "reworks",
+      "note": "Somānanda attacked Bhartṛhari’s Word as the absolute. Utpaladeva and Abhinavagupta took over his idea of supreme speech.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Kashmiri Shaiva Philosophy",
+          "url": "https://iep.utm.edu/kashmiri/"
+        }
+      ]
+    },
+    {
+      "from": "krama",
+      "to": "kapalika",
+      "type": "grew-from",
+      "note": "Its rites and its skull-decked goddesses come from the culture of the cremation ground, and some of its teachers were Kāpālika ascetics.",
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism: Krama Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-krama-saivism"
+        }
+      ]
+    },
+    {
+      "from": "krama",
+      "to": "kalikula",
+      "type": "shares",
+      "note": "Both turn to Kālī as supreme. Krama forms became the basis of the worship of Guhyakālī, which continues in the Kathmandu valley.",
+      "sources": [
+        {
+          "label": "Sanderson, “Śaivism: Krama Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-krama-saivism"
+        }
+      ]
+    },
+    {
+      "from": "virashaiva-lingayat",
+      "to": "kalamukha",
+      "type": "reworks",
+      "note": "Vīraśaivas appear at the same places as Kālāmukha houses fade. Lorenzen called it an overthrow. Fisher sees continuity, down to words used in initiation.",
+      "sources": [
+        {
+          "label": "Fisher on the earliest Vīraśaiva scriptures (Religions, 2021)",
+          "url": "https://www.mdpi.com/2077-1444/12/3/222/htm"
+        }
+      ]
+    },
+    {
+      "from": "virashaiva-lingayat",
+      "to": "sri-vaishnava",
+      "type": "shares",
+      "note": "The formal theology is a non-dualism with distinctions, close to Rāmānuja’s, with Śiva in the place of Viṣṇu.",
+      "sources": [
+        {
+          "label": "“Śaivism: Vīraśaivas” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-virasaivas"
+        }
+      ]
+    },
+    {
+      "from": "natha",
+      "to": "kaula",
+      "type": "grew-from",
+      "note": "Matsyendra, the first human guru of the Nāths, is also a saint of the Kaula tradition, and the order’s roots are in tantric Śaivism.",
+      "sources": [
+        {
+          "label": "Mallinson, “Nāth Saṃpradāya” (Brill’s Encyclopedia of Hinduism 3, 2011)",
+          "url": "https://core.ac.uk/download/19597199.pdf"
+        },
+        {
+          "label": "Mallinson, “Yogi Insignia in Mughal Painting and Avadhi Romances”",
+          "url": "https://soas-repository.worktribe.com/OutputFile/411851"
+        },
+        {
+          "label": "Sanderson, “Śaivism: Trika Śaivism” (Encyclopedia of Religion)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saivism-trika-saivism"
+        }
+      ]
+    },
+    {
+      "from": "natha",
+      "to": "sant",
+      "type": "shares",
+      "note": "The songs under Gorakh’s name praise a God without form, as the sants do. Kabīr is said to have been influenced by the yogis.",
+      "sources": [
+        {
+          "label": "Mallinson, “Yogi Insignia in Mughal Painting and Avadhi Romances”",
+          "url": "https://soas-repository.worktribe.com/OutputFile/411851"
+        },
+        {
+          "label": "Wikipedia: Natha Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Natha_Sampradaya"
+        }
+      ]
+    },
+    {
+      "from": "natha",
+      "to": "dattatreya",
+      "type": "shares",
+      "note": "In the Deccan, from the eighteenth century, Dattātreya was taken up as a guru of the Nāths.",
+      "sources": [
+        {
+          "label": "Wikipedia: Natha Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Natha_Sampradaya"
+        }
+      ]
+    },
+    {
+      "from": "natha",
+      "to": "siddhar",
+      "type": "shares",
+      "note": "The Tamil lists of eighteen include Matsyendra and Gorakh under Tamil names, and both traditions seek a perfected body.",
+      "sources": [
+        {
+          "label": "Wikipedia: Siddhar",
+          "url": "https://en.wikipedia.org/wiki/Siddhar"
+        },
+        {
+          "label": "Mena, The Hermeneutics of the Tirumantiram (Berkeley, 2009)",
+          "url": "https://escholarship.org/content/qt47z3v24m/qt47z3v24m_noSplash_e59d8e451418b26f48558ad865dfd0f0.pdf"
+        }
+      ]
+    },
+    {
+      "from": "shivadvaita",
+      "to": "sri-vaishnava",
+      "type": "shares",
+      "note": "Śrīkaṇṭha’s Vedānta is built much as Rāmānuja’s is, with Śiva as the highest brahman.",
+      "sources": [
+        {
+          "label": "Shevchenko on Appayya’s pluralist theology",
+          "url": "https://neemerc.huji.ac.il/sites/default/files/ercproject/files/shevchenko_appayya_pluralist_theology.pdf"
+        },
+        {
+          "label": "Wikipedia: Shiva Advaita",
+          "url": "https://en.wikipedia.org/wiki/Shiva_Advaita"
+        }
+      ]
+    },
+    {
+      "from": "shivadvaita",
+      "to": "advaita",
+      "type": "shares",
+      "note": "Appayya read Śrīkaṇṭha so that worship of Śiva with form leads on to Śaṅkara’s brahman without attributes.",
+      "sources": [
+        {
+          "label": "Shevchenko on Appayya’s pluralist theology",
+          "url": "https://neemerc.huji.ac.il/sites/default/files/ercproject/files/shevchenko_appayya_pluralist_theology.pdf"
+        }
+      ]
+    },
+    {
+      "from": "shivadvaita",
+      "to": "madhva-sampradaya",
+      "type": "argues-with",
+      "note": "Appayya wrote a polemic against Madhva, the Mādhvatarkamukhamardana.",
+      "sources": [
+        {
+          "label": "Wikipedia: Appayya Dikshita",
+          "url": "https://en.wikipedia.org/wiki/Appayya_Dikshita"
+        }
+      ]
+    },
+    {
+      "from": "aghori",
+      "to": "kapalika",
+      "type": "shares",
+      "note": "Ash, skull bowl and cremation ground are common to both. That one descends from the other is often said and hard to prove.",
+      "sources": [
+        {
+          "label": "Wikipedia: Aghori",
+          "url": "https://en.wikipedia.org/wiki/Aghori"
+        },
+        {
+          "label": "Jishnu Shankar, “Aghor Master Kinaram and His Viveksār”",
+          "url": "https://edizionicafoscari.unive.it/media/pdf/books/978-88-6969-892-7/978-88-6969-892-7-ch-03.pdf"
+        }
+      ]
+    },
+    {
+      "from": "aghori",
+      "to": "dattatreya",
+      "type": "shares",
+      "note": "The Kīnā Rām lineage names Dattātreya as its first teacher.",
+      "sources": [
+        {
+          "label": "Barrett, Aghor Medicine, on the Kina Ram lineage",
+          "url": "https://muse.jhu.edu/books/9780520941014/9780520941014-11.pdf"
+        },
+        {
+          "label": "Jishnu Shankar, “Aghor Master Kinaram and His Viveksār”",
+          "url": "https://edizionicafoscari.unive.it/media/pdf/books/978-88-6969-892-7/978-88-6969-892-7-ch-03.pdf"
+        }
+      ]
+    },
+    {
+      "from": "siddhar",
+      "to": "shaiva-siddhanta",
+      "type": "argues-with",
+      "note": "Both claim Tirumūlar. The Siddhar side reads the Tirumantiram against temple and priestly orthodoxy.",
+      "sources": [
+        {
+          "label": "Mena, The Hermeneutics of the Tirumantiram (Berkeley, 2009)",
+          "url": "https://escholarship.org/content/qt47z3v24m/qt47z3v24m_noSplash_e59d8e451418b26f48558ad865dfd0f0.pdf"
+        }
+      ]
+    }
+  ]
+}

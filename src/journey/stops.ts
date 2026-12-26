@@ -198,6 +198,12 @@ export const stops: Stop[] = [
     locus: 'Nyāyasūtra 1.1.32–39. The hill is from later handbooks.',
   },
   {
+    world: 'grove',
+    set: { year: 500, ties: 'argues-with' },
+    title: 'Who is arguing',
+    text: 'Around the year 500. Each tree is a family of traditions, and nobody is drawn as someone else’s branch. The dashed cords are quarrels, about the self, the Veda, and what counts as proof.',
+  },
+  {
     world: 'samkhya',
     set: { stage: 1 },
     shot: { position: [0, 0.6, 9.5], target: [0, -3.4, 0] },

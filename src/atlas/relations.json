@@ -2737,5 +2737,137 @@
     "to": "abhidharma",
     "type": "responds-to",
     "note": "The layman outargues the great disciples."
+  },
+  {
+    "from": "indra-vritra",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 1.32.1."
+  },
+  {
+    "from": "ushas-dawn",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 1.113.1."
+  },
+  {
+    "from": "gayatri-mantra",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 3.62.10."
+  },
+  {
+    "from": "two-birds",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 1.164.20."
+  },
+  {
+    "from": "one-truth-many-names",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 1.164.46."
+  },
+  {
+    "from": "varuna-plea",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 7.86.5."
+  },
+  {
+    "from": "order-from-heat",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 10.190.1."
+  },
+  {
+    "from": "being-from-non-being",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 10.72.2."
+  },
+  {
+    "from": "vishnu-three-strides",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 1.154.1."
+  },
+  {
+    "from": "soma-immortal",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 8.48.3."
+  },
+  {
+    "from": "gamblers-lament",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 10.34.13."
+  },
+  {
+    "from": "hymn-of-giving",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 10.117.6."
+  },
+  {
+    "from": "concord-hymn",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 10.191.2."
+  },
+  {
+    "from": "speech-unveiled",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 10.71.4."
+  },
+  {
+    "from": "vishvamitra-rivers",
+    "to": "rigveda",
+    "type": "part-of",
+    "note": "Ṛgveda 3.33.1."
+  },
+  {
+    "from": "prithvi-sukta",
+    "to": "atharvaveda",
+    "type": "part-of",
+    "note": "Atharvaveda (Śaunaka) 12.1.12."
+  },
+  {
+    "from": "skambha-hymn",
+    "to": "atharvaveda",
+    "type": "part-of",
+    "note": "Atharvaveda (Śaunaka) 10.7.1."
+  },
+  {
+    "from": "prana-hymn",
+    "to": "atharvaveda",
+    "type": "part-of",
+    "note": "Atharvaveda (Śaunaka) 11.4.1."
+  },
+  {
+    "from": "kala-hymn",
+    "to": "atharvaveda",
+    "type": "part-of",
+    "note": "Atharvaveda (Śaunaka) 19.53.1."
+  },
+  {
+    "from": "atharva-concord",
+    "to": "atharvaveda",
+    "type": "part-of",
+    "note": "Atharvaveda (Śaunaka) 3.30.1."
+  },
+  {
+    "from": "shivasankalpa",
+    "to": "yajurveda",
+    "type": "part-of",
+    "note": "Vājasaneyi Saṃhitā (Mādhyandina) 34.1."
+  },
+  {
+    "from": "udgitha",
+    "to": "samaveda",
+    "type": "part-of",
+    "note": "Chāndogya Upaniṣad 1.1.1."
   }
 ]

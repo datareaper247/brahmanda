@@ -8,25 +8,42 @@ import { Tanpura } from './sound/tanpura';
 import { isShown, Stage } from './stage/stage';
 import { el, outside } from './ui/dom';
 import { createFinder } from './ui/finder';
+import { createWorldsMenu } from './ui/menu';
 import { renderControl, renderSources } from './ui/panel';
 import { worlds } from './worlds';
+import { grove } from './worlds/grove';
 import { net } from './worlds/net';
+import type { PageHost } from './pages/traditions';
 import type { ControlValue, Shot, World, WorldScene } from './worlds/types';
 
 const REPO = 'https://github.com/datareaper247/brahmanda';
 
 type Values = Record<string, ControlValue>;
+/** Pages of words, which have the net or the grove behind them. */
+type ReadingRoute = Exclude<Route, { page: 'home' | 'world' | 'journey' | 'circle' }>;
+
+interface Reading {
+  title: string;
+  /** Which link in the navigation bar to mark. */
+  nav: string;
+  body: HTMLElement[];
+  world?: World;
+  focus?: string[] | null;
+}
 
 interface Opening {
   values?: Values;
   shot?: Shot;
-  /** Entries to light in the net. */
-  focus?: string[];
+  /** Entries to light in the net, or traditions in the grove. */
+  focus?: string[] | null;
   title?: string;
 }
 
 /** Low over the outer oceans, looking in towards Meru. */
 const homeShot: Shot = { position: [3.4, 2.5, 9.6], target: [0, 0.5, 0] };
+
+/** How much of an upright screen the words take, where it isn't the usual half. */
+const pageShare: Record<string, number> = { traditions: 0.7, tradition: 0.62 };
 
 export class App {
   private readonly canvas = el('canvas', {
@@ -38,7 +55,7 @@ export class App {
   });
   private readonly labels = el('div', { className: 'labels', attrs: { 'aria-hidden': 'true' } });
   private readonly panel = el('section', { className: 'panel', attrs: { 'aria-live': 'off' } });
-  private readonly nav = el('nav', { className: 'worlds', attrs: { 'aria-label': 'Worlds' } });
+  private readonly nav = el('nav', { className: 'worlds', attrs: { 'aria-label': 'Main' } });
   private readonly readout = el('p', { className: 'readout', attrs: { role: 'status' } });
   private readonly note = el('div', { className: 'note', attrs: { role: 'status' }, hidden: true });
   private readonly drawer = el('dialog', {
@@ -47,6 +64,7 @@ export class App {
   });
   private readonly main = el('main', {}, this.panel);
 
+  private readonly menu = createWorldsMenu();
   private readonly finder = createFinder();
   private readonly tanpura = new Tanpura();
   private stage: Stage | null = null;
@@ -59,6 +77,8 @@ export class App {
   /** Goes up on every navigation, so a slow load can tell it has been overtaken. */
   private visit = 0;
   private saving = 0;
+  /** What to light. Kept here because a page can change it while its world is still loading. */
+  private lit: string[] | null = null;
   private circle: ReturnType<typeof createCircle> | null = null;
 
   constructor(private readonly root: HTMLElement) {}
@@ -95,15 +115,19 @@ export class App {
       this.finder.dialog,
     );
     this.nav.append(
+      this.menu.button,
       ...[
+        ['traditions', 'Traditions'],
         [net.id, 'Net'],
         ['thread', 'Threads'],
         ['sayings', 'Sayings'],
         ['library', 'Library'],
-        ...worlds.filter((w) => w !== net).map((w) => [w.id, w.short]),
-      ].map(([id, name]) => el('a', { href: `#/${id}`, attrs: { 'data-page': id! } }, name!)),
+      ].map(([id, name]) =>
+        el('a', { href: `#/${id}`, className: 'nav-item', attrs: { 'data-page': id! } }, name!),
+      ),
     );
     this.addNavArrows();
+    this.nav.append(this.menu.dialog);
     this.drawer.addEventListener('click', (e) => {
       if (e.target === this.drawer) this.drawer.close();
     });
@@ -132,7 +156,7 @@ export class App {
     this.navigate();
   }
 
-  /** The row of worlds is wider than most screens, so say so and offer a way along it. */
+  /** The row can be wider than a phone, so say so and offer a way along it. */
   private addNavArrows() {
     const arrow = (side: 'back' | 'on', label: string, text: string) => {
       const node = el(
@@ -176,8 +200,12 @@ export class App {
     const first = visit === 1;
     if (this.drawer.open) this.drawer.close();
     this.finder.dialog.close();
+    this.menu.dialog.close();
     this.showNote(null);
     document.body.dataset.page = route.page;
+    // Behind a comparison the scene is all but invisible, and must not be tapped by accident.
+    this.canvas.inert = route.page === 'compare';
+    if (this.stage) this.stage.resting = route.page === 'compare';
     if (route.page === 'circle') return this.goCircle(route.step, visit);
     this.circle?.stop();
     this.circle?.root.remove();
@@ -237,38 +265,38 @@ export class App {
     this.circle.start(step - 1);
   }
 
-  /** Pages made from the atlas's entries. The net stands behind all of them. */
-  private async goAtlas(
-    route: Exclude<Route, { page: 'home' | 'world' | 'journey' | 'circle' }>,
-    visit: number,
-    first: boolean,
-  ) {
+  /** Pages made from the atlas's entries, with the net behind them, or from its traditions. */
+  private async goAtlas(route: ReadingRoute, visit: number, first: boolean) {
     const atlas = await import('./atlas');
     if (visit !== this.visit) return;
     const content = await this.atlasPage(route, atlas);
     if (visit !== this.visit) return;
     if (!content) {
-      location.replace('#/net');
+      location.replace(route.page === 'tradition' ? '#/traditions' : '#/net');
       return;
     }
     this.panel.replaceChildren(...content.body);
     this.panel.scrollTop = 0;
     this.mark(content.nav);
     if (!first) this.focusHeading();
-    await this.open(net, visit, { focus: content.focus, title: content.title });
+    await this.open(content.world ?? net, visit, { focus: content.focus, title: content.title });
     if (visit === this.visit) this.stage?.flyTo(this.framing.shot);
   }
 
   private async atlasPage(
-    route: Exclude<Route, { page: 'home' | 'world' | 'journey' | 'circle' }>,
+    route: ReadingRoute,
     atlas: typeof import('./atlas'),
-  ): Promise<{ title: string; nav: string; body: HTMLElement[]; focus?: string[] } | null> {
+  ): Promise<Reading | null> {
     switch (route.page) {
       case 'entry': {
         const entry = atlas.entry(route.id);
         if (!entry) return null;
-        const { renderEntry } = await import('./pages/entry');
-        return { title: entry.name, nav: net.id, body: renderEntry(entry), focus: [entry.id] };
+        const [{ renderEntry }, { traditionsOfEntry }] = await Promise.all([
+          import('./pages/entry'),
+          import('./traditions'),
+        ]);
+        const body = renderEntry(entry, traditionsOfEntry(entry.id));
+        return { title: entry.name, nav: net.id, body, focus: [entry.id] };
       }
       case 'thread': {
         const thread = atlas.threads.find((t) => t.id === route.id);
@@ -294,7 +322,52 @@ export class App {
         const { renderLibrary } = await import('./pages/library');
         return { title: 'The library', nav: 'library', body: renderLibrary() };
       }
+      case 'traditions': {
+        const { renderTraditionList } = await import('./pages/traditions');
+        const page = renderTraditionList(route.params, this.pageHost());
+        return { title: 'The traditions', nav: 'traditions', world: grove, ...page };
+      }
+      case 'tradition': {
+        const [{ tradition }, { renderTradition }] = await Promise.all([
+          import('./traditions'),
+          import('./pages/traditions'),
+        ]);
+        const t = tradition(route.id);
+        if (!t) return null;
+        const body = renderTradition(t);
+        return { title: t.name, nav: 'traditions', world: grove, body, focus: [t.id] };
+      }
+      case 'compare': {
+        const page = await import('./pages/compare');
+        const state = page.comparison(route.ids, route.params);
+        return {
+          title: page.titleOf(state),
+          nav: 'traditions',
+          world: grove,
+          body: page.renderCompare(state, this.pageHost()),
+          focus: page.shownIn(state),
+        };
+      }
     }
+  }
+
+  /** Lets a page change what is lit and what the address says, for as long as it is the page. */
+  private pageHost(): PageHost {
+    const visit = this.visit;
+    return {
+      light: (ids) => {
+        if (visit !== this.visit) return;
+        this.lit = ids;
+        if (this.world === grove) this.scene?.focus?.(ids);
+      },
+      remember: (hash, { title, push } = {}) => {
+        if (visit !== this.visit) return;
+        if (title) document.title = `${title} · Brahmāṇḍa`;
+        if (push) clearTimeout(this.saving);
+        if (push) return history.pushState(null, '', hash);
+        this.save(hash);
+      },
+    };
   }
 
   /** Bring a world on stage, or just update it if it's already there. */
@@ -303,6 +376,7 @@ export class App {
       document.body.dataset.page === 'home' ? 'Brahmāṇḍa' : `${title ?? world.title} · Brahmāṇḍa`;
     const defaults = Object.fromEntries(world.controls.map((c) => [c.id, c.initial]));
     this.values = { ...defaults, ...values };
+    this.lit = focus ?? null;
     if (!this.stage) return;
     if (this.world !== world) {
       // Controls must not reach the old scene while the new one loads.
@@ -321,7 +395,7 @@ export class App {
       });
       if (visit !== this.visit) return scene.dispose();
       for (const [id, value] of Object.entries(this.values)) scene.set(id, value);
-      scene.focus?.(focus ?? null);
+      scene.focus?.(this.lit);
       scene.hideGuesswork(this.guesswork);
       this.world = world;
       this.framing = framing;
@@ -333,7 +407,7 @@ export class App {
       });
     } else {
       for (const [id, value] of Object.entries(this.values)) this.scene?.set(id, value);
-      this.scene?.focus?.(focus ?? null);
+      this.scene?.focus?.(this.lit);
       this.scene?.hideGuesswork(this.guesswork);
       this.showReadout();
     }
@@ -348,14 +422,26 @@ export class App {
       this.stage?.setInset(0, innerHeight * bottom, portrait ? 36 : 12);
       return;
     }
-    const home = document.body.dataset.page === 'home';
+    const page = document.body.dataset.page!;
+    const home = page === 'home';
     const words = this.panel.parentElement!.getBoundingClientRect().right;
+    const share = pageShare[page] ?? 0.48;
     this.stage?.setInset(
-      portrait ? 0 : home ? innerWidth * 0.24 : Math.min(words + 8, innerWidth * 0.46),
+      portrait
+        ? 0
+        : home
+          ? innerWidth * 0.24
+          : Math.min(words + 8, innerWidth * (page === 'traditions' ? 0.62 : 0.46)),
       // A short phone's words reach higher up the screen than a tall one's.
-      portrait ? innerHeight * (innerHeight < 700 && !home ? 0.56 : 0.48) : 0,
+      portrait ? innerHeight * Math.max(share, innerHeight < 700 && !home ? 0.56 : 0) : 0,
       // Keeps tall scenes out from under the header on a phone.
       portrait && !home ? 40 : 0,
+      // The style sheet's height for these pages, and the bar below them.
+      portrait && page === 'traditions'
+        ? innerHeight * 0.68 + 70
+        : portrait && page === 'tradition'
+          ? innerHeight * 0.6 + 70
+          : undefined,
     );
   }
 
@@ -368,7 +454,8 @@ export class App {
   }
 
   private mark(id: string | null) {
-    for (const link of this.nav.querySelectorAll('a')) {
+    this.menu.mark(id);
+    for (const link of this.nav.querySelectorAll<HTMLElement>(':scope > a')) {
       if (link.dataset.page === id) {
         link.setAttribute('aria-current', 'page');
         link.scrollIntoView({ block: 'nearest', inline: 'center' });
@@ -405,6 +492,7 @@ export class App {
         'div',
         { className: 'actions' },
         el('a', { href: '#/circle', className: 'button button-circle' }, 'Enter the Great Circle'),
+        el('a', { href: '#/traditions', className: 'button button-plain' }, 'The traditions'),
         el('a', { href: '#/journey/1', className: 'button button-plain' }, 'Take the journey'),
         el('a', { href: '#/net', className: 'button button-plain' }, 'Enter the net'),
       ),
@@ -464,7 +552,9 @@ export class App {
       el('p', {}, world.intro),
       parts,
     );
-    more.addEventListener('toggle', () => {
+    const held = el('div', {});
+    more.append(held);
+    more.addEventListener('toggle', async () => {
       const shown = more.open ? (this.scene?.pickables ?? []) : [];
       parts.replaceChildren(
         ...shown
@@ -473,6 +563,18 @@ export class App {
             el('dt', {}, p.href ? el('a', { href: p.href }, p.name) : p.name),
             el('dd', {}, p.detail),
           ]),
+      );
+      if (!more.open || held.childElementCount) return;
+      const { traditions } = await import('./traditions');
+      const holders = traditions.filter((t) => t.worlds?.includes(world.id));
+      if (!holders.length) return;
+      held.replaceChildren(
+        el('h2', {}, 'Traditions this belongs to'),
+        el(
+          'ul',
+          { className: 'plain-list' },
+          ...holders.map((t) => el('li', {}, el('a', { href: `#/tradition/${t.id}` }, t.name))),
+        ),
       );
     });
     return more;
@@ -506,10 +608,16 @@ export class App {
       if (this.values[c.id] !== c.initial) params[c.id] = toParam(this.values[c.id]!);
     }
     if (this.guesswork) params.bare = '1';
-    // Safari limits how often the address may change, and sliders fire a lot.
+    this.save(format({ page: 'world', id: world.id, params }));
+  }
+
+  /** Safari limits how often the address may change, and sliders fire a lot. */
+  private save(hash: string) {
     clearTimeout(this.saving);
+    const from = location.hash;
     this.saving = window.setTimeout(() => {
-      history.replaceState(null, '', format({ page: 'world', id: world.id, params }));
+      // A link may have been followed a moment ago, with its page still to come.
+      if (location.hash === from) history.replaceState(null, '', hash);
     }, 200);
   }
 
@@ -569,7 +677,17 @@ export class App {
         outside(`${REPO}/issues/new/choose`, 'report it'),
         '.',
       ),
+      el(
+        'p',
+        {},
+        'The traditions are described as their own members might accept, with what is disputed said plainly. Buddhists, Jains, Ājīvikas and Lokāyatas are not branches of Hinduism, and some others here are divided on the name.',
+      ),
       el('p', {}, el('a', { href: './read/index.html' }, 'All entries as plain pages')),
+      el(
+        'p',
+        {},
+        el('a', { href: './read/traditions/index.html' }, 'All traditions as plain pages'),
+      ),
       el('p', {}, outside(REPO, 'Source code on GitHub')),
     );
   }
