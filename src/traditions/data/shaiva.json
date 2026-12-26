@@ -199,7 +199,7 @@
       "from": 500,
       "until": 1500,
       "where": "Reported across India, with Ujjain and Śrīparvata among the places named. Two western Indian inscriptions record gifts to them",
-      "line": "The god once carried a skull for his crime. They carried one after him.",
+      "line": "The god once begged with a skull for his bowl. They held out theirs after him.",
       "account": [
         "Almost everything written about the Kāpālikas was written by people who disliked or mocked them. They walk on in comedies as drunkards and lechers, and in lives of Śaṅkara as villains to be beaten. David Lorenzen, who wrote the standard book, grants that a playwright might have made such a figure up. He still concludes that they existed. Two inscriptions of the seventh and eleventh centuries record gifts to them, and lists of the Śaiva orders name them regularly.",
         "The myth explains the vow. Śiva cut off one of Brahmā’s five heads. That was the murder of a brahmin, and the skull stuck to his hand. He wandered as a beggar for twelve years with the skull for a bowl, until it dropped at Kapālamocana in Banaras. This penance is the Great Vow, the mahāvrata. The Kāpālika took it on without having killed anyone, and so took on the likeness of the god.",
@@ -393,7 +393,7 @@
       "when": "The saints are placed about 500 to 750 CE. Their hymns were collected later, by tradition in the tenth or eleventh century",
       "from": 550,
       "where": "The Tamil country, at some 260 shrines the poets visited",
-      "line": "The river doesn’t free you, nor does the fast. Calling him does.",
+      "line": "Bring him a song, or a handful of leaves, or your own eyes. He looks at the love.",
       "account": [
         "There are sixty-three of them: kings, brahmins and farmers, and also a hunter, a low-caste musician and a man counted untouchable. What they share is that they could not do things by halves for Śiva.",
         "Three of them, Campantar, Appar and Cuntarar, walked from shrine to shrine and sang. Their hymns, the Tēvāram, are among the first religious poems in a spoken Indian language, and they are still sung in Tamil temples. Kāraikkāl Ammaiyār sang before them, from the burning ground.",
@@ -1265,8 +1265,8 @@
           "sources": [0]
         },
         "divine": {
-          "text": "One God. The line “one caste, one God” is Tirumūlar’s. Many of the later poets refuse to find him in images.",
-          "sources": [2, 0]
+          "text": "One God. “One clan, one God” is a line of Tirumūlar’s (Tirumantiram 2104), often read as one caste. Many of the later poets refuse to find him in images.",
+          "sources": [2, 0, 6]
         },
         "trouble": {
           "text": "Death and decay, which cut the work short. For the poets also caste, and worship and recitation done without understanding.",
@@ -1339,6 +1339,10 @@
         {
           "label": "Wikipedia: Siddhar",
           "url": "https://en.wikipedia.org/wiki/Siddhar"
+        },
+        {
+          "label": "Tirumantiram 2104, Tamil with English",
+          "url": "https://pallassanas.blogspot.com/2011/11/on-name-of-religion-or-caste-let-us-not.html"
         }
       ]
     }

@@ -5,7 +5,7 @@
       "name": "Śrauta ritual",
       "native": "श्रौत",
       "family": "darshana",
-      "when": "Its hymns are usually put at about 1200 to 800 BCE and its ritual books at about 800 to 500 BCE. A few families still keep the fires.",
+      "when": "The oldest hymns it uses are usually placed in the second half of the second millennium BCE, and its ritual books between about 900 and 300 BCE. A few families still keep the fires.",
       "from": -1000,
       "where": "North India first. Today known from the Godavari delta in Andhra, from Kerala, and from a few other places.",
       "line": "Three fires, one household: what is poured in at dusk goes up with the sun at dawn.",
@@ -15,7 +15,7 @@
         "By Alexis Sanderson’s account these ceremonies declined between the fifth and the thirteenth centuries. They did not stop. The twelve-day Agnicayana was performed in Kerala in 1975 and again in 2011, and David Knipe has described families of the Godavari delta who have kept the daily offering for life."
       ],
       "practice": "A married householder sets up the fires and offers milk or ghee into them at dusk and dawn. His wife shares the rite and may tend the fires when he is away.",
-      "dispute": "Who may sacrifice was limited by birth. Only Brahmins could serve as priests, and P. V. Kane reads the early evidence as showing a rite kept mainly by Brahmins. Animal victims are also disputed: the Kerala performances since 1975 have used victims made of flour, while Witzel reports that animals are still offered elsewhere, more and more in secret.",
+      "dispute": "Who may sacrifice was limited by birth. Only Brahmins could serve as priests, and the sūtras hedge a Kṣatriya’s or Vaiśya’s daily offering with conditions. P. V. Kane thinks the daily fires were rare in early times even among Brahmins, most of whom were too poor to keep them. Animal victims are also disputed: the Kerala performances since 1975 have used victims made of flour, while Witzel reports that animals are still offered elsewhere, more and more in secret.",
       "answers": {
         "real": {
           "text": "The sacrifice itself. Prajāpati, who became the world, is the sacrifice, and each performance repeats the first act of making.",
@@ -125,7 +125,7 @@
       "when": "Older forms appear in Caraka’s medical book and in the Mahābhārata. The classical text, Īśvarakṛṣṇa’s Sāṃkhyakārikā, is from about 350 CE.",
       "from": -100,
       "where": "North India; revived at Madhupur in eastern India in the twentieth century.",
-      "line": "Nature dances for one who only watches. When she is seen, she stops.",
+      "line": "Nature does the work. The one who sees has never lifted a hand.",
       "account": [
         "Sāṃkhya means enumeration. The classical school counts twenty-five realities. One is puruṣa, consciousness, of which there are very many. Another is prakṛti, nature, single and unconscious. The other twenty-three unfold from nature: intellect, the sense of “I”, mind, senses, and the elements fine and gross.",
         "Nature is woven of three strands, sattva, rajas and tamas: clearness, movement, weight. Even thinking and willing belong to nature. Consciousness lends them light and does nothing. Suffering lasts as long as the two are mistaken for each other.",
@@ -233,13 +233,13 @@
       "when": "The Yogasūtra is dated anywhere from the first centuries CE to about 400. It is no later than the fifth century.",
       "from": 300,
       "where": "North India first; now taught throughout the world, often in forms far from the Sūtra.",
-      "line": "Still the turning mind, and the one who sees stands in its own light.",
+      "line": "Quiet the water by long practice, and find that the watcher was never wet.",
       "account": [
         "Patañjali defines yoga in his second sūtra: the stilling of the turnings of the mind. Those turnings are right knowledge, error, imagination, sleep and memory, and each leaves traces that stir up more.",
         "He takes over Sāṃkhya’s account of consciousness and nature, and changes two things. Knowing the difference is not enough: it has to be won by practice and deep absorption. And he speaks of the Lord, Īśvara, a special consciousness never touched by affliction, action or its traces.",
         "The posture that fills modern yoga classes takes up three sūtras of the text. Vyāsa’s commentary, almost as old as the sūtras themselves, was treated as nearly beyond question by those who came after."
       ],
-      "practice": "Eight limbs: restraints, observances, posture, breath, withdrawal of the senses, fixing the mind, meditation and absorption. Repeating Om, the word for the Lord, is the main meditation taught.",
+      "practice": "Eight limbs: restraints, observances, posture, breath, withdrawal of the senses, fixing the mind, meditation and absorption. Repeating Om, the word for the Lord, is one of the meditations taught.",
       "dispute": "Whether Yoga is a school of its own or a form of Sāṃkhya. Several modern scholars, and the Kāpil Maṭh, say the second. How much the Lord matters is also argued: the sūtra offers devotion to him with the word “or”, as one way among others.",
       "answers": {
         "real": {
@@ -339,7 +339,7 @@
       "family": "darshana",
       "when": "The Nyāyasūtra reached its form by about 200 CE. The older school runs to Udayana, in the later tenth century, and the New Nyāya continues it.",
       "from": 200,
-      "where": "North India, above all Mithilā.",
+      "where": "North India; in its later centuries, above all Mithilā.",
       "line": "Name your evidence, give your example, and let the other side speak first.",
       "account": [
         "Nyāya is the school of argument. It asks how we know, lists four ways, and sets out how a case should be made and how it goes wrong. Its five-part argument, with smoke on the hill as the usual example, became common property in Indian debate.",
@@ -367,15 +367,15 @@
         },
         "trouble": {
           "text": "A chain: false awareness leads to faults, faults to action, action to birth, and birth to pain.",
-          "sources": [1]
+          "sources": [5]
         },
         "freedom": {
           "text": "Absolute freedom from pain and from birth. Vātsyāyana denies that there is any everlasting pleasure in it.",
-          "sources": [1, 2]
+          "sources": [5, 1]
         },
         "path": {
           "text": "By knowing the truth about the self and the other objects of knowledge. This undoes false awareness, and the chain falls link by link. Reasoning and meditation both serve it.",
-          "sources": [1, 0]
+          "sources": [5, 1, 0]
         },
         "authority": {
           "text": "Four sources: perception, inference, comparison and testimony. The Veda is trusted as the word of a reliable author, whom most of the school take to be God.",
@@ -431,8 +431,8 @@
           "url": "https://iep.utm.edu/nyaya/"
         },
         {
-          "label": "Nilanjan Das, “Vātsyāyana’s Guide to Liberation”",
-          "url": "https://discovery.ucl.ac.uk/id/eprint/10108799/1/va%CC%84tsya%CC%84yanas_guide_to_liberation.pdf"
+          "label": "Panu Podder, Prameyas in the Nyāya-sūtra of Gautama (2014), on release",
+          "url": "https://www.wisdomlib.org/hinduism/essay/prameyas-in-the-nyaya-sutra/d/doc1211187.html"
         },
         {
           "label": "Stanford Encyclopedia of Philosophy, “Personhood in Classical Indian Philosophy”",
@@ -445,6 +445,10 @@
         {
           "label": "Stanford Encyclopedia of Philosophy, “Naturalism in Classical Indian Philosophy”",
           "url": "https://plato.stanford.edu/entries/naturalism-india/"
+        },
+        {
+          "label": "Nyāyasūtra 1.1.2, 1.1.22 and 4.2.38–46, English translation (translator not named on the page)",
+          "url": "https://www.wilbourhall.org/sansknet/nyaya/gautamasutra/gautamasutra_translation.htm"
         }
       ]
     },
@@ -742,7 +746,7 @@
           "sources": [12, 11, 1]
         },
         "path": {
-          "text": "By obeying the Vedic command as a command. Liberation, where it is sought, comes when the working of merit and demerit ends and rebirth stops.",
+          "text": "By obeying the Vedic command as a command. One who seeks liberation avoids forbidden acts and acts done for reward, lets old merit and demerit run out, and adds knowledge of the self, contentment and self-restraint.",
           "sources": [8, 11]
         },
         "authority": {

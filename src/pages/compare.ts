@@ -79,7 +79,12 @@ const known = (list: string[]) => list.flatMap((id) => tradition(id) ?? []);
 export function comparison(ids: string[], params: Record<string, string>) {
   const q = questionIds.find((id) => id === params.q);
   const family = families.find((f) => f.id === params.family)?.id;
-  const state: State = { ids: known(ids).map((t) => t.id), q };
+  const state: State = {
+    ids: known(ids)
+      .map((t) => t.id)
+      .slice(0, MOST),
+    q,
+  };
   if (!state.ids.length && (q || family || params.family === 'all')) {
     state.q ??= 'real';
     state.family = family ?? 'all';
@@ -148,7 +153,7 @@ export function renderCompare(start: State, host: PageHost): HTMLElement[] {
     const begin = el('button', { type: 'button', className: 'button' }, 'Choose a tradition');
     begin.addEventListener('click', () => choose());
     return [
-      el('h1', {}, 'Side by side'),
+      el('h1', { tabIndex: -1 }, 'Side by side'),
       el(
         'p',
         { className: 'question' },

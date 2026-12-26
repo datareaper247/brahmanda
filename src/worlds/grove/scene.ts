@@ -671,7 +671,10 @@ export function createGrove(ctx: SceneContext): WorldScene {
       [middle.x, middle.z],
       away,
     );
-    return { position: [stand[0], middle.y + away * 0.15, stand[1]], target: middle.toArray() };
+    // Level with today's hoop, every branch would seem to be cut off along one line.
+    let height = middle.y + away * 0.15;
+    if (Math.abs(height - CROWN) < 2) height = CROWN - 2;
+    return { position: [stand[0], height, stand[1]], target: middle.toArray() };
   }
 
   const home = () => (family < 0 ? overview : shotOfTree(family));

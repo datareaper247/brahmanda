@@ -9,7 +9,10 @@ export function walkWithArrows(box: HTMLElement, field: HTMLElement, results: HT
     const items = [...results.querySelectorAll<HTMLElement>('a, button')];
     const at = items.indexOf(document.activeElement as HTMLElement);
     if (e.key === 'Enter') {
-      if (document.activeElement === field) items[0]?.click();
+      if (document.activeElement !== field) return;
+      // The click may move the focus, and what it lands on must not be pressed as well.
+      e.preventDefault();
+      items[0]?.click();
       return;
     }
     e.preventDefault();

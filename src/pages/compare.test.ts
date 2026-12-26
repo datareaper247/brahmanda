@@ -12,6 +12,8 @@ it('makes sense of what the address asks for', () => {
   expect(comparison([], { family: 'shaiva' })).toEqual({ ids: [], q: 'real', family: 'shaiva' });
   expect(comparison([], { q: 'self', family: 'nobody' })).toMatchObject({ family: 'all' });
   expect(comparison(['nobody'], { q: 'nonsense' })).toEqual({ ids: [], q: undefined });
+  const many = ['nobody', 'advaita', 'trika', 'krama', 'nyaya', 'yoga'];
+  expect(comparison(many, {}).ids).toEqual(['advaita', 'trika', 'krama', 'nyaya']);
   const two = comparison(['advaita', 'madhyamaka'], { q: 'self', family: 'shaiva' });
   expect(two).toEqual({ ids: ['advaita', 'madhyamaka'], q: 'self' });
   expect(titleOf(two)).toContain(' and ');

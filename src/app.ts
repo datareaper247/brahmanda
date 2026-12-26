@@ -8,6 +8,7 @@ import { Tanpura } from './sound/tanpura';
 import { isShown, Stage } from './stage/stage';
 import { el, outside } from './ui/dom';
 import { createFinder } from './ui/finder';
+import { createWorldsMenu } from './ui/menu';
 import { renderControl, renderSources } from './ui/panel';
 import { worlds } from './worlds';
 import { grove } from './worlds/grove';
@@ -54,7 +55,7 @@ export class App {
   });
   private readonly labels = el('div', { className: 'labels', attrs: { 'aria-hidden': 'true' } });
   private readonly panel = el('section', { className: 'panel', attrs: { 'aria-live': 'off' } });
-  private readonly nav = el('nav', { className: 'worlds', attrs: { 'aria-label': 'Worlds' } });
+  private readonly nav = el('nav', { className: 'worlds', attrs: { 'aria-label': 'Main' } });
   private readonly readout = el('p', { className: 'readout', attrs: { role: 'status' } });
   private readonly note = el('div', { className: 'note', attrs: { role: 'status' }, hidden: true });
   private readonly drawer = el('dialog', {
@@ -63,6 +64,7 @@ export class App {
   });
   private readonly main = el('main', {}, this.panel);
 
+  private readonly menu = createWorldsMenu();
   private readonly finder = createFinder();
   private readonly tanpura = new Tanpura();
   private stage: Stage | null = null;
@@ -113,16 +115,19 @@ export class App {
       this.finder.dialog,
     );
     this.nav.append(
+      this.menu.button,
       ...[
-        [net.id, 'Net'],
         ['traditions', 'Traditions'],
+        [net.id, 'Net'],
         ['thread', 'Threads'],
         ['sayings', 'Sayings'],
         ['library', 'Library'],
-        ...worlds.filter((w) => w !== net).map((w) => [w.id, w.short]),
-      ].map(([id, name]) => el('a', { href: `#/${id}`, attrs: { 'data-page': id! } }, name!)),
+      ].map(([id, name]) =>
+        el('a', { href: `#/${id}`, className: 'nav-item', attrs: { 'data-page': id! } }, name!),
+      ),
     );
     this.addNavArrows();
+    this.nav.append(this.menu.dialog);
     this.drawer.addEventListener('click', (e) => {
       if (e.target === this.drawer) this.drawer.close();
     });
@@ -151,7 +156,7 @@ export class App {
     this.navigate();
   }
 
-  /** The row of worlds is wider than most screens, so say so and offer a way along it. */
+  /** The row can be wider than a phone, so say so and offer a way along it. */
   private addNavArrows() {
     const arrow = (side: 'back' | 'on', label: string, text: string) => {
       const node = el(
@@ -195,8 +200,12 @@ export class App {
     const first = visit === 1;
     if (this.drawer.open) this.drawer.close();
     this.finder.dialog.close();
+    this.menu.dialog.close();
     this.showNote(null);
     document.body.dataset.page = route.page;
+    // Behind a comparison the scene is all but invisible, and must not be tapped by accident.
+    this.canvas.inert = route.page === 'compare';
+    if (this.stage) this.stage.resting = route.page === 'compare';
     if (route.page === 'circle') return this.goCircle(route.step, visit);
     this.circle?.stop();
     this.circle?.root.remove();
@@ -354,9 +363,9 @@ export class App {
       remember: (hash, { title, push } = {}) => {
         if (visit !== this.visit) return;
         if (title) document.title = `${title} · Brahmāṇḍa`;
-        clearTimeout(this.saving);
+        if (push) clearTimeout(this.saving);
         if (push) return history.pushState(null, '', hash);
-        this.saving = window.setTimeout(() => history.replaceState(null, '', hash), 200);
+        this.save(hash);
       },
     };
   }
@@ -413,15 +422,26 @@ export class App {
       this.stage?.setInset(0, innerHeight * bottom, portrait ? 36 : 12);
       return;
     }
-    const home = document.body.dataset.page === 'home';
+    const page = document.body.dataset.page!;
+    const home = page === 'home';
     const words = this.panel.parentElement!.getBoundingClientRect().right;
-    const share = pageShare[document.body.dataset.page!] ?? 0.48;
+    const share = pageShare[page] ?? 0.48;
     this.stage?.setInset(
-      portrait ? 0 : home ? innerWidth * 0.24 : Math.min(words + 8, innerWidth * 0.46),
+      portrait
+        ? 0
+        : home
+          ? innerWidth * 0.24
+          : Math.min(words + 8, innerWidth * (page === 'traditions' ? 0.62 : 0.46)),
       // A short phone's words reach higher up the screen than a tall one's.
       portrait ? innerHeight * Math.max(share, innerHeight < 700 && !home ? 0.56 : 0) : 0,
       // Keeps tall scenes out from under the header on a phone.
       portrait && !home ? 40 : 0,
+      // The style sheet's height for these pages, and the bar below them.
+      portrait && page === 'traditions'
+        ? innerHeight * 0.68 + 70
+        : portrait && page === 'tradition'
+          ? innerHeight * 0.6 + 70
+          : undefined,
     );
   }
 
@@ -434,7 +454,8 @@ export class App {
   }
 
   private mark(id: string | null) {
-    for (const link of this.nav.querySelectorAll('a')) {
+    this.menu.mark(id);
+    for (const link of this.nav.querySelectorAll<HTMLElement>(':scope > a')) {
       if (link.dataset.page === id) {
         link.setAttribute('aria-current', 'page');
         link.scrollIntoView({ block: 'nearest', inline: 'center' });
@@ -587,10 +608,16 @@ export class App {
       if (this.values[c.id] !== c.initial) params[c.id] = toParam(this.values[c.id]!);
     }
     if (this.guesswork) params.bare = '1';
-    // Safari limits how often the address may change, and sliders fire a lot.
+    this.save(format({ page: 'world', id: world.id, params }));
+  }
+
+  /** Safari limits how often the address may change, and sliders fire a lot. */
+  private save(hash: string) {
     clearTimeout(this.saving);
+    const from = location.hash;
     this.saving = window.setTimeout(() => {
-      history.replaceState(null, '', format({ page: 'world', id: world.id, params }));
+      // A link may have been followed a moment ago, with its page still to come.
+      if (location.hash === from) history.replaceState(null, '', hash);
     }, 200);
   }
 

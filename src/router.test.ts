@@ -32,9 +32,9 @@ describe('router', () => {
     expect(parse('#/tradition')).toEqual({ page: 'traditions', params: {} });
   });
 
-  it('compares at most four, each once, however the link was mangled', () => {
+  it('reads each tradition to compare once, however the link was mangled', () => {
     const ids = (hash: string) => (parse(hash) as { ids: string[] }).ids;
-    expect(ids('#/compare/a+b+a+c+d+e')).toEqual(['a', 'b', 'c', 'd']);
+    expect(ids('#/compare/a+b+a+c+d+e')).toEqual(['a', 'b', 'c', 'd', 'e']);
     expect(ids('#/compare/a%2Bb%20c')).toEqual(['a', 'b', 'c']);
   });
 });

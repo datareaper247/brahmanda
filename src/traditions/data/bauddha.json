@@ -5,7 +5,7 @@
       "name": "Early Buddhism",
       "native": "बुद्धवचन",
       "family": "bauddha",
-      "when": "The Buddha taught around the 5th century BCE. Older reckonings put him at about 560–480 BCE; many scholars now place his death near 405. His community divided around the start of the 3rd century BCE.",
+      "when": "The Buddha taught around the 5th century BCE. Older reckonings put him at about 560–480 BCE; many scholars now place his death near 405. His community divided around the start of the 3rd century BCE. The teaching did not end there: it went on in the schools that came out of that division, and one of them, the Theravāda, is living.",
       "from": -450,
       "where": "The middle Ganges plain, by its own account: the first discourse is set in the deer park near Vārāṇasī.",
       "line": "Seen closely, nothing says “I”. Let go of the craving, and the burning stops.",
@@ -139,7 +139,7 @@
           "sources": [1]
         },
         "authority": {
-          "text": "The word of the Buddha, which needs no reinterpreting: all of it says plainly what it means. Their canon seems to have had five baskets in place of three.",
+          "text": "The word of the Buddha, which needs no reinterpreting: all of it says plainly what it means. Their canon seems to have begun with three baskets and grown to five.",
           "sources": [1]
         }
       },
@@ -172,7 +172,7 @@
       "name": "Sarvāstivāda",
       "native": "सर्वास्तिवाद",
       "family": "bauddha",
-      "when": "Separate by about the 3rd or 2nd century BCE; favoured by the Kushan king Kaniṣka in the 2nd century CE; strong until about the 7th.",
+      "when": "A school of its own by some point between the 3rd and the 1st century BCE; favoured by the Kushan king Kaniṣka in the 2nd century CE; strong until about the 7th.",
       "from": -250,
       "until": 700,
       "where": "Mathurā, Gandhāra and above all Kashmir, and from there Central Asia, where Xuanzang counted about a hundred of its monasteries at Kucha.",
@@ -263,7 +263,7 @@
       "from": 200,
       "until": 600,
       "where": "The north-west, probably Gandhāra, among monks ordained in the Sarvāstivāda line.",
-      "line": "The past is gone and the future has not come; only the seed carries over.",
+      "line": "Only this instant is real. What carries a deed forward is a seed.",
       "account": [
         "The Sautrāntikas are “those who go by the sūtras”. They took the discourses of the Buddha as authority and refused it to the Abhidharma treatises. They had no monastic code of their own, so they were probably a party within the Sarvāstivāda and not a separate order.",
         "Their quarrel was with the claim that past and future things exist. A thing lasts an instant and is gone, and only the present is real. A deed works on after it has passed because it leaves a seed in the stream of mind, and the seed ripens.",
@@ -343,7 +343,7 @@
       "from": -250,
       "until": 1000,
       "where": "The Indian subcontinent; it never spread far beyond it.",
-      "line": "Fire is not the fuel, nor is it found without it.",
+      "line": "Someone did the deed, and someone must meet it. Do not ask me to say what he is.",
       "account": [
         "The Vātsīputrīyas, and the Sāmmitīyas who came from them, were Buddhists who said that the person is real. The other schools never forgave them for it, and most of what we know comes from their opponents.",
         "They did not mean the eternal self of the Upaniṣads. The person, they said, is neither the same as body and mind nor different from them, as fire is neither the same as its fuel nor something apart from it. It cannot be put in either box, and so they called it inexpressible.",
@@ -514,7 +514,7 @@
       "when": "Its sūtras were being translated into Chinese by the late 2nd century CE and are somewhat older. The name does not appear in Indian inscriptions until the 5th or 6th century.",
       "from": 150,
       "where": "India, perhaps inside the monasteries of the older schools; then Central Asia, China, Korea, Japan, Vietnam, Tibet, Nepal.",
-      "line": "Bring every being across, and find that no one was carried.",
+      "line": "Do not cross alone. Turn back for the others, however many they are.",
       "account": [
         "The great vehicle is the path of those who aim to become Buddhas for the sake of all beings. Its sūtras present themselves as the Buddha’s own words, long kept from those not ready to hear them. Other Buddhists did not accept them, and Vasubandhu wrote in their defence.",
         "Historians no longer picture a popular lay revolt that swept the older schools away. The older schools went on flourishing, the sūtras often prize study above stūpa worship and giving, and no Indian inscription names a Mahāyāna group before the 5th century. It may have begun as small circles inside the older monasteries; we do not know.",
@@ -650,7 +650,7 @@
           "sources": [1, 0]
         },
         "divine": {
-          "text": "No creator. Jñānagarbha argued that one permanent cause, call it God or Brahman or consciousness, would always need something further to make it act. Śāntarakṣita wrote against the Nyāya proof of God.",
+          "text": "No creator. Jñānagarbha argued that so varied a world can’t come from one cause, call it God or Brahman or consciousness. Śāntarakṣita wrote against the Nyāya doctrine of God.",
           "sources": [1]
         },
         "trouble": {
@@ -942,7 +942,7 @@
           "sources": [0, 1]
         },
         "self": {
-          "text": "A being in whom a Buddha is hidden. Some texts speak of a “self” here, and say in the same breath that it is not the self the brahmins teach but what is realised once non-self has been understood.",
+          "text": "A being in whom a Buddha is hidden. Some texts call this a “self”. In the Laṅkāvatāra the Buddha is asked how it differs from the self the brahmins teach, and calls it a way of leading those whom selflessness frightens.",
           "sources": [0, 1]
         },
         "divine": {
@@ -1005,10 +1005,10 @@
       "native": "वज्रयान",
       "family": "bauddha",
       "within": "mahayana",
-      "when": "Buddhist tantras appear by the 7th century CE. The Yoginī tantras follow in the 9th and 10th, the Kālacakra in the 10th. It declined in Bengal under the Sena kings and after the later conquests, and lives in Tibetan Buddhism.",
+      "when": "Buddhist tantras appear by the 7th century CE. The Yoginī tantras follow in the 9th and 10th, the Kālacakra in the 10th. In Bengal it had declined by the time of the Sena kings, and more after the later conquests. It lives in Tibetan Buddhism.",
       "from": 650,
       "where": "Bengal and Bihar above all, with the monasteries of Nālandā and Vikramaśīla; then Tibet.",
-      "line": "Take the poison knowingly, and it is the medicine.",
+      "line": "Do not wait to become a Buddha. Begin as one.",
       "account": [
         "The diamond vehicle keeps the Mahāyāna’s aim and claims a faster road to it: Buddhahood in this life and not after immeasurable ages. It works through initiation by a teacher, mantras, maṇḍalas and the visualising of oneself as an awakened deity.",
         "Two kinds of people shaped it. There were the great adepts, the mahāsiddhas, remembered as long-haired wanderers who scorned respectable religion. And there were learned monks, who took the tantras into the monasteries and wrote commentaries on them.",
@@ -1038,7 +1038,7 @@
           "sources": [1]
         },
         "path": {
-          "text": "Through a teacher, by initiation and the two stages of practice. Desire itself is turned to the work: one who knows the nature of poison, says the Hevajra, may drive out poison with poison.",
+          "text": "Through a teacher, by initiation and the two stages of practice: first one builds the vision of the deity, then completes it in the subtle body. Desire itself is turned to the work.",
           "sources": [1, 0]
         },
         "authority": {
@@ -1089,7 +1089,7 @@
       "when": "Since 14 October 1956, when B. R. Ambedkar took the Buddhist vows at Nagpur with some hundreds of thousands of followers.",
       "from": 1956,
       "where": "India, above all Maharashtra, where nearly nine in ten of its people live.",
-      "line": "Dhamma does not explain how the world began; it asks who will rebuild it.",
+      "line": "No one is born below another. Build the world as if you knew it.",
       "account": [
         "Ambedkar was born into a caste treated as untouchable, and became a jurist and the chairman of the committee that drafted India’s constitution. In 1935 he announced that he would leave Hinduism, and spent two decades studying the religions of the world.",
         "On 14 October 1956 he became a Buddhist at Nagpur, and a crowd usually put at about 380,000 followed him over two days. They took twenty-two vows. Among them are to worship no Hindu god, to hold as false the claim that the Buddha is a form of Viṣṇu, to have no rites done by Brahmins, and to treat all people as equal. He died within two months.",

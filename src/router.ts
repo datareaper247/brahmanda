@@ -46,7 +46,7 @@ export function parse(hash: string): Route {
     case 'compare': {
       // Some apps rewrite the plus signs in a shared link.
       const ids = (tail ?? '').split(/\+|%2B|%20|\s/i).filter(Boolean);
-      return { page: 'compare', ids: [...new Set(ids)].slice(0, 4), params };
+      return { page: 'compare', ids: [...new Set(ids)], params };
     }
     default:
       return { page: 'world', id: head, params };

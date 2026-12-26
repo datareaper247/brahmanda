@@ -61,9 +61,16 @@ export class Stage {
   /** The shot a world will open on, while the last one fades out. */
   private opening: Shot | null = null;
   private turn = 0;
-  private inset = { left: 0, bottom: 0, top: 0 };
+  private inset = { left: 0, bottom: 0, top: 0, words: 0 };
+  /** Scene seconds left to draw while resting. Topped up by anything that changes the picture. */
+  private awake = 0;
   /** How fast the camera creeps in while nothing else moves it, per second. */
   drift = 0;
+  /**
+   * Set while a page of words hides the scene. Movements are finished at a lower rate, then
+   * nothing is drawn until something changes.
+   */
+  resting = false;
   private readonly fall = createFall();
 
   constructor(
@@ -105,9 +112,12 @@ export class Stage {
     this.renderer.setAnimationLoop(this.frame);
   }
 
-  /** Screen space covered by text, in pixels. The scene is centred in what's left. */
-  setInset(left: number, bottom: number, top = 0) {
-    this.inset = { left, bottom, top };
+  /**
+   * Screen space covered by text, in pixels. The scene is centred in what's left. Labels keep
+   * above `words`, for text that reaches higher than the scene makes room for.
+   */
+  setInset(left: number, bottom: number, top = 0, words = bottom) {
+    this.inset = { left, bottom, top, words };
     this.resize();
   }
 
@@ -161,6 +171,7 @@ export class Stage {
 
   private mountWorld(world: WorldScene, limits: { min: number; max: number }) {
     this.clear();
+    this.stir();
     this.world = world;
     this.mount.add(world.root);
     this.orbit.minDistance = limits.min;
@@ -184,6 +195,7 @@ export class Stage {
   /** Fade out, swap worlds, fade in from a little further away. */
   async show(world: WorldScene, shot: Shot, limits: { min: number; max: number }) {
     const turn = ++this.turn;
+    this.stir();
     this.opening = shot;
     if (this.world) {
       this.exposure.aim(0, this.reducedMotion);
@@ -209,6 +221,7 @@ export class Stage {
   }
 
   flyTo = (shot: Shot, seconds = 2.4) => {
+    this.stir(seconds);
     if (this.opening) {
       this.opening = shot;
       return;
@@ -229,6 +242,10 @@ export class Stage {
       seconds,
     };
   };
+
+  private stir(seconds = 0) {
+    this.awake = Math.max(this.awake, seconds + 1.5);
+  }
 
   private clear() {
     if (!this.world) return;
@@ -253,6 +270,8 @@ export class Stage {
   }
 
   private readonly resize = () => {
+    // Resizing wipes the canvas.
+    this.stir();
     const { clientWidth: w, clientHeight: h } = this.canvas.parentElement!;
     this.camera.aspect = w / h;
     this.camera.setViewOffset(
@@ -270,10 +289,15 @@ export class Stage {
   };
 
   private readonly frame = (now: number) => {
+    if (this.resting) {
+      if (this.awake <= 0) return void (this.last = now);
+      if (now - this.last < 45) return;
+    }
     const raw = (now - this.last) / 1000;
     const dt = Math.min(0.05, raw);
     this.last = now;
-    this.watchSpeed(raw);
+    this.awake -= dt;
+    if (!this.resting) this.watchSpeed(raw);
     if (!this.reducedMotion) this.elapsed += dt;
 
     this.exposure.step(dt);
@@ -323,7 +347,7 @@ export class Stage {
     const taken: { x: number; y: number; half: number }[] = [];
     // Labels stay clear of the text panel and of the screen's edges.
     const left = this.inset.left;
-    const bottom = h - Math.max(56, this.inset.bottom);
+    const bottom = h - Math.max(56, this.inset.words);
     for (const [label, node] of this.labelNodes) {
       if (node.textContent !== label.text) node.textContent = label.text;
       label.anchor.getWorldPosition(this.projected).project(this.camera);
@@ -332,7 +356,7 @@ export class Stage {
       const at = ((x + 1) / 2) * w;
       const px = clamp(at, half, w - half);
       const py = ((1 - y) / 2) * h;
-      const inView = z < 1 && Math.abs(x) < 1 && at > left && py > 64 && py < bottom;
+      const inView = z < 1 && Math.abs(x) < 1 && at > left && py > 76 && py < bottom;
       const clash = taken.some(
         (t) => Math.abs(t.y - py) < 20 && Math.abs(t.x - px) < t.half + half,
       );

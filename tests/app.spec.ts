@@ -40,6 +40,58 @@ for (const world of worlds) {
   });
 }
 
+test('every world is reached from the menu, which says where you are', async ({ page }) => {
+  const errors = collectErrors(page);
+  await page.goto('./#/library');
+  const nav = page.getByRole('navigation', { name: 'Main' });
+  await expect(nav.getByRole('link', { name: 'Library' })).toHaveAttribute('aria-current', 'page');
+  await nav.getByRole('button', { name: 'Worlds' }).click();
+  const menu = page.getByRole('dialog', { name: 'Worlds in 3D' });
+  for (const world of worlds.filter((w) => w.id !== 'net'))
+    await expect(menu.getByRole('link', { name: `${world.short} ${world.title}` })).toHaveAttribute(
+      'href',
+      `#/${world.id}`,
+    );
+  await page.keyboard.press('Escape');
+  await expect(menu).toBeHidden();
+  await expect(nav.getByRole('button', { name: 'Worlds' })).toBeFocused();
+
+  await page.keyboard.press('Enter');
+  await menu.getByRole('link', { name: 'Meru' }).click();
+  await expect(menu).toBeHidden();
+  await expect(page.getByRole('heading', { level: 1 })).toBeFocused();
+  await nav.getByRole('button', { name: 'Worlds' }).click();
+  await expect(menu.getByRole('link', { name: 'Meru' })).toBeFocused();
+  // The page that is already open: nothing to load, but the menu still gives way.
+  await page.keyboard.press('Enter');
+  await expect(menu).toBeHidden();
+  expect(errors).toEqual([]);
+});
+
+test('the scene rests behind a comparison and wakes afterwards', async ({ page }) => {
+  await page.addInitScript(() => {
+    const proto = WebGL2RenderingContext.prototype;
+    const { drawArrays } = proto;
+    Object.assign(window, { draws: 0 });
+    proto.drawArrays = function (...args) {
+      (window as unknown as { draws: number }).draws++;
+      return drawArrays.apply(this, args);
+    };
+  });
+  const drawn = async () => {
+    const count = () => page.evaluate(() => (window as unknown as { draws: number }).draws);
+    const before = await count();
+    await page.waitForTimeout(700);
+    return (await count()) - before;
+  };
+  await page.goto('./#/tradition/advaita');
+  await expect.poll(drawn, { timeout: 30_000 }).toBeGreaterThan(0);
+  await page.getByRole('link', { name: 'Compare with…' }).click();
+  await expect.poll(drawn, { timeout: 60_000 }).toBe(0);
+  await page.goBack();
+  await expect.poll(drawn, { timeout: 30_000 }).toBeGreaterThan(0);
+});
+
 test('the Great Circle is stepped through by keyboard and left again', async ({ page }) => {
   const errors = collectErrors(page);
   await page.emulateMedia({ reducedMotion: 'reduce' });
@@ -232,6 +284,8 @@ test('the traditions are filtered, and the address keeps the filter', async ({ p
   await expect(page.locator('.rows li')).toHaveCount(past.length);
 
   await page.goto('./#/traditions');
+  // The filtered list is still there until the new page is drawn.
+  await expect(status).toHaveText(`${traditions.length} traditions`);
   await page.getByLabel('Filter the traditions').fill('zzzz');
   await expect(page.getByText('None match all of that')).toBeVisible();
   expect(errors).toEqual([]);
@@ -312,6 +366,15 @@ test('odd comparisons in the address are cleaned up', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Good places to begin' })).toBeVisible();
   await page.goto('./#/tradition/nobody');
   await expect(page).toHaveURL(/#\/traditions$/);
+  await page.goto('./#/compare/nobody+advaita+trika+krama+nyaya+yoga');
+  await expect(page.locator('.heads li')).toHaveCount(4);
+});
+
+test('taking the last tradition away keeps the focus on the page', async ({ page }) => {
+  await page.goto('./#/compare/advaita');
+  await page.getByRole('button', { name: /^Remove/ }).click();
+  await expect(page.getByRole('heading', { name: 'Good places to begin' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1 })).toBeFocused();
 });
 
 test('an entry names its traditions, and search finds them', async ({ page }) => {

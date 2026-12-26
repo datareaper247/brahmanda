@@ -38,3 +38,13 @@ export const worlds: World[] = [
   grove,
   net,
 ];
+
+/** How the menu sorts them. The net has a place of its own in the bar. */
+export const worldGroups: { name: string; worlds: World[] }[] = [
+  { name: 'Earth and sky', worlds: [rings, meru, sky, mars] },
+  { name: 'Time and beginnings', worlds: [time, moments, ocean, pillar] },
+  { name: 'Altar and temple', worlds: [altar, temple] },
+  { name: 'Sound and reason', worlds: [sound, metre, reason] },
+  { name: 'The self', worlds: [samkhya, mandukya, heart] },
+  { name: 'The traditions', worlds: [grove] },
+];
