@@ -5,6 +5,7 @@ import word from './entries/word-and-law.json' with { type: 'json' };
 import story from './entries/story-and-arts.json' with { type: 'json' };
 import tongues from './entries/many-tongues.json' with { type: 'json' };
 import vast from './entries/vast-cosmos.json' with { type: 'json' };
+import hymns from './entries/vedic-hymns.json' with { type: 'json' };
 import realmData from './realms.json' with { type: 'json' };
 import relationData from './relations.json' with { type: 'json' };
 import threadData from './threads.json' with { type: 'json' };
@@ -21,6 +22,7 @@ export const entries: Entry[] = [
   story,
   tongues,
   vast,
+  hymns,
 ].flat() as Entry[];
 export const relations = relationData as Relation[];
 export const threads = threadData as Thread[];

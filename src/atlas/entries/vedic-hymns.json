@@ -1,0 +1,604 @@
+[
+  {
+    "id": "indra-vritra",
+    "name": "Indra and Vṛtra",
+    "native": "इन्द्रवृत्रयुद्धम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "A serpent is split and the waters run.",
+    "gloss": [
+      "Hymn 32 of the first book tells the Ṛgveda’s best known deed: Indra kills the serpent that was holding back the waters, and they rush to the sea.",
+      "The first verse announces the story the way a bard would. Vṛtra is the serpent’s name, and it is often read as whatever blocks or encloses."
+    ],
+    "passage": {
+      "original": "इन्द्रस्य नु वीर्याणि प्र वोचं यानि चकार प्रथमानि वज्री ।\nअहन्नहिमन्वपस्ततर्द प्र वक्षणा अभिनत्पर्वतानाम् ॥",
+      "translit": "indrasya nu vīryāṇi pra vocaṁ yāni cakāra prathamāni vajrī |\nahann ahim anv apas tatarda pra vakṣaṇā abhinat parvatānām ||",
+      "english": "Now I will tell the heroic deeds of Indra, the first ones that the wielder of the thunderbolt did. He killed the serpent, broke a way through for the waters, and split open the bellies of the mountains.",
+      "translator": "ours",
+      "locus": "Ṛgveda 1.32.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      },
+      {
+        "label": "Wikipedia: Vritra",
+        "url": "https://en.wikipedia.org/wiki/Vritra"
+      }
+    ]
+  },
+  {
+    "id": "ushas-dawn",
+    "name": "Uṣas, the Dawn",
+    "native": "उषाः",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "The night gives up her place to the light.",
+    "gloss": [
+      "Uṣas is dawn as a young woman, and the Ṛgveda gives her some of its loveliest verses. She wakes people, sends them to their work and comes back every day.",
+      "In this hymn night and dawn are a pair who take turns. One makes room for the other."
+    ],
+    "passage": {
+      "original": "इदं श्रेष्ठं ज्योतिषां ज्योतिरागाच्चित्रः प्रकेतो अजनिष्ट विभ्वा ।\nयथा प्रसूता सवितुः सवायँ एवा रात्र्युषसे योनिमारैक् ॥",
+      "translit": "idaṁ śreṣṭhaṁ jyotiṣāṁ jyotir āgāc citraḥ praketo ajaniṣṭa vibhvā |\nyathā prasūtā savituḥ savāyam̐ evā rātry uṣase yonim āraik ||",
+      "english": "This light, the best of lights, has come. A bright sign has been born, reaching far. As night, having been brought forth, was for the Sun to bring forth again, so she has left a birthplace for Dawn.",
+      "translator": "ours",
+      "locus": "Ṛgveda 1.113.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      },
+      {
+        "label": "Wikipedia: Ushas",
+        "url": "https://en.wikipedia.org/wiki/Ushas"
+      }
+    ]
+  },
+  {
+    "id": "gayatri-mantra",
+    "name": "Gāyatrī mantra",
+    "native": "गायत्री",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "Twenty-four syllables asking for a clear mind.",
+    "gloss": [
+      "This verse to Savitṛ, the sun as the one who rouses, is recited daily by many Hindus. It takes its popular name from its metre, gāyatrī, which has three lines of eight syllables.",
+      "The word varenyam has to be read with four syllables to fill the line, a small sign that the written form and the recited form can differ."
+    ],
+    "passage": {
+      "original": "तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि ।\nधियो यो नः प्रचोदयात् ॥",
+      "translit": "tat savitur vareṇyam bhargo devasya dhīmahi |\ndhiyo yo naḥ pracodayāt ||",
+      "english": "May we take to ourselves that desirable splendour of the god Savitṛ, who may urge on our thoughts.",
+      "translator": "ours",
+      "locus": "Ṛgveda 3.62.10",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      },
+      {
+        "label": "Wikipedia: Gayatri Mantra",
+        "url": "https://en.wikipedia.org/wiki/Gayatri_Mantra"
+      }
+    ]
+  },
+  {
+    "id": "two-birds",
+    "name": "The two birds on one tree",
+    "native": "द्वा सुपर्णा",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "One bird eats the fruit and the other watches.",
+    "gloss": [
+      "The twentieth verse of a long riddle hymn shows two birds, close companions, on the same tree. One eats the sweet fig. The other looks on without eating.",
+      "The hymn does not say who the birds are. The Muṇḍaka Upaniṣad repeats the verse and reads them as two kinds of self, and later schools argue over exactly how the two are related."
+    ],
+    "dispute": "Reading the birds as the individual self and the supreme self is a later interpretation. The verse itself sets a riddle and leaves it open.",
+    "passage": {
+      "original": "द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परि षस्वजाते ।\nतयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्यो अभि चाकशीति ॥",
+      "translit": "dvā suparṇā sayujā sakhāyā samānaṁ vṛkṣam pari ṣasvajāte |\ntayor anyaḥ pippalaṁ svādv atty anaśnann anyo abhi cākaśīti ||",
+      "english": "Two birds, joined as friends, cling to the same tree. One of them eats the sweet fig. The other, not eating, looks on.",
+      "translator": "ours",
+      "locus": "Ṛgveda 1.164.20",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      }
+    ]
+  },
+  {
+    "id": "one-truth-many-names",
+    "name": "One reality, many names",
+    "native": "एकं सत्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "Seers give many names to what is one.",
+    "gloss": [
+      "Verse 46 of the same riddle hymn says that Indra, Mitra, Varuṇa, Agni and the bird Garutmān are names the inspired speak for one that exists.",
+      "It is among the most quoted lines in modern Hinduism."
+    ],
+    "dispute": "How far this one line expresses the outlook of the whole Ṛgveda is debated. Most hymns address particular gods as distinct.",
+    "passage": {
+      "original": "इन्द्रं मित्रं वरुणमग्निमाहुरथो दिव्यः स सुपर्णो गरुत्मान् ।\nएकं सद्विप्रा बहुधा वदन्त्यग्निं यमं मातरिश्वानमाहुः ॥",
+      "translit": "indram mitraṁ varuṇam agnim āhur atho divyaḥ sa suparṇo garutmān |\nekaṁ sad viprā bahudhā vadanty agniṁ yamam mātariśvānam āhuḥ ||",
+      "english": "They call it Indra, Mitra, Varuṇa, Agni, and it is the heavenly bird Garutmān. What is one, the inspired speak of in many ways: they call it Agni, Yama, Mātariśvan.",
+      "translator": "ours",
+      "locus": "Ṛgveda 1.164.46",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      }
+    ]
+  },
+  {
+    "id": "varuna-plea",
+    "name": "Varuṇa and the plea for pardon",
+    "native": "वरुणः",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "Loosen us, as a calf is loosed from its rope.",
+    "gloss": [
+      "Varuṇa keeps the order of things and binds those who break it. In hymn 86 of the seventh book the poet asks what he has done to lose the god’s friendship.",
+      "The verse asks to be freed from wrongs inherited and wrongs committed. It is one of the Ṛgveda’s most personal voices."
+    ],
+    "passage": {
+      "original": "अव द्रुग्धानि पित्र्या सृजा नो ऽव या वयं चकृमा तनूभिः ।\nअव राजन्पशुतृपं न तायुं सृजा वत्सं न दाम्नो वसिष्ठम् ॥",
+      "translit": "ava drugdhāni pitryā sṛjā no 'va yā vayaṁ cakṛmā tanūbhiḥ |\nava rājan paśutṛpaṁ na tāyuṁ sṛjā vatsaṁ na dāmno vasiṣṭham ||",
+      "english": "Set us free from the wrongs of our fathers, and from those we have done ourselves. O king, release Vasiṣṭha like a cattle thief who has fed his cattle, like a calf from its rope.",
+      "translator": "ours",
+      "locus": "Ṛgveda 7.86.5",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      },
+      {
+        "label": "Wikipedia: Varuna",
+        "url": "https://en.wikipedia.org/wiki/Varuna"
+      }
+    ]
+  },
+  {
+    "id": "order-from-heat",
+    "name": "Order born from heat",
+    "native": "ऋतं च सत्यं च",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "First heat, then order and truth, then night and sea.",
+    "gloss": [
+      "A three-verse hymn near the end of the Ṛgveda gives a short sequence of creation. Order and truth are born from kindled heat, then night, then the billowing sea.",
+      "Its third verse says the maker set out sun and moon “as before”, which later readers took to mean that worlds are made again and again."
+    ],
+    "passage": {
+      "original": "ऋतं च सत्यं चाभीद्धात्तपसो ऽध्यजायत ।\nततो रात्र्यजायत ततः समुद्रो अर्णवः ॥",
+      "translit": "ṛtaṁ ca satyaṁ cābhīddhāt tapaso 'dhy ajāyata |\ntato rātry ajāyata tataḥ samudro arṇavaḥ ||",
+      "english": "Order and truth were born from heat that was kindled. From it night was born, and from it the billowing ocean.",
+      "translator": "ours",
+      "locus": "Ṛgveda 10.190.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      }
+    ]
+  },
+  {
+    "id": "being-from-non-being",
+    "name": "Being born from non-being",
+    "native": "असतः सत्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "In the first age of the gods, what is came from what is not.",
+    "gloss": [
+      "Hymn 72 of the tenth book tries another account of the beginning. The lord of prayer welds the gods into being as a smith would.",
+      "It states flatly that being was born from non-being. The better known Nāsadīya hymn says that at first there was neither."
+    ],
+    "passage": {
+      "original": "ब्रह्मणस्पतिरेता सं कर्मार इवाधमत् ।\nदेवानां पूर्व्ये युगे ऽसतः सदजायत ॥",
+      "translit": "brahmaṇas patir etā saṁ karmāra ivādhamat |\ndevānām pūrvye yuge 'sataḥ sad ajāyata ||",
+      "english": "Brahmaṇaspati smelted these together like a smith. In the first age of the gods, what is was born from what is not.",
+      "translator": "ours",
+      "locus": "Ṛgveda 10.72.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      }
+    ]
+  },
+  {
+    "id": "vishnu-three-strides",
+    "name": "Viṣṇu’s three strides",
+    "native": "त्रिविक्रमः",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "Three steps measure out the worlds.",
+    "gloss": [
+      "In the Ṛgveda Viṣṇu is the wide-striding god who measured the earthly regions in three steps and propped up the upper dwelling.",
+      "Later stories of the dwarf who grows to cover the universe build on this image."
+    ],
+    "passage": {
+      "original": "विष्णोर्नु कं वीर्याणि प्र वोचं यः पार्थिवानि विममे रजांसि ।\nयो अस्कभायदुत्तरं सधस्थं विचक्रमाणस्त्रेधोरुगायः ॥",
+      "translit": "viṣṇor nu kaṁ vīryāṇi pra vocaṁ yaḥ pārthivāni vimame rajāṁsi |\nyo askabhāyad uttaraṁ sadhasthaṁ vicakramāṇas tredhorugāyaḥ ||",
+      "english": "Now I will tell the heroic deeds of Viṣṇu, who measured out the regions of the earth, who propped up the upper gathering place, striding three times, the wide-goer.",
+      "translator": "ours",
+      "locus": "Ṛgveda 1.154.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      },
+      {
+        "label": "Wikipedia: Trivikrama",
+        "url": "https://en.wikipedia.org/wiki/Trivikrama"
+      }
+    ]
+  },
+  {
+    "id": "soma-immortal",
+    "name": "“We have drunk the Soma”",
+    "native": "अपाम सोमम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "A drink, a light, and for a moment no enemy.",
+    "gloss": [
+      "Soma is at once a plant, the juice pressed from it and a god. The whole ninth book of the Ṛgveda is sung to it as it is strained.",
+      "This verse from the eighth book is the voice of one who has drunk. Which plant it was is still not settled."
+    ],
+    "passage": {
+      "original": "अपाम सोमममृता अभूमागन्म ज्योतिरविदाम देवान् ।\nकिं नूनमस्मान्कृणवदरातिः किमु धूर्तिरमृत मर्त्यस्य ॥",
+      "translit": "apāma somam amṛtā abhūmāganma jyotir avidāma devān |\nkiṁ nūnam asmān kṛṇavad arātiḥ kim u dhūrtir amṛta martyasya ||",
+      "english": "We have drunk the Soma, we have become immortal. We have gone to the light, we have found the gods. What can hostility do to us now? What can a mortal’s malice do, O immortal one?",
+      "translator": "ours",
+      "locus": "Ṛgveda 8.48.3",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      },
+      {
+        "label": "Wikipedia: Soma",
+        "url": "https://en.wikipedia.org/wiki/Soma_(drink)"
+      }
+    ]
+  },
+  {
+    "id": "gamblers-lament",
+    "name": "The gambler’s lament",
+    "native": "अक्षसूक्तम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "Leave the dice. Plough your field.",
+    "gloss": [
+      "Not every hymn is about gods. In this one a man describes what dice have done to him: his wife turned away, his debts, his nights in other people’s houses.",
+      "Near the end comes plain advice, which the speaker says Savitṛ showed him."
+    ],
+    "passage": {
+      "original": "अक्षैर्मा दीव्यः कृषिमित्कृषस्व वित्ते रमस्व बहु मन्यमानः ।\nतत्र गावः कितव तत्र जाया तन्मे वि चष्टे सवितायमर्यः ॥",
+      "translit": "akṣair mā dīvyaḥ kṛṣim it kṛṣasva vitte ramasva bahu manyamānaḥ |\ntatra gāvaḥ kitava tatra jāyā tan me vi caṣṭe savitāyam aryaḥ ||",
+      "english": "Do not play with dice. Plough your field. Enjoy what you earn and think it much. There are your cattle, gambler, and there your wife. So the noble Savitṛ here shows me.",
+      "translator": "ours",
+      "locus": "Ṛgveda 10.34.13",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      }
+    ]
+  },
+  {
+    "id": "hymn-of-giving",
+    "name": "The hymn on giving",
+    "native": "दानसूक्तम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "Who eats alone keeps only the guilt.",
+    "gloss": [
+      "Hymn 117 of the tenth book argues for feeding the hungry. Wealth rolls like a chariot wheel from one person to another, it says, so give while you have it.",
+      "The last words of this verse became a proverb."
+    ],
+    "passage": {
+      "original": "मोघमन्नं विन्दते अप्रचेताः सत्यं ब्रवीमि वध इत्स तस्य ।\nनार्यमणं पुष्यति नो सखायं केवलाघो भवति केवलादी ॥",
+      "translit": "mogham annaṁ vindate apracetāḥ satyam bravīmi vadha it sa tasya |\nnāryamaṇam puṣyati no sakhāyaṁ kevalāgho bhavati kevalādī ||",
+      "english": "The foolish one gets food for nothing. I speak the truth: it is his death. He feeds neither patron nor friend. One who eats alone is left alone with the fault.",
+      "translator": "ours",
+      "locus": "Ṛgveda 10.117.6",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      }
+    ]
+  },
+  {
+    "id": "concord-hymn",
+    "name": "The last hymn of the Ṛgveda",
+    "native": "संज्ञानसूक्तम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "Walk together, speak together, know each other’s minds.",
+    "gloss": [
+      "The Ṛgveda ends, in the version that survives whole, with a short hymn for agreement in an assembly.",
+      "It asks people to move, speak and think together, as the gods of old sat down to their shares."
+    ],
+    "passage": {
+      "original": "सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम् ।\nदेवा भागं यथा पूर्वे संजानाना उपासते ॥",
+      "translit": "saṁ gacchadhvaṁ saṁ vadadhvaṁ saṁ vo manāṁsi jānatām |\ndevā bhāgaṁ yathā pūrve saṁjānānā upāsate ||",
+      "english": "Come together, speak together, let your minds understand one another, as the gods of old, of one mind, sat down to their share.",
+      "translator": "ours",
+      "locus": "Ṛgveda 10.191.2",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      }
+    ]
+  },
+  {
+    "id": "speech-unveiled",
+    "name": "Who sees Speech",
+    "native": "वाक्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "Some look at her and do not see.",
+    "gloss": [
+      "Hymn 71 of the tenth book is about language: how the wise made it, and why not everyone who hears it understands.",
+      "Speech shows herself only to some, like a well-dressed wife to her husband."
+    ],
+    "passage": {
+      "original": "उत त्वः पश्यन्न ददर्श वाचमुत त्वः शृण्वन्न शृणोत्येनाम् ।\nउतो त्वस्मै तन्वं वि सस्रे जायेव पत्य उशती सुवासाः ॥",
+      "translit": "uta tvaḥ paśyan na dadarśa vācam uta tvaḥ śṛṇvan na śṛṇoty enām |\nuto tvasmai tanvaṁ vi sasre jāyeva patya uśatī suvāsāḥ ||",
+      "english": "One who looks has not seen Speech. One who listens does not hear her. To another she opens her body, as a loving wife in fine clothes does to her husband.",
+      "translator": "ours",
+      "locus": "Ṛgveda 10.71.4",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      }
+    ]
+  },
+  {
+    "id": "vishvamitra-rivers",
+    "name": "Viśvāmitra and the two rivers",
+    "native": "नदीसूक्तम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "A poet asks two rivers to let the carts cross.",
+    "gloss": [
+      "Hymn 33 of the third book is a conversation. The poet Viśvāmitra praises the rivers Vipāś and Śutudrī, now called the Beas and the Sutlej, and asks them to sink low enough to be forded.",
+      "The rivers answer, and in the end they bow."
+    ],
+    "passage": {
+      "original": "प्र पर्वतानामुशती उपस्थादश्वे इव विषिते हासमाने ।\nगावेव शुभ्रे मातरा रिहाणे विपाट्छुतुद्री पयसा जवेते ॥",
+      "translit": "pra parvatānām uśatī upasthād aśve iva viṣite hāsamāne |\ngāveva śubhre mātarā rihāṇe vipāṭ chutudrī payasā javete ||",
+      "english": "Out of the lap of the mountains, eager, like two mares let loose and racing, like two bright mother cows licking their calves, Vipāś and Śutudrī run with their water.",
+      "translator": "ours",
+      "locus": "Ṛgveda 3.33.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+    },
+    "sources": [
+      {
+        "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
+      }
+    ]
+  },
+  {
+    "id": "prithvi-sukta",
+    "name": "Hymn to the Earth",
+    "native": "पृथिवीसूक्तम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "The earth is mother and I am her child.",
+    "gloss": [
+      "The first hymn of the twelfth book of the Atharvaveda praises the earth in sixty-three verses: her mountains, plants, waters, peoples and many languages.",
+      "It asks her forgiveness for digging into her, and for her support."
+    ],
+    "passage": {
+      "original": "यत्ते मध्यं पृथिवि यच्च नभ्यं यास्त ऊर्जस्तन्वः संबभूवुः ।\nतासु नो धेह्यभि नः पवस्व माता भूमिः पुत्रो अहं पृथिव्याः पर्जन्यः पिता स उ नः पिपर्तु ॥",
+      "translit": "yat te madhyaṃ pṛthivi yac ca nabhyaṃ yās ta ūrjas tanvaḥ saṃbabhūvuḥ |\ntāsu no dhehy abhi naḥ pavasva mātā bhūmiḥ putro ahaṃ pṛthivyāḥ parjanyaḥ pitā sa u naḥ pipartu ||",
+      "english": "Your middle, Earth, and your navel, and the strengths that have come from your body: set us among them and make us pure. Earth is mother, I am the child of Earth. Rain is father: may he fill us.",
+      "translator": "ours",
+      "locus": "Atharvaveda (Śaunaka) 12.1.12",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+    },
+    "sources": [
+      {
+        "label": "Atharvaveda, Śaunaka e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+      },
+      {
+        "label": "Wikipedia: Prithvi Sukta",
+        "url": "https://en.wikipedia.org/wiki/Prithvi_Sukta"
+      }
+    ]
+  },
+  {
+    "id": "skambha-hymn",
+    "name": "Skambha, the cosmic support",
+    "native": "स्कम्भः",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "In which limb of the great pillar does truth stand?",
+    "gloss": [
+      "Two hymns of the tenth book ask about Skambha, the prop that holds up everything. They picture it as a body and ask in which limb each thing rests: heat, order, vows, faith, truth.",
+      "The questions run on for verse after verse."
+    ],
+    "passage": {
+      "original": "कस्मिन्नङ्गे तपो अस्याधि तिष्ठति कस्मिन्नङ्ग ऋतमस्याध्याहितम् ।\nक्व व्रतं क्व श्रद्धास्य तिष्ठति कस्मिन्नङ्गे सत्यमस्य प्रतिष्ठितम् ॥",
+      "translit": "kasminn aṅge tapo asyādhi tiṣṭhati kasminn aṅga ṛtam asyādhy āhitam |\nkva vrataṃ kva śraddhāsya tiṣṭhati kasminn aṅge satyam asya pratiṣṭhitam ||",
+      "english": "In which of its limbs does heat stand? In which limb is order set? Where does vow stand, and where faith? In which limb is truth founded?",
+      "translator": "ours",
+      "locus": "Atharvaveda (Śaunaka) 10.7.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+    },
+    "sources": [
+      {
+        "label": "Atharvaveda, Śaunaka e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+      }
+    ]
+  },
+  {
+    "id": "prana-hymn",
+    "name": "Hymn to Breath",
+    "native": "प्राणसूक्तम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "All this is in the power of breath.",
+    "gloss": [
+      "The fourth hymn of the eleventh book addresses breath as lord of everything that lives: it is in thunder and rain as well as in the chest.",
+      "The Upaniṣads later ask again and again whether breath is the chief power in a person."
+    ],
+    "passage": {
+      "original": "प्राणाय नमो यस्य सर्वमिदं वशे ।\nयो भूतः सर्वस्येश्वरो यस्मिन्त्सर्वं प्रतिष्ठितम् ॥",
+      "translit": "prāṇāya namo yasya sarvam idaṃ vaśe |\nyo bhūtaḥ sarvasyeśvaro yasmint sarvaṃ pratiṣṭhitam ||",
+      "english": "Homage to Breath, in whose power is all this, who has become lord of all, in whom all is set.",
+      "translator": "ours",
+      "locus": "Atharvaveda (Śaunaka) 11.4.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+    },
+    "sources": [
+      {
+        "label": "Atharvaveda, Śaunaka e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+      }
+    ]
+  },
+  {
+    "id": "kala-hymn",
+    "name": "Hymns to Time",
+    "native": "कालसूक्तम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "Time runs like a horse with seven reins.",
+    "gloss": [
+      "Two hymns of the nineteenth book make time the first thing there is. It draws the worlds as a horse draws a chariot, and the worlds are its wheels.",
+      "Later ideas of Kāla as the destroyer of all have an early voice here."
+    ],
+    "passage": {
+      "original": "कालो अश्वो वहति सप्तरश्मिः सहस्राक्षो अजरो भूरिरेताः ।\nतमा रोहन्ति कवयो विपश्चितस्तस्य चक्रा भुवनानि विश्वा ॥",
+      "translit": "kālo aśvo vahati saptaraśmiḥ sahasrākṣo ajaro bhūriretāḥ |\ntam ā rohanti kavayo vipaścitas tasya cakrā bhuvanāni viśvā ||",
+      "english": "Time, a horse with seven reins, pulls: thousand-eyed, unageing, rich in seed. The seers who understand mount him. His wheels are all the worlds.",
+      "translator": "ours",
+      "locus": "Atharvaveda (Śaunaka) 19.53.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+    },
+    "sources": [
+      {
+        "label": "Atharvaveda, Śaunaka e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+      }
+    ]
+  },
+  {
+    "id": "atharva-concord",
+    "name": "A charm for concord at home",
+    "native": "सांमनस्यम्",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "One heart, one mind, no hatred.",
+    "gloss": [
+      "Much of the Atharvaveda is made of rites for everyday life: against fever, for a house, for love, for a long life, and against enemies.",
+      "This one asks for peace in a family, with love as a cow has for her newborn calf."
+    ],
+    "passage": {
+      "original": "सहृदयं सांमनस्यमविद्वेषं कृणोमि वः ।\nअन्यो अन्यमभि हर्यत वत्सं जातमिवाघ्न्या ॥",
+      "translit": "sahṛdayaṃ sāṃmanasyam avidveṣaṃ kṛṇomi vaḥ |\nanyo anyam abhi haryata vatsaṃ jātam ivāghnyā ||",
+      "english": "I make for you one heart, one mind, freedom from hatred. Love one another as a cow loves the calf she has just borne.",
+      "translator": "ours",
+      "locus": "Atharvaveda (Śaunaka) 3.30.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+    },
+    "sources": [
+      {
+        "label": "Atharvaveda, Śaunaka e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm"
+      }
+    ]
+  },
+  {
+    "id": "shivasankalpa",
+    "name": "Śivasaṃkalpa: may my mind intend what is good",
+    "native": "शिवसंकल्पः",
+    "kind": "text",
+    "realm": "shruti",
+    "sutra": "The mind wanders far. Let its purpose be good.",
+    "gloss": [
+      "Six verses of the White Yajurveda are about the mind. It goes far when a person is awake and as far in sleep, and it is the light among lights.",
+      "Each verse ends with the same wish."
+    ],
+    "passage": {
+      "original": "यज् जाग्रतो दूरम् उदैति दैवं तद् उ सुप्तस्य तथैवैति ।\nदूरंगमं ज्योतिषां ज्योतिर् एकं तन् मे मनः शिवसंकल्पम् अस्तु ॥",
+      "translit": "yaj jāgrato dūram udaiti daivaṁ tad u suptasya tathaivaiti |\ndūraṁgamaṁ jyotiṣāṁ jyotir ekaṁ tan me manaḥ śivasaṁkalpam astu ||",
+      "english": "That divine thing which goes far when one is awake, and goes just so in sleep, the far-goer, the one light of lights: may that mind of mine have a good purpose.",
+      "translator": "ours",
+      "locus": "Vājasaneyi Saṃhitā (Mādhyandina) 34.1",
+      "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A9%E0%A5%AA"
+    },
+    "sources": [
+      {
+        "label": "Sanskrit Wikisource: White Yajurveda, chapter 34",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A9%E0%A5%AA"
+      }
+    ]
+  },
+  {
+    "id": "udgitha",
+    "name": "Udgītha, the high chant",
+    "native": "उद्गीथः",
+    "kind": "idea",
+    "realm": "shruti",
+    "sutra": "Take Om as the heart of the chant.",
+    "gloss": [
+      "The Sāmaveda is sung, and its priests’ chief song at a sacrifice is the udgītha. The Chāndogya Upaniṣad, which belongs to this Veda, opens by telling the student to dwell on the syllable Om as that chant.",
+      "It goes on to call speech the essence of a person, the verse the essence of speech, and the chant the essence of the verse."
+    ],
+    "passage": {
+      "original": "ओमित्येतदक्षरमुद्गीथमुपासीत ।",
+      "translit": "om ity etad akṣaram udgītham upāsīta |",
+      "english": "One should meditate on this syllable, Om, as the udgītha.",
+      "translator": "ours",
+      "locus": "Chāndogya Upaniṣad 1.1.1",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_chAndogyopaniSad-comm.txt"
+    },
+    "sources": [
+      {
+        "label": "Chāndogya Upaniṣad, Sanskrit e-text (GRETIL)",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_chAndogyopaniSad-comm.txt"
+      }
+    ]
+  }
+]

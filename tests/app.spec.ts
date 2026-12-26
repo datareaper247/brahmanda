@@ -98,7 +98,8 @@ test('the Great Circle is stepped through by keyboard and left again', async ({ 
   await page.goto('./');
   await page.getByRole('link', { name: 'Enter the Great Circle' }).click();
   const heading = page.getByRole('heading', { level: 1 });
-  await expect(heading).toHaveText(steps[0]!.title);
+  // The first stop loads its scene, which is slow without a graphics card.
+  await expect(heading).toHaveText(steps[0]!.title, { timeout: 30_000 });
   // With reduced motion it waits to be asked.
   await expect(page.getByRole('button', { name: 'Play' })).toBeVisible();
   await expect(page.locator('.worlds')).toBeHidden();
