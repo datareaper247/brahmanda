@@ -21,6 +21,16 @@ If a statement could go in two groups, it goes in the weaker one.
 - A relation says that two things are tied and how. It doesn't claim one caused the other unless its
   note does.
 
+## How the traditions work
+
+- Every tradition is asked the same eight questions, so that answers can be compared. The questions are
+  ours, and some traditions reject them. Then the answer says so. A question no source answered is left
+  out, and the page says that too.
+- Families are for finding things. Buddhist, Jain, Ājīvika and Lokāyata traditions aren't branches of
+  Hinduism, and some others are divided on whether they are Hindu. Their pages say so.
+- Traditions known mostly from their opponents, such as the Kāpālikas and Lokāyata, are marked.
+- Many smaller traditions rest on an encyclopaedia. The links show which.
+
 ## Things to keep in mind
 
 - **Vedic hymns.** The hymn entries quote a single verse or line from the GRETIL e-texts of the Ṛgveda and Atharvaveda (without accent marks), Sanskrit Wikisource for the Yajurveda, and give our own translation. They have not been checked against a printed edition or by a Vedic specialist.

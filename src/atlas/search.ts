@@ -1,4 +1,24 @@
-import type { Entry } from './types';
+import type { Tradition } from '../traditions/types';
+
+/** What a thing must have to be searched. Entries already do. */
+export interface Findable {
+  name: string;
+  native?: string;
+  when?: string;
+  sutra: string;
+  gloss: string[];
+}
+
+/** A tradition in the shape of an entry, so that both are ranked together. */
+export const findable = (t: Tradition): Findable & { tradition: string } => ({
+  tradition: t.id,
+  name: t.name,
+  native: t.native,
+  when: t.when,
+  sutra: t.line,
+  // The id is a plain spelling, and often the one people type.
+  gloss: [t.id, t.where, ...t.account, ...[...t.teachers, ...t.texts].map((x) => x.name)],
+});
 
 /** Lower case, no diacritics, and the usual loose spellings brought together. */
 export function fold(text: string) {
@@ -15,7 +35,7 @@ export function fold(text: string) {
     .trim();
 }
 
-export function search(entries: Entry[], query: string, limit = 12): Entry[] {
+export function search<T extends Findable>(entries: T[], query: string, limit = 12): T[] {
   const words = fold(query).split(' ').filter(Boolean);
   if (!words.length) return [];
   const scored = entries.flatMap((entry) => {

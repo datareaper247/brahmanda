@@ -7,14 +7,19 @@ A 3D atlas of ancient Indian thought. It runs in the browser at
 
 ![A lotus with one petal for each subject, set with jewels and joined by threads](docs/images/net.jpg)
 
-There are two ways in.
+There are three ways in.
 
 **The net** joins 279 short entries by 481 connections: texts, people, ideas, schools and practices, from
 the Vedas to the Tamil and Kannada poets, with Buddhist, Jain and materialist thinkers beside the
 Hindu ones. Each entry says what the thing is, what people disagree about, and where to read more.
 Many quote a passage and link to it. Ten threads walk through the net, each following one question.
 
-**The worlds** are sixteen scenes you can walk around. Texts describe the universe in surprising
+**The traditions** are ninety schools and lineages: Vaiṣṇava, Śaiva, Śākta, Smārta and sant, the
+Vedic ritualists and philosophers, Buddhists, Jains, materialists and sceptics. All were asked the same
+eight questions, such as what is finally real and what am I. Read one alone, set up to four side by
+side, or walk among all of them in a grove where each family is its own tree.
+
+**The worlds** are seventeen scenes you can walk around. Texts describe the universe in surprising
 detail: how wide the continents are, which ocean is made of milk, how many blinks make a day.
 Drawing that in 3D forces a lot of decisions the text never made. So every world has a switch called
 **Hide the guesswork**. Turn it on and most of what I had to make up drops away: colours, scenery,
@@ -45,9 +50,10 @@ relative sizes.
 | **Sāṃkhya**    | How a world of experience unfolds into 24 parts, and the witness that isn't one of them.                                    |
 | **Om**         | Waking, dreaming and deep sleep as the sounds of one syllable, and a fourth with no sound.                                  |
 
-A guided journey goes through all of them in 31 stops.
+A guided journey goes through all of them in 32 stops.
 
 ![Jewelled wheels of time, each driving a larger one](docs/images/time.jpg)
+| **Grove** | Ninety traditions as branches on eight banyans, placed in time, with the ties and quarrels between them. |
 
 **The Great Circle** is one unbroken flight from the universes on Mahā-Viṣṇu's breath down to a seated person and into the heart, where the sky opens again.
 
@@ -59,7 +65,8 @@ A guided journey goes through all of them in 31 stops.
 - **Plain pages.** Every entry is also a [simple page](https://datareaper247.github.io/brahmanda/read/)
   that needs no 3D and no JavaScript.
 - **The data.** The whole net is one file,
-  [atlas.json](https://datareaper247.github.io/brahmanda/atlas.json).
+  [atlas.json](https://datareaper247.github.io/brahmanda/atlas.json), and the traditions are
+  [traditions.json](https://datareaper247.github.io/brahmanda/traditions.json).
 
 ## Running it
 

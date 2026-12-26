@@ -15,7 +15,8 @@ src/
       model.ts    the numbers, with no Three.js
       scene.ts    the 3D scene
   atlas/          the net's data: entries, relations, threads, sayings, library, search
-  pages/          the pages that show it
+  traditions/     ninety traditions, their answers to eight questions, and the ties between them
+  pages/          the pages that show both
   journey/        the guided route: an ordered list of worlds, settings and shots
   sound/          the synthesised tanpura
   ui/             DOM helpers, the panel, search, styles
@@ -77,3 +78,11 @@ the text, sources and journey still work.
    `sutra` line is ours, so don't use a quotation there.
 2. Give it at least one source you have read, and a passage if there's a short clear one.
 3. Join it to something in `relations.json`, with a note saying what the tie is.
+
+## Adding a tradition
+
+1. Add it to its family's file in `src/traditions/data`, following `Tradition` in `src/traditions/types.ts`.
+   Answer at least five of the eight questions, each from a source you have read. Leave out the rest.
+2. Write in the tradition's own terms, and put what is contested in `dispute`. Give its own account of
+   its beginnings and the historians' separately.
+3. Tie it to others with a note and a source. The pages, the comparison and the grove pick it up.

@@ -1,0 +1,2162 @@
+{
+  "traditions": [
+    {
+      "id": "shrauta",
+      "name": "Śrauta ritual",
+      "native": "श्रौत",
+      "family": "darshana",
+      "when": "The oldest hymns it uses are usually placed in the second half of the second millennium BCE, and its ritual books between about 900 and 300 BCE. A few families still keep the fires.",
+      "from": -1000,
+      "where": "North India first. Today known from the Godavari delta in Andhra, from Kerala, and from a few other places.",
+      "line": "Three fires, one household: what is poured in at dusk goes up with the sun at dawn.",
+      "account": [
+        "Śrauta means “belonging to śruti”, to what was heard. It names the great public and household offerings laid down in the Veda, made into three fires: the gārhapatya, the householder’s; the āhavanīya, which receives the offerings; and the dakṣiṇa, the southern one. The rites run from the agnihotra, poured every evening and morning, to Soma sacrifices with sixteen priests.",
+        "The Brāhmaṇas explain why the rites work. In the Śatapatha Brāhmaṇa the Lord of Creatures, Prajāpati, came apart in making the world, and building the fire altar puts him back together. The sacrificer stands in his place.",
+        "By Alexis Sanderson’s account these ceremonies declined between the fifth and the thirteenth centuries. They did not stop. The twelve-day Agnicayana was performed in Kerala in 1975 and again in 2011, and David Knipe has described families of the Godavari delta who have kept the daily offering for life."
+      ],
+      "practice": "A married householder sets up the fires and offers milk or ghee into them at dusk and dawn. His wife shares the rite and may tend the fires when he is away.",
+      "dispute": "Who may sacrifice was limited by birth. Only Brahmins could serve as priests, and the sūtras hedge a Kṣatriya’s or Vaiśya’s daily offering with conditions. P. V. Kane thinks the daily fires were rare in early times even among Brahmins, most of whom were too poor to keep them. Animal victims are also disputed: the Kerala performances since 1975 have used victims made of flour, while Witzel reports that animals are still offered elsewhere, more and more in secret.",
+      "answers": {
+        "real": {
+          "text": "The sacrifice itself. Prajāpati, who became the world, is the sacrifice, and each performance repeats the first act of making.",
+          "sources": [5]
+        },
+        "self": {
+          "text": "One born owing: a debt to the gods, to the seers, to the fathers and to other people. The sacrificer is also identified with Prajāpati.",
+          "sources": [4, 5]
+        },
+        "world": {
+          "text": "It is the scattered body of Prajāpati, who gave himself up and came apart into gods, creatures and lifeless things.",
+          "sources": [5]
+        },
+        "divine": {
+          "text": "There are many gods, fed through the fire. Agni is both the god who carries the offering and the god who receives it.",
+          "sources": [2, 1]
+        },
+        "trouble": {
+          "text": "Prajāpati lies scattered and must be built up again and again. The sun weakens each evening and has to be carried through the night, and debts are owed from birth.",
+          "sources": [5, 2, 4]
+        },
+        "freedom": {
+          "text": "Heaven, long life and protection. A sūtra quoted by Knipe says that death does not reach the one who offers the agnihotra.",
+          "sources": [2, 1]
+        },
+        "path": {
+          "text": "By offering exactly as laid down, twice a day for life, and by the larger rites for those who are entitled to them. The Śatapatha calls the agnihotra a session that ends only with old age or death.",
+          "sources": [1, 2]
+        },
+        "authority": {
+          "text": "The Veda: its mantras, and the Brāhmaṇas that explain their use. The Śrautasūtras set out each rite, and families keep the practice of their own Vedic branch.",
+          "sources": [6, 2]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Yājñavalkya",
+          "entry": "yajnavalkya"
+        },
+        {
+          "name": "Baudhāyana",
+          "entry": "baudhayana"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Yajurveda",
+          "entry": "yajurveda"
+        },
+        {
+          "name": "Śatapatha Brāhmaṇa",
+          "entry": "shatapatha-brahmana"
+        },
+        {
+          "name": "The Śrautasūtras",
+          "entry": "kalpa-sutras"
+        }
+      ],
+      "entries": [
+        "yajna",
+        "rigveda",
+        "yajurveda",
+        "samaveda",
+        "brahmanas",
+        "shatapatha-brahmana",
+        "kalpa-sutras",
+        "shulbasutras",
+        "vedic-recitation"
+      ],
+      "worlds": ["altar", "sound"],
+      "sources": [
+        {
+          "label": "Michael Witzel, report on the Agnicayana at Panjal, Kerala, April 2011",
+          "url": "https://mittalsouthasiainstitute.harvard.edu/wp-content/uploads/2012/08/KERALA-report-Witzel.pdf"
+        },
+        {
+          "label": "P. V. Kane, History of Dharmaśāstra, chapter on the śrauta sacrifices",
+          "url": "https://vishvasa.github.io/kalpAntaram/dharmaH/nibandhaH/en/kANe/history/v2p2/29_shrauta_Sacrifices"
+        },
+        {
+          "label": "David Knipe, Vedic Voices, “The Agni-hotra, Sunset and Sunrise”",
+          "url": "https://vishvasa.github.io/vedAH/meta/articles/knipe_vedic-voices/6_Becoming_Agni/3_The_Agni-hotra_Sunset_and_Sunrise"
+        },
+        {
+          "label": "David Knipe, Vedic Voices, “Becoming Agni”",
+          "url": "https://vishvasa.github.io/vedAH/meta/articles/knipe_vedic-voices/6_Becoming_Agni"
+        },
+        {
+          "label": "Śatapatha Brāhmaṇa 1.7.2, tr. Eggeling",
+          "url": "https://www.wisdomlib.org/hinduism/book/satapatha-brahmana-english/d/doc63141.html"
+        },
+        {
+          "label": "Julius Eggeling, introduction to Śatapatha Brāhmaṇa part IV (1897)",
+          "url": "https://sacred-texts.com/hin/sbr/sbe43/sbe4302.htm"
+        },
+        {
+          "label": "Wikipedia, “Śrauta” (citing Alexis Sanderson on the decline)",
+          "url": "https://en.wikipedia.org/wiki/%C5%9Arauta"
+        }
+      ]
+    },
+    {
+      "id": "samkhya",
+      "name": "Sāṃkhya",
+      "native": "सांख्य",
+      "family": "darshana",
+      "when": "Older forms appear in Caraka’s medical book and in the Mahābhārata. The classical text, Īśvarakṛṣṇa’s Sāṃkhyakārikā, is from about 350 CE.",
+      "from": -100,
+      "where": "North India; revived at Madhupur in eastern India in the twentieth century.",
+      "line": "Nature does the work. The one who sees has never lifted a hand.",
+      "account": [
+        "Sāṃkhya means enumeration. The classical school counts twenty-five realities. One is puruṣa, consciousness, of which there are very many. Another is prakṛti, nature, single and unconscious. The other twenty-three unfold from nature: intellect, the sense of “I”, mind, senses, and the elements fine and gross.",
+        "Nature is woven of three strands, sattva, rajas and tamas: clearness, movement, weight. Even thinking and willing belong to nature. Consciousness lends them light and does nothing. Suffering lasts as long as the two are mistaken for each other.",
+        "Its last major author was Vijñānabhikṣu in the sixteenth century, and it was long thought extinct, though a few scattered renouncers kept something of it. Hariharānanda Āraṇya (1869–1947) founded a monastery at Madhupur, the Kāpil Maṭh, where Sāṃkhya and Yoga are practised as one path."
+      ],
+      "practice": "Discrimination, repeated until it holds: this is not me, this is not mine, I am not this.",
+      "dispute": "Was it always without a God? The Mahābhārata speaks of Sāṃkhyas who count twenty-four, twenty-five or twenty-six realities, the last being a supreme being, and Vijñānabhikṣu held that the school had been theistic at first. The Kārikā counts no God and does not argue the point. The later Sāṃkhyasūtra argues openly that there is none.",
+      "answers": {
+        "real": {
+          "text": "Two things that never become each other: consciousness, which is many, and nature, which is one. Both are eternal and uncaused.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A pure witness, conscious and inactive. Intellect, the sense of “I” and mind, which I take for myself, are parts of nature. There are many such witnesses, since births, deaths and acts differ.",
+          "sources": [0, 2]
+        },
+        "world": {
+          "text": "It unfolds from unmanifest nature, step by step, from intellect down to the gross elements, for the sake of consciousness. Nothing wholly new arises: the effect was already present in its cause.",
+          "sources": [0, 3]
+        },
+        "divine": {
+          "text": "The classical list of twenty-five has no God in it. The later Sāṃkhyasūtra argues against one. Some older Sāṃkhyas in the epic did count a supreme being as the twenty-sixth.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Suffering, which is universal, and which Vedic ritual does not end for good. Its root is the failure to tell consciousness from nature.",
+          "sources": [0, 2]
+        },
+        "freedom": {
+          "text": "Kaivalya, standing alone. Consciousness is free of nature and is not born again. The body runs on for a while, as a potter’s wheel turns after the push.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "By knowledge that tells the two apart. Ritual is not enough, because its rewards run out and it involves killing.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "Perception, inference and reliable tradition, in that order. Inference is used where perception fails, and tradition where both are silent. The school names the sage Kapila as its founder.",
+          "sources": [0, 4]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Kapila",
+          "when": "legendary founder"
+        },
+        {
+          "name": "Pañcaśikha",
+          "when": "an early teacher, known from later mentions"
+        },
+        {
+          "name": "Īśvarakṛṣṇa",
+          "when": "about 350 CE"
+        },
+        {
+          "name": "Vijñānabhikṣu",
+          "when": "sixteenth century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Sāṃkhyakārikā",
+          "when": "about 350 CE",
+          "entry": "samkhyakarika"
+        },
+        {
+          "name": "Yuktidīpikā",
+          "when": "about 700 CE"
+        },
+        {
+          "name": "Sāṃkhyasūtra",
+          "when": "fifteenth century"
+        }
+      ],
+      "entries": ["samkhya", "samkhyakarika", "charaka-samhita"],
+      "worlds": ["samkhya"],
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Sāṅkhya”",
+          "url": "https://iep.utm.edu/sankhya/"
+        },
+        {
+          "label": "Surendranath Dasgupta, A History of Indian Philosophy, vol. 1, on Caraka’s and the epic’s Sāṃkhya",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-1/d/doc209787.html"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Personhood in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/personhood-india/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Naturalism in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/naturalism-india/"
+        },
+        {
+          "label": "Knut Jacobsen, “A Revived Sāṃkhyayoga Tradition in Modern India”",
+          "url": "https://philarchive.org/archive/JAKARS"
+        }
+      ]
+    },
+    {
+      "id": "yoga",
+      "name": "Pātañjala Yoga",
+      "native": "योग",
+      "family": "darshana",
+      "when": "The Yogasūtra is dated anywhere from the first centuries CE to about 400. It is no later than the fifth century.",
+      "from": 300,
+      "where": "North India first; now taught throughout the world, often in forms far from the Sūtra.",
+      "line": "Quiet the water by long practice, and find that the watcher was never wet.",
+      "account": [
+        "Patañjali defines yoga in his second sūtra: the stilling of the turnings of the mind. Those turnings are right knowledge, error, imagination, sleep and memory, and each leaves traces that stir up more.",
+        "He takes over Sāṃkhya’s account of consciousness and nature, and changes two things. Knowing the difference is not enough: it has to be won by practice and deep absorption. And he speaks of the Lord, Īśvara, a special consciousness never touched by affliction, action or its traces.",
+        "The posture that fills modern yoga classes takes up three sūtras of the text. Vyāsa’s commentary, almost as old as the sūtras themselves, was treated as nearly beyond question by those who came after."
+      ],
+      "practice": "Eight limbs: restraints, observances, posture, breath, withdrawal of the senses, fixing the mind, meditation and absorption. Repeating Om, the word for the Lord, is one of the meditations taught.",
+      "dispute": "Whether Yoga is a school of its own or a form of Sāṃkhya. Several modern scholars, and the Kāpil Maṭh, say the second. How much the Lord matters is also argued: the sūtra offers devotion to him with the word “or”, as one way among others.",
+      "answers": {
+        "real": {
+          "text": "Consciousness, in countless selves, and nature with its three strands, as in Sāṃkhya. Among the selves one is special: the Lord.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "The seer, pure consciousness. It takes itself for the turnings of the mind until they are stilled.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Nature, the material root of all things, spun out through its three strands into both mind and matter.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "Yes, one Lord: a special self, untouched by affliction and by the deposits of action, not limited by time, teacher even of the ancients. Devotion to him is one way to absorption, and not the only one.",
+          "sources": [0]
+        },
+        "trouble": {
+          "text": "Five afflictions: ignorance, the sense of “I”, craving, aversion and clinging to life. Ignorance is the ground of the others. It takes what is not the self for the self.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Kaivalya, standing alone: absorption without any support, in which the mind has no object and consciousness knows itself.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "By the eight limbs, beginning with not harming. Analysis alone, which Sāṃkhya holds sufficient, is not enough.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "Perception, inference and testimony, as in Sāṃkhya. A yogin’s perception also reaches fine particulars that words and ordinary senses cannot. The Yogasūtra is read through Vyāsa’s commentary.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Patañjali",
+          "when": "before the fifth century CE"
+        },
+        {
+          "name": "Vyāsa",
+          "when": "fourth or fifth century CE"
+        },
+        {
+          "name": "Vācaspati Miśra",
+          "when": "ninth or tenth century CE"
+        },
+        {
+          "name": "Bhoja",
+          "when": "eleventh century CE"
+        },
+        {
+          "name": "Hariharānanda Āraṇya",
+          "when": "1869–1947"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Yogasūtra",
+          "entry": "yogasutra"
+        },
+        {
+          "name": "Yogabhāṣya",
+          "when": "fourth or fifth century CE"
+        },
+        {
+          "name": "Tattvavaiśāradī",
+          "when": "ninth or tenth century CE"
+        },
+        {
+          "name": "Yogavārttika",
+          "when": "fifteenth or sixteenth century"
+        }
+      ],
+      "entries": ["yogasutra", "eight-limbs", "samkhya"],
+      "worlds": ["samkhya"],
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Yoga Sūtras of Patañjali”",
+          "url": "https://iep.utm.edu/yoga/"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Sāṅkhya”",
+          "url": "https://iep.utm.edu/sankhya/"
+        },
+        {
+          "label": "Knut Jacobsen, “A Revived Sāṃkhyayoga Tradition in Modern India”",
+          "url": "https://philarchive.org/archive/JAKARS"
+        }
+      ]
+    },
+    {
+      "id": "nyaya",
+      "name": "Nyāya",
+      "native": "न्याय",
+      "family": "darshana",
+      "when": "The Nyāyasūtra reached its form by about 200 CE. The older school runs to Udayana, in the later tenth century, and the New Nyāya continues it.",
+      "from": 200,
+      "where": "North India; in its later centuries, above all Mithilā.",
+      "line": "Name your evidence, give your example, and let the other side speak first.",
+      "account": [
+        "Nyāya is the school of argument. It asks how we know, lists four ways, and sets out how a case should be made and how it goes wrong. Its five-part argument, with smoke on the hill as the usual example, became common property in Indian debate.",
+        "It is a realist school. Pots, atoms, universals and selves exist whether or not anyone thinks of them. For centuries its authors defended this against Buddhists, who held that nothing lasts and that there is no self.",
+        "Its purpose is stated at the start of the Sūtra: the highest good comes from knowing things as they are. Vātsyāyana, the first commentator, treats reasoning and meditation as parts of one road to release."
+      ],
+      "practice": "Study and formal debate: evidence, example, objection and reply. The Sūtra also recommends yogic practice.",
+      "dispute": "When God entered the system. The Sūtra says little. Proof of a maker of the world becomes a central task from Uddyotakara, about 600, and above all with Udayana.",
+      "answers": {
+        "real": {
+          "text": "Many things, all of them real: substances, qualities, motions, universals, individuators, inherence and absences. They exist whether or not anyone is aware of them.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A lasting substance, known from desire, aversion, effort, pleasure, pain and cognition, which need something to belong to. Each person is a separate self, and I remain the same one who saw yesterday and remembers today.",
+          "sources": [0, 2]
+        },
+        "world": {
+          "text": "Earth, water, fire and air are built up from atoms that cannot be destroyed. Composite things are real wholes, over and above their parts.",
+          "sources": [0, 4]
+        },
+        "divine": {
+          "text": "Yes. The world is a product, and products have an intelligent maker, as pots do. God guides the atoms and the fruits of action. He did not make the atoms or the selves.",
+          "sources": [0, 4]
+        },
+        "trouble": {
+          "text": "A chain: false awareness leads to faults, faults to action, action to birth, and birth to pain.",
+          "sources": [5]
+        },
+        "freedom": {
+          "text": "Absolute freedom from pain and from birth. Vātsyāyana denies that there is any everlasting pleasure in it.",
+          "sources": [5, 1]
+        },
+        "path": {
+          "text": "By knowing the truth about the self and the other objects of knowledge. This undoes false awareness, and the chain falls link by link. Reasoning and meditation both serve it.",
+          "sources": [5, 1, 0]
+        },
+        "authority": {
+          "text": "Four sources: perception, inference, comparison and testimony. The Veda is trusted as the word of a reliable author, whom most of the school take to be God.",
+          "sources": [0, 3]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Gautama",
+          "when": "Nyāyasūtra, about 200 CE"
+        },
+        {
+          "name": "Vātsyāyana",
+          "when": "about 450 CE"
+        },
+        {
+          "name": "Uddyotakara",
+          "when": "about 600 CE"
+        },
+        {
+          "name": "Jayanta Bhaṭṭa",
+          "when": "about 875 CE"
+        },
+        {
+          "name": "Udayana",
+          "when": "about 975 CE"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Nyāyasūtra",
+          "when": "about 200 CE",
+          "entry": "nyayasutra"
+        },
+        {
+          "name": "Nyāyabhāṣya",
+          "when": "about 450 CE"
+        },
+        {
+          "name": "Nyāyamañjarī",
+          "when": "about 890 CE"
+        },
+        {
+          "name": "Ātmatattvaviveka, on the self",
+          "when": "about 975 CE"
+        }
+      ],
+      "entries": ["nyaya", "nyayasutra", "pramana", "five-part-argument"],
+      "worlds": ["reason"],
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Nyāya”",
+          "url": "https://iep.utm.edu/nyaya/"
+        },
+        {
+          "label": "Panu Podder, Prameyas in the Nyāya-sūtra of Gautama (2014), on release",
+          "url": "https://www.wisdomlib.org/hinduism/essay/prameyas-in-the-nyaya-sutra/d/doc1211187.html"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Personhood in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/personhood-india/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Epistemology in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/epistemology-india/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Naturalism in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/naturalism-india/"
+        },
+        {
+          "label": "Nyāyasūtra 1.1.2, 1.1.22 and 4.2.38–46, English translation (translator not named on the page)",
+          "url": "https://www.wilbourhall.org/sansknet/nyaya/gautamasutra/gautamasutra_translation.htm"
+        }
+      ]
+    },
+    {
+      "id": "vaisheshika",
+      "name": "Vaiśeṣika",
+      "native": "वैशेषिक",
+      "family": "darshana",
+      "when": "Kaṇāda’s Sūtra is placed anywhere from the sixth century BCE to the second century CE. The school drew together with Nyāya from about the tenth century.",
+      "from": -100,
+      "until": 1100,
+      "where": "North India.",
+      "line": "Divide until nothing divides, then ask what makes one atom not another.",
+      "account": [
+        "Vaiśeṣika sorts whatever can be named. Kaṇāda’s Sūtra opens by saying that it will explain dharma, and goes on to six kinds of thing: substance, quality, motion, the universal, the individuator and inherence. Later authors added absence as a seventh.",
+        "Earth, water, fire and air are made of atoms, eternal and without parts. Two make a pair, three pairs make the smallest thing that can be seen. The school takes its name from viśeṣa, the final difference that keeps one atom from being another.",
+        "It and Nyāya began apart and grew together. Udayana joined them in the later tenth century, and after that the pair is usually studied as one."
+      ],
+      "practice": "Analysis of what there is. The Sūtra also speaks of yoga, as the mind at rest in the self.",
+      "dispute": "The Sūtra as we have it never mentions God, as critics noticed long ago. Johannes Bronkhorst concludes that God came into the system no later than Praśastapāda, perhaps through Pāśupata Śaivas. Some modern translations read God back into the Sūtra.",
+      "answers": {
+        "real": {
+          "text": "Things of six kinds: substance, quality, motion, universal, individuator and inherence. Absence was added later. The eternal is what exists and has no cause.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "One of the nine kinds of substance, not seen but inferred, as a charioteer is from the moving chariot. Pleasure, pain, desire and effort belong to it, and selves are many.",
+          "sources": [2, 0, 1]
+        },
+        "world": {
+          "text": "Atoms of earth, water, fire and air, joining and coming apart. The unseen force left by past acts sets them moving.",
+          "sources": [4, 3]
+        },
+        "divine": {
+          "text": "The Sūtra names none. From Praśastapāda on, yes: the great Lord wishes to dissolve the world or to make it, and the atoms, moved by the unseen force of souls, follow.",
+          "sources": [3]
+        },
+        "trouble": {
+          "text": "The unseen force left by our acts keeps the self tied to bodies, and so to pain.",
+          "sources": [1, 4]
+        },
+        "freedom": {
+          "text": "Release: pain becomes impossible for ever. It comes when the unseen force is gone.",
+          "sources": [1]
+        },
+        "path": {
+          "text": "By true knowledge of the kinds of things, and so by telling the self from what is not the self.",
+          "sources": [1, 4]
+        },
+        "authority": {
+          "text": "Two sources of knowledge, perception and inference. Testimony is not counted as a separate one, though the Veda is accepted as authoritative.",
+          "sources": [0, 5]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Kaṇāda",
+          "when": "date very uncertain"
+        },
+        {
+          "name": "Praśastapāda",
+          "when": "fourth to sixth century CE"
+        },
+        {
+          "name": "Śrīdhara",
+          "when": "991 CE"
+        },
+        {
+          "name": "Udayana",
+          "when": "later tenth century CE"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Vaiśeṣika Sūtra",
+          "when": "date very uncertain"
+        },
+        {
+          "name": "Padārthadharmasaṃgraha",
+          "when": "fourth to sixth century CE"
+        },
+        {
+          "name": "Nyāyakandalī",
+          "when": "991 CE"
+        }
+      ],
+      "entries": ["vaisheshika", "atomism"],
+      "worlds": ["reason"],
+      "sources": [
+        {
+          "label": "Wikipedia, “Vaisheshika”",
+          "url": "https://en.wikipedia.org/wiki/Vaisheshika"
+        },
+        {
+          "label": "Vaiśeṣika Sūtra, tr. Nandalal Sinha",
+          "url": "https://archive.org/stream/thevaiasesikasut00kanauoft/thevaiasesikasut00kanauoft_djvu.txt"
+        },
+        {
+          "label": "Praśastapāda, Padārthadharmasaṃgraha, on the self, tr. Ganganatha Jha",
+          "url": "https://www.wisdomlib.org/hinduism/book/padarthadharmasamgraha-and-nyayakandali/d/doc1215403.html"
+        },
+        {
+          "label": "Johannes Bronkhorst, “God’s arrival in the Vaiśeṣika system” (1996)",
+          "url": "https://serval.unil.ch/resource/serval:BIB_2B3B36A4DD3C.P001/REF"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Naturalism in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/naturalism-india/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Epistemology in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/epistemology-india/"
+        }
+      ]
+    },
+    {
+      "id": "bhatta-mimamsa",
+      "name": "Bhāṭṭa Mīmāṃsā",
+      "native": "भाट्टमीमांसा",
+      "family": "darshana",
+      "when": "From Kumārila Bhaṭṭa, about 660 CE, with authors into the seventeenth century. The Mīmāṃsāsūtra it explains is some centuries BCE.",
+      "from": 660,
+      "where": "India; Kumārila’s home is uncertain, and may have been in the south.",
+      "line": "Trust what you know until something overturns it. The Veda commands, and nothing has overturned it.",
+      "account": [
+        "Mīmāṃsā is inquiry into dharma, which it takes to be known from Vedic commands and from nowhere else. To defend that claim its thinkers built theories of language, knowledge and evidence, and rules of interpretation.",
+        "Kumārila commented on Śabara, who had commented on Jaimini. He holds that knowledge is valid by itself: a cognition stands until another cancels it. He argues against the Buddhist Dignāga, against the grammarians’ sphoṭa, and against anyone claiming to know everything.",
+        "His followers, the Bhāṭṭas, part from the Prābhākaras on many points. For a Bhāṭṭa, words give their own meanings first and these then join into the sense of the sentence. Absence is known by a means of its own, the sixth. And error is a positively false cognition."
+      ],
+      "practice": "Performing the duties the Veda lays down, and interpreting its sentences by strict rules.",
+      "dispute": "Whether Kumārila’s liberation is blissful. Some of his interpreters said so; Pārthasārathi Miśra denied it, and Hiriyanna sides with him. Legend makes Kumārila a student among the Buddhists and Prabhākara his pupil. Neither story counts as history.",
+      "answers": {
+        "real": {
+          "text": "The ordinary world is real, and so are universals such as cowness. Universal and particular are two sides of the same thing. The sounds of language and their bond with meaning are eternal.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A lasting agent and enjoyer, one of many, that keeps its identity while its states change, as gold does when reshaped. It is the object of the thought “I”.",
+          "sources": [1, 0, 2]
+        },
+        "world": {
+          "text": "It has always been here. There is no periodic creation or dissolution of the whole, and no maker needs to be supposed.",
+          "sources": [2, 5]
+        },
+        "divine": {
+          "text": "No creator, and no Lord who hands out reward and punishment. The gods named in the rites do not give the fruit. An unseen potency, apūrva, born of the act, gives it.",
+          "sources": [5, 6]
+        },
+        "freedom": {
+          "text": "For the early school the goal was dharma and its fruit, such as heaven. Later: a self freed from pain, stripped of pleasure and pain alike, resting with its bare power to know.",
+          "sources": [0, 8, 2]
+        },
+        "path": {
+          "text": "By doing what the Veda enjoins. The act leaves a potency in the doer, which lasts until the result comes.",
+          "sources": [3, 6]
+        },
+        "authority": {
+          "text": "The Veda, which has no author, human or divine, and so no author’s faults. Remembered texts count as far as they rest on it. There are six means of knowledge, the sixth being non-perception, by which absence is known.",
+          "sources": [0, 9, 4]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Jaimini",
+          "when": "some centuries BCE"
+        },
+        {
+          "name": "Śabara",
+          "when": "about 400 CE"
+        },
+        {
+          "name": "Kumārila Bhaṭṭa",
+          "when": "about 660 CE",
+          "entry": "kumarila"
+        },
+        {
+          "name": "Maṇḍana Miśra",
+          "when": "eighth century CE"
+        },
+        {
+          "name": "Pārthasārathi Miśra",
+          "when": "eleventh century CE; others put him later"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Mīmāṃsāsūtra",
+          "when": "some centuries BCE"
+        },
+        {
+          "name": "Śabarabhāṣya",
+          "when": "about 400 CE"
+        },
+        {
+          "name": "Ślokavārttika",
+          "when": "seventh century CE"
+        },
+        {
+          "name": "Tantravārttika",
+          "when": "seventh century CE"
+        }
+      ],
+      "entries": ["mimamsa", "kumarila", "pramana", "dharma", "yajna"],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Kumārila”",
+          "url": "https://plato.stanford.edu/entries/kumaarila/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Personhood in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/personhood-india/"
+        },
+        {
+          "label": "Surendranath Dasgupta, A History of Indian Philosophy, vol. 1, Mīmāṃsā: “Self, Salvation, God”",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-1/d/doc209842.html"
+        },
+        {
+          "label": "Surendranath Dasgupta, A History of Indian Philosophy, vol. 1, Mīmāṃsā as philosophy and as ritualism",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-1/d/doc209843.html"
+        },
+        {
+          "label": "Surendranath Dasgupta, A History of Indian Philosophy, vol. 1, Mīmāṃsā: the pramāṇa of non-perception",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-1/d/doc209841.html"
+        },
+        {
+          "label": "A. Berriedale Keith, The Karma-Mīmāṃsā, on God and creation",
+          "url": "https://jainqq.org/pagetext/Karma_Mimansa/011104/70"
+        },
+        {
+          "label": "A. Berriedale Keith, The Karma-Mīmāṃsā, on injunction and apūrva",
+          "url": "https://jainqq.org/pagetext/Karma_Mimansa/011104/83"
+        },
+        {
+          "label": "M. Hiriyanna, Outlines of Indian Philosophy, p. 333",
+          "url": "https://jainqq.org/pagetext/Outlines_of_Indian_Philosophy/007308/333"
+        },
+        {
+          "label": "New World Encyclopedia, “Mimamsa”",
+          "url": "https://www.newworldencyclopedia.org/entry/Mimamsa"
+        },
+        {
+          "label": "Wikipedia, “Mīmāṃsā”",
+          "url": "https://en.wikipedia.org/wiki/M%C4%ABm%C4%81%E1%B9%83s%C4%81"
+        },
+        {
+          "label": "Trisha Paul, “Akhyātivāda: An Exegetical and Critical Study”",
+          "url": "https://ir.nbu.ac.in/bitstreams/97884bc5-8194-44fb-9255-956d923989ef/download"
+        },
+        {
+          "label": "Surendranath Dasgupta, A History of Indian Philosophy, vol. 1, “The Mīmāṃsā Literature”",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-1/d/doc209831.html"
+        }
+      ]
+    },
+    {
+      "id": "prabhakara-mimamsa",
+      "name": "Prābhākara Mīmāṃsā",
+      "native": "प्राभाकरमीमांसा",
+      "family": "darshana",
+      "when": "From Prabhākara, about 700 CE. Gaṅgeśa was still arguing with the school in the fourteenth century. Its views were not widely followed later.",
+      "from": 700,
+      "until": 1400,
+      "where": "India; the region is not known.",
+      "line": "The command is heard, and one is already bound. Reasons come after.",
+      "account": [
+        "Prabhākara read the same books as Kumārila and came to different conclusions. His followers called him the Guru and their teaching the Guru’s view. Śālikanātha, in the ninth century, gave the school its clearest statement.",
+        "A word, for them, has meaning only in connection with the other words of its sentence, and the sentence that matters most is the command. On hearing it we know that we are enjoined and act; what the act will bring us is a later thought. Maṇḍana answered that people act only where they see a means to something they want.",
+        "Every cognition shows three things at once: the object, the knower and itself. And no cognition is simply false. One who takes a rope for a snake has a perception and a memory, and fails to notice that they are two."
+      ],
+      "practice": "Performing what the Veda enjoins because it is enjoined.",
+      "dispute": "Tradition makes Prabhākara a rebellious pupil of Kumārila. The story told to prove it has no historical value, in Dasgupta’s judgment. Hiriyanna finds traces of an earlier form of the teaching, with duty wholly apart from pleasure, surviving in Śālikanātha.",
+      "answers": {
+        "real": {
+          "text": "The world as it is known, and the selves that know it. Every cognition as such is true to its object, so there is no illusory world to be explained away.",
+          "sources": [5, 14, 1]
+        },
+        "self": {
+          "text": "The knower, which appears in every cognition as its bearer, the “I”, and never as its object. Cognition lights itself up. The self is not itself that light, and in deep sleep it does not appear. Selves are many.",
+          "sources": [1, 6, 10]
+        },
+        "world": {
+          "text": "It has always been here, without creation or dissolution of the whole. Atoms are accepted; a God to move them is not.",
+          "sources": [9, 1]
+        },
+        "divine": {
+          "text": "No maker of the world. Śālikanātha argues that a God could not have eternal knowledge, could not know the merit of individual selves, and could not move atoms by a wish.",
+          "sources": [7, 9]
+        },
+        "trouble": {
+          "text": "Merit and demerit, which keep the self tied to a body.",
+          "sources": [11, 12]
+        },
+        "freedom": {
+          "text": "The body ceases for good, once all merit and demerit are gone. What remains is a self without pleasure, pain or cognition.",
+          "sources": [12, 11, 1]
+        },
+        "path": {
+          "text": "By obeying the Vedic command as a command. One who seeks liberation avoids forbidden acts and acts done for reward, lets old merit and demerit run out, and adds knowledge of the self, contentment and self-restraint.",
+          "sources": [8, 11]
+        },
+        "authority": {
+          "text": "The authorless Veda, understood above all as command. There are five means of knowledge. Non-perception is not a sixth: to see no pot is only to see the bare floor.",
+          "sources": [13, 3, 16]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Prabhākara",
+          "when": "about 700 CE"
+        },
+        {
+          "name": "Śālikanātha Miśra",
+          "when": "ninth century CE"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Bṛhatī, on Śabara",
+          "when": "about 700 CE"
+        },
+        {
+          "name": "Ṛjuvimalā, on the Bṛhatī",
+          "when": "ninth century CE"
+        },
+        {
+          "name": "Prakaraṇapañcikā",
+          "when": "ninth century CE"
+        }
+      ],
+      "entries": ["mimamsa", "pramana", "dharma", "yajna"],
+      "sources": [
+        {
+          "label": "Surendranath Dasgupta, A History of Indian Philosophy, vol. 1, “The Mīmāṃsā Literature”",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-1/d/doc209831.html"
+        },
+        {
+          "label": "Surendranath Dasgupta, A History of Indian Philosophy, vol. 1, Mīmāṃsā: “Self, Salvation, God”",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-1/d/doc209842.html"
+        },
+        {
+          "label": "M. Hiriyanna, Outlines of Indian Philosophy, p. 333",
+          "url": "https://jainqq.org/pagetext/Outlines_of_Indian_Philosophy/007308/333"
+        },
+        {
+          "label": "Surendranath Dasgupta, A History of Indian Philosophy, vol. 1, Mīmāṃsā: the pramāṇa of non-perception",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-1/d/doc209841.html"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “The Literal-Nonliteral Distinction in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/literal-nonliteral-india/"
+        },
+        {
+          "label": "Trisha Paul, “Akhyātivāda: An Exegetical and Critical Study”",
+          "url": "https://ir.nbu.ac.in/bitstreams/97884bc5-8194-44fb-9255-956d923989ef/download"
+        },
+        {
+          "label": "Alex Watson, “Four Mīmāṃsā Views Concerning the Self’s Perception of Itself” (2020)",
+          "url": "https://link.springer.com/doi/10.1007/s10781-020-09446-x"
+        },
+        {
+          "label": "Alfred X. Ye, “On Śālikanātha’s Critique of Īśvara and the Notions of God” (2021)",
+          "url": "https://link.springer.com/content/pdf/10.1007/s10781-021-09469-y.pdf"
+        },
+        {
+          "label": "Elisa Freschi, “Why do people respond to commands?” (2020)",
+          "url": "https://indianphilosophyblog.org/2020/08/29/why-do-people-respond-to-commands/"
+        },
+        {
+          "label": "A. Berriedale Keith, The Karma-Mīmāṃsā, on God and creation",
+          "url": "https://jainqq.org/pagetext/Karma_Mimansa/011104/70"
+        },
+        {
+          "label": "A. Berriedale Keith, The Karma-Mīmāṃsā, on the self",
+          "url": "https://jainqq.org/pagetext/Karma_Mimansa/011104/80"
+        },
+        {
+          "label": "A. Berriedale Keith, The Karma-Mīmāṃsā, on liberation",
+          "url": "https://jainqq.org/pagetext/Karma_Mimansa/011104/81"
+        },
+        {
+          "label": "New World Encyclopedia, “Mimamsa”",
+          "url": "https://www.newworldencyclopedia.org/entry/Mimamsa"
+        },
+        {
+          "label": "Wikipedia, “Mīmāṃsā”",
+          "url": "https://en.wikipedia.org/wiki/M%C4%ABm%C4%81%E1%B9%83s%C4%81"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Epistemology in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/epistemology-india/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Gaṅgeśa”",
+          "url": "https://plato.stanford.edu/entries/gangesa/"
+        },
+        {
+          "label": "A. Berriedale Keith, The Karma-Mīmāṃsā, on injunction and apūrva",
+          "url": "https://jainqq.org/pagetext/Karma_Mimansa/011104/83"
+        }
+      ]
+    },
+    {
+      "id": "advaita",
+      "name": "Advaita Vedānta",
+      "native": "अद्वैतवेदान्त",
+      "family": "darshana",
+      "when": "Gauḍapāda, about 500 CE; Śaṅkara, eighth century CE. Living.",
+      "from": 500,
+      "where": "Throughout India, with monasteries that trace themselves to Śaṅkara.",
+      "line": "Look for the tenth man, and be told: it is you.",
+      "account": [
+        "Advaita means “not two”. The self and brahman, the ground of everything, are the same. This is not something to be brought about. It is already so, and ignorance hides it, as a rope in poor light is taken for a snake.",
+        "Śaṅkara taught this through commentaries on the Upaniṣads, the Bhagavadgītā and the Brahmasūtra. He gives the world its due as the shared world of ordinary life, but not as final reality. Action can purify the mind. It cannot free, because freedom is not a product.",
+        "After him the school divided over what he had left open, above all whose ignorance it is. The Bhāmatī line answers, the individual’s; the Vivaraṇa line answers, brahman’s."
+      ],
+      "practice": "Hearing the Upaniṣads from a teacher, thinking them through and dwelling on them, after a training in calm and detachment. Many of its teachers have been renouncers.",
+      "dispute": "Hagiographies say that Śaṅkara founded the ten renouncer orders and four or five monasteries, but they were written centuries after him. How much Gauḍapāda owed to Buddhists is argued to this day. Śaṅkara’s commentary on the Brahmasūtra shuts Śūdras out of the knowledge of brahman (1.3.34–38).",
+      "answers": {
+        "real": {
+          "text": "Brahman alone: one, without parts, changeless, consciousness itself. Everything else depends on it.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "Brahman. The self is pure consciousness, present through waking, dream and deep sleep. The doer and enjoyer I take myself for is a mistake laid over it.",
+          "sources": [0, 1]
+        },
+        "world": {
+          "text": "It appears through māyā, neither real nor quite unreal. It holds good for ordinary life and is set aside when brahman is known. Brahman undergoes no change in appearing as it.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "Yes, as brahman with qualities: the Lord, who is both the maker and the stuff of the universe and who governs māyā. In final truth the Lord, the soul and brahman are not separate.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Ignorance, avidyā: we take the self for the body and mind, and the body and mind for the self. All suffering follows from that.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Recognising that one is brahman. It can come in this life, and the body goes on until its remaining karma is spent.",
+          "sources": [0, 1]
+        },
+        "path": {
+          "text": "By knowledge alone, which the Upaniṣads awaken: “You are that.” Duty, meditation and devotion prepare the mind but do not free it.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "The Upaniṣads, for only they reveal brahman; then the Bhagavadgītā and the Brahmasūtra. Reasoning and experience support them.",
+          "sources": [0, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Gauḍapāda",
+          "when": "about 500 CE",
+          "entry": "gaudapada"
+        },
+        {
+          "name": "Śaṅkara",
+          "when": "eighth century CE",
+          "entry": "shankara"
+        },
+        {
+          "name": "Padmapāda",
+          "when": "eighth century CE"
+        },
+        {
+          "name": "Sureśvara",
+          "when": "eighth century CE"
+        },
+        {
+          "name": "Maṇḍana Miśra",
+          "when": "eighth century CE"
+        }
+      ],
+      "texts": [
+        {
+          "name": "The Upaniṣads",
+          "entry": "upanishads"
+        },
+        {
+          "name": "Brahmasūtra",
+          "entry": "brahmasutra"
+        },
+        {
+          "name": "Bhagavadgītā",
+          "entry": "bhagavad-gita"
+        },
+        {
+          "name": "Māṇḍūkyakārikā",
+          "when": "about 500 CE"
+        },
+        {
+          "name": "Upadeśasāhasrī",
+          "when": "eighth century CE"
+        }
+      ],
+      "entries": [
+        "advaita",
+        "vedanta",
+        "gaudapada",
+        "shankara",
+        "brahmasutra",
+        "atman-brahman",
+        "upanishads",
+        "mandukya-upanishad"
+      ],
+      "worlds": ["mandukya", "heart"],
+      "sources": [
+        {
+          "label": "Neil Dalal, “Śaṅkara”, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/shankara/"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Advaita Vedānta”",
+          "url": "https://iep.utm.edu/adv-veda/"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Gauḍapāda”",
+          "url": "https://iep.utm.edu/gau%E1%B8%8Dapad/"
+        },
+        {
+          "label": "Brahmasūtra with Śaṅkara’s commentary, tr. George Thibaut, with introduction",
+          "url": "https://www.gutenberg.org/files/16295/16295-h/16295-h.htm"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Personhood in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/personhood-india/"
+        }
+      ]
+    },
+    {
+      "id": "bhamati",
+      "name": "The Bhāmatī school of Advaita",
+      "native": "भामतीप्रस्थान",
+      "family": "darshana",
+      "within": "advaita",
+      "when": "From Vācaspati Miśra, dated to the ninth or tenth century CE, with commentators to the seventeenth.",
+      "from": 900,
+      "where": "India.",
+      "line": "Ignorance is someone’s. It is yours, and brahman never had it.",
+      "account": [
+        "This line of Advaita takes its name from Vācaspati Miśra’s Bhāmatī, his commentary on Śaṅkara’s commentary on the Brahmasūtra. Vācaspati wrote on nearly every school. In Advaita he follows Maṇḍana Miśra in much.",
+        "Asked whose ignorance hides brahman, he answers: the individual’s. Brahman is always pure and can only be what the ignorance is about. Each individual has an ignorance of their own. The individual is brahman marked off by ignorance and mind, as the space in a jar is marked off from the open sky.",
+        "For this school the instrument that finally knows brahman is the mind, ripened by long meditation."
+      ],
+      "practice": "As in Advaita generally, with the weight on sustained meditation after hearing and reflection.",
+      "dispute": "The Vivaraṇa school rejects its answer on whose ignorance it is. One recent study finds that it leans toward Mīmāṃsā. A modern Advaitin account treats the two lines as aids to one end.",
+      "answers": {
+        "real": {
+          "text": "Brahman alone, always pure. It never bears ignorance, though it is what ignorance hides.",
+          "sources": [1, 0]
+        },
+        "self": {
+          "text": "Brahman, marked off by ignorance and the inner organ, as space is by a jar. Vācaspati rejects the image of a reflection, because the intellect has no form.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "An appearance on brahman, neither real nor wholly unreal. Ignorances are many, one for each individual.",
+          "sources": [1, 0]
+        },
+        "divine": {
+          "text": "The Lord is brahman as governor of māyā, the root ignorance that is common to all. The individual is governed by it.",
+          "sources": [1]
+        },
+        "trouble": {
+          "text": "Ignorance that rests in the individual, veils brahman and throws up a separate world.",
+          "sources": [1, 0]
+        },
+        "freedom": {
+          "text": "The direct knowledge that one is brahman, as in all Advaita, which ends ignorance.",
+          "sources": [1, 0]
+        },
+        "path": {
+          "text": "By the mind. Ritual creates only the wish to know. Hearing and reflection follow, and meditation, the chief step, ripens the mind until it sees. There is strictly no command to do these things.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "The Upaniṣads and Śaṅkara, read through Vācaspati, and after him Amalānanda in the thirteenth century and Appayya Dīkṣita in the sixteenth.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Maṇḍana Miśra, whom Vācaspati follows",
+          "when": "eighth or early ninth century CE"
+        },
+        {
+          "name": "Vācaspati Miśra",
+          "when": "ninth or tenth century CE"
+        },
+        {
+          "name": "Amalānanda",
+          "when": "thirteenth century"
+        },
+        {
+          "name": "Appayya Dīkṣita",
+          "when": "sixteenth century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Bhāmatī",
+          "when": "ninth or tenth century CE"
+        },
+        {
+          "name": "Kalpataru",
+          "when": "thirteenth century"
+        },
+        {
+          "name": "Brahmasūtra",
+          "entry": "brahmasutra"
+        }
+      ],
+      "entries": ["advaita", "vedanta", "brahmasutra"],
+      "worlds": ["mandukya"],
+      "sources": [
+        {
+          "label": "Preceptors of Advaita (1968), “Vāchaspatimiśra”",
+          "url": "https://www.wisdomlib.org/hinduism/book/preceptors-of-advaita/d/doc62867.html"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Advaita Vedānta”",
+          "url": "https://iep.utm.edu/adv-veda/"
+        },
+        {
+          "label": "Preceptors of Advaita (1968), “Maṇḍanamiśra”",
+          "url": "https://www.wisdomlib.org/hinduism/book/preceptors-of-advaita/d/doc62865.html"
+        },
+        {
+          "label": "Stephen Thompson, thesis on Anubhūtisvarūpācārya, Oxford (2025)",
+          "url": "https://ora.ox.ac.uk/objects/uuid:b4d640ca-de6b-4e20-b6c2-25c7c85dbce6/files/dt435gd812"
+        }
+      ]
+    },
+    {
+      "id": "vivarana",
+      "name": "The Vivaraṇa school of Advaita",
+      "native": "विवरणप्रस्थान",
+      "family": "darshana",
+      "within": "advaita",
+      "when": "Its root is Padmapāda, a pupil of Śaṅkara, in the eighth century. The school dates from Prakāśātman, usually put in the tenth.",
+      "from": 975,
+      "where": "India.",
+      "line": "One light, one veil, many mirrors. The word itself wakes the sleeper.",
+      "account": [
+        "Padmapāda, one of Śaṅkara’s own pupils, wrote on the opening of his teacher’s commentary. Prakāśātman’s explanation of that work, the Vivaraṇa, gave this line of Advaita its name.",
+        "Asked whose ignorance hides brahman, it answers: brahman’s. Brahman alone exists, so there is nowhere else for ignorance to be; it is both where ignorance rests and what it conceals. There is one root ignorance with many modes. The individual is brahman reflected in it, as one sun appears in many waters.",
+        "It parts from the Bhāmatī on method as well. The great sentences of the Upaniṣads do not need the mind to finish their work. Heard rightly, they give direct knowledge, and practice only clears what stands in the way."
+      ],
+      "practice": "Hearing the Upaniṣads is the chief act, strengthened by reflection and meditation. The school holds that hearing is enjoined.",
+      "dispute": "Critics object that pure consciousness cannot be the source of ignorance. Prakāśātman’s date is unsettled: two of the sources here put him in the tenth century, and another in the thirteenth.",
+      "answers": {
+        "real": {
+          "text": "Brahman alone. It is both the seat of ignorance and what ignorance hides, for nothing else is there to be either.",
+          "sources": [3, 1]
+        },
+        "self": {
+          "text": "Brahman, reflected in ignorance and the inner organ. The original and the reflection are not two things.",
+          "sources": [1, 0]
+        },
+        "world": {
+          "text": "An appearance on brahman, brought about by a single root ignorance with many modes. Lesser illusions, such as silver seen in shell, belong to its modes.",
+          "sources": [1, 3]
+        },
+        "divine": {
+          "text": "The Lord, in Padmapāda’s account, is the consciousness beyond ignorance: the original of which the individual is the reflection.",
+          "sources": [0]
+        },
+        "trouble": {
+          "text": "One ignorance, resting in pure consciousness and concealing it. Through it brahman appears as God, soul and world.",
+          "sources": [0, 1]
+        },
+        "freedom": {
+          "text": "Knowledge of brahman bare of every limiting condition, which removes ignorance.",
+          "sources": [1, 3]
+        },
+        "path": {
+          "text": "By the word. The great sentences give direct knowledge themselves. Hearing is the chief step, and it is enjoined; reflection and meditation support it. Ritual goes on helping until knowledge comes.",
+          "sources": [1]
+        },
+        "authority": {
+          "text": "The Upaniṣads and Śaṅkara, read through Padmapāda’s Pañcapādikā and Prakāśātman’s Vivaraṇa.",
+          "sources": [0, 2]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Padmapāda",
+          "when": "eighth century CE"
+        },
+        {
+          "name": "Prakāśātman",
+          "when": "usually tenth century CE"
+        },
+        {
+          "name": "Ānandānubhava",
+          "when": "later twelfth century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Pañcapādikā",
+          "when": "eighth century CE"
+        },
+        {
+          "name": "Pañcapādikāvivaraṇa",
+          "when": "usually tenth century CE"
+        },
+        {
+          "name": "Brahmasūtra",
+          "entry": "brahmasutra"
+        }
+      ],
+      "entries": ["advaita", "vedanta", "brahmasutra"],
+      "worlds": ["mandukya"],
+      "sources": [
+        {
+          "label": "Preceptors of Advaita (1968), “Padmapāda”",
+          "url": "https://www.wisdomlib.org/hinduism/book/preceptors-of-advaita/d/doc62855.html"
+        },
+        {
+          "label": "Preceptors of Advaita (1968), “Vāchaspatimiśra”",
+          "url": "https://www.wisdomlib.org/hinduism/book/preceptors-of-advaita/d/doc62867.html"
+        },
+        {
+          "label": "Preceptors of Advaita (1968), “Prakāśātman”",
+          "url": "https://www.wisdomlib.org/hinduism/book/preceptors-of-advaita/d/doc62871.html"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Advaita Vedānta”",
+          "url": "https://iep.utm.edu/adv-veda/"
+        },
+        {
+          "label": "Stephen Thompson, thesis on Anubhūtisvarūpācārya, Oxford (2025)",
+          "url": "https://ora.ox.ac.uk/objects/uuid:b4d640ca-de6b-4e20-b6c2-25c7c85dbce6/files/dt435gd812"
+        },
+        {
+          "label": "Wikipedia, “Vivarana”",
+          "url": "https://en.wikipedia.org/wiki/Vivarana"
+        }
+      ]
+    },
+    {
+      "id": "bhedabheda",
+      "name": "Bhedābheda Vedānta",
+      "native": "भेदाभेदवेदान्त",
+      "family": "darshana",
+      "when": "Older than Śaṅkara, who argues with Bhartṛprapañca. Bhāskara wrote in the eighth or ninth century, Vijñānabhikṣu in the sixteenth.",
+      "from": 600,
+      "until": 1600,
+      "where": "India. Vaiṣṇava communities in Rajasthan and Bengal carry related teachings today.",
+      "line": "The spark is fire, and the spark is not the fire. Keep both.",
+      "account": [
+        "Bhedābheda means difference and non-difference. The self is a part of brahman, distinct from it and yet not other than it. It is less a school than a family of views, without one founder or a chain of monasteries. The Brahmasūtra itself has often been read this way.",
+        "Bhāskara wrote his commentary to answer Śaṅkara, though he never names him. The world is no illusion: brahman truly becomes it. For him the difference between self and brahman is real but comes from limiting conditions, as a clear stone looks red beside a red flower. Yādavaprakāśa, Rāmānuja’s teacher, held that difference and non-difference both belong to brahman’s own nature.",
+        "Among the later Vaiṣṇava teachers, Nimbārka, Vallabha and the followers of Caitanya built on these ideas. They have pages of their own here."
+      ],
+      "practice": "Knowledge joined with one’s ritual duties, against those who would give the duties up. Vijñānabhikṣu puts yoga first.",
+      "dispute": "How far the Brahmasūtra teaches this view is argued among all the Vedāntins. Yādavaprakāśa’s books are lost, and he is known mainly from his critics.",
+      "answers": {
+        "real": {
+          "text": "Brahman, which is one and many at once: a whole that has parts.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A part of brahman, different from it and not different. For Bhāskara the difference lasts as long as the limiting conditions do. For others it belongs to the nature of things.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Real. Brahman, which is conscious, truly turns into it, being both its material and its maker.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "Yes. Several of these thinkers allow a real God with qualities, neither a stage to be left behind, as in Advaita, nor wholly apart from the soul. Vijñānabhikṣu took Viṣṇu as supreme.",
+          "sources": [0]
+        },
+        "trouble": {
+          "text": "For Bhāskara, brahman seen through limiting conditions is the individual self, subject to ignorance, suffering and bondage.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "In Bhāskara’s account, the limiting conditions fall away, and with them the self’s separateness from brahman.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "By knowledge and ritual action together. Bhāskara holds against Śaṅkara that knowledge alone does not free. Vijñānabhikṣu thinks yoga the most effective way.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "The Upaniṣads and the Brahmasūtra, which calls the self a “part” of brahman (2.3.43). Bhāskara defends the duties laid down in the ritual part of the Veda as well.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Bhartṛprapañca",
+          "when": "before the eighth century CE"
+        },
+        {
+          "name": "Bhāskara",
+          "when": "eighth or ninth century CE"
+        },
+        {
+          "name": "Yādavaprakāśa",
+          "when": "eleventh century CE"
+        },
+        {
+          "name": "Vijñānabhikṣu",
+          "when": "sixteenth century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Brahmasūtra",
+          "entry": "brahmasutra"
+        },
+        {
+          "name": "Bhāskara’s commentary on the Brahmasūtra",
+          "when": "eighth or ninth century CE"
+        }
+      ],
+      "entries": ["vedanta", "brahmasutra", "upanishads"],
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Bhedābheda Vedānta”",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        }
+      ]
+    },
+    {
+      "id": "grammarians",
+      "name": "The Grammarians",
+      "native": "व्याकरण",
+      "family": "darshana",
+      "when": "Pāṇini worked some centuries BCE and Patañjali about 150 BCE. Bhartṛhari, about 450 to 510 CE, made grammar a philosophy, and scholars in Benares revived it more than a thousand years later.",
+      "from": -400,
+      "where": "India; Benares in the early modern revival.",
+      "line": "Before the thing, the word; and in the word, the whole sentence at once.",
+      "account": [
+        "Grammar began as a limb of the Veda, kept so that the sacred words should stay correct. Pāṇini described the language of the Veda and of speech in terse rules, and Patañjali’s Mahābhāṣya argued them through.",
+        "Bhartṛhari asked what language is. His Vākyapadīya opens: brahman is without beginning or end, its essence is the word, and from it the world proceeds. All knowing is shot through with words. The unit of meaning is the whole sentence, which bursts on the hearer at once; the sounds one after another only bring it out. This is the sphoṭa, the bursting forth.",
+        "His philosophy then had few followers for a long time. Bhaṭṭoji Dīkṣita and Nāgeśa Bhaṭṭa, in Benares under Mughal rule and after, took it up again."
+      ],
+      "practice": "Learning and using correct speech, which is held to bring merit as well as understanding.",
+      "dispute": "The Chinese pilgrim Yijing took Bhartṛhari for a Buddhist; he writes as a follower of the Veda. Bronkhorst shows that sphoṭa changed its sense over time: for Bhaṭṭoji the question was only what carries meaning, not what finally exists.",
+      "answers": {
+        "real": {
+          "text": "Brahman without beginning or end, whose very essence is the word. It is one, and appears as many.",
+          "sources": [1, 0]
+        },
+        "self": {
+          "text": "One whose awareness is never without words. To refine the word is to attain the supreme self.",
+          "sources": [0, 7]
+        },
+        "world": {
+          "text": "It proceeds from the word-brahman, which appears as objects. Time, the power that governs its other powers, spreads what is one into a sequence of changes.",
+          "sources": [1, 2]
+        },
+        "divine": {
+          "text": "The highest is the word itself, brahman, rather than a person. The answer is set out in those terms, with no separate proof of a creator.",
+          "sources": [1, 0]
+        },
+        "trouble": {
+          "text": "Impure speech, and the habit of cutting what is whole into pieces. Diversity is taken for the truth, when the reality is one.",
+          "sources": [5, 1, 0]
+        },
+        "freedom": {
+          "text": "To reach the immortal brahman, by knowing how the word works.",
+          "sources": [7]
+        },
+        "path": {
+          "text": "By grammar. Bhartṛhari calls it the door to liberation, the cure for the stains of speech, and the best austerity, the one nearest to brahman.",
+          "sources": [5, 4]
+        },
+        "authority": {
+          "text": "The Veda, which is brahman’s likeness and the means of reaching it, and the tradition of the learned. Reasoning by itself is unsafe: what clever people infer, cleverer ones explain otherwise.",
+          "sources": [3, 6]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Pāṇini",
+          "when": "some centuries BCE",
+          "entry": "panini"
+        },
+        {
+          "name": "Kātyāyana",
+          "entry": "katyayana"
+        },
+        {
+          "name": "Patañjali",
+          "when": "about 150 BCE"
+        },
+        {
+          "name": "Bhartṛhari",
+          "when": "about 450–510 CE",
+          "entry": "bhartrihari"
+        },
+        {
+          "name": "Bhaṭṭoji Dīkṣita",
+          "when": "more than a thousand years after Bhartṛhari"
+        },
+        {
+          "name": "Nāgeśa Bhaṭṭa",
+          "when": "after Bhaṭṭoji"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Aṣṭādhyāyī",
+          "entry": "ashtadhyayi"
+        },
+        {
+          "name": "Mahābhāṣya",
+          "when": "about 150 BCE",
+          "entry": "mahabhashya"
+        },
+        {
+          "name": "Vākyapadīya",
+          "when": "about 450–510 CE",
+          "entry": "vakyapadiya"
+        }
+      ],
+      "entries": [
+        "panini",
+        "ashtadhyayi",
+        "shivasutras",
+        "katyayana",
+        "mahabhashya",
+        "bhartrihari",
+        "vakyapadiya",
+        "sphota"
+      ],
+      "worlds": ["sound"],
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Bhartṛhari”",
+          "url": "https://iep.utm.edu/bhartrihari/"
+        },
+        {
+          "label": "Bhartṛhari, Vākyapadīya 1.1, tr. K. A. Subramania Iyer",
+          "url": "https://www.wisdomlib.org/hinduism/book/vakyapadiya-of-bhartrihari/d/doc1216454.html"
+        },
+        {
+          "label": "Bhartṛhari, Vākyapadīya 1.3, tr. K. A. Subramania Iyer",
+          "url": "https://www.wisdomlib.org/hinduism/book/vakyapadiya-of-bhartrihari/d/doc1216456.html"
+        },
+        {
+          "label": "Bhartṛhari, Vākyapadīya 1.5, tr. K. A. Subramania Iyer",
+          "url": "https://www.wisdomlib.org/hinduism/book/vakyapadiya-of-bhartrihari/d/doc1216458.html"
+        },
+        {
+          "label": "Bhartṛhari, Vākyapadīya 1.11, tr. K. A. Subramania Iyer",
+          "url": "https://www.wisdomlib.org/hinduism/book/vakyapadiya-of-bhartrihari/d/doc1216464.html"
+        },
+        {
+          "label": "Bhartṛhari, Vākyapadīya 1.14, tr. K. A. Subramania Iyer",
+          "url": "https://www.wisdomlib.org/hinduism/book/vakyapadiya-of-bhartrihari/d/doc1216467.html"
+        },
+        {
+          "label": "Bhartṛhari, Vākyapadīya 1.34, tr. K. A. Subramania Iyer",
+          "url": "https://www.wisdomlib.org/hinduism/book/vakyapadiya-of-bhartrihari/d/doc1216480.html"
+        },
+        {
+          "label": "Bhartṛhari, Vākyapadīya 1.131, tr. K. A. Subramania Iyer",
+          "url": "https://www.wisdomlib.org/hinduism/book/vakyapadiya-of-bhartrihari/d/doc1216573.html"
+        },
+        {
+          "label": "Johannes Bronkhorst, “Bhaṭṭoji Dīkṣita on Sphoṭa” (2005)",
+          "url": "https://serval.unil.ch/resource/serval:BIB_253FB84A1891.P001/REF"
+        }
+      ]
+    },
+    {
+      "id": "navya-nyaya",
+      "name": "Navya-Nyāya, the New Nyāya",
+      "native": "नव्यन्याय",
+      "family": "darshana",
+      "within": "nyaya",
+      "when": "Usually counted from Gaṅgeśa, in the first half of the fourteenth century, though the turn was gradual. It flourished for some four centuries and is still studied.",
+      "from": 1325,
+      "where": "Mithilā, then Navadvīpa in Bengal.",
+      "line": "Say it so exactly that no one can agree with you by mistake.",
+      "account": [
+        "Gaṅgeśa of Mithilā wrote one great book, the Tattvacintāmaṇi, “the wish-stone of truth”. Its four parts take up perception, inference, comparison and testimony. Within a short time it had displaced the old line of commentary on the Nyāyasūtra.",
+        "What is new is chiefly the exactness. The school made a technical language of properties, relations, locations and absences, in which a definition can be tested against every counter-example. In Bengal, Raghunātha Śiromaṇi, and after him Jagadīśa and Gadādhara, carried it to its height.",
+        "The language became hard enough that manuals for beginners were written in the seventeenth and eighteenth centuries, the Tarkasaṃgraha among them. Commentary on Gaṅgeśa’s account of pervasion is still part of a traditional education."
+      ],
+      "practice": "Defining, objecting and redefining, in writing and in debate.",
+      "dispute": "Where the new begins. Many credit Udayana, more than three centuries before Gaṅgeśa, and the Stanford Encyclopedia sees no single decisive break.",
+      "answers": {
+        "real": {
+          "text": "What Nyāya and Vaiśeṣika together list: substance, quality, motion, universal, individuator, inherence and absence. All are real apart from our awareness of them. Raghunātha later proposed changes, such as a special relation to explain number.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "A special kind of substance. Desires need something to rest in, and nothing else on the list will serve.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "An effect, built up from atoms joined in pairs and more, and therefore something made.",
+          "sources": [1, 0]
+        },
+        "divine": {
+          "text": "Yes. Earth and the like are effects, so they have a conscious maker. He has no body, and his knowledge is not produced.",
+          "sources": [0]
+        },
+        "trouble": {
+          "text": "Suffering, which has causes, so it can be brought to an end.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "The breaking up of the chain of causes that produces suffering, together with its source.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Gaṅgeśa ranks the yogic teachings on discovering the self above the commands to ritual. His own work is on the sources of knowledge, because action depends on knowing.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "Four sources: perception, inference, comparison and testimony, the last being the true statement of a trustworthy speaker. That the Veda has no author is held to be false.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Udayana, claimed as a forerunner",
+          "when": "later tenth century"
+        },
+        {
+          "name": "Gaṅgeśa",
+          "when": "first half of the fourteenth century",
+          "entry": "gangesha"
+        },
+        {
+          "name": "Raghunātha Śiromaṇi",
+          "when": "about 1477–1547"
+        },
+        {
+          "name": "Jagadīśa",
+          "when": "after Raghunātha"
+        },
+        {
+          "name": "Gadādhara",
+          "when": "after Raghunātha"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Tattvacintāmaṇi",
+          "when": "fourteenth century"
+        },
+        {
+          "name": "Dīdhiti, on the Tattvacintāmaṇi",
+          "when": "about 1500"
+        },
+        {
+          "name": "Tarkasaṃgraha",
+          "when": "seventeenth century"
+        }
+      ],
+      "entries": ["navya-nyaya", "gangesha", "nyaya", "pramana"],
+      "worlds": ["reason"],
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Gaṅgeśa”",
+          "url": "https://plato.stanford.edu/entries/gangesa/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Analytic Philosophy in Early Modern India”",
+          "url": "https://plato.stanford.edu/entries/early-modern-india/"
+        },
+        {
+          "label": "Wikipedia, “Raghunatha Siromani”",
+          "url": "https://en.wikipedia.org/wiki/Raghunatha_Siromani"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Epistemology in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/epistemology-india/"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Nyāya”",
+          "url": "https://iep.utm.edu/nyaya/"
+        }
+      ]
+    }
+  ],
+  "ties": [
+    {
+      "from": "bhatta-mimamsa",
+      "to": "shrauta",
+      "type": "grew-from",
+      "note": "Its whole inquiry is into the commands of the Vedic rites: what they mean, and why they bind.",
+      "sources": [
+        {
+          "label": "Surendranath Dasgupta, A History of Indian Philosophy, vol. 1, Mīmāṃsā as philosophy and as ritualism",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-1/d/doc209843.html"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Kumārila”",
+          "url": "https://plato.stanford.edu/entries/kumaarila/"
+        }
+      ]
+    },
+    {
+      "from": "prabhakara-mimamsa",
+      "to": "shrauta",
+      "type": "grew-from",
+      "note": "It explains the same rites, and makes the command itself the heart of the Veda.",
+      "sources": [
+        {
+          "label": "Surendranath Dasgupta, A History of Indian Philosophy, vol. 1, Mīmāṃsā as philosophy and as ritualism",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-1/d/doc209843.html"
+        },
+        {
+          "label": "A. Berriedale Keith, The Karma-Mīmāṃsā, on injunction and apūrva",
+          "url": "https://jainqq.org/pagetext/Karma_Mimansa/011104/83"
+        },
+        {
+          "label": "Elisa Freschi, “Why do people respond to commands?” (2020)",
+          "url": "https://indianphilosophyblog.org/2020/08/29/why-do-people-respond-to-commands/"
+        }
+      ]
+    },
+    {
+      "from": "bhatta-mimamsa",
+      "to": "prabhakara-mimamsa",
+      "type": "argues-with",
+      "note": "Do words give their meanings singly and then join, as the Bhāṭṭas say, or only as already connected? The Prābhākaras hold the second.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Kumārila”",
+          "url": "https://plato.stanford.edu/entries/kumaarila/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “The Literal-Nonliteral Distinction in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/literal-nonliteral-india/"
+        }
+      ]
+    },
+    {
+      "from": "prabhakara-mimamsa",
+      "to": "bhatta-mimamsa",
+      "type": "argues-with",
+      "note": "Is absence known by a sixth means, or is seeing no pot just seeing the floor? And is error a false cognition, or only two true ones not told apart?",
+      "sources": [
+        {
+          "label": "Surendranath Dasgupta, A History of Indian Philosophy, vol. 1, Mīmāṃsā: the pramāṇa of non-perception",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-1/d/doc209841.html"
+        },
+        {
+          "label": "Trisha Paul, “Akhyātivāda: An Exegetical and Critical Study”",
+          "url": "https://ir.nbu.ac.in/bitstreams/97884bc5-8194-44fb-9255-956d923989ef/download"
+        }
+      ]
+    },
+    {
+      "from": "bhatta-mimamsa",
+      "to": "buddhist-logic",
+      "type": "argues-with",
+      "note": "Kumārila defends the lasting self, real universals and the Veda against Dignāga. Dharmakīrti’s thought was shaped partly in reply.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Kumārila”",
+          "url": "https://plato.stanford.edu/entries/kumaarila/"
+        }
+      ]
+    },
+    {
+      "from": "bhatta-mimamsa",
+      "to": "grammarians",
+      "type": "argues-with",
+      "note": "Kumārila rejects the sphoṭa: remembering the separate sounds is enough to explain how a word is understood.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Kumārila”",
+          "url": "https://plato.stanford.edu/entries/kumaarila/"
+        },
+        {
+          "label": "Johannes Bronkhorst, “Bhaṭṭoji Dīkṣita on Sphoṭa” (2005)",
+          "url": "https://serval.unil.ch/resource/serval:BIB_253FB84A1891.P001/REF"
+        }
+      ]
+    },
+    {
+      "from": "bhatta-mimamsa",
+      "to": "nyaya",
+      "type": "argues-with",
+      "note": "Did God make the Veda and the world? The Mīmāṃsakas say the Veda has no author and the world no maker.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Kumārila”",
+          "url": "https://plato.stanford.edu/entries/kumaarila/"
+        },
+        {
+          "label": "A. Berriedale Keith, The Karma-Mīmāṃsā, on God and creation",
+          "url": "https://jainqq.org/pagetext/Karma_Mimansa/011104/70"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Epistemology in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/epistemology-india/"
+        }
+      ]
+    },
+    {
+      "from": "bhatta-mimamsa",
+      "to": "lokayata",
+      "type": "argues-with",
+      "note": "The Materialists said that Brahmins had devised the Vedic order as a livelihood. Kumārila’s school defends it.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Kumārila”",
+          "url": "https://plato.stanford.edu/entries/kumaarila/"
+        }
+      ]
+    },
+    {
+      "from": "prabhakara-mimamsa",
+      "to": "nyaya",
+      "type": "argues-with",
+      "note": "Śālikanātha argues that no God with eternal knowledge could exist or move atoms by a wish. Scholars differ on whether his target was Nyāya, Vaiśeṣika or both.",
+      "sources": [
+        {
+          "label": "Alfred X. Ye, “On Śālikanātha’s Critique of Īśvara and the Notions of God” (2021)",
+          "url": "https://link.springer.com/content/pdf/10.1007/s10781-021-09469-y.pdf"
+        }
+      ]
+    },
+    {
+      "from": "yoga",
+      "to": "samkhya",
+      "type": "grew-from",
+      "note": "It takes over Sāṃkhya’s consciousness, nature and three strands, and adds the Lord and a discipline of practice.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Yoga Sūtras of Patañjali”",
+          "url": "https://iep.utm.edu/yoga/"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Sāṅkhya”",
+          "url": "https://iep.utm.edu/sankhya/"
+        }
+      ]
+    },
+    {
+      "from": "yoga",
+      "to": "samkhya",
+      "type": "argues-with",
+      "note": "Sāṃkhya holds that telling consciousness from nature is enough to free. Yoga holds that practice and absorption are needed.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Yoga Sūtras of Patañjali”",
+          "url": "https://iep.utm.edu/yoga/"
+        }
+      ]
+    },
+    {
+      "from": "samkhya",
+      "to": "shrauta",
+      "type": "argues-with",
+      "note": "The Kārikā finds the Vedic rites wanting: their rewards run out, and they involve killing.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Sāṅkhya”",
+          "url": "https://iep.utm.edu/sankhya/"
+        }
+      ]
+    },
+    {
+      "from": "samkhya",
+      "to": "bhedabheda",
+      "type": "argues-with",
+      "note": "What does the world come from? For Sāṃkhya from unconscious nature, for Bhedābheda from conscious brahman.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Bhedābheda Vedānta”",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Sāṅkhya”",
+          "url": "https://iep.utm.edu/sankhya/"
+        }
+      ]
+    },
+    {
+      "from": "nyaya",
+      "to": "vaisheshika",
+      "type": "shares",
+      "note": "Nyāya took over most of its list of what exists from Vaiśeṣika. The two differ on the sources of knowledge, four against two.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Nyāya”",
+          "url": "https://iep.utm.edu/nyaya/"
+        },
+        {
+          "label": "Wikipedia, “Vaisheshika”",
+          "url": "https://en.wikipedia.org/wiki/Vaisheshika"
+        }
+      ]
+    },
+    {
+      "from": "nyaya",
+      "to": "buddhist-logic",
+      "type": "argues-with",
+      "note": "Uddyotakara attacked Dignāga’s account of the good reason, and Dharmakīrti reformulated it in reply. Behind it stood the dispute over lasting things and lasting selves.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Logic in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/logic-india/"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Nyāya”",
+          "url": "https://iep.utm.edu/nyaya/"
+        }
+      ]
+    },
+    {
+      "from": "nyaya",
+      "to": "madhyamaka",
+      "type": "argues-with",
+      "note": "Nāgārjuna asks what establishes the sources of knowledge. If something else, there is no end to it; if themselves, why not everything? Nyāya defends them as real means to real objects.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Nāgārjuna”",
+          "url": "https://plato.stanford.edu/entries/nagarjuna/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Gaṅgeśa”",
+          "url": "https://plato.stanford.edu/entries/gangesa/"
+        }
+      ]
+    },
+    {
+      "from": "nyaya",
+      "to": "lokayata",
+      "type": "argues-with",
+      "note": "The Materialists say that inference rests on generalisations no one can have checked. Nyāya answers that no one could act, or even argue, without it.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Epistemology in Classical Indian Philosophy”",
+          "url": "https://plato.stanford.edu/entries/epistemology-india/"
+        }
+      ]
+    },
+    {
+      "from": "vaisheshika",
+      "to": "pashupata",
+      "type": "shares",
+      "note": "An old text says that the Vaiśeṣikas had their God from the Pāśupatas. Bronkhorst thinks Praśastapāda, or a predecessor, may have been one.",
+      "sources": [
+        {
+          "label": "Johannes Bronkhorst, “God’s arrival in the Vaiśeṣika system” (1996)",
+          "url": "https://serval.unil.ch/resource/serval:BIB_2B3B36A4DD3C.P001/REF"
+        }
+      ]
+    },
+    {
+      "from": "navya-nyaya",
+      "to": "nyaya",
+      "type": "grew-from",
+      "note": "It keeps the old school’s four sources and its realism, and rebuilds the arguments in a far more exact language.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Gaṅgeśa”",
+          "url": "https://plato.stanford.edu/entries/gangesa/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Analytic Philosophy in Early Modern India”",
+          "url": "https://plato.stanford.edu/entries/early-modern-india/"
+        }
+      ]
+    },
+    {
+      "from": "navya-nyaya",
+      "to": "vaisheshika",
+      "type": "grew-from",
+      "note": "It works with the combined list of seven kinds of thing that Udayana drew together from Vaiśeṣika and Nyāya.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Gaṅgeśa”",
+          "url": "https://plato.stanford.edu/entries/gangesa/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Analytic Philosophy in Early Modern India”",
+          "url": "https://plato.stanford.edu/entries/early-modern-india/"
+        }
+      ]
+    },
+    {
+      "from": "navya-nyaya",
+      "to": "prabhakara-mimamsa",
+      "type": "argues-with",
+      "note": "Does a cognition certify itself? Gaṅgeśa says no, since one can know something and still doubt it. His main opponent is Śālikanātha.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy, “Gaṅgeśa”",
+          "url": "https://plato.stanford.edu/entries/gangesa/"
+        }
+      ]
+    },
+    {
+      "from": "advaita",
+      "to": "samkhya",
+      "type": "argues-with",
+      "note": "Śaṅkara accepts its account of the self as pure, but not a nature that makes the world without brahman, nor the many selves.",
+      "sources": [
+        {
+          "label": "Śaṅkara on Brahmasūtra 2.1.3, tr. George Thibaut",
+          "url": "https://sacred-texts.com/book/vedanta-sutras/ii-1-3"
+        },
+        {
+          "label": "Brahmasūtra with Śaṅkara’s commentary, tr. George Thibaut, with introduction",
+          "url": "https://www.gutenberg.org/files/16295/16295-h/16295-h.htm"
+        }
+      ]
+    },
+    {
+      "from": "advaita",
+      "to": "yoga",
+      "type": "argues-with",
+      "note": "Śaṅkara accepts its discipline as a means, but denies that it brings the highest good apart from the Veda’s teaching that the self is one.",
+      "sources": [
+        {
+          "label": "Śaṅkara on Brahmasūtra 2.1.3, tr. George Thibaut",
+          "url": "https://sacred-texts.com/book/vedanta-sutras/ii-1-3"
+        }
+      ]
+    },
+    {
+      "from": "advaita",
+      "to": "vaisheshika",
+      "type": "argues-with",
+      "note": "Śaṅkara asks what first moves the atoms, since an unseen force without consciousness cannot start anything.",
+      "sources": [
+        {
+          "label": "Johannes Bronkhorst, “God’s arrival in the Vaiśeṣika system” (1996)",
+          "url": "https://serval.unil.ch/resource/serval:BIB_2B3B36A4DD3C.P001/REF"
+        },
+        {
+          "label": "Brahmasūtra with Śaṅkara’s commentary, tr. George Thibaut, with introduction",
+          "url": "https://www.gutenberg.org/files/16295/16295-h/16295-h.htm"
+        }
+      ]
+    },
+    {
+      "from": "advaita",
+      "to": "bhatta-mimamsa",
+      "type": "argues-with",
+      "note": "Is the Veda finally a book of commands? Śaṅkara holds that its last word is knowledge of brahman, which no action can bring about and no command can enjoin.",
+      "sources": [
+        {
+          "label": "Neil Dalal, “Śaṅkara”, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/shankara/"
+        },
+        {
+          "label": "Brahmasūtra with Śaṅkara’s commentary, tr. George Thibaut, with introduction",
+          "url": "https://www.gutenberg.org/files/16295/16295-h/16295-h.htm"
+        }
+      ]
+    },
+    {
+      "from": "advaita",
+      "to": "bhedabheda",
+      "type": "argues-with",
+      "note": "Is the world brahman’s real change or only its appearance, and does knowledge free without works? Śaṅkara argues against Bhartṛprapañca, and Bhāskara against Śaṅkara.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Bhedābheda Vedānta”",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        }
+      ]
+    },
+    {
+      "from": "advaita",
+      "to": "yogacara",
+      "type": "argues-with",
+      "note": "Śaṅkara rejects the view that things are only awareness, and the account of awareness that goes with it.",
+      "sources": [
+        {
+          "label": "Neil Dalal, “Śaṅkara”, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/shankara/"
+        },
+        {
+          "label": "Brahmasūtra with Śaṅkara’s commentary, tr. George Thibaut, with introduction",
+          "url": "https://www.gutenberg.org/files/16295/16295-h/16295-h.htm"
+        }
+      ]
+    },
+    {
+      "from": "advaita",
+      "to": "madhyamaka",
+      "type": "reworks",
+      "note": "Gauḍapāda’s book uses the vocabulary of Madhyamaka and Yogācāra to teach that nothing is born. How deep the debt goes, and whether its fourth chapter is his, is disputed.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Gauḍapāda”",
+          "url": "https://iep.utm.edu/gau%E1%B8%8Dapad/"
+        }
+      ]
+    },
+    {
+      "from": "advaita",
+      "to": "sri-vaishnava",
+      "type": "argues-with",
+      "note": "Whose ignorance hides brahman? Rāmānuja answers that only a real individual can be ignorant, and that brahman truly has its qualities.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Rāmānuja”",
+          "url": "https://iep.utm.edu/ramanuja/"
+        }
+      ]
+    },
+    {
+      "from": "advaita",
+      "to": "madhva-sampradaya",
+      "type": "argues-with",
+      "note": "Madhva holds that God, souls and matter are different for ever, and that scripture cannot teach what perception contradicts.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Madhva”",
+          "url": "https://iep.utm.edu/madhva/"
+        }
+      ]
+    },
+    {
+      "from": "advaita",
+      "to": "dashanami",
+      "type": "shares",
+      "note": "The ten orders of renouncers hold Śaṅkara to be their founder. Historians know this from accounts written long after him.",
+      "sources": [
+        {
+          "label": "Neil Dalal, “Śaṅkara”, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/shankara/"
+        }
+      ]
+    },
+    {
+      "from": "bhamati",
+      "to": "vivarana",
+      "type": "argues-with",
+      "note": "Whose is ignorance, the individual’s or brahman’s? And what gives direct knowledge, the ripened mind or the words of the Upaniṣad?",
+      "sources": [
+        {
+          "label": "Preceptors of Advaita (1968), “Vāchaspatimiśra”",
+          "url": "https://www.wisdomlib.org/hinduism/book/preceptors-of-advaita/d/doc62867.html"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Advaita Vedānta”",
+          "url": "https://iep.utm.edu/adv-veda/"
+        }
+      ]
+    },
+    {
+      "from": "bhamati",
+      "to": "bhatta-mimamsa",
+      "type": "shares",
+      "note": "A recent study finds it leaning toward Mīmāṃsā. Maṇḍana Miśra, whom Vācaspati follows, is counted among Kumārila’s followers as well.",
+      "sources": [
+        {
+          "label": "Stephen Thompson, thesis on Anubhūtisvarūpācārya, Oxford (2025)",
+          "url": "https://ora.ox.ac.uk/objects/uuid:b4d640ca-de6b-4e20-b6c2-25c7c85dbce6/files/dt435gd812"
+        },
+        {
+          "label": "Preceptors of Advaita (1968), “Maṇḍanamiśra”",
+          "url": "https://www.wisdomlib.org/hinduism/book/preceptors-of-advaita/d/doc62865.html"
+        },
+        {
+          "label": "Surendranath Dasgupta, A History of Indian Philosophy, vol. 1, “The Mīmāṃsā Literature”",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-1/d/doc209831.html"
+        }
+      ]
+    },
+    {
+      "from": "bhedabheda",
+      "to": "shrauta",
+      "type": "shares",
+      "note": "Bhāskara defends the keeping of the Vedic rites beside knowledge, against those who would lay them down.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Bhedābheda Vedānta”",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        }
+      ]
+    },
+    {
+      "from": "bhedabheda",
+      "to": "sri-vaishnava",
+      "type": "shares",
+      "note": "Rāmānuja studied under Yādavaprakāśa, who taught Bhedābheda, and then went his own way.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Bhedābheda Vedānta”",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        }
+      ]
+    },
+    {
+      "from": "bhedabheda",
+      "to": "nimbarka-sampradaya",
+      "type": "shares",
+      "note": "Nimbārka holds that both difference and non-difference belong to brahman’s own nature.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Bhedābheda Vedānta”",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        }
+      ]
+    },
+    {
+      "from": "bhedabheda",
+      "to": "gaudiya",
+      "type": "shares",
+      "note": "Caitanya’s followers teach a difference and non-difference that thought cannot grasp.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Bhedābheda Vedānta”",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        }
+      ]
+    },
+    {
+      "from": "bhedabheda",
+      "to": "pushtimarga",
+      "type": "shares",
+      "note": "Vallabha’s teaching that the world is brahman, and real, draws on older Bhedābheda ideas.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Bhedābheda Vedānta”",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        }
+      ]
+    },
+    {
+      "from": "bhedabheda",
+      "to": "samkhya",
+      "type": "reworks",
+      "note": "Vijñānabhikṣu brought Sāṃkhya under Vedānta: nature and consciousness need God to join them, and the separateness of selves is only for a time.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Bhedābheda Vedānta”",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Sāṅkhya”",
+          "url": "https://iep.utm.edu/sankhya/"
+        }
+      ]
+    },
+    {
+      "from": "grammarians",
+      "to": "shrauta",
+      "type": "grew-from",
+      "note": "Grammar is counted the first of the Veda’s limbs, the sciences that serve its right use.",
+      "sources": [
+        {
+          "label": "Bhartṛhari, Vākyapadīya 1.11, tr. K. A. Subramania Iyer",
+          "url": "https://www.wisdomlib.org/hinduism/book/vakyapadiya-of-bhartrihari/d/doc1216464.html"
+        }
+      ]
+    },
+    {
+      "from": "grammarians",
+      "to": "pratyabhijna",
+      "type": "argues-with",
+      "note": "Somānanda denies that the final reality could be a thing of language. His successors Utpaladeva and Abhinavagupta took up the grammarians’ supreme speech.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Kashmiri Shaiva Philosophy”",
+          "url": "https://iep.utm.edu/kashmiri/"
+        }
+      ]
+    },
+    {
+      "from": "grammarians",
+      "to": "nyaya",
+      "type": "argues-with",
+      "note": "Can anything be perceived before it is named? Bhartṛhari says that all awareness is already worded; the Logicians ground words in things.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy, “Bhartṛhari”",
+          "url": "https://iep.utm.edu/bhartrihari/"
+        }
+      ]
+    },
+    {
+      "from": "nyaya",
+      "to": "advaita",
+      "type": "argues-with",
+      "note": "Śrīharṣa, often but not always read as an Advaitin, argued in the twelfth century that Nyāya’s definitions of knowledge and cause fail by its own standards.",
+      "sources": [
+        {
+          "label": "Nilanjan Das, “Śrīharṣa”, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/sriharsa"
+        }
+      ]
+    },
+    {
+      "from": "shrauta",
+      "to": "early-buddhism",
+      "type": "argues-with",
+      "note": "In the Kūṭadanta Sutta the Buddha tells a Brahmin about to kill hundreds of animals of a sacrifice made with ghee, oil, milk and honey, and of better ones still.",
+      "sources": [
+        {
+          "label": "Kūṭadanta Sutta (Dīgha Nikāya 5), tr. T. W. Rhys Davids",
+          "url": "https://bps.lk/olib/wh/wh120_Rhys-Davids_Kutadanta-Sutta--On-True-Sacrifice.html"
+        }
+      ]
+    }
+  ]
+}
