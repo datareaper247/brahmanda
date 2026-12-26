@@ -21,6 +21,21 @@ If a statement could go in two groups, it goes in the weaker one.
 - A relation says that two things are tied and how. It doesn't claim one caused the other unless its
   note does.
 
+## The Ṛgveda reader
+
+`tools/import-rigveda.py` builds `public/rigveda` from these:
+
+| What                     | From                                                                                | Terms         |
+| ------------------------ | ----------------------------------------------------------------------------------- | ------------- |
+| Devanagari, unaccented   | [Sanskrit Wikisource](https://sa.wikisource.org/wiki/ऋग्वेदः)                         | CC BY-SA 4.0  |
+| Accented transliteration | A. Lubotsky's pāda text in the [Zurich corpus](https://zenodo.org/records/21527084) | CC BY 4.0     |
+| Deity of each hymn       | [VedaWeb](https://zenodo.org/records/4601264)                                       | CC BY 4.0     |
+| English, Griffith 1896   | [Wikisource](https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda)               | Public domain |
+
+The verse counts match in all 1,028 hymns. The Devanagari was compared with the transliteration verse by
+verse by script. Neither has been proofread against print. Griffith left 13 verses out of the running
+English, and translates the half-verses of hymns 1.65 to 1.70 in pairs.
+
 ## Things to keep in mind
 
 - **Translations.** Most passages were read in published English translations beside a Sanskrit

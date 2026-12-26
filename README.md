@@ -53,6 +53,8 @@ A guided journey goes through all of them in 31 stops.
 
 ## Also here
 
+- **The Ṛgveda.** All [1,028 hymns](https://datareaper247.github.io/brahmanda/rigveda/) in Sanskrit, with
+  accented transliteration and Griffith's translation, by book, deity and metre.
 - **Sayings.** Twenty-four things often claimed about these books, checked against the books.
 - **Library.** Other people's editions, dictionaries, archives and tools, with their licences. If you
   want whole texts, start there.
@@ -98,4 +100,5 @@ sorted and where the weak spots are. Corrections are very welcome, especially wi
 ## Licence
 
 Code is [MIT](LICENSE). The writing and images are [CC BY-SA 4.0](LICENSE-CONTENT). Linked
-translations and e-texts keep their own terms and aren't reproduced here.
+translations and e-texts keep their own terms and aren't reproduced here. The Ṛgveda reader's text in
+`public/rigveda` is the exception; [docs/sources.md](docs/sources.md) lists where it comes from and on what terms.

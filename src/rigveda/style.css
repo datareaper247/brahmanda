@@ -1,0 +1,133 @@
+:root {
+  color-scheme: dark;
+  --dim: #b9b1a8;
+  --gold: #f2b632;
+  --line: rgb(241 233 218 / 0.18);
+  --serif: 'Tiro Devanagari Sanskrit', Georgia, serif;
+}
+
+body {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 4rem;
+  background: #0b0a10;
+  color: #f1e9da;
+  font:
+    400 1.0625rem/1.55 'Mukta',
+    system-ui,
+    sans-serif;
+}
+
+a {
+  color: var(--gold);
+}
+
+header,
+nav,
+.layers,
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+}
+
+nav {
+  justify-content: space-between;
+}
+
+h1 {
+  font: 400 2.4rem/1.15 var(--serif);
+  margin: 1.5rem 0 0.25rem;
+}
+
+.native,
+.sa {
+  font: 400 1.35rem/1.7 var(--serif);
+  white-space: pre-line;
+}
+
+.iast {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--dim);
+  white-space: pre-line;
+}
+
+.dim,
+footer {
+  color: var(--dim);
+}
+
+footer {
+  margin-top: 3rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+}
+
+select,
+input[type='search'] {
+  flex: 1 1 10rem;
+  min-width: 0;
+  padding: 0.45rem 0.6rem;
+  background: #16141d;
+  color: inherit;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+}
+
+.hymns,
+.verses {
+  list-style: none;
+  padding: 0;
+}
+
+.hymns a {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr auto;
+  column-gap: 0.75rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--line);
+  color: inherit;
+  text-decoration: none;
+}
+
+.hymns a:hover b {
+  text-decoration: underline;
+}
+
+.hymns b {
+  color: var(--gold);
+  grid-row: span 2;
+}
+
+.hymns i {
+  grid-column: 2 / 4;
+  grid-row: 2;
+  color: var(--dim);
+}
+
+.hymns small {
+  color: var(--dim);
+}
+
+.verses {
+  counter-reset: verse;
+}
+
+.verses li {
+  counter-increment: verse;
+  border-top: 1px solid var(--line);
+  padding: 0.5rem 0;
+}
+
+.verses li::before {
+  content: counter(verse);
+  color: var(--gold);
+}
+
+.no-sa .sa,
+.no-iast .iast,
+.no-en .en {
+  display: none;
+}
