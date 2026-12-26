@@ -1,5 +1,6 @@
 import { expect, it } from 'vitest';
-import { fold, search } from './search';
+import type { Tradition } from '../traditions/types';
+import { findable, fold, search } from './search';
 import type { Entry } from './types';
 
 const make = (id: string, name: string, native: string, gloss = ''): Entry => ({
@@ -33,4 +34,20 @@ it('finds by script and by meaning, and ranks names first', () => {
   expect(search(list, 'order xyzzy')).toEqual([]);
   expect(search(list, 'xyzzy order')).toEqual([]);
   expect(search(list, '  ')).toEqual([]);
+});
+
+it('ranks traditions among entries, and finds them by teacher', () => {
+  const trika = findable({
+    id: 'trika',
+    name: 'Trika',
+    where: 'Kashmir',
+    when: '',
+    line: '',
+    account: [],
+    teachers: [{ name: 'Abhinavagupta' }],
+    texts: [],
+  } as unknown as Tradition);
+  const all = [...list, trika];
+  expect(search(all, 'trika')[0]).toBe(trika);
+  expect(search(all, 'abhinavagupta')).toEqual([trika]);
 });

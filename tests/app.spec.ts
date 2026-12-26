@@ -3,6 +3,9 @@ import type { Page } from '@playwright/test';
 import { entries, entry, sayings, threads, works } from '../src/atlas';
 import { steps } from '../src/circle/steps';
 import { stops } from '../src/journey/stops';
+import { starters } from '../src/pages/compare';
+import { ties, tradition, traditions } from '../src/traditions';
+import { questions } from '../src/traditions/types';
 import { worlds } from '../src/worlds';
 
 function collectErrors(page: Page) {
@@ -100,10 +103,22 @@ test('nothing scrolls sideways', async ({ page }) => {
     '#/sayings',
     '#/library',
     '#/circle/13',
+    '#/traditions',
+    '#/tradition/advaita',
+    '#/compare',
+    '#/compare/advaita+madhyamaka+digambara+trika',
+    '#/compare?q=self&family=all',
   ]) {
     await page.goto(`./${hash}`);
-    const spill = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
-    expect(spill).toBeLessThanOrEqual(0);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    const spill = await page.evaluate(() => {
+      const panel = document.querySelector('.panel')!;
+      return Math.max(
+        document.documentElement.scrollWidth - innerWidth,
+        panel.scrollWidth - panel.clientWidth,
+      );
+    });
+    expect(spill, hash).toBeLessThanOrEqual(0);
   }
 });
 
@@ -198,6 +213,118 @@ test('sayings and the library list everything', async ({ page }) => {
   await expect(page.locator('.shelves li')).toHaveCount(works.length);
 });
 
+test('the traditions are filtered, and the address keeps the filter', async ({ page }) => {
+  const errors = collectErrors(page);
+  await page.goto('./');
+  await page.getByRole('link', { name: 'The traditions', exact: true }).click();
+  const status = page.locator('.count');
+  await expect(status).toHaveText(`${traditions.length} traditions`);
+  await expect(page.locator('.rows li')).toHaveCount(traditions.length);
+
+  await page.getByLabel('Family').selectOption('jaina');
+  await page.getByRole('radio', { name: 'Past' }).check();
+  const past = traditions.filter(
+    (t) => (t.family === 'jaina' || t.also?.includes('jaina')) && t.until !== undefined,
+  );
+  await expect(page.locator('.rows li')).toHaveCount(past.length);
+  await expect(page).toHaveURL(/family=jaina&now=past/);
+  await page.reload();
+  await expect(page.locator('.rows li')).toHaveCount(past.length);
+
+  await page.goto('./#/traditions');
+  await page.getByLabel('Filter the traditions').fill('zzzz');
+  await expect(page.getByText('None match all of that')).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test('a tradition answers the eight questions, with sources', async ({ page }) => {
+  const errors = collectErrors(page);
+  const t = tradition('advaita')!;
+  await page.goto(`./#/tradition/${t.id}`);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(t.name);
+  for (const question of Object.values(questions))
+    await expect(page.getByRole('heading', { name: question })).toBeVisible();
+  await expect(page.locator('.eight .cites a').first()).toHaveAttribute('href', /^https:/);
+  await expect(page.locator('.refs li')).toHaveCount(t.sources.length);
+
+  const tie = ties.find((x) => x.from === t.id || x.to === t.id)!;
+  const other = tradition(tie.from === t.id ? tie.to : tie.from)!;
+  await page.locator('.ties').getByRole('link', { name: other.name, exact: true }).first().click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(other.name);
+  await expect(page.getByRole('heading', { level: 1 })).toBeFocused();
+  expect(errors).toEqual([]);
+});
+
+test('two traditions are chosen, swapped and removed', async ({ page }) => {
+  const errors = collectErrors(page);
+  await page.goto('./#/tradition/advaita');
+  await page.getByRole('link', { name: 'Compare with…' }).click();
+  await page.getByRole('button', { name: 'Choose another' }).click();
+  await page.getByLabel('Filter by name').fill('madhyamaka');
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/compare\/advaita\+madhyamaka$/);
+  await expect(page.locator('.side .answer, .side .silent').first()).toBeVisible();
+  // Each answer is under its question and its tradition's name.
+  const real = page.locator('.side section').filter({ hasText: questions.real }).first();
+  await expect(real.getByRole('heading', { level: 3 })).toHaveCount(2);
+
+  await page.getByLabel('Question').selectOption('self');
+  await expect(page.locator('.side section')).toHaveCount(1);
+  await expect(page.getByLabel('Question')).toBeFocused();
+  await expect(page).toHaveURL(/q=self/);
+
+  const name = tradition('advaita')!.name;
+  await page.getByRole('button', { name: `Swap ${name} for another` }).click();
+  await page.getByLabel('Filter by name').fill('nyaya');
+  await page.keyboard.press('ArrowDown');
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/compare\/nyaya\+madhyamaka\?q=self/);
+  await page.getByRole('button', { name: `Remove ${tradition('nyaya')!.name}` }).click();
+  await expect(page.locator('.heads li')).toHaveCount(1);
+  await page.goBack();
+  await expect(page.locator('.heads li')).toHaveCount(2);
+  expect(errors).toEqual([]);
+});
+
+test('one question can be put to a family or to everyone', async ({ page }) => {
+  await page.goto('./#/compare?q=self&family=shaiva');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(questions.self);
+  const shaiva = traditions.filter((t) => t.family === 'shaiva' || t.also?.includes('shaiva'));
+  await expect(page.locator('.cards li')).toHaveCount(shaiva.filter((t) => t.answers.self).length);
+  await page.getByLabel('Asked of').selectOption('all');
+  await expect(page.locator('.cards li')).toHaveCount(
+    traditions.filter((t) => t.answers.self).length,
+  );
+});
+
+test('every suggested comparison opens whole', async ({ page }) => {
+  for (const { ids, title } of starters) {
+    await page.goto('./#/compare');
+    await page.getByRole('link', { name: title }).click();
+    await expect(page.locator('.heads li')).toHaveCount(ids.length);
+  }
+});
+
+test('odd comparisons in the address are cleaned up', async ({ page }) => {
+  await page.goto('./#/compare/advaita+nobody+advaita?q=nonsense');
+  await expect(page.locator('.heads li')).toHaveCount(1);
+  await page.goto('./#/compare/nobody');
+  await expect(page.getByRole('heading', { name: 'Good places to begin' })).toBeVisible();
+  await page.goto('./#/tradition/nobody');
+  await expect(page).toHaveURL(/#\/traditions$/);
+});
+
+test('an entry names its traditions, and search finds them', async ({ page }) => {
+  const t = traditions.find((x) => x.entries.length)!;
+  await page.goto(`./#/e/${t.entries[0]}`);
+  await expect(page.getByRole('heading', { name: 'Traditions it belongs to' })).toBeVisible();
+  await page.keyboard.press('/');
+  await page.getByRole('searchbox').fill('ajivika');
+  const found = page.getByRole('dialog').getByRole('link', { name: 'Tradition' });
+  await found.first().click();
+  await expect(page).toHaveURL(/#\/tradition\//);
+});
+
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
   test('entries can be read as plain pages', async ({ page }) => {
@@ -205,6 +332,15 @@ test.describe('without JavaScript', () => {
     await expect(page.locator('li')).toHaveCount(entries.length);
     await page.getByRole('link', { name: entry('zero')!.name, exact: true }).click();
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(entry('zero')!.name);
+  });
+  test('traditions can be read as plain pages', async ({ page }) => {
+    await page.goto('./read/index.html');
+    await page.getByRole('link', { name: 'All traditions' }).click();
+    await expect(page.locator('li')).toHaveCount(traditions.length);
+    const { name } = tradition('advaita')!;
+    await page.getByRole('link', { name, exact: true }).click();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(name);
+    await expect(page.getByRole('heading', { level: 3 })).toHaveCount(8);
   });
 });
 

@@ -1,0 +1,2375 @@
+{
+  "traditions": [
+    {
+      "id": "pancharatra",
+      "name": "Pāñcarātra",
+      "native": "पाञ्चरात्र",
+      "family": "vaishnava",
+      "when": "The name occurs in the Śatapatha Brāhmaṇa for a five-day sacrifice; a theology appears in the Nārāyaṇīya of the Mahābhārata. The great ritual manuals are not older than the sixth century CE.",
+      "from": 300,
+      "where": "Probably first the north or north-west; then above all the temples of the south",
+      "line": "The One goes forth in four and stays whole; it comes down as far as an image that hands can bathe.",
+      "account": [
+        "Before he makes a world, Nārāyaṇa unfolds himself. From Vāsudeva comes Saṃkarṣaṇa, from him Pradyumna, from him Aniruddha. These are the vyūhas, and six qualities (knowledge, lordship, power, strength, virility, splendour) are shared out among the last three in pairs. Only below them does the mixed creation begin, and below that the world of matter, action and time.",
+        "The same God goes on descending: into avatāras, and at last into a consecrated image. That is why these books, for all their high theology, are mostly about how to lay out a temple, install its image and serve it. Tradition counts 108 Saṃhitās. Three, the Pauṣkara, Jayākhya and Sāttvata, are called its gems.",
+        "Its people said that theirs was part of the Veda and that its Nārāyaṇa was the God of the Upaniṣads. Many Smārta brahmans would not have it. Through the teachers of the Śrī Vaiṣṇavas its rites became the rule in many southern temples."
+      ],
+      "practice": "Initiation comes from a teacher in five rites: the discus and conch branded on the shoulders, the forehead mark, a new name, a mantra, and worship. The initiate serves the Lord both in an image and within the heart.",
+      "dispute": "What “five nights” first meant is unsettled: a sacrifice, a rule of life for wandering ascetics, or something else. Van Buitenen thought it had no single origin. Whether it stands within the Veda was argued for centuries.",
+      "answers": {
+        "real": {
+          "text": "Nārāyaṇa, also called Viṣṇu and Vāsudeva, the highest Brahman. His power, Lakṣmī, is distinct from him and never apart from him, as sunlight is from the sun.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "A soul is a part of Lakṣmī. It remains itself for ever: neither devotion nor the sleep between two creations dissolves it into the Lord.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "An outflow of God in three stages, pure, mixed and impure. From Vāsudeva come Saṃkarṣaṇa, Pradyumna and Aniruddha in turn; in the Mahābhārata’s account Brahmā comes from Aniruddha and makes the universe.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "One God who takes many forms without being divided: the four vyūhas, the avatāras, and the consecrated image, which is itself a descent of his.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Union with the Lord in devotion, without the loss of oneself in him.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Single-minded devotion, purity and non-injury, under a teacher and after initiation. It is open to all four varṇas. Knowledge of the truth saves, and that knowledge is the Lord’s own grace.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "The Saṃhitās, taught as revelation and held to belong to the Veda. Its critics called them tantra, and its own writers used that word too.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Nārada, who hears it from Nārāyaṇa in the Mahābhārata’s telling"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Nārāyaṇīya section of the Mahābhārata",
+          "entry": "mahabharata"
+        },
+        {
+          "name": "Pauṣkara, Jayākhya and Sāttvata Saṃhitās"
+        },
+        {
+          "name": "Ahirbudhnya Saṃhitā"
+        }
+      ],
+      "entries": [
+        "narayana",
+        "vishnu",
+        "mahabharata",
+        "shatapatha-brahmana",
+        "purusha-sukta",
+        "vastushastra",
+        "pralaya"
+      ],
+      "worlds": ["ocean", "temple"],
+      "sources": [
+        {
+          "label": "G. R. Welbon, “Vaiṣṇavism: Pāñcarātras”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/vaisnavism-pancaratras"
+        },
+        {
+          "label": "S. Dasgupta, A History of Indian Philosophy vol. 3, ch. XVI: Antiquity of the Pañcarātra",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-3/d/doc209937.html"
+        }
+      ]
+    },
+    {
+      "id": "vaikhanasa",
+      "name": "Vaikhānasa",
+      "native": "वैखानस",
+      "family": "vaishnava",
+      "when": "A forest rule of this name is mentioned in the Laws of Manu; the surviving sūtras are not older than the fourth century CE. Inscriptions show them as temple priests from perhaps the eighth.",
+      "from": 350,
+      "where": "Temples of Tamil Nadu, Andhra Pradesh and Karnataka, Tirupati among them",
+      "line": "The fire did not go out. It was given a face, a bath and a meal.",
+      "account": [
+        "The Vaikhānasas are a small community of brahman families, some three or four thousand, who serve as chief priests in a great many of the Viṣṇu temples of the south. They claim to be a surviving school of the Black Yajurveda, with their own Kalpasūtra from the sage Vikhanas. He taught it to four pupils, Atri, Bhṛgu, Kāśyapa and Marīci, whose names stand on their ritual books.",
+        "Their worship keeps the memory of the Vedic fires. A temple has five images of Viṣṇu, as the sacrificer has five hearths: one fixed and immovable, and others for daily service, festivals, bathing and offerings. The fixed image stands for Viṣṇu without parts. The one the priest serves each day is Viṣṇu with form, and their books prefer it.",
+        "They do not take the initiation that other Vaiṣṇavas take. A rite performed during the mother’s first pregnancy, they say, makes them Viṣṇu’s own from before birth."
+      ],
+      "practice": "They build, consecrate and serve images of Viṣṇu with many old Vedic elements, by a daily order that one handbook divides into ninety-two steps. Only a Vaikhānasa may officiate.",
+      "dispute": "How they are related historically to the Pāñcarātra is unclear. At Śrīraṅgam, by the Śrī Vaiṣṇava account, Rāmānuja put Pāñcarātra worship in place of theirs. Some Vaikhānasas today think that honours paid to Śrī Vaiṣṇava saints intrude on the worship of Viṣṇu.",
+      "answers": {
+        "real": {
+          "text": "Viṣṇu, who in himself is without parts and without figure, unseen even by Brahmā, and who pervades all things.",
+          "sources": [2, 0]
+        },
+        "world": {
+          "text": "Śrī, his consort, is nature (prakṛti) and his power. Their books tell of the world’s making mainly to explain how people come to be caught in rebirth.",
+          "sources": [2, 0]
+        },
+        "divine": {
+          "text": "Viṣṇu, known in five aspects: Viṣṇu, Puruṣa, Satya, Acyuta and Aniruddha. The formless Lord becomes present in form when his devotee meditates and worships.",
+          "sources": [2, 1]
+        },
+        "freedom": {
+          "text": "Release into Viṣṇu’s heaven. What it is like depends on the kind of worship that led there.",
+          "sources": [0, 2]
+        },
+        "path": {
+          "text": "Four ways: repeating the mantra, offering in fire, worshipping an image, and meditation. The Marīci Saṃhitā says that worship of the image fulfils every aim.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "The Veda in the Taittirīya branch, the sūtras of Vikhanas, and the Saṃhitās of his four pupils. They insist on being called vaidika and not tāntrika.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Vikhanas, the sage they are named for"
+        },
+        {
+          "name": "Atri, Bhṛgu, Kāśyapa, Marīci"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Vaikhānasa Kalpasūtra"
+        },
+        {
+          "name": "Marīci Saṃhitā (Vimānārcanakalpa)"
+        }
+      ],
+      "entries": ["vishnu", "yajurveda", "kalpa-sutras", "yajna", "vastushastra", "manusmriti"],
+      "worlds": ["temple", "altar"],
+      "sources": [
+        {
+          "label": "G. R. Welbon, “Vaikhānasas”, Encyclopedia of Religion",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/vaikhanasas"
+        },
+        {
+          "label": "T. Goudriaan, study of Vaikhānasa daily worship, introduction",
+          "url": "https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/goudriaan/daily-worship/00_INTRODUCTION"
+        },
+        {
+          "label": "SriPedia: Vaikhanasa",
+          "url": "https://ibiblio.org/sripedia/kbhtml/Vaikhanasa.html"
+        }
+      ]
+    },
+    {
+      "id": "alvar-bhakti",
+      "name": "The Āḻvārs",
+      "native": "ஆழ்வார்கள்",
+      "lang": "ta",
+      "family": "vaishnava",
+      "when": "Sixth to tenth century CE by most scholars’ reckoning. Tradition places them thousands of years earlier.",
+      "from": 550,
+      "until": 950,
+      "where": "The Tamil country, with present-day Kerala and southern Andhra Pradesh",
+      "line": "He came to be sung, and stayed as the breath of the singer.",
+      "account": [
+        "Tradition counts twelve Āḻvārs, and between them they left some four thousand Tamil stanzas to Viṣṇu, whom they call Māl, the Dark One. Two were temple priests, two were chieftains, one was a landlord and one a bard. Āṇṭāḷ was a woman. Tiruppāṇ, of a caste kept outside, is said to have been carried into the shrine at Śrīraṅgam on a priest’s shoulders.",
+        "They sing to God in particular places, some ninety-five shrines by name, as well as in his great deeds and in the heart. The greatest of them, Nammāḻvār, took over the Tamil poetry of secret love. In many of his songs a girl is sick with longing, her mother speaks for her, and the absent lover is God. In others the union is so close that he cannot tell who is composing.",
+        "The songs are not a system. The system came later, when Nāthamuni gathered them and the Śrī Vaiṣṇavas set them beside the Sanskrit Veda. In the great temples Tamil is still chanted beside Sanskrit."
+      ],
+      "practice": "Singing to Viṣṇu in his temples, telling over his deeds and names, and longing for him. The songs are still chanted in southern Viṣṇu temples.",
+      "dispute": "Scholars warn against making them leaders of a revolt of the low: several were brahmans or chiefs, and their art is learned. Some songs attack Jains, Buddhists and Śaivas.",
+      "answers": {
+        "real": {
+          "text": "Viṣṇu, called Māl and Nārāyaṇa, beside whom nothing stands on its own. One poem lists men and women, good things and bad, and finds him standing there as all of them.",
+          "sources": [1, 3]
+        },
+        "self": {
+          "text": "The Lord’s servant, and the servant of his servants. In the love songs the self is a girl separated from her lover; at the end he enters, swallows the poet and is swallowed.",
+          "sources": [1, 3]
+        },
+        "divine": {
+          "text": "Viṣṇu with Lakṣmī: far away in heaven, near in his exploits, nearer in the temple image, and nearest inside the heart.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Separation from him. The songs of absence are its measure; Nammāḻvār’s Tiruviruttam has been read as the soul’s journey out of ignorance, sleep and sloth.",
+          "sources": [1, 2]
+        },
+        "freedom": {
+          "text": "To serve him without end. Nammāḻvār is reported to have preferred that service to release itself.",
+          "sources": [1]
+        },
+        "path": {
+          "text": "Love, and falling at his feet for shelter. It rests on his grace, which the songs sometimes ask for and sometimes find already given.",
+          "sources": [1]
+        },
+        "authority": {
+          "text": "The poets speak from what has seized them. Later Śrī Vaiṣṇavas hold that Nammāḻvār gave the Veda in Tamil.",
+          "sources": [3, 4]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Nammāḻvār (Caṭakōpaṉ)",
+          "when": "eighth to tenth century CE; dates differ"
+        },
+        {
+          "name": "Āṇṭāḷ",
+          "entry": "andal"
+        },
+        {
+          "name": "Periyāḻvār"
+        },
+        {
+          "name": "Tirumaṅkai"
+        },
+        {
+          "name": "Tiruppāṇ"
+        },
+        {
+          "name": "Kulacēkaraṉ"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Nālāyira Divya Prabandham (the Four Thousand)"
+        },
+        {
+          "name": "Tiruvāymoḻi of Nammāḻvār"
+        }
+      ],
+      "entries": [
+        "alvars",
+        "andal",
+        "bhakti",
+        "vishnu",
+        "narayana",
+        "sangam",
+        "tinai",
+        "bhagavata-purana"
+      ],
+      "sources": [
+        {
+          "label": "“Āḻvārs”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/alvars"
+        },
+        {
+          "label": "Wikipedia: Alvars",
+          "url": "https://en.wikipedia.org/wiki/Alvars"
+        },
+        {
+          "label": "Wikipedia: Nammalvar",
+          "url": "https://en.wikipedia.org/wiki/Nammalvar"
+        },
+        {
+          "label": "A. K. Ramanujan, Hymns for the Drowning (Nammāḻvār), excerpts",
+          "url": "https://cse.iitk.ac.in/users/amit/books/nammalvar-1981-hymns-for-drowning.html"
+        },
+        {
+          "label": "Tiruvāymoḻi, invocatory verses, tr. S. Satyamurthi Ayyangar",
+          "url": "https://www.wisdomlib.org/hinduism/book/tiruvaymoli-english/d/doc1206617.html"
+        }
+      ]
+    },
+    {
+      "id": "sri-vaishnava",
+      "name": "Śrī Vaiṣṇava",
+      "native": "श्रीवैष्णव",
+      "family": "vaishnava",
+      "also": ["darshana"],
+      "when": "From Nāthamuni, about 900 CE; Rāmānuja, eleventh to twelfth century, gave it its philosophy.",
+      "from": 900,
+      "where": "Tamil Nadu above all, with Śrīraṅgam, Kāñcī and Tirupati among its great places",
+      "line": "All that is, is his body. Ask her first; she has never refused anyone.",
+      "account": [
+        "The Śrī Vaiṣṇavas have two Vedas. One is in Sanskrit; the other is the Tamil song of the Āḻvārs, above all Nammāḻvār’s Tiruvāymoḻi. They call their teaching the twofold Vedānta. It began when Nāthamuni gathered the songs, and passed through Yāmuna to Rāmānuja, who answered Śaṅkara from the Upaniṣads.",
+        "Rāmānuja’s thought turns on a body and its self. Souls and matter are real and will not dissolve; they are to Brahman what a body is to the one who lives in it. So the world is one and many at once, and God can be loved by someone who is not he. This is viśiṣṭādvaita, the non-duality of the One who has distinctions.",
+        "That One is Viṣṇu, never without Śrī. She is approached first, because her affection is a mother’s and she can persuade the Lord to mercy."
+      ],
+      "practice": "Private worship at home, sight of the Lord in his temples (108 are counted), chanting in Tamil and Sanskrit, and service. Those who formally surrender do so through a teacher; most temple-goers have not.",
+      "dispute": "Scholars dispute whether Rāmānuja wrote the hymns of surrender that go under his name. On what surrender is, the community itself divided into Vaṭakalai and Teṉkalai. Leadership has been largely in brahman hands.",
+      "answers": {
+        "real": {
+          "text": "Brahman, who has all conscious beings and all matter for his body. Difference is real, and so is the unity of the One who bears it.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A knower, eternal and individual, a mode of Brahman’s body with Brahman as its inner self. It is never identical with him and lacks his power.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Real, and God’s body. To create is to unfold what was always his, so that souls receive the fruit of what they desired and did.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "Nārāyaṇa together with Śrī, without any fault and with countless good qualities. She pleads for the soul.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Action without beginning, which hides from the soul what it is and binds it to body after body.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Unbroken awareness of one’s own nature and of Brahman, who is joy; service and praise in the Lord’s own heaven.",
+          "sources": [0, 1]
+        },
+        "path": {
+          "text": "Doing one’s duty without wanting its fruit, and constant loving remembrance, which ripens into direct awareness of God. Surrender (prapatti) became central, and its place in Rāmānuja’s own writing is debated.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "The Veda, which reason cannot prove and need not, and the Tamil hymns, held equal in worth to the Upaniṣads; read through the line of teachers.",
+          "sources": [0, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Nāthamuni"
+        },
+        {
+          "name": "Yāmuna"
+        },
+        {
+          "name": "Rāmānuja",
+          "when": "traditionally 1017–1137; perhaps 1077–1157",
+          "entry": "ramanuja"
+        },
+        {
+          "name": "Piḷḷāṉ"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Śrībhāṣya"
+        },
+        {
+          "name": "Vedārthasaṅgraha"
+        },
+        {
+          "name": "Nālāyira Divya Prabandham"
+        },
+        {
+          "name": "Bhagavad Gītā",
+          "entry": "bhagavad-gita"
+        }
+      ],
+      "entries": [
+        "vishishtadvaita",
+        "ramanuja",
+        "vedanta",
+        "alvars",
+        "andal",
+        "brahmasutra",
+        "narayana",
+        "bhagavad-gita",
+        "brihadaranyaka-upanishad"
+      ],
+      "worlds": ["ocean", "temple"],
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Rāmānuja",
+          "url": "https://iep.utm.edu/ramanuja/"
+        },
+        {
+          "label": "“Śrī Vaiṣṇavas”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sri-vaisnavas"
+        }
+      ]
+    },
+    {
+      "id": "vadakalai",
+      "name": "Vaṭakalai",
+      "native": "வடகலை",
+      "lang": "ta",
+      "family": "vaishnava",
+      "also": ["darshana"],
+      "within": "sri-vaishnava",
+      "when": "Looks to Vedānta Deśika (thirteenth to fourteenth century); a separate body only some generations later.",
+      "from": 1300,
+      "where": "Tamil Nadu, with Kāñcīpuram as its old centre",
+      "line": "The young monkey is carried, but its own arms must hold.",
+      "account": [
+        "Two lines of teachers came down from Rāmānuja, one linked with Kāñcī and one with Śrīraṅgam. The northern, Vaṭakalai, follows Vedānta Deśika, who wrote more than a hundred works in Sanskrit, Tamil and the mixture of the two. His people say that he belonged to both Vedas, and that “northern” tells nothing about where they live.",
+        "The matter between the schools is small to state and hard to settle: when God saves a soul, has the soul done anything? Deśika says yes, one small thing. It surrenders. That does not earn grace, but it gives the Lord an occasion for it, so that his mercy is not mere whim.",
+        "The rest follows. Duties laid down by scripture still bind the one who has surrendered. Śrī is not a soul like us: with the Lord, she can save."
+      ],
+      "practice": "A definite act of surrender, followed by a life of scriptural duty as service. The forehead mark is a U-shaped curve with a central line for Śrī.",
+      "dispute": "The nicknames “monkey” and “cat” come from the other school. Scholars disagree about which side was the more liberal on caste. Mark, temple rights and endowments were fought over at least as hard as doctrine.",
+      "answers": {
+        "self": {
+          "text": "A self-luminous consciousness that belongs to God. It is dependent, yet able to turn to him, and it is asked to.",
+          "sources": [2, 0]
+        },
+        "divine": {
+          "text": "Viṣṇu with Śrī. She is infinite as he is, a mediator and also herself a means to release.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Sin, which offends the Lord and which he forgives when the soul surrenders. Neglecting commanded duties afterwards is still an offence.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Life with the Lord in Vaikuṇṭha. To rest alone in one’s own self (kaivalya) is a lower state, and it does not last.",
+          "sources": [0, 1]
+        },
+        "path": {
+          "text": "Two true means. Loving meditation is slow and hard. Surrender is easy and immediate, and open to everyone, but it must actually be done.",
+          "sources": [0, 2]
+        },
+        "authority": {
+          "text": "The Sanskrit Veda and the Tamil Prabandham together, as Vedānta Deśika read them, with the books of duty.",
+          "sources": [3, 2]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Vedānta Deśika",
+          "when": "c. 1268–1369"
+        },
+        {
+          "name": "Rāmānuja",
+          "entry": "ramanuja"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Nikṣeparakṣā (on surrender)"
+        },
+        {
+          "name": "Śatadūṣaṇī"
+        },
+        {
+          "name": "Tātparyacandrikā"
+        }
+      ],
+      "entries": ["vishishtadvaita", "ramanuja", "alvars", "bhagavad-gita", "narayana"],
+      "sources": [
+        {
+          "label": "Sri Deva Sthanam: Vadakalai–Tenkalai doctrinal differences",
+          "url": "https://sanskrit.org/vadakalaitenkalai-doctrinal-differences/"
+        },
+        {
+          "label": "Anbil Ramaswamy, Intra-Religious Distinctions §8 (Bhakti List, 1996)",
+          "url": "https://ramanuja.org/sv/bhakti/archives/apr96/0021.html"
+        },
+        {
+          "label": "Wikipedia: Vedanta Desika",
+          "url": "https://en.wikipedia.org/wiki/Vedanta_Desika"
+        },
+        {
+          "label": "Wikipedia: Sri Vaishnavism (Tenkalai and Vadakalai)",
+          "url": "https://en.wikipedia.org/wiki/Tenkalai"
+        }
+      ]
+    },
+    {
+      "id": "tenkalai",
+      "name": "Teṉkalai",
+      "native": "தென்கலை",
+      "lang": "ta",
+      "family": "vaishnava",
+      "also": ["darshana"],
+      "within": "sri-vaishnava",
+      "when": "Looks to Piḷḷai Lokācārya (thirteenth to early fourteenth century) and Maṇavāḷa Māmuṉi (fifteenth).",
+      "from": 1290,
+      "where": "Tamil Nadu, with Śrīraṅgam as its centre",
+      "line": "The kitten does nothing. The mother’s mouth is already closing on its neck.",
+      "account": [
+        "The southern line of Śrī Vaiṣṇavas takes its teaching from Piḷḷai Lokācārya, who wrote short, pointed sentences in a Tamil mixed with Sanskrit. He is remembered as a very old man leaving Śrīraṅgam with the image of the Lord when Malik Kafur’s army came.",
+        "Grace here has no cause. The soul belongs to God, and it would be presumptuous for it to say that it had contributed to being saved. Surrender is to stop resisting: to know what one is and accept what has been done. He goes so far as to say that the Lord delights in the soul’s faults, as a cow licks clean her newborn calf.",
+        "So the school puts the Tamil hymns first, and has written a great commentary upon them. If grace has no condition, birth cannot be one either."
+      ],
+      "practice": "Chanting and expounding the Tamil hymns, serving the image of the Lord. Their forehead mark has a stem below the curve, and a central line, usually red, for Śrī.",
+      "dispute": "The date of the split is put in the sixteenth century by some and the eighteenth by others. The school is often called the more open on caste; one scholar argues the reverse. The other side objects that mercy without any occasion would be arbitrary.",
+      "answers": {
+        "self": {
+          "text": "Wholly dependent on God, and too much his to adopt any means of its own. Lakṣmī, though she pleads for all, is also counted among the souls.",
+          "sources": [1]
+        },
+        "divine": {
+          "text": "Viṣṇu, who truly grieves when souls suffer and acts of himself to save his own. His image in the temple is a deep pool from which anyone may drink.",
+          "sources": [0, 2]
+        },
+        "trouble": {
+          "text": "Supposing that one’s own effort or good conduct earns salvation. Faults themselves do not keep the Lord away.",
+          "sources": [3, 0]
+        },
+        "freedom": {
+          "text": "Loving service to the Lord. Resting alone in one’s own self is lower; it too is eternal, but lies in the outermost part of Vaikuṇṭha.",
+          "sources": [2, 1]
+        },
+        "path": {
+          "text": "No path, properly speaking. The Lord’s causeless mercy is the only means, and what is called surrender is the soul’s knowledge and acceptance of it.",
+          "sources": [0, 4]
+        },
+        "authority": {
+          "text": "The Āḻvārs’ Tamil hymns above all, with their commentaries, and the Sanskrit Veda beside them; Piḷḷai Lokācārya and Maṇavāḷa Māmuṉi as teachers.",
+          "sources": [3, 5]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Piḷḷai Lokācārya",
+          "when": "thirteenth to early fourteenth century"
+        },
+        {
+          "name": "Maṇavāḷa Māmuṉi",
+          "when": "fifteenth century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Śrīvacana Bhūṣaṇa"
+        },
+        {
+          "name": "Tattvatraya"
+        },
+        {
+          "name": "Mumukṣuppaṭi"
+        }
+      ],
+      "entries": ["alvars", "andal", "vishishtadvaita", "ramanuja", "narayana"],
+      "sources": [
+        {
+          "label": "Sri Deva Sthanam: Vadakalai–Tenkalai doctrinal differences",
+          "url": "https://sanskrit.org/vadakalaitenkalai-doctrinal-differences/"
+        },
+        {
+          "label": "Anbil Ramaswamy, Intra-Religious Distinctions §8 (Bhakti List, 1996)",
+          "url": "https://ramanuja.org/sv/bhakti/archives/apr96/0021.html"
+        },
+        {
+          "label": "Wikipedia: Pillai Lokacharya",
+          "url": "https://en.wikipedia.org/wiki/Pillai_Lokacharya"
+        },
+        {
+          "label": "J. Bowker, Concise Oxford Dictionary of World Religions: Tenkalai",
+          "url": "https://encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/tenkalai"
+        },
+        {
+          "label": "“Śrī Vaiṣṇavas”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sri-vaisnavas"
+        },
+        {
+          "label": "Wikipedia: Sri Vaishnavism (Tenkalai and Vadakalai)",
+          "url": "https://en.wikipedia.org/wiki/Tenkalai"
+        }
+      ]
+    },
+    {
+      "id": "madhva-sampradaya",
+      "name": "Mādhva (Tattvavāda)",
+      "native": "तत्त्ववाद",
+      "family": "vaishnava",
+      "also": ["darshana"],
+      "when": "Thirteenth century CE, with Madhva (1238–1317).",
+      "from": 1260,
+      "where": "Coastal Karnataka, centred on Uḍupi",
+      "line": "You are not That. Be glad: there is someone to love.",
+      "account": [
+        "Madhva read the most famous sentence of the Upaniṣads, tat tvam asi, “you are that”, with one more letter: atat tvam asi, “you are not that”. Others call his school Dvaita, dualism. He called it tattvavāda, the account of things as they are.",
+        "Only Viṣṇu exists of himself. Everything else is real but leans on him. Five differences run through the whole: between God and souls, God and matter, souls and matter, one soul and another, one thing and another. If perception could not be trusted to show difference, he argued, it could not be trusted to read the Veda.",
+        "Souls differ too, each with its own nature, and these natures are not all bound for the same end. Some are fit for release, some will be reborn without end, and some belong to darkness for ever. This last teaching sets the school apart from most Hindu thought. Madhva also held that he himself was a descent of Vāyu, the wind."
+      ],
+      "practice": "Worship of Viṣṇu above all other gods, study under a teacher, and devotion grounded in knowledge of his qualities. The centre is Uḍupi.",
+      "dispute": "Its teaching that some souls are lost for ever, which departs from the usual idea that action alone decides a soul’s lot. The name “dualism” is also questioned, since Madhva’s own word was tattvavāda.",
+      "answers": {
+        "real": {
+          "text": "Two orders. Viṣṇu alone is independent. Souls and matter are dependent on him, and just as truly real.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "An individual knower, different from God and from every other soul, with a nature and capacity of its own. It stays different even in release.",
+          "sources": [0, 2]
+        },
+        "world": {
+          "text": "Real, not an appearance. It exists by Viṣṇu’s will and could not exist without it, and in it no two things are the same.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "Viṣṇu, complete in every excellence and beyond all others. The other gods are souls who serve him.",
+          "sources": [0, 2]
+        },
+        "trouble": {
+          "text": "Ignorance and attachment, which veil the soul’s own light and God’s greatness. This too is by God’s will: he binds and he frees.",
+          "sources": [1]
+        },
+        "freedom": {
+          "text": "The soul’s own bliss, in the presence of Viṣṇu, enjoyed in degrees according to what each soul is. Not every soul is capable of it.",
+          "sources": [1, 2]
+        },
+        "path": {
+          "text": "Right living, study, reflection, and love that flows without a break from knowledge of his qualities; then direct vision of him. Only his grace releases.",
+          "sources": [1, 2, 0]
+        },
+        "authority": {
+          "text": "Perception and inference, trustworthy in themselves, and the Veda, which alone teaches of God. A reading that contradicts plain experience must be mistaken.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Madhva",
+          "when": "1238–1317",
+          "entry": "madhva"
+        },
+        {
+          "name": "Jayatīrtha",
+          "when": "fourteenth century"
+        },
+        {
+          "name": "Vyāsatīrtha (Vyāsarāya)",
+          "when": "fifteenth to sixteenth century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Madhva’s commentary on the Brahmasūtra"
+        },
+        {
+          "name": "Anubhāṣya"
+        },
+        {
+          "name": "Mahābhāratatātparyanirṇaya"
+        }
+      ],
+      "entries": [
+        "madhva",
+        "dvaita",
+        "vedanta",
+        "brahmasutra",
+        "vishnu",
+        "chandogya-upanishad",
+        "bhagavata-purana",
+        "pramana"
+      ],
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Madhva",
+          "url": "https://iep.utm.edu/madhva/"
+        },
+        {
+          "label": "S. Dasgupta, A History of Indian Philosophy vol. 4: liberation in Madhva’s school",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-4/d/doc210032.html"
+        },
+        {
+          "label": "Wikipedia: Dvaita Vedanta",
+          "url": "https://en.wikipedia.org/wiki/Dvaita_Vedanta"
+        }
+      ]
+    },
+    {
+      "id": "haridasa",
+      "name": "Haridāsa (Dāsa Kūṭa)",
+      "native": "ಹರಿದಾಸ",
+      "lang": "kn",
+      "family": "vaishnava",
+      "within": "madhva-sampradaya",
+      "when": "Reaches back to Madhva’s disciples; takes shape with Śrīpādarāya in the fifteenth century.",
+      "from": 1320,
+      "where": "Karnataka, with an eye always on Pandharpur",
+      "line": "What does the ant gain by laying siege to the fire? Say his name, and sweep the floor.",
+      "account": [
+        "Madhva argued in Sanskrit. The Haridāsas, the servants of Hari, sang the same teaching in Kannada, for everyone. Śrīpādarāya had such songs sung at worship over the objections of scholars. His pupil Vyāsarāya, honoured at Vijayanagara, had two companies about him: the Vyāsa Kūṭa, who knew the books, and the Dāsa Kūṭa, who sang.",
+        "Purandaradāsa, a dealer in gold and jewels who gave up his wealth to sing, is called the father of Carnatic music, and beginners still learn by graded exercises credited to him. Each song ends with its singer’s signature, usually a name of Viṭṭhala, the Lord of Pandharpur.",
+        "Kanakadāsa came from a family of shepherds, or by other accounts of hunters. He asked what caste God has. In his tale of the ragi and the rice, Rāma locks up both grains to test them. The fine rice spoils and the coarse ragi keeps."
+      ],
+      "practice": "Singing in Kannada to Viṭṭhala, keeping the Name in mind through daily work, and meditating on the Lord within, of whom one is the reflection. Singing groups, mostly women, carry it on.",
+      "dispute": "Who began it is uncertain: the songs name Śrīpādarāya, an inscription points to Naraharitīrtha two centuries earlier. The movement was led mostly by brahmans, and Kanakadāsa’s place in it is remembered partly through his songs against birth.",
+      "answers": {
+        "real": {
+          "text": "Nārāyaṇa alone is independent. Lakṣmī and every soul depend on him.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A reflection of the Lord who dwells within, as an image depends on the one who looks into the mirror. To be his dāsa, his servant, is one’s true name.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "Hari, sung as Viṭṭhala and Kṛṣṇa. He is great beyond all, and yet lets himself be ruled by those who love him.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Thinking oneself independent. Two veils hang before us: one hides God, the other hides what we are.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Direct knowledge of the Lord, and release if he pleases to give it. Jagannāthadāsa says that his devotees do not hanker after it.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "The Name, which excludes nobody and sets no conditions; the surrender of “I”; and remembering him in the middle of ordinary work. Rites without this are for show.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "Madhva and the scriptures as he read them, given in the people’s own language by singers whose teachers stood in his line.",
+          "sources": [0, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Naraharitīrtha"
+        },
+        {
+          "name": "Śrīpādarāya"
+        },
+        {
+          "name": "Vyāsarāya"
+        },
+        {
+          "name": "Purandaradāsa",
+          "when": "c. 1480–1564"
+        },
+        {
+          "name": "Kanakadāsa",
+          "when": "sixteenth century"
+        },
+        {
+          "name": "Vijayadāsa"
+        },
+        {
+          "name": "Jagannāthadāsa"
+        },
+        {
+          "name": "Helavanakaṭṭe Giriyamma"
+        }
+      ],
+      "texts": [
+        {
+          "name": "The songs (dēvaranāma, ugābhōga, suḷādi)"
+        },
+        {
+          "name": "Rāmadhānya Carite of Kanakadāsa"
+        }
+      ],
+      "entries": ["madhva", "dvaita", "bhakti", "raga", "vishnu", "yashoda-vision", "exclusion"],
+      "sources": [
+        {
+          "label": "H. N. Muralidhara, Haridasa Literary Tradition of Karnataka (Prabuddha Bharata 2009, on Hindupedia)",
+          "url": "https://hindupedia.com/en/Haridasa_Literary_Tradition_of_Karnataka"
+        },
+        {
+          "label": "Wikipedia: Haridasa",
+          "url": "https://en.wikipedia.org/wiki/Haridasa"
+        },
+        {
+          "label": "Wikipedia: Purandara Dasa",
+          "url": "https://en.wikipedia.org/wiki/Purandara_Dasa"
+        }
+      ]
+    },
+    {
+      "id": "nimbarka-sampradaya",
+      "name": "Nimbārka (Sanaka) Sampradāya",
+      "native": "निम्बार्क सम्प्रदाय",
+      "family": "vaishnava",
+      "also": ["darshana"],
+      "when": "Uncertain. Scholars have placed Nimbārka anywhere from the seventh to the fourteenth century CE. He is set at 1200 here only to give him a place.",
+      "from": 1200,
+      "where": "Vraja around Mathurā and Govardhan, with followers across India and in Nepal",
+      "line": "Sparks are fire, and are not the fire; and she stands at his left side.",
+      "account": [
+        "Is the soul the same as God, or other? Nimbārka answers: both, and neither side is a makeshift. Difference and non-difference belong to the nature of things (svābhāvika), as a ray both is and is not the sun. Others had said this before him in explaining the Brahmasūtra. In him, the historians say, it is joined for the first time to a full life of devotion.",
+        "The devotion is to two who are one. In the fifth of his Ten Verses he remembers Rādhā shining at Kṛṣṇa’s left side. The worship of the couple (yugala) is still the heart of the tradition.",
+        "The school traces itself through Nārada to the four boy-sages, the Kumāras, and to the Lord in the form of a swan."
+      ],
+      "practice": "Service of Rādhā and Kṛṣṇa together, meditation on the pair, songs in the language of Braj, and the walk around Vraja (parikramā).",
+      "dispute": "Nimbārka’s date. A late date rested partly on a work against Madhva that more recent scholarship says is not his; a recent study argues for the seventh century.",
+      "answers": {
+        "real": {
+          "text": "Three things, all real. Brahman is independent. Conscious souls and the unconscious world depend on him, and are both different from him and not different.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "Knowledge by nature, and also a knower: small, eternal, other than body and mind. Its knowing spreads beyond it as scent does beyond a flower.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "A real unfolding of Brahman’s power, never an illusion. He is what it is made from, and he is its maker.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "Kṛṣṇa, with Rādhā inseparable from him. Where scripture calls him without qualities, it means without bad ones.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Five means: duty, knowledge, meditation, surrender to the Lord, and giving oneself over to one’s guru. Not everyone is fit for all of them; study is for those devoted to it.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "The Vedas, the Brahmasūtra, the Purāṇas and Pāñcarātra texts, as handed down from the Kumāras through Nārada to Nimbārka.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Nimbārka"
+        },
+        {
+          "name": "Śrīnivāsa"
+        },
+        {
+          "name": "Keśava Kāśmīrī"
+        },
+        {
+          "name": "Śrībhaṭṭa"
+        },
+        {
+          "name": "Harivyāsadeva"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Vedāntapārijātasaurabha"
+        },
+        {
+          "name": "Daśaślokī (Ten Verses)"
+        },
+        {
+          "name": "Vedāntakaustubha of Śrīnivāsa"
+        }
+      ],
+      "entries": ["vedanta", "brahmasutra", "bhakti", "bhagavata-purana"],
+      "sources": [
+        {
+          "label": "Wikipedia: Nimbarka Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Nimbarka_Sampradaya"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy: Bhedābheda Vedānta",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        }
+      ]
+    },
+    {
+      "id": "pushtimarga",
+      "name": "Puṣṭimārga (Vallabha Sampradāya)",
+      "native": "पुष्टिमार्ग",
+      "family": "vaishnava",
+      "also": ["darshana"],
+      "when": "Early sixteenth century CE, with Vallabha (1479–1531).",
+      "from": 1500,
+      "where": "Vraja, then Rajasthan, Gujarat and Bombay; chief seat at Nāthdvārā",
+      "line": "He is a child, and it is morning. Wake him gently; everything in the house is his.",
+      "account": [
+        "Vallabha’s doctrine is non-duality with nothing taken away. Śaṅkara, he said, had kept a second thing after all: an illusion standing beside Brahman to explain the world. Vallabha removes it. The world is Brahman, really so, put forth in play. This he calls śuddhādvaita, pure non-dualism.",
+        "Puṣṭi means nourishment, the grace that feeds a soul for no reason of its own. The answer to it is sevā. In its shrines Kṛṣṇa is served as a living child. Eight times a day the curtain opens on him: woken, dressed, taking out the cows, dining, rising from his nap, at his evening meal, at lamplight, and put to bed. Musicians sing the hour in the songs of eight poets, and painted cloths set the scene behind him.",
+        "The foremost image is Śrīnāthjī, whom Vallabha found on Govardhan hill. The line has never honoured monks: Vallabha married, and his descendants, the gosvāmīs, lead it still."
+      ],
+      "practice": "Loving service of Kṛṣṇa’s image at home and in the temple through eight daily periods. Initiation, the brahmasambandha, gives over body, mind and wealth to him; only Vallabha’s male descendants confer it.",
+      "dispute": "In 1862 a Bombay court found for the reformer Karsandas Mulji, whom a mahārāja of the line had sued for libel after his paper charged the mahārājas with sexual abuse of women devotees. Followers have been mostly from trading and farming castes; the gosvāmīs, priests and temple cooks are brahmans.",
+      "answers": {
+        "real": {
+          "text": "Brahman alone, who is Kṛṣṇa. Nothing stands against him, not even an illusion.",
+          "sources": [0, 4]
+        },
+        "self": {
+          "text": "A real fragment of Kṛṣṇa, in which his joy has been hidden. It is he, and not something veiled that only seems to be a self.",
+          "sources": [2, 0]
+        },
+        "world": {
+          "text": "Real, a limited showing-forth of Kṛṣṇa out of himself, for play. He is its maker and also what it is.",
+          "sources": [0, 2]
+        },
+        "divine": {
+          "text": "Kṛṣṇa, the highest being, who came to Braj and is present in his images as himself.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Forgetting what one is and living about oneself. That self-centredness is the chief sin, and brings birth after birth.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Not merging, which is thought a trifle, but eternal company with Kṛṣṇa and a part in his play. He is himself the reward.",
+          "sources": [2, 3, 0]
+        },
+        "path": {
+          "text": "Grace, which piety and ritual cannot earn and which sex or caste does not limit. One gives oneself over and serves him for love, in the middle of family life.",
+          "sources": [0, 1, 3]
+        },
+        "authority": {
+          "text": "The Veda, the Gītā and the Brahmasūtra, with the Bhāgavata as their crown; Vallabha’s commentaries; and his descendants as gurus.",
+          "sources": [3, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Vallabha",
+          "when": "1479–1531"
+        },
+        {
+          "name": "Viṭṭhalanātha",
+          "when": "1516–1586"
+        },
+        {
+          "name": "Sūrdās and the other seven poets of the Aṣṭachāp"
+        },
+        {
+          "name": "Harirāya"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Subodhinī (on the Bhāgavata)"
+        },
+        {
+          "name": "Anubhāṣya (on the Brahmasūtra)"
+        },
+        {
+          "name": "Ṣoḍaśagrantha"
+        },
+        {
+          "name": "Tattvārthadīpanibandha"
+        }
+      ],
+      "entries": [
+        "vedanta",
+        "brahmasutra",
+        "bhagavata-purana",
+        "yashoda-vision",
+        "brahma-vimohana",
+        "raga",
+        "bhakti"
+      ],
+      "worlds": ["ocean"],
+      "sources": [
+        {
+          "label": "“Vallabha”, Encyclopedia of Religion",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/vallabha"
+        },
+        {
+          "label": "Wikipedia: Pushtimarga Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Pushtimarga_Sampradaya"
+        },
+        {
+          "label": "Wikipedia: Suddhadvaita",
+          "url": "https://en.wikipedia.org/wiki/Suddhadvaita"
+        },
+        {
+          "label": "Study of sevā in Puṣṭimārga (student project, 2018), PhilArchive",
+          "url": "https://philarchive.org/archive/SHASP-6"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy: Bhedābheda Vedānta",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        }
+      ]
+    },
+    {
+      "id": "gaudiya",
+      "name": "Gauḍīya (Caitanya) Vaiṣṇava",
+      "native": "গৌড়ীয় বৈষ্ণব",
+      "lang": "bn",
+      "family": "vaishnava",
+      "also": ["darshana"],
+      "when": "Early sixteenth century CE, with Caitanya (1486–1533).",
+      "from": 1510,
+      "where": "Bengal, Odisha and Vṛndāvana; since the twentieth century, worldwide",
+      "line": "He wished to know what she felt, and so he came as one who wept for himself.",
+      "account": [
+        "Caitanya, born in Nadia in Bengal, was a scholar until a journey to Gayā for his father’s rites. He came back with no use for learning that did not lead to Kṛṣṇa. He took a renouncer’s vows in 1510, spread the singing of the Name, and spent his last years at Purī. His followers hold that he was Kṛṣṇa himself, come with Rādhā’s own feeling.",
+        "He left hardly any writing. Six Gosvāmīs in Vṛndāvana made the theology. Rūpa took the critics’ science of rasa and used it to map the love of God. Jīva reasoned out how Kṛṣṇa and his powers can be one and different at once, and called it acintya, beyond thought.",
+        "In the twentieth century Bhaktivedānta Swāmī, founder of ISKCON, carried it across the world."
+      ],
+      "practice": "Singing the names of Hari in company (kīrtana), repeating the Hare Kṛṣṇa mantra on tulsi beads, serving images, hearing the Bhāgavata, and living in Vraja in body or in mind.",
+      "dispute": "Whether it belongs to Madhva’s line. Baladeva and many later teachers say so; one study of the texts calls the link only an “official” stance and finds the school closer to Śrīdhara’s reading of the Bhāgavata.",
+      "answers": {
+        "real": {
+          "text": "Kṛṣṇa, with his powers. They are one with him and different from him at the same time, as fire and its sparks are, in a way that thought cannot settle.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "An eternal spark of conscious life, distinct from the body and from every other self. By nature it is Kṛṣṇa’s servant.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Real, the work of Kṛṣṇa’s outer power, māyā. He is both what it is made from and who makes it, and it does not touch him.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "Kṛṣṇa is God in his first form, and Viṣṇu is a form of his. His own inner power has three sides, being, knowing and joy.",
+          "sources": [0]
+        },
+        "trouble": {
+          "text": "Souls deluded by māyā forget whose they are, and are driven by ignorance, desire and action from birth to birth.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Prema, love of Kṛṣṇa that wants nothing for itself, and a place in his play. It is set above release and above oneness with Brahman.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Bhakti by rule, sixty-four practices with the Name chief among them, and then bhakti by longing, following those who loved him in Vṛndāvana.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "The Bhāgavata Purāṇa before all, revered beside the threefold base of Vedānta: Upaniṣads, Gītā and Brahmasūtra; and Caitanya’s teaching as the Gosvāmīs understood him.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Caitanya",
+          "when": "1486–1533"
+        },
+        {
+          "name": "Rūpa Gosvāmī"
+        },
+        {
+          "name": "Sanātana Gosvāmī"
+        },
+        {
+          "name": "Jīva Gosvāmī"
+        },
+        {
+          "name": "Baladeva Vidyābhūṣaṇa",
+          "when": "eighteenth century"
+        },
+        {
+          "name": "Bhaktivinoda Ṭhākura",
+          "when": "1838–1914"
+        },
+        {
+          "name": "A. C. Bhaktivedanta Swami Prabhupāda",
+          "when": "1896–1977"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Bhāgavata Purāṇa",
+          "entry": "bhagavata-purana"
+        },
+        {
+          "name": "Caitanyacaritāmṛta"
+        },
+        {
+          "name": "Bhaktirasāmṛtasindhu"
+        },
+        {
+          "name": "Tattvasandarbha"
+        },
+        {
+          "name": "Govindabhāṣya"
+        }
+      ],
+      "entries": [
+        "bhagavata-purana",
+        "bhakti",
+        "rasa",
+        "countless-universes",
+        "brahma-vimohana",
+        "yashoda-vision",
+        "vedanta",
+        "bhagavad-gita"
+      ],
+      "worlds": ["ocean"],
+      "sources": [
+        {
+          "label": "St Andrews Encyclopaedia of Theology: Caitanya Vaiṣṇavism",
+          "url": "https://www.saet.ac.uk/Hinduism/CaitanyaVaisnavism"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy: Bhedābheda Vedānta",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        },
+        {
+          "label": "Wikipedia: Baladeva Vidyabhushana",
+          "url": "https://en.wikipedia.org/wiki/Baladeva_Vidyabhushana"
+        },
+        {
+          "label": "A. Burton, thesis on Viśvanātha Cakravartin, Australian National University, 2000",
+          "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/8755/6/Burton%20A%20Thesis%202000.pdf"
+        }
+      ]
+    },
+    {
+      "id": "warkari",
+      "name": "Vārkarī",
+      "native": "वारकरी",
+      "lang": "mr",
+      "family": "vaishnava",
+      "when": "Thirteenth century CE, with Jñāndev and Nāmdev; the great processions took their present form from 1685 and the 1820s.",
+      "from": 1290,
+      "where": "Maharashtra, and every road that leads to Pandharpur",
+      "line": "He has stood on a brick for a long time, hands on his hips, waiting. So we walk.",
+      "account": [
+        "A vārkarī is one who keeps the vārī, the walk to Pandharpur. In June or July some forty processions set out across Maharashtra, each with the sandals of a saint in a litter, singing, to arrive for the eleventh of Āṣāḍha before Viṭhobā, a dark figure with his hands on his hips.",
+        "The saints whose sandals they carry are householders, and of every kind: Jñāndev, son of an outcast brahman; Nāmdev; Cokhāmeḷā, of the untouchable Mahārs, whose memorial stands near the temple; Eknāth; Tukārām, a Śūdra farmer and trader ruined by famine, whose poems, says the legend, were thrown in the river and came back. Their abhaṅgas in plain Marathi are the scripture people know by heart.",
+        "Jñāndev taught that there is only One, and that the world is that One at play and not a mistake. Others in the line keep a little distance on purpose. Tukārām says that non-duality does not satisfy him: he would sooner have the Lord to serve."
+      ],
+      "practice": "The walk to Pandharpur twice a year, the tulsi necklace, fasting on the eleventh, no meat or drink, daily recital of the Haripāṭh, and singing together. They bow to one another, since God is in each.",
+      "dispute": "Vārkarīs hold all equal before Viṭhobā, yet the temple’s hereditary brahman priests ran its worship and the family priests did not share the pilgrims’ theology. Where Viṭhobā came from is argued too: Karnataka, a cattle-herders’ hero, or, as Ambedkar held, a Buddha.",
+      "answers": {
+        "real": {
+          "text": "One Absolute, knowing and loving itself. Jñāndev holds that love is not a quality of God but God.",
+          "sources": [1]
+        },
+        "self": {
+          "text": "The One seeing itself: it divides into seer and seen, and is not divided. Tukārām asks that lover and Lord be kept apart, so that the joy of serving remains.",
+          "sources": [1, 2]
+        },
+        "world": {
+          "text": "The play of pure consciousness (cidvilāsa). It expresses the Absolute; it is not a product of ignorance.",
+          "sources": [1]
+        },
+        "divine": {
+          "text": "Viṭhobā of Pandharpur, who is Kṛṣṇa and Viṣṇu, and is one with Śiva and the other gods. He is met there on his brick, and in everything.",
+          "sources": [0, 2]
+        },
+        "trouble": {
+          "text": "The heart’s own desolation away from God, which the songs of Nāmdev and Tukārām cry out; and learning and ritual that give it no rest.",
+          "sources": [2]
+        },
+        "freedom": {
+          "text": "To love him, here. The devotees in Jñāndev’s verse despise the great release beside bhakti.",
+          "sources": [2, 1]
+        },
+        "path": {
+          "text": "The Name on the lips and the company of saints, within ordinary work and family. No birth or sex is shut out from it.",
+          "sources": [2, 0]
+        },
+        "authority": {
+          "text": "The saints and their Marathi songs, with Jñāndev’s Gītā as the great book. The Vedas are honoured, and also told that they are dumb before God.",
+          "sources": [0, 2]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Jñāndev (Jñāneśvar)",
+          "when": "c. 1275–1296",
+          "entry": "jnaneshvar"
+        },
+        {
+          "name": "Nāmdev"
+        },
+        {
+          "name": "Muktābāī"
+        },
+        {
+          "name": "Janābāī"
+        },
+        {
+          "name": "Cokhāmeḷā",
+          "entry": "chokhamela"
+        },
+        {
+          "name": "Eknāth"
+        },
+        {
+          "name": "Tukārām",
+          "when": "1608–1649"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Jñāneśvarī"
+        },
+        {
+          "name": "Amṛtānubhava"
+        },
+        {
+          "name": "Haripāṭh"
+        },
+        {
+          "name": "Eknāthī Bhāgavat"
+        },
+        {
+          "name": "The Gāthā of Tukārām"
+        }
+      ],
+      "entries": [
+        "jnaneshvar",
+        "chokhamela",
+        "bhakti",
+        "bhagavad-gita",
+        "exclusion",
+        "advaita",
+        "bhagavata-purana"
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Warkari",
+          "url": "https://en.wikipedia.org/wiki/Warkari"
+        },
+        {
+          "label": "INFLIBNET: Jnanesvara and Indian Poetics",
+          "url": "https://ebooks.inflibnet.ac.in/engp11/chapter/jnanesvara-and-indian-poetics/"
+        },
+        {
+          "label": "N. Macnicol, Psalms of Marāṭhā Saints",
+          "url": "https://dn721502.ca.archive.org/0/items/psalmsofmarathas00macnrich/psalmsofmarathas00macnrich_bw.pdf"
+        },
+        {
+          "label": "Wikipedia: Vithoba",
+          "url": "https://en.wikipedia.org/wiki/Vithoba"
+        },
+        {
+          "label": "UCLA MANAS: Tukaram",
+          "url": "https://southasia.ucla.edu/religions/gurus-saints/tukaram"
+        }
+      ]
+    },
+    {
+      "id": "mahanubhava",
+      "name": "Mahānubhāva",
+      "native": "महानुभाव",
+      "lang": "mr",
+      "family": "vaishnava",
+      "when": "Thirteenth century CE, with Cakradhar (died 1274).",
+      "from": 1267,
+      "where": "Maharashtra, above all Vidarbha; an offshoot in Punjab",
+      "line": "Eighty-one crores of gods, and not one of them can open the door.",
+      "account": [
+        "Cakradhar wandered Maharashtra, taught in Marathi, and gathered disciples of every caste, a great many of them women. What he did and said was written down after him. That record, the Līḷācaritra, is among the oldest prose in the language. They remember him as Parameśvara himself, one of five descents they call the five Kṛṣṇas: Kṛṣṇa, Dattātreya, Cāṅgdev Rāūḷ, Guṇḍam Rāūḷ, and he.",
+        "His teaching sorts everything into four that never began and never mix: souls, the world, the gods, and God. The gods are real and very many. They can give their own rewards, and for that reason they stand in the soul’s way. Only the one Parameśvara, who is none of them, gives release.",
+        "For setting aside caste, Veda and temple gods, they were persecuted. They withdrew into remote houses and wrote their books in cipher. The code was read by an outsider only in 1910, after the sect had gone to court over its good name."
+      ],
+      "practice": "Remembering the five descents, their names, deeds and places; begging, wandering, celibacy and non-violence for renouncers, men and women alike; a simpler rule for householders. No meat and no drink.",
+      "dispute": "Whether it is Hindu has been argued from inside and out. The early texts reject caste, Veda and temple gods, while some modern members and writers say that it accepted them. The account that Cakradhar was arrested, mutilated and beheaded is part of the same quarrel over how he should be remembered.",
+      "answers": {
+        "real": {
+          "text": "Four things, without beginning and independent of one another: Parameśvara, souls, gods and the world.",
+          "sources": [2, 1]
+        },
+        "self": {
+          "text": "One of countless souls, made for release. It is not the body, and not God.",
+          "sources": [2]
+        },
+        "world": {
+          "text": "Subtle and lasting in its cause, gross and perishable in its effect, made of five elements and three strands. The gods bring it about in God’s service.",
+          "sources": [2]
+        },
+        "divine": {
+          "text": "One God, Parameśvara, who has come down as the five Kṛṣṇas. The gods of the pantheon exist and are not to be worshipped.",
+          "sources": [0, 2]
+        },
+        "trouble": {
+          "text": "Birth and death without end, and the gods: by drawing worship to themselves they are a powerful hindrance to the soul.",
+          "sources": [2, 1]
+        },
+        "freedom": {
+          "text": "Release, which Parameśvara alone can give.",
+          "sources": [0, 2]
+        },
+        "path": {
+          "text": "Devotion to him only, with non-violence, celibacy and hard renunciation; leaving country, village and kin; keeping the five descents in mind. All castes and women may take it up.",
+          "sources": [2, 0]
+        },
+        "authority": {
+          "text": "Cakradhar’s own words, gathered as the Sūtrapāṭha, and the Līḷācaritra. The Vedas and the brahmans who expound them are not accepted as authorities.",
+          "sources": [0, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Cakradhar",
+          "when": "died 1274"
+        },
+        {
+          "name": "Guṇḍam Rāūḷ (Govindaprabhu)",
+          "when": "died c. 1288"
+        },
+        {
+          "name": "Nāgdev (Bhāṭobās)",
+          "when": "died c. 1312"
+        },
+        {
+          "name": "Mhāimbhaṭ"
+        },
+        {
+          "name": "Keśobās"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Līḷācaritra"
+        },
+        {
+          "name": "Sūtrapāṭha"
+        },
+        {
+          "name": "Smṛtisthaḷ"
+        }
+      ],
+      "entries": ["bhakti", "exclusion", "bhagavad-gita", "varna", "ahimsa"],
+      "sources": [
+        {
+          "label": "Study of the Mahānubhāv sect, Firenze University Press",
+          "url": "https://media.fupress.com/files/pdf/16/382/2317"
+        },
+        {
+          "label": "Mahavidya: The Mahanubhavas (student article)",
+          "url": "https://mahavidya.ca/2015/06/25/the-mahanubhavas/"
+        },
+        {
+          "label": "Wikipedia: Mahanubhava",
+          "url": "https://en.wikipedia.org/wiki/Mahanubhava"
+        }
+      ]
+    },
+    {
+      "id": "ekasarana",
+      "name": "Ekaśaraṇa Dharma",
+      "native": "একশৰণ ধৰ্ম",
+      "lang": "as",
+      "family": "vaishnava",
+      "when": "Late fifteenth to sixteenth century CE, with Śaṅkaradeva.",
+      "from": 1500,
+      "where": "Assam, in monasteries (sattra) and village prayer-halls (nāmghar)",
+      "line": "One shelter only. Water the root, and let the leaves look after themselves.",
+      "account": [
+        "Śaṅkaradeva gave Assam a religion that is also a theatre, a music and a way to run a village. He put the Bhāgavata into Assamese, had the old stories acted, sung and danced, and set up the hall for singing the Name, the nāmghar, that a village shares.",
+        "There is one refuge, Kṛṣṇa, who is Nārāyaṇa; whoever takes it bows to no other god. Rādhā is not worshipped beside him, and the soul’s love is a servant’s and not a sweetheart’s, which sets the path apart from its Bengali neighbour.",
+        "After his successor Mādhavadeva the community parted into four groups, the saṃhatis. They stress different things among the four supports, Name, God, Guru and fellowship, and differ about images and brahman rites. From the sattras came the dance now called Sattriya."
+      ],
+      "practice": "Singing and hearing the names of Kṛṣṇa together in the nāmghar; initiation as “taking shelter”; plays, songs (borgeet) and dance as worship. No animal is sacrificed.",
+      "dispute": "Scholars differ on whether Śaṅkaradeva met Caitanya and on how original his thought is. Inside, the Brahma saṃhati allows images and Vedic rites and does not accept descent from Śaṅkaradeva; the Nikā forbids images. Followers of one sattra led the Moamoriā rising against the Ahom kings.",
+      "answers": {
+        "real": {
+          "text": "Nārāyaṇa. Brahman, the inner self and the Lord are three names for one reality, without qualities and with them.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "In truth not other than Nārāyaṇa. When the ego is broken, the soul sees itself as Brahman.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Nārāyaṇa’s own work and his own substance, for he is both its cause and its effect. Nothing exists without him.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "Kṛṣṇa alone is to be worshipped. Other gods are not denied, only set below him and left alone.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Māyā, which wraps the soul so that it suffers and forgets its natural state.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Release, possible even in this life. But to be absorbed completely is refused, since that would end the sweetness of bhakti, which is its own goal.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Hearing and singing the Name, as a servant to a master, on four supports: Name, God, Guru, and the company of devotees. Caste gives no advantage.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "The Bhāgavata, in Śaṅkaradeva’s Assamese, with his Kīrtan-ghoṣā and Mādhavadeva’s Nām-ghoṣā and Ratnāvalī.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Śaṅkaradeva",
+          "when": "fifteenth to sixteenth century; tradition gives him well over a hundred years"
+        },
+        {
+          "name": "Mādhavadeva"
+        },
+        {
+          "name": "Dāmodaradeva"
+        },
+        {
+          "name": "Harideva"
+        },
+        {
+          "name": "Gopāla Ātā"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Kīrtan-ghoṣā"
+        },
+        {
+          "name": "The Assamese Bhāgavata"
+        },
+        {
+          "name": "Nām-ghoṣā"
+        },
+        {
+          "name": "Bhakti-ratnāvalī"
+        }
+      ],
+      "entries": ["bhagavata-purana", "bhakti", "narayana", "natyashastra", "rasa"],
+      "sources": [
+        {
+          "label": "Wikipedia: Ekasarana Dharma",
+          "url": "https://en.wikipedia.org/wiki/Ekasarana_Dharma"
+        },
+        {
+          "label": "S. Jash on Śaṅkaradeva, Karatoya: NBU Journal of History 7 (2014)",
+          "url": "https://ir.nbu.ac.in/server/api/core/bitstreams/bdbaebea-944c-4b18-9c65-005cdfeb9b87/content"
+        }
+      ]
+    },
+    {
+      "id": "ramanandi",
+      "name": "Rāmānandī",
+      "native": "रामानन्दी",
+      "lang": "hi",
+      "family": "vaishnava",
+      "when": "Named for Rāmānanda, of the fourteenth or fifteenth century; clearly seen as a separate order only by the seventeenth.",
+      "from": 1450,
+      "where": "The Ganges plain and Rajasthan; Ayodhyā, Banaras, Galtā",
+      "line": "Two syllables, small enough for any mouth.",
+      "account": [
+        "The Rāmānandīs are said to be the largest order of Vaiṣṇava renouncers. They serve Rāma with Sītā, Lakṣmaṇa and Hanumān, and Ayodhyā is their chief place of pilgrimage. Rāmānanda, their founder, is said to have taken in pupils of any birth, and women, and tradition gives him as disciples Kabīr the weaver, Ravidās the leather-worker and Sen the barber. Hard evidence for this is slight.",
+        "The order holds very different lives together. Tyāgīs are ascetics initiated with ash. Nāgas were once armed, and fought. Rasiks sit still and, in the mind’s eye, enter the court of Sītā and Rāma in the eternal land of Saketa.",
+        "They call their line the Śrī Sampradāya and begin it with Sītā, who had the mantra from Rāma and passed it to Hanumān."
+      ],
+      "practice": "Repeating the Rāma mantra given in the ear by a guru, singing, serving Rāma’s images, reading the Rāmcaritmānas, and, for ascetics, hard practice.",
+      "dispute": "Was Rāmānanda in Rāmānuja’s line? The order once said so; a party of its monks publicly broke that link at Ujjain in 1921, and accounts of the debate still differ. Scholars also doubt that Tulsīdās was a member, and one calls it unhistorical to treat his poem as the sect’s core before about 1800.",
+      "answers": {
+        "real": {
+          "text": "Three truths, as the Vaiṣṇavamatābjabhāskara teaches: nature, souls, and the highest self, who is Rāma. The order’s philosophy is viśiṣṭādvaita.",
+          "sources": [2, 0]
+        },
+        "self": {
+          "text": "A soul either bound or free, with Rāma living in its heart.",
+          "sources": [2]
+        },
+        "divine": {
+          "text": "Rāma and Sītā, who are the Supreme and not different from each other. Rāma is God himself, come down for the sake of those who love him.",
+          "sources": [0, 1]
+        },
+        "freedom": {
+          "text": "To reach Saketa, Rāma’s eternal city, and be near him with Sītā. No one returns from it.",
+          "sources": [2]
+        },
+        "path": {
+          "text": "Refuge in Rāma, to which everyone has a right whatever their ability; the mantra from a guru; and devotion unbroken as a stream of oil. Ascetics add hard practice, and still depend on grace.",
+          "sources": [2, 0]
+        },
+        "authority": {
+          "text": "The Rāmāyaṇas, above all Tulsīdās’s Rāmcaritmānas; the Veda; works under Rāmānanda’s name; and the living guru.",
+          "sources": [0, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Rāmānanda",
+          "when": "fourteenth or fifteenth century"
+        },
+        {
+          "name": "Agradās of Raivāsā"
+        },
+        {
+          "name": "Nābhādās"
+        },
+        {
+          "name": "Tulsīdās",
+          "when": "1532–1623?"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Rāmcaritmānas",
+          "entry": "many-ramayanas"
+        },
+        {
+          "name": "Vaiṣṇavamatābjabhāskara"
+        },
+        {
+          "name": "Bhaktamāl"
+        },
+        {
+          "name": "Rāmāyaṇa",
+          "entry": "ramayana"
+        }
+      ],
+      "entries": [
+        "ramayana",
+        "many-ramayanas",
+        "kabir",
+        "bhakti",
+        "ramanuja",
+        "vishishtadvaita",
+        "dashavatara"
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia: Ramanandi Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Ramanandi_Sampradaya"
+        },
+        {
+          "label": "J. Lochtefeld, The Illustrated Encyclopedia of Hinduism: Ramanandi",
+          "url": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/R/Ramanandi"
+        },
+        {
+          "label": "Wikipedia: Vaishnava Matabja Bhaskara",
+          "url": "https://en.wikipedia.org/wiki/Vaishnava_Matabja_Bhaskara"
+        },
+        {
+          "label": "W. R. Pinch, “Reinventing Ramanand”, Modern Asian Studies 30 (1996), extract",
+          "url": "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/reinventing-ramanand-caste-and-history-in-gangetic-india/C83D7F1B4785742DDA9A087CC49B5505"
+        },
+        {
+          "label": "V. Paramasivan, Between Text and Sect (PhD, UC Berkeley, 2010)",
+          "url": "https://bairagi.sdcollegeambala.ac.in/wp-content/uploads/2017/12/PHD-THESIS-ON-RAMANANDI-2.pdf"
+        },
+        {
+          "label": "Wikipedia: Ramananda",
+          "url": "https://en.wikipedia.org/wiki/Ramananda"
+        }
+      ]
+    },
+    {
+      "id": "radhavallabha",
+      "name": "Rādhāvallabha",
+      "native": "राधावल्लभ",
+      "lang": "hi",
+      "family": "vaishnava",
+      "when": "1535 CE, when Hit Harivaṃśa enshrined Rādhāvallabha at Vṛndāvana.",
+      "from": 1535,
+      "where": "Vṛndāvana",
+      "line": "Even he is waiting at the door of the grove, to be told that she will see him.",
+      "account": [
+        "Hit Harivaṃśa said that he had no guru but Rādhā. She gave him a mantra in a dream, written on a pipal leaf, and sent him to Vṛndāvana, where in 1535 he set up an image of her beloved. In that temple there is no figure of Rādhā. A throne stands beside Kṛṣṇa, and that is she.",
+        "Here the order of things found elsewhere is turned over. Rādhā is supreme and Kṛṣṇa is her closest servant. They are for ever married, for ever in the grove, and nothing happens except love. The devotee is a companion, a sakhī, who looks on and helps the two to meet.",
+        "The tradition declines to argue a philosophy. It has poems instead, first of all Harivaṃśa’s eighty-four, sung in company. When Jaisingh II of Amber called on the sects in the 1720s to prove their orthodoxy, its leader Rūplāl would not go, and paid with years of exile."
+      ],
+      "practice": "Singing the poets’ verses together (samāj gāyan), service of the image and the throne, and inward companionship with the couple. Its people marry; renunciation is not praised.",
+      "dispute": "Gauḍīyas have claimed that Harivaṃśa was a disobedient pupil of their Gopāla Bhaṭṭa, and that the Rādhāsudhānidhi is by their Prabodhānanda; the Rādhāvallabhīs reject both. Some class the sect under Nimbārka. Scholars note that the Eighty-Four itself shows the two as equals more often than Rādhā above.",
+      "answers": {
+        "real": {
+          "text": "It declines to say in the manner of the schools, and writes no Vedānta commentary. What it points to is the love of Rādhā and Kṛṣṇa, without beginning or end.",
+          "sources": [0, 2]
+        },
+        "self": {
+          "text": "At heart a sakhī, a woman friend of the two, present at their play as a witness.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "Rādhā, the highest. Kṛṣṇa is her lover and most intimate servant, and the last step before her.",
+          "sources": [0, 2]
+        },
+        "freedom": {
+          "text": "Not release, nor any heaven, but to be present as a companion at the play of Rādhā and Kṛṣṇa in the Vṛndāvana that never passes.",
+          "sources": [0, 3]
+        },
+        "path": {
+          "text": "Feeling, cultivated through song, in household life. Rules of fasting, even on the eleventh day, are set aside; to refuse the Lord’s own food for a fast is no merit.",
+          "sources": [1, 3, 2]
+        },
+        "authority": {
+          "text": "The poems of Hit Harivaṃśa and his successors, held to be sacred utterance (vāṇī). Much Sanskrit scripture, Vedic rite and avatāra worship is left to others.",
+          "sources": [3, 2]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Hit Harivaṃśa",
+          "when": "1502–c. 1553"
+        },
+        {
+          "name": "Rūplāl",
+          "when": "c. 1681–1744"
+        },
+        {
+          "name": "Vṛndāvandās",
+          "when": "c. 1700–87"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Hita Caurāsī (the Eighty-Four)"
+        },
+        {
+          "name": "Rādhāsudhānidhi (authorship disputed)"
+        }
+      ],
+      "entries": ["bhakti", "rasa", "raga", "bhagavata-purana"],
+      "sources": [
+        {
+          "label": "Wikipedia: Radha Vallabha Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Radha_Vallabha_Sampradaya"
+        },
+        {
+          "label": "J. Brzezinski, Prabodhānanda, Hit Harivaṁśa and the Rādhā-rasa-sudhā-nidhi",
+          "url": "https://gaudiya.com/pdf/Prabodhananda_Hit_Harivams_and_the_Radha-rasa-sudha-nidhi.pdf"
+        },
+        {
+          "label": "G. L. Beck, “Rādhāvallabha: The ‘Other Sampradāya’” (2021), abstract",
+          "url": "https://ivsjournal.com/index.php/files/article/view/128"
+        },
+        {
+          "label": "Article on Rādhāvallabhī exile and song in the eighteenth century, SOAS repository",
+          "url": "https://soas-repository.worktribe.com/OutputFile/337643"
+        }
+      ]
+    },
+    {
+      "id": "vaishnava-sahajiya",
+      "name": "Vaiṣṇava Sahajiyā",
+      "native": "বৈষ্ণব সহজিয়া",
+      "lang": "bn",
+      "family": "vaishnava",
+      "when": "Most of its texts are from about 1600 onward, after Caitanya; tradition claims older poets for it.",
+      "from": 1600,
+      "until": 1900,
+      "where": "Villages of Bengal",
+      "line": "The river runs through the body. Its source is where you had been looking for the sea.",
+      "account": [
+        "Sahaja means what is born with one, the natural state. The Sahajiyās took over the Gauḍīya story of Kṛṣṇa and Rādhā and read it as an account of ourselves. Kṛṣṇa is the inner form of every man and Rādhā of every woman, and their union is a wholeness that was there before birth.",
+        "Their short Bengali books describe the body as Bengal: a crooked river, and four ponds of which the last is deathless, and beyond the highest heaven a “place of the hidden moon”. The language is dark on purpose. Its meaning was given by a living teacher, and few of the explanations were written down.",
+        "Part of the advanced discipline was sexual, undertaken with a partner after long preparation. This and their indifference to caste brought them the contempt of orthodox Vaiṣṇavas, and many seem to have lived two lives, one of them outwardly conventional. Scholars have found no unbroken line of teachers today. The Bāuls carry on much that is akin to it."
+      ],
+      "practice": "Beginners kept the ordinary Vaiṣṇava devotions. Later stages, under a second teacher, were an initiates’ discipline of body, feeling and imagination, of which only an outline is public.",
+      "dispute": "Gauḍīya Vaiṣṇavas hold it to be no true sampradāya and reject its claim on Caitanya. An oral tradition derives it from the last Bengali Buddhists of the Vajrayāna; the texts we have show mainly its debt to Caitanya’s movement.",
+      "answers": {
+        "real": {
+          "text": "The sahaja, the inborn wholeness in which Kṛṣṇa and Rādhā, male and female, are one.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "Outwardly a man or woman; inwardly the true form of Kṛṣṇa or of Rādhā. The outer is to be raised to the inner.",
+          "sources": [0, 1]
+        },
+        "world": {
+          "text": "It answers point for point to the human body, which has its own rivers, ponds and heavens.",
+          "sources": [1, 0]
+        },
+        "divine": {
+          "text": "Kṛṣṇa and Rādhā, but not as a God apart: they are the principles alive in every man and woman.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "To become the sahaja person, in whom the two are joined, in pure love (prema); beyond the highest heaven, not in it.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Three stages, beginner, practitioner and perfected, passing from outward devotion to an inward discipline of love under gurus, in the company of initiates.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "The living guru. Caitanya, Caṇḍīdās and other poets are claimed as masters of the path, and the texts are of little use without spoken explanation.",
+          "sources": [0, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Mukundadeva",
+          "when": "c. 1600"
+        },
+        {
+          "name": "Mukundadāsa"
+        },
+        {
+          "name": "Caṇḍīdās (the name of several poets)"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Amṛtaratnāvalī (Necklace of Immortality)"
+        },
+        {
+          "name": "Ātmatattva"
+        },
+        {
+          "name": "Songs signed Caṇḍīdās"
+        }
+      ],
+      "entries": ["bhakti", "rasa", "bhagavata-purana"],
+      "sources": [
+        {
+          "label": "Study of Vaiṣṇava Sahajiyā texts, Religions 5 (2014)",
+          "url": "https://www2.mdpi.com/2077-1444/5/3/684"
+        },
+        {
+          "label": "Wikipedia: Vaishnava Sahajiya",
+          "url": "https://en.wikipedia.org/wiki/Vaishnava_Sahajiya"
+        }
+      ]
+    },
+    {
+      "id": "swaminarayan",
+      "name": "Swāminārāyaṇ Sampradāya",
+      "native": "સ્વામિનારાયણ સંપ્રદાય",
+      "lang": "gu",
+      "family": "vaishnava",
+      "also": ["darshana"],
+      "when": "From 1801, when Sahajānand Swāmī (1781–1830) succeeded his teacher.",
+      "from": 1801,
+      "where": "Gujarat, with temples also in Britain, Africa and North America",
+      "line": "Keep the rule, know yourself, let go, love God: four posts, one house.",
+      "account": [
+        "A boy from Chhapaiya, in the north, left home at eleven, wandered India for some seven years, and came to a hermitage in Gujarat. By twenty-one he led it. Sahajānand Swāmī, called Swāminārāyaṇ, taught abstinence from meat and drink, gave out grain and dug wells in the famine of 1813–14, and ordained some three thousand monks. His followers came to worship him as the highest God, or as a manifestation of him.",
+        "Before his death he divided the community between two seats, Ahmedabad and Vadtal, under ācāryas from his own family. His rules are in the Śikṣāpatrī, 212 verses. Two hundred and seventy-three of his talks make up the Vacanāmṛt.",
+        "In 1907 Śāstrījī Mahārāj left Vadtal and founded what is now BAPS. The question was who Akṣar is. For BAPS, Akṣar, the eternal abode of God, also lives on earth as a succession of gurus beginning with Guṇātītānand. The older dioceses understand Akṣar as the abode only and would not worship a man."
+      ],
+      "practice": "Daily worship at home, a weekly assembly at the temple, and five vows for householders: no theft, gambling, adultery, meat or intoxicants. Onions and garlic are avoided too. Monks strive after five further virtues, freedom from lust first. Women’s initiation in the old dioceses is given by the ācāryas’ wives.",
+      "dispute": "His school is Rāmānuja’s viśiṣṭādvaita according to Vadtal and the Śikṣāpatrī, and a separate darśana according to BAPS. He took followers of every caste but kept caste rules for food, and Dalits were barred from some temples. In 1966 the Supreme Court refused some followers’ plea that they were not Hindu and so exempt from the temple-entry law.",
+      "answers": {
+        "real": {
+          "text": "Five eternal things: the soul, the higher divine beings (īśvara), māyā, Akṣar-Brahman, and Parabrahman, who governs the other four. This is how BAPS states it.",
+          "sources": [0, 2]
+        },
+        "self": {
+          "text": "A jīva: eternal, subtle, without gender, not the body it lives in.",
+          "sources": [0, 2]
+        },
+        "world": {
+          "text": "Formed from māyā, which is unconscious and depends on God. There are many universes, each with īśvaras who make, keep and end it.",
+          "sources": [2, 0]
+        },
+        "divine": {
+          "text": "One supreme God, Parabrahman or Puruṣottama Nārāyaṇa, who has a divine form, does all, and is always present. BAPS devotees hold that Swāminārāyaṇ is he.",
+          "sources": [0]
+        },
+        "trouble": {
+          "text": "Māyā, which is ignorance: “I” and “mine”, clinging to the body and the things of the world.",
+          "sources": [0, 2]
+        },
+        "freedom": {
+          "text": "In BAPS teaching, to become like Akṣar and so worship God in Akṣardhām, his abode, free from rebirth.",
+          "sources": [2, 1, 0]
+        },
+        "path": {
+          "text": "Ekāntika dharma, in four parts: right conduct, self-knowledge, detachment, and devotion. BAPS adds attachment to the living guru; the older dioceses look to the ācāryas and the images they install.",
+          "sources": [1, 2]
+        },
+        "authority": {
+          "text": "The Vacanāmṛt and Śikṣāpatrī, with the Veda and other Hindu scriptures he drew on. BAPS counts its gurus, the older branches their hereditary ācāryas.",
+          "sources": [1, 2]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Swāminārāyaṇ (Sahajānand Swāmī)",
+          "when": "1781–1830"
+        },
+        {
+          "name": "Rāmānand Swāmī, his teacher"
+        },
+        {
+          "name": "Guṇātītānand Swāmī"
+        },
+        {
+          "name": "Śāstrījī Mahārāj",
+          "when": "founded BAPS in 1907"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Vacanāmṛt",
+          "when": "talks of 1819–1829"
+        },
+        {
+          "name": "Śikṣāpatrī",
+          "when": "1826"
+        },
+        {
+          "name": "Swāmīnī Vāto"
+        }
+      ],
+      "entries": [
+        "bhakti",
+        "vishishtadvaita",
+        "ramanuja",
+        "narayana",
+        "vedanta",
+        "exclusion",
+        "countless-universes"
+      ],
+      "sources": [
+        {
+          "label": "BAPS: The Five Eternal Elements",
+          "url": "https://www.baps.org/Spiritual-Living/Philosophy/The-Five-Eternal-Elements.aspx"
+        },
+        {
+          "label": "Wikipedia: Swaminarayan Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Swaminarayan_sect"
+        },
+        {
+          "label": "Wikipedia: Akshar Purushottam Darshan",
+          "url": "https://en.wikipedia.org/wiki/Akshar_Purushottam_Darshan"
+        },
+        {
+          "label": "Supreme Court of India, Sastri Yagnapurushadji v. Muldas (14 January 1966)",
+          "url": "https://future.indiankanoon.org/doc/145565"
+        }
+      ]
+    }
+  ],
+  "ties": [
+    {
+      "from": "pancharatra",
+      "to": "shaiva-siddhanta",
+      "type": "shares",
+      "note": "The Saṃhitās and the Śaiva Āgamas closely resemble one another in form, both dealing with knowledge, yoga, ritual and conduct.",
+      "sources": [
+        {
+          "label": "G. R. Welbon, “Vaiṣṇavism: Pāñcarātras”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/vaisnavism-pancaratras"
+        }
+      ]
+    },
+    {
+      "from": "pancharatra",
+      "to": "smarta",
+      "type": "argues-with",
+      "note": "Pāñcarātrins claimed to stand within the Veda; Smārta brahmans suspected the claim.",
+      "sources": [
+        {
+          "label": "G. R. Welbon, “Vaiṣṇavism: Pāñcarātras”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/vaisnavism-pancaratras"
+        }
+      ]
+    },
+    {
+      "from": "vaikhanasa",
+      "to": "shrauta",
+      "type": "grew-from",
+      "note": "They hold themselves to be a school of the Black Yajurveda, and set five images where the Vedic sacrificer had five fires.",
+      "sources": [
+        {
+          "label": "G. R. Welbon, “Vaikhānasas”, Encyclopedia of Religion",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/vaikhanasas"
+        },
+        {
+          "label": "T. Goudriaan, study of Vaikhānasa daily worship, introduction",
+          "url": "https://vishvasa.github.io/AgamaH_vaiShNavaH/vaikhAnasaH/kriyA/goudriaan/daily-worship/00_INTRODUCTION"
+        }
+      ]
+    },
+    {
+      "from": "vaikhanasa",
+      "to": "pancharatra",
+      "type": "argues-with",
+      "note": "Two rival orders of Viṣṇu worship share the temples of the south; the Vaikhānasas call theirs Vedic and not Tantric.",
+      "sources": [
+        {
+          "label": "G. R. Welbon, “Vaikhānasas”, Encyclopedia of Religion",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/vaikhanasas"
+        },
+        {
+          "label": "G. R. Welbon, “Vaiṣṇavism: Pāñcarātras”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/vaisnavism-pancaratras"
+        }
+      ]
+    },
+    {
+      "from": "alvar-bhakti",
+      "to": "nayanar-bhakti",
+      "type": "argues-with",
+      "note": "Some Āḻvār songs are directed against Śaivas, in the same Tamil country and centuries.",
+      "sources": [
+        {
+          "label": "“Āḻvārs”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/alvars"
+        }
+      ]
+    },
+    {
+      "from": "sri-vaishnava",
+      "to": "alvar-bhakti",
+      "type": "grew-from",
+      "note": "Nāthamuni gathered the Āḻvārs’ songs, and the community honours them as a Tamil Veda.",
+      "sources": [
+        {
+          "label": "“Āḻvārs”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/alvars"
+        },
+        {
+          "label": "“Śrī Vaiṣṇavas”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sri-vaisnavas"
+        }
+      ]
+    },
+    {
+      "from": "sri-vaishnava",
+      "to": "pancharatra",
+      "type": "grew-from",
+      "note": "Its rites and its idea of God’s descents are Pāñcarātra, joined to the Āḻvārs’ devotion.",
+      "sources": [
+        {
+          "label": "G. R. Welbon, “Vaiṣṇavism: Pāñcarātras”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/vaisnavism-pancaratras"
+        }
+      ]
+    },
+    {
+      "from": "sri-vaishnava",
+      "to": "advaita",
+      "type": "argues-with",
+      "note": "Rāmānuja asks whose ignorance the world could be, if Brahman alone exists: to call Brahman ignorant is absurd.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Rāmānuja",
+          "url": "https://iep.utm.edu/ramanuja/"
+        }
+      ]
+    },
+    {
+      "from": "sri-vaishnava",
+      "to": "bhedabheda",
+      "type": "argues-with",
+      "note": "Rāmānuja’s own teacher, Yādavaprakāśa, held that difference and non-difference are both natural to Brahman; we know his views largely from his pupil.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Bhedābheda Vedānta",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        }
+      ]
+    },
+    {
+      "from": "vadakalai",
+      "to": "sri-vaishnava",
+      "type": "grew-from",
+      "note": "One of two readings of Rāmānuja’s legacy, following Vedānta Deśika.",
+      "sources": [
+        {
+          "label": "“Śrī Vaiṣṇavas”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sri-vaisnavas"
+        },
+        {
+          "label": "S. Dasgupta, A History of Indian Philosophy vol. 3, ch. XVIII: Rāmānuja Literature",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-3/d/doc209948.html"
+        }
+      ]
+    },
+    {
+      "from": "tenkalai",
+      "to": "sri-vaishnava",
+      "type": "grew-from",
+      "note": "One of two readings of Rāmānuja’s legacy, following Piḷḷai Lokācārya.",
+      "sources": [
+        {
+          "label": "“Śrī Vaiṣṇavas”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sri-vaisnavas"
+        },
+        {
+          "label": "S. Dasgupta, A History of Indian Philosophy vol. 3, ch. XVIII: Rāmānuja Literature",
+          "url": "https://www.wisdomlib.org/hinduism/book/a-history-of-indian-philosophy-volume-3/d/doc209948.html"
+        }
+      ]
+    },
+    {
+      "from": "vadakalai",
+      "to": "tenkalai",
+      "type": "argues-with",
+      "note": "Must the soul do anything at all to be saved? One side says it must surrender, the other that it need only accept.",
+      "sources": [
+        {
+          "label": "“Śrī Vaiṣṇavas”, Encyclopedia of Religion",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sri-vaisnavas"
+        },
+        {
+          "label": "Sri Deva Sthanam: Vadakalai–Tenkalai doctrinal differences",
+          "url": "https://sanskrit.org/vadakalaitenkalai-doctrinal-differences/"
+        }
+      ]
+    },
+    {
+      "from": "tenkalai",
+      "to": "alvar-bhakti",
+      "type": "grew-from",
+      "note": "It holds the Āḻvārs’ heritage supreme and has written a large commentary on their songs in Tamil.",
+      "sources": [
+        {
+          "label": "J. Bowker, Concise Oxford Dictionary of World Religions: Tenkalai",
+          "url": "https://encyclopedia.com/philosophy-and-religion/eastern-religions/hinduism/tenkalai"
+        }
+      ]
+    },
+    {
+      "from": "madhva-sampradaya",
+      "to": "advaita",
+      "type": "argues-with",
+      "note": "Madhva attacks the claim that the plural world is neither real nor unreal: it would undo knowledge itself.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Madhva",
+          "url": "https://iep.utm.edu/madhva/"
+        }
+      ]
+    },
+    {
+      "from": "madhva-sampradaya",
+      "to": "sri-vaishnava",
+      "type": "shares",
+      "note": "Both identify Brahman with Viṣṇu, full of good qualities, and both take the world and its souls as real.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Madhva",
+          "url": "https://iep.utm.edu/madhva/"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy: Rāmānuja",
+          "url": "https://iep.utm.edu/ramanuja/"
+        }
+      ]
+    },
+    {
+      "from": "haridasa",
+      "to": "madhva-sampradaya",
+      "type": "grew-from",
+      "note": "The Haridāsas sang Madhva’s teaching in Kannada, beside the Sanskrit scholars of the Vyāsa Kūṭa.",
+      "sources": [
+        {
+          "label": "H. N. Muralidhara, Haridasa Literary Tradition of Karnataka (Prabuddha Bharata 2009, on Hindupedia)",
+          "url": "https://hindupedia.com/en/Haridasa_Literary_Tradition_of_Karnataka"
+        },
+        {
+          "label": "Wikipedia: Haridasa",
+          "url": "https://en.wikipedia.org/wiki/Haridasa"
+        }
+      ]
+    },
+    {
+      "from": "haridasa",
+      "to": "warkari",
+      "type": "shares",
+      "note": "Both sing to Viṭṭhala of Pandharpur, one in Kannada and the other in Marathi.",
+      "sources": [
+        {
+          "label": "Wikipedia: Vithoba",
+          "url": "https://en.wikipedia.org/wiki/Vithoba"
+        },
+        {
+          "label": "H. N. Muralidhara, Haridasa Literary Tradition of Karnataka (Prabuddha Bharata 2009, on Hindupedia)",
+          "url": "https://hindupedia.com/en/Haridasa_Literary_Tradition_of_Karnataka"
+        }
+      ]
+    },
+    {
+      "from": "nimbarka-sampradaya",
+      "to": "bhedabheda",
+      "type": "reworks",
+      "note": "He keeps the old doctrine of natural difference and non-difference, and makes it the ground of devotion.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Bhedābheda Vedānta",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        }
+      ]
+    },
+    {
+      "from": "nimbarka-sampradaya",
+      "to": "sri-vaishnava",
+      "type": "shares",
+      "note": "The Internet Encyclopedia of Philosophy finds Nimbārka heavily influenced by Rāmānuja’s devotion; those who date him earlier would not agree.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Bhedābheda Vedānta",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        },
+        {
+          "label": "Wikipedia: Nimbarka Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Nimbarka_Sampradaya"
+        }
+      ]
+    },
+    {
+      "from": "pushtimarga",
+      "to": "bhedabheda",
+      "type": "reworks",
+      "note": "Vallabha builds on its real world and its soul as a part of Brahman, and names the result pure non-dualism.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Bhedābheda Vedānta",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        }
+      ]
+    },
+    {
+      "from": "pushtimarga",
+      "to": "advaita",
+      "type": "argues-with",
+      "note": "Vallabha says that Śaṅkara’s māyā is a second thing beside Brahman; he makes it one of Kṛṣṇa’s own powers.",
+      "sources": [
+        {
+          "label": "“Vallabha”, Encyclopedia of Religion",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/vallabha"
+        }
+      ]
+    },
+    {
+      "from": "gaudiya",
+      "to": "bhedabheda",
+      "type": "reworks",
+      "note": "One and different at once, but in a way that is beyond thought.",
+      "sources": [
+        {
+          "label": "Internet Encyclopedia of Philosophy: Bhedābheda Vedānta",
+          "url": "https://iep.utm.edu/bhedabheda-vedanta/"
+        },
+        {
+          "label": "St Andrews Encyclopaedia of Theology: Caitanya Vaiṣṇavism",
+          "url": "https://www.saet.ac.uk/Hinduism/CaitanyaVaisnavism"
+        }
+      ]
+    },
+    {
+      "from": "gaudiya",
+      "to": "madhva-sampradaya",
+      "type": "shares",
+      "note": "Its later teachers trace their line through Madhva; at least one scholar finds the link official more than doctrinal.",
+      "sources": [
+        {
+          "label": "Wikipedia: Baladeva Vidyabhushana",
+          "url": "https://en.wikipedia.org/wiki/Baladeva_Vidyabhushana"
+        },
+        {
+          "label": "A. Burton, thesis on Viśvanātha Cakravartin, Australian National University, 2000",
+          "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/8755/6/Burton%20A%20Thesis%202000.pdf"
+        }
+      ]
+    },
+    {
+      "from": "gaudiya",
+      "to": "pushtimarga",
+      "type": "shares",
+      "note": "Both grew up in Vraja in one generation around Kṛṣṇa and the Bhāgavata. Gauḍīya priests served Śrīnāthjī until they were expelled in 1540.",
+      "sources": [
+        {
+          "label": "Wikipedia: Pushtimarga Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Pushtimarga_Sampradaya"
+        },
+        {
+          "label": "St Andrews Encyclopaedia of Theology: Caitanya Vaiṣṇavism",
+          "url": "https://www.saet.ac.uk/Hinduism/CaitanyaVaisnavism"
+        }
+      ]
+    },
+    {
+      "from": "warkari",
+      "to": "natha",
+      "type": "grew-from",
+      "note": "Jñāndev was initiated by his brother Nivṛtti in a lineage traced to the Nāthas.",
+      "sources": [
+        {
+          "label": "INFLIBNET: Jnanesvara and Indian Poetics",
+          "url": "https://ebooks.inflibnet.ac.in/engp11/chapter/jnanesvara-and-indian-poetics/"
+        }
+      ]
+    },
+    {
+      "from": "warkari",
+      "to": "advaita",
+      "type": "reworks",
+      "note": "Jñāndev keeps the One and refuses the unreal world: what we see is the Absolute at play.",
+      "sources": [
+        {
+          "label": "INFLIBNET: Jnanesvara and Indian Poetics",
+          "url": "https://ebooks.inflibnet.ac.in/engp11/chapter/jnanesvara-and-indian-poetics/"
+        }
+      ]
+    },
+    {
+      "from": "mahanubhava",
+      "to": "shrauta",
+      "type": "argues-with",
+      "note": "It rejects Vedic ritual and the authority of the brahmans who perform it.",
+      "sources": [
+        {
+          "label": "Study of the Mahānubhāv sect, Firenze University Press",
+          "url": "https://media.fupress.com/files/pdf/16/382/2317"
+        }
+      ]
+    },
+    {
+      "from": "mahanubhava",
+      "to": "dattatreya",
+      "type": "shares",
+      "note": "Dattātreya is one of its five descents of the one God.",
+      "sources": [
+        {
+          "label": "Study of the Mahānubhāv sect, Firenze University Press",
+          "url": "https://media.fupress.com/files/pdf/16/382/2317"
+        }
+      ]
+    },
+    {
+      "from": "mahanubhava",
+      "to": "warkari",
+      "type": "shares",
+      "note": "Born in the same century and language, they kept apart: one dualist and exclusive, the other non-dualist and at home with many gods.",
+      "sources": [
+        {
+          "label": "Study of the Mahānubhāv sect, Firenze University Press",
+          "url": "https://media.fupress.com/files/pdf/16/382/2317"
+        }
+      ]
+    },
+    {
+      "from": "ekasarana",
+      "to": "gaudiya",
+      "type": "argues-with",
+      "note": "Neighbours who both live by the Bhāgavata and the Name; Assam leaves out Rādhā and the lover’s mood, and loves as a servant.",
+      "sources": [
+        {
+          "label": "Wikipedia: Ekasarana Dharma",
+          "url": "https://en.wikipedia.org/wiki/Ekasarana_Dharma"
+        },
+        {
+          "label": "St Andrews Encyclopaedia of Theology: Caitanya Vaiṣṇavism",
+          "url": "https://www.saet.ac.uk/Hinduism/CaitanyaVaisnavism"
+        }
+      ]
+    },
+    {
+      "from": "ramanandi",
+      "to": "sri-vaishnava",
+      "type": "grew-from",
+      "note": "The order long counted Rāmānanda in Rāmānuja’s line. In 1921 many of its monks formally gave that up, and the question is still open.",
+      "sources": [
+        {
+          "label": "J. Lochtefeld, The Illustrated Encyclopedia of Hinduism: Ramanandi",
+          "url": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/R/Ramanandi"
+        },
+        {
+          "label": "Wikipedia: Ramanandi Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Ramanandi_Sampradaya"
+        }
+      ]
+    },
+    {
+      "from": "ramanandi",
+      "to": "sant",
+      "type": "shares",
+      "note": "Tradition makes Rāmānanda the guru of Kabīr, Ravidās, Pīpā and Sen; there is little hard evidence.",
+      "sources": [
+        {
+          "label": "J. Lochtefeld, The Illustrated Encyclopedia of Hinduism: Ramanandi",
+          "url": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/R/Ramanandi"
+        },
+        {
+          "label": "Wikipedia: Ramananda",
+          "url": "https://en.wikipedia.org/wiki/Ramananda"
+        }
+      ]
+    },
+    {
+      "from": "ramanandi",
+      "to": "kabirpanth",
+      "type": "shares",
+      "note": "Kabīr is remembered as Rāmānanda’s disciple, in a legend that has the teacher give up untouchability.",
+      "sources": [
+        {
+          "label": "Wikipedia: Ramananda",
+          "url": "https://en.wikipedia.org/wiki/Ramananda"
+        }
+      ]
+    },
+    {
+      "from": "ramanandi",
+      "to": "ravidasi",
+      "type": "shares",
+      "note": "Ravidās too is listed among Rāmānanda’s disciples, a claim that scholars question.",
+      "sources": [
+        {
+          "label": "J. Lochtefeld, The Illustrated Encyclopedia of Hinduism: Ramanandi",
+          "url": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/R/Ramanandi"
+        },
+        {
+          "label": "Wikipedia: Ramananda",
+          "url": "https://en.wikipedia.org/wiki/Ramananda"
+        }
+      ]
+    },
+    {
+      "from": "ramanandi",
+      "to": "gaudiya",
+      "type": "argues-with",
+      "note": "At Jaipur in the eighteenth century Rāmānandīs challenged the Gauḍīyas for having no commentary on the Brahmasūtra; the story says Baladeva wrote one in answer.",
+      "sources": [
+        {
+          "label": "Wikipedia: Baladeva Vidyabhushana",
+          "url": "https://en.wikipedia.org/wiki/Baladeva_Vidyabhushana"
+        }
+      ]
+    },
+    {
+      "from": "radhavallabha",
+      "to": "gaudiya",
+      "type": "argues-with",
+      "note": "They dispute whose pupil Harivaṃśa was, who wrote the Rādhāsudhānidhi, and whether one must fast on the eleventh.",
+      "sources": [
+        {
+          "label": "J. Brzezinski, Prabodhānanda, Hit Harivaṁśa and the Rādhā-rasa-sudhā-nidhi",
+          "url": "https://gaudiya.com/pdf/Prabodhananda_Hit_Harivams_and_the_Radha-rasa-sudha-nidhi.pdf"
+        }
+      ]
+    },
+    {
+      "from": "radhavallabha",
+      "to": "nimbarka-sampradaya",
+      "type": "shares",
+      "note": "Both worship Rādhā with Kṛṣṇa in Vṛndāvana; some scholars call one an offshoot of the other, which the Rādhāvallabhīs resist.",
+      "sources": [
+        {
+          "label": "Wikipedia: Radha Vallabha Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Radha_Vallabha_Sampradaya"
+        }
+      ]
+    },
+    {
+      "from": "vaishnava-sahajiya",
+      "to": "gaudiya",
+      "type": "reworks",
+      "note": "It takes the theology of Rādhā and Kṛṣṇa and reads it as a map of the human body, to the outrage of the orthodox.",
+      "sources": [
+        {
+          "label": "Study of Vaiṣṇava Sahajiyā texts, Religions 5 (2014)",
+          "url": "https://www2.mdpi.com/2077-1444/5/3/684"
+        }
+      ]
+    },
+    {
+      "from": "vaishnava-sahajiya",
+      "to": "baul",
+      "type": "shares",
+      "note": "The Bāuls are counted among its living heirs.",
+      "sources": [
+        {
+          "label": "Study of Vaiṣṇava Sahajiyā texts, Religions 5 (2014)",
+          "url": "https://www2.mdpi.com/2077-1444/5/3/684"
+        },
+        {
+          "label": "Wikipedia: Vaishnava Sahajiya",
+          "url": "https://en.wikipedia.org/wiki/Vaishnava_Sahajiya"
+        }
+      ]
+    },
+    {
+      "from": "vaishnava-sahajiya",
+      "to": "vajrayana",
+      "type": "shares",
+      "note": "An oral tradition says that it began among Bengal’s last Vajrayāna Buddhists; this is not established history.",
+      "sources": [
+        {
+          "label": "Wikipedia: Vaishnava Sahajiya",
+          "url": "https://en.wikipedia.org/wiki/Vaishnava_Sahajiya"
+        }
+      ]
+    },
+    {
+      "from": "swaminarayan",
+      "to": "sri-vaishnava",
+      "type": "reworks",
+      "note": "Swāminārāyaṇ’s teacher stood in Rāmānuja’s school and the Śikṣāpatrī names viśiṣṭādvaita; BAPS teaches a doctrine of its own.",
+      "sources": [
+        {
+          "label": "Wikipedia: Swaminarayan Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Swaminarayan_sect"
+        },
+        {
+          "label": "Wikipedia: Akshar Purushottam Darshan",
+          "url": "https://en.wikipedia.org/wiki/Akshar_Purushottam_Darshan"
+        }
+      ]
+    },
+    {
+      "from": "swaminarayan",
+      "to": "pushtimarga",
+      "type": "reworks",
+      "note": "It drew on Vallabha’s tradition for its forms of devotional service.",
+      "sources": [
+        {
+          "label": "Wikipedia: Swaminarayan Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Swaminarayan_sect"
+        }
+      ]
+    }
+  ]
+}

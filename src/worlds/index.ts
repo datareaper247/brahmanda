@@ -1,4 +1,5 @@
 import { altar } from './altar';
+import { grove } from './grove';
 import { heart } from './heart';
 import { mandukya } from './mandukya';
 import { mars } from './mars';
@@ -34,5 +35,6 @@ export const worlds: World[] = [
   samkhya,
   mandukya,
   heart,
+  grove,
   net,
 ];

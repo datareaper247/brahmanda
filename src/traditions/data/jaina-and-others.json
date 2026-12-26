@@ -1,0 +1,1343 @@
+{
+  "traditions": [
+    {
+      "id": "digambara",
+      "name": "Digambara",
+      "native": "दिगम्बर",
+      "family": "jaina",
+      "when": "The two main Jain orders drew apart slowly from about the 1st century CE and were settled by the 5th. The community itself counts from Mahāvīra and the Jinas before him.",
+      "from": 100,
+      "where": "Karnataka, the Deccan and the Tamil country of old; also central and northern India.",
+      "line": "Put down even the cloth, and there is nothing left to carry.",
+      "account": [
+        "Digambara means clothed in the sky. Its full monks own nothing and wear nothing, as they hold that Mahāvīra did; nakedness is the test of complete detachment.",
+        "By their account, the sage Bhadrabāhu foresaw a famine in Magadha in the 4th century BCE and led monks south, and those who stayed behind took to wearing cloth. The Śvetāmbaras tell a different story. Historians treat neither as the cause, and see a slow separation. Early Jina images from Mathurā are all naked, which Digambaras cite in their favour.",
+        "They hold that the original scriptures were lost by the 2nd century CE. What remained of the oldest teaching was set down by Puṣpadanta and Bhūtabali in the Scripture in Six Parts, a treatise on karma."
+      ],
+      "practice": "Monks go naked and beg their food; nuns wear white. Lay people worship images of the Jinas, shown naked with lowered or closed eyes. The great pilgrimage is to Bāhubali at Śravaṇabeḷagoḷa, dedicated in 981.",
+      "dispute": "On women, their books argue that the body and the need for clothing stand in the way; Jaini’s study sets out the debate, which went on for centuries. Jains do not accept the Veda, and Jainism is not a branch of Hinduism, though some Jains also call themselves Hindu.",
+      "answers": {
+        "real": {
+          "text": "Six kinds of thing, all of them real: selves, matter, space, time, and the media of motion and rest. Each has many sides, and no single statement says all of it.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A self whose nature is knowing. It is eternal, one among many, and spreads to fill its body as lamplight fills a room.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Eternal and unmade. It consists of selves, matter, space, time, and the media of motion and rest. No God made it.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "There is no creator; a maker who ran the world would take away our responsibility for what we do. Gods exist and are themselves bound by karma. The Jinas are worshipped as perfected selves who do not act in the world.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Karma, a fine matter that sticks to the self where passion makes it adhesive, and dulls its knowledge.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "The self freed of all karma, knowing everything. In Digambara teaching this can’t be reached in a woman’s body; the Śvetāmbaras deny this.",
+          "sources": [0, 2, 3]
+        },
+        "path": {
+          "text": "Right view, right knowledge and right conduct together: non-violence, renunciation and penance, and at the last the giving up of clothing with every other possession.",
+          "sources": [0, 3]
+        },
+        "authority": {
+          "text": "The Scripture in Six Parts, the Kaṣāyaprābhṛta and later works in four groups, with Kundakunda as the most authoritative teacher. The Śvetāmbara canon is not accepted as the original.",
+          "sources": [4, 2]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Mahāvīra",
+          "when": "6th or 5th century BCE",
+          "entry": "mahavira-jina"
+        },
+        {
+          "name": "Kundakunda",
+          "when": "between the 2nd and 5th centuries CE, or later"
+        },
+        {
+          "name": "Samantabhadra",
+          "when": "6th century"
+        },
+        {
+          "name": "Akalaṅka",
+          "when": "8th century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Ṣaṭkhaṇḍāgama",
+          "when": "2nd century CE by tradition"
+        },
+        {
+          "name": "Kaṣāyaprābhṛta"
+        },
+        {
+          "name": "Samayasāra"
+        },
+        {
+          "name": "Tattvārthasūtra",
+          "entry": "tattvarthasutra"
+        }
+      ],
+      "entries": [
+        "jainism",
+        "mahavira-jina",
+        "anekantavada",
+        "tattvarthasutra",
+        "ahimsa",
+        "jain-loka",
+        "jain-time"
+      ],
+      "sources": [
+        {
+          "label": "Jaina philosophy, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+        },
+        {
+          "label": "Jain philosophy, Internet Encyclopedia of Philosophy",
+          "url": "https://iep.utm.edu/jain/"
+        },
+        {
+          "label": "Digambara, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects/digambara"
+        },
+        {
+          "label": "P. S. Jaini, Gender and Salvation, University of California Press",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/gender-and-salvation-jaina-debates-on-the-spiritual-liberation-of-women.html"
+        },
+        {
+          "label": "Digambara canon, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sacred-writings/digambara-canon"
+        },
+        {
+          "label": "History of Jainism, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/History_of_Jainism"
+        },
+        {
+          "label": "Jain sculpture, Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/essays/jain-sculpture"
+        }
+      ]
+    },
+    {
+      "id": "shvetambara",
+      "name": "Śvetāmbara",
+      "native": "श्वेताम्बर",
+      "family": "jaina",
+      "when": "Apart from the Digambaras from about the 1st century CE, settled by the 5th, when its canon was fixed at Valabhī. The community itself counts from Mahāvīra.",
+      "from": 100,
+      "where": "Gujarat and Rajasthan above all, with Punjab and the trading cities of India and beyond.",
+      "line": "It is the grasping hand that binds, not the cloth in it.",
+      "account": [
+        "Śvetāmbara means clothed in white. Its monks and nuns wear plain white robes, and hold that a robe owned without attachment is an aid to the religious life.",
+        "By their account the order was one until 82 CE, when a monk named Śivabhūti threw off his robes out of pride and taught that all must do the same. The Digambaras tell it the other way round, and historians accept neither story as it stands.",
+        "In the 5th century, under Devarddhi, the scriptures were recited and written down at Valabhī in Gujarat. Most Śvetāmbaras worship images. Two reforming branches do not."
+      ],
+      "practice": "Mendicants wander on foot, beg food, and carry a broom to sweep living things from their path. Lay people fast, confess their faults, give and keep vows of non-harm.",
+      "dispute": "How far the canon fixed in the 5th century keeps Mahāvīra’s words is the oldest quarrel between the two orders. Jains do not accept the Veda, and Jainism is not a branch of Hinduism.",
+      "answers": {
+        "real": {
+          "text": "Selves and what is not self: matter, space, time, motion and rest. Things are many-sided, and a view that sees one side and calls it the whole is false.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A self made of knowing, distinct from its body and as real as anything can be. Every living thing has one.",
+          "sources": [0, 1]
+        },
+        "world": {
+          "text": "Eternal and unmade. It consists of selves, matter, space, time, and the media of motion and rest. Those who say it was created, by gods or Brahman or from an egg, do not know the truth, says the Sūtrakṛtāṅga.",
+          "sources": [1, 0, 2]
+        },
+        "divine": {
+          "text": "No creator. Gods live in the heavens and are reborn like others. The twenty-four Jinas are honoured above them, as those who found the way across.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Passions make the self sticky and karma clings to it as matter does. Even good karma binds, since it leads to another birth.",
+          "sources": [0, 1]
+        },
+        "freedom": {
+          "text": "The self clear of karma, all-knowing and at rest. Women can reach it: the nineteenth Jina, Malli, was a woman.",
+          "sources": [0, 3]
+        },
+        "path": {
+          "text": "Right view, right knowledge, right conduct. The monk’s five great vows begin with non-harming, and lay people keep lighter forms.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "The Āgamas as fixed at Valabhī: forty-five books for those who worship images, thirty-two for those who don’t. They go back, it is held, to Mahāvīra’s disciples.",
+          "sources": [3, 4]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Mahāvīra",
+          "when": "6th or 5th century BCE",
+          "entry": "mahavira-jina"
+        },
+        {
+          "name": "Devarddhi Kṣamāśramaṇa",
+          "when": "5th century"
+        },
+        {
+          "name": "Hemacandra",
+          "when": "1089–1172",
+          "entry": "hemachandra"
+        },
+        {
+          "name": "Yaśovijaya",
+          "when": "17th century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Ācārāṅga Sūtra"
+        },
+        {
+          "name": "Sūtrakṛtāṅga"
+        },
+        {
+          "name": "Bhagavatī Sūtra"
+        },
+        {
+          "name": "Kalpa Sūtra"
+        },
+        {
+          "name": "Tattvārthasūtra",
+          "entry": "tattvarthasutra"
+        }
+      ],
+      "entries": [
+        "jainism",
+        "mahavira-jina",
+        "anekantavada",
+        "tattvarthasutra",
+        "ahimsa",
+        "hemachandra",
+        "jain-loka",
+        "jain-time"
+      ],
+      "sources": [
+        {
+          "label": "Jaina philosophy, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+        },
+        {
+          "label": "Jain philosophy, Internet Encyclopedia of Philosophy",
+          "url": "https://iep.utm.edu/jain/"
+        },
+        {
+          "label": "Sūtrakṛtāṅga 1.1.3, tr. Jacobi, 1895",
+          "url": "https://sacred-texts.com/book/jaina-sutras-part-ii/book-1-lecture-1-chapter-3"
+        },
+        {
+          "label": "Śvetāmbara, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects/svetambara"
+        },
+        {
+          "label": "Śvetāmbara Mūrti-pūjaka, Jainpedia",
+          "url": "https://jainpedia.org/article/themes/principles/sects/svetambara-murti-pujaka/"
+        },
+        {
+          "label": "History of Jainism, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/History_of_Jainism"
+        }
+      ]
+    },
+    {
+      "id": "yapaniya",
+      "name": "Yāpanīya",
+      "native": "यापनीय",
+      "family": "jaina",
+      "when": "Began perhaps in the 2nd century CE; known from inscriptions between the 5th and the 14th or 15th. Jaini thinks it extinct by the 12th.",
+      "from": 150,
+      "until": 1400,
+      "where": "Mainly Karnataka.",
+      "line": "Go naked if you can, and do not say that she cannot follow.",
+      "account": [
+        "The Yāpanīyas are a lost third order of Jains. Their monks went naked like Digambaras. They accepted the scriptures of the Śvetāmbaras, and with them held that a woman can be freed.",
+        "A Kadamba king of the late 5th century made a grant to them alongside other Jain orders. In the 9th century their teacher Śākaṭāyana wrote some fifty verses, with his own commentary, to prove that nuns can attain liberation. It is the first Indian work known to be given to that question.",
+        "In the end they were absorbed, probably by the Digambaras. Most of what we know comes from inscriptions, from Śākaṭāyana, and from what others wrote about them."
+      ],
+      "practice": "Naked mendicancy for monks, though clothing was allowed for illness or need; nuns were clothed. They worshipped naked images of the Jinas.",
+      "dispute": "Jainpedia, Jaini and the inscriptions give different dates for its beginning and end.",
+      "answers": {
+        "self": {
+          "text": "A knowing self, and being born a woman does not bar it from freedom. What counts is view, knowledge and conduct.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Karma holding the self, as for all Jains. Clothing is not in itself the kind of possession that binds.",
+          "sources": [1, 0]
+        },
+        "freedom": {
+          "text": "Liberation, open to women as to men. One later author reports that they allowed it even to followers of other teachings.",
+          "sources": [0, 2]
+        },
+        "path": {
+          "text": "The three jewels: right view, knowledge and conduct. Women lack none of them, Śākaṭāyana argues, so nothing needed for liberation is missing. Nakedness is good for monks but is not a condition.",
+          "sources": [0, 3]
+        },
+        "authority": {
+          "text": "The canon that the Śvetāmbaras keep, though in life the monks looked like Digambaras.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Śākaṭāyana",
+          "when": "9th century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Strīnirvāṇaprakaraṇa",
+          "when": "9th century"
+        },
+        {
+          "name": "Kevalibhuktiprakaraṇa",
+          "when": "9th century"
+        }
+      ],
+      "entries": ["jainism", "ahimsa"],
+      "sources": [
+        {
+          "label": "P. S. Jaini, Gender and Salvation, University of California Press",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/gender-and-salvation-jaina-debates-on-the-spiritual-liberation-of-women.html"
+        },
+        {
+          "label": "Jaina philosophy, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+        },
+        {
+          "label": "Jain schools and branches, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jain_schools_and_branches"
+        },
+        {
+          "label": "Sects, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects"
+        }
+      ]
+    },
+    {
+      "id": "murtipujaka",
+      "name": "Mūrtipūjaka",
+      "native": "मूर्तिपूजक",
+      "family": "jaina",
+      "within": "shvetambara",
+      "when": "Its living mendicant lineages date from about the 11th century; the name came later, between the 15th and 17th, to mark them off from those who gave up images. Jain image worship itself is far older.",
+      "from": 1050,
+      "where": "Gujarat, Rajasthan; the temple cities of Śatruñjaya and Rāṇakpur.",
+      "line": "The stone does not hear you; you hear yourself before it.",
+      "account": [
+        "These are the Śvetāmbaras who worship images of the Jinas, and they are the largest Śvetāmbara group. They are organised in lineages called gacchas. The Kharatara dates from the 11th century, the Añcala from 1179 and the Tapā, now by far the largest, from 1228.",
+        "When Loṅkā and his followers attacked temples and images in the 15th century, their side had to give reasons. The scholar Yaśovijaya did so in the 17th in Sanskrit, Prakrit and Gujarati. Worship does harm some small lives, he granted. It is like digging a well: the digging hurts creatures in the earth, and the water does good to many.",
+        "Their temples are among the great buildings of India. At Rāṇakpur stand some fourteen hundred carved marble columns, and about four thousand steps climb to the shrines on Śatruñjaya."
+      ],
+      "practice": "Daily worship of the Jina’s image, pilgrimage, festivals and fasts. Monks and nuns carry a staff and hold the mouth-cloth up only when it is needed.",
+      "dispute": "The Sthānakavāsīs and Terāpanthīs hold that the oldest books know no such worship. The quarrel turns partly on one word, caitya: an image, or knowledge?",
+      "answers": {
+        "real": {
+          "text": "As for all Jains: selves, matter and the rest, each many-sided. They add that a name, an image, a thing and its actual state are four ways of meeting the same reality, none to be despised.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "An eternal, knowing self, for now weighed down by karma.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "Not a creator, nor one who grants wishes. The Jina is a perfected self beyond the world, who does not act in it. His image wakes in the worshipper what the Jina is.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Karma, which harm to living things brings on. Harm done from ignorance binds; the slight harm that comes with worship rightly intended does not weigh the same.",
+          "sources": [0, 1]
+        },
+        "freedom": {
+          "text": "Release from all karma, as the Jinas reached it.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Right view, knowledge and conduct, helped by worship. The gain from worship outweighs its harm, for intention counts for more than the outward act.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "Forty-five scriptures, read with four layers of old commentary and the unbroken line of teachers. Scripture itself, they argue, shows worshippers of images.",
+          "sources": [2, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Hemacandra",
+          "when": "1089–1172",
+          "entry": "hemachandra"
+        },
+        {
+          "name": "Yaśovijaya",
+          "when": "1624–1686"
+        }
+      ],
+      "texts": [
+        {
+          "name": "The forty-five Āgamas"
+        },
+        {
+          "name": "Kalpa Sūtra"
+        },
+        {
+          "name": "Pratimāśataka",
+          "when": "1657"
+        }
+      ],
+      "entries": ["jainism", "hemachandra", "ahimsa"],
+      "sources": [
+        {
+          "label": "Jaina philosophy, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+        },
+        {
+          "label": "In defence of icons: Yaśovijaya’s writings, SOAS (PDF)",
+          "url": "https://www.soas.ac.uk/sites/default/files/2022-06/In%20Defence%20of%20Icons%20in%20Three%20Languages%20-%20The%20Iconophilic%20Writings%20of%20Ya%C5%9Bovijaya%20file58528.pdf"
+        },
+        {
+          "label": "Śvetāmbara Mūrti-pūjaka, Jainpedia",
+          "url": "https://jainpedia.org/article/themes/principles/sects/svetambara-murti-pujaka/"
+        }
+      ]
+    },
+    {
+      "id": "sthanakavasi",
+      "name": "Sthānakavāsī",
+      "native": "स्थानकवासी",
+      "family": "jaina",
+      "within": "shvetambara",
+      "when": "From the protest of Loṅkā, a layman of the 15th century, through reforming monks of the 16th and 17th. The name became usual only in the early 20th century.",
+      "from": 1475,
+      "where": "Gujarat, Rajasthan, Punjab and the Hindi-speaking north.",
+      "line": "A bare hall, a covered mouth, and no god of stone.",
+      "account": [
+        "Loṅkā, who lived from about 1415 to 1489, was a layman. He read the old scriptures and found in them, he said, neither temples nor image worship, and saw that the monks of his day were settled and comfortable. His first follower, Bhāṇa, gathered an order in the 1470s.",
+        "That order too grew lax in the eyes of some. In the 16th and 17th centuries a handful of monks, Lavajī among them, broke away to live more strictly, and the present Sthānakavāsī orders look back to them. The name means those who stay in halls, against those who worship in temples.",
+        "They have never been one body. Twenty-six orders are listed today. In 1952 most of the Hindi-speaking ones joined in a single union."
+      ],
+      "practice": "Prayer, study, meditation and fasting in plain halls. Monks and nuns wear the mouth-cloth all the time, so as not to harm small lives with their breath. Lay people keep up animal shelters.",
+      "dispute": "Flügel notes that textbooks and surveys give these traditions little room, though about three Jains in ten belong to one of them. The old nickname Ḍhuṇḍiyā, “seeker”, was explained as an insult by opponents and as praise by the seekers.",
+      "answers": {
+        "real": {
+          "text": "As for all Jains: many eternal selves, and matter and the other things that are not self.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A self whose nature is to know, clouded by karma.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "No creator. The Jinas are revered in the mind and not in stone; worship is done by meditation and study.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Karma, and the harm that brings it. Image worship costs small lives in flowers, water and fire, and calling it religion does not change that. So their opponent Yaśovijaya reports their case.",
+          "sources": [0, 2]
+        },
+        "freedom": {
+          "text": "The release of the self from karma.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Strict conduct as the oldest books lay it down, with fasting, study, meditation and kindness to living things.",
+          "sources": [1, 3]
+        },
+        "authority": {
+          "text": "Thirty-two scriptures, against the forty-five accepted by those who worship images. The early books outweigh custom and later comment.",
+          "sources": [1, 3]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Loṅkā",
+          "when": "about 1415–1489"
+        },
+        {
+          "name": "Lavajī",
+          "when": "about 1609–1659"
+        },
+        {
+          "name": "Dharmasiṃha",
+          "when": "1599–1671"
+        },
+        {
+          "name": "Dharmadāsa",
+          "when": "1645–1703"
+        }
+      ],
+      "texts": [
+        {
+          "name": "The thirty-two Āgamas"
+        }
+      ],
+      "entries": ["jainism", "ahimsa"],
+      "sources": [
+        {
+          "label": "Jaina philosophy, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+        },
+        {
+          "label": "Śvetāmbara Sthānaka-vāsin, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects/svetambara-stanaka-vasin"
+        },
+        {
+          "label": "In defence of icons: Yaśovijaya’s writings, SOAS (PDF)",
+          "url": "https://www.soas.ac.uk/sites/default/files/2022-06/In%20Defence%20of%20Icons%20in%20Three%20Languages%20-%20The%20Iconophilic%20Writings%20of%20Ya%C5%9Bovijaya%20file58528.pdf"
+        },
+        {
+          "label": "The aniconic Jaina traditions, SOAS",
+          "url": "https://soas.ac.uk/research/aniconic-jaina-traditions-history-doctrine-practice"
+        }
+      ]
+    },
+    {
+      "id": "terapanthi",
+      "name": "Terāpanth (Śvetāmbara)",
+      "native": "तेरापंथ",
+      "lang": "hi",
+      "family": "jaina",
+      "within": "shvetambara",
+      "when": "Founded in the 18th century by Bhikṣu (1726–1803), who left the Sthānakavāsīs.",
+      "from": 1760,
+      "where": "Rajasthan first; now across India, with teachers sent abroad.",
+      "line": "One teacher, one rule, and no merit counted as freedom.",
+      "account": [
+        "Muni Bhikhan, later called Ācārya Bhikṣu, left his Sthānakavāsī order with twelve companions. Opponents mocked the path of the thirteen, terā panth. He took the name and heard in it “your path”. Thirteen was also the sum of the rules a monk keeps: five vows, five cares and three restraints.",
+        "To prevent schism he gave all authority to a single teacher, who initiates every monk and nun and names his own successor. It is so still.",
+        "In the 20th century Ācārya Tulsī turned the order outward. He began the Aṇuvrat movement of small vows, open to anyone, in 1949, attacked dowry and other customs, and created a class of ascetics who may travel by vehicle. His successor Mahāprajña taught a meditation called prekṣā, insight."
+      ],
+      "practice": "No images; reverence is paid to living teachers. Mouth-cloth worn at all times. A yearly gathering, the Maryādā Mahotsava, renews the order’s discipline. Nuns may preach.",
+      "dispute": "Bhikṣu’s teaching that helping beings in worldly ways brings no liberation sits uneasily with the shelters and charities that other Jains hold dear. This is a different body from the Digambara Terāpanth, whose name it shares.",
+      "answers": {
+        "real": {
+          "text": "As for all Jains: selves, and the matter that binds them.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A knowing self, bound by its own acts.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "No creator and no images. The Jinas are the pattern, and the living teacher shows it in the flesh.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Karma of either kind. A good deed done for the world still makes karma, and stands between the self and its release as surely as a bad one.",
+          "sources": [1, 0]
+        },
+        "freedom": {
+          "text": "The self wholly free of karma, by the giving up of all activity.",
+          "sources": [1, 0]
+        },
+        "path": {
+          "text": "Renunciation and restraint under one teacher. Worldly help and religious practice are different things, and only the second leads to liberation. Lay people take small vows and practise insight meditation.",
+          "sources": [1]
+        },
+        "authority": {
+          "text": "Thirty-two scriptures, and the ruling teacher, whose word is final for the whole order.",
+          "sources": [1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Bhikṣu",
+          "when": "1726–1803"
+        },
+        {
+          "name": "Tulsī",
+          "when": "led 1936–1997"
+        },
+        {
+          "name": "Mahāprajña",
+          "when": "led 1997–2010"
+        },
+        {
+          "name": "Mahāśramaṇa",
+          "when": "since 2010"
+        }
+      ],
+      "texts": [
+        {
+          "name": "The thirty-two Āgamas"
+        },
+        {
+          "name": "Anukampā rī caupaī",
+          "when": "1787"
+        }
+      ],
+      "entries": ["jainism", "ahimsa"],
+      "sources": [
+        {
+          "label": "Jaina philosophy, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+        },
+        {
+          "label": "Śvetāmbara Terāpanthin, Jainpedia",
+          "url": "https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/"
+        }
+      ]
+    },
+    {
+      "id": "digambara-terapanth",
+      "name": "Terāpanth (Digambara)",
+      "native": "तेरापंथ",
+      "lang": "hi",
+      "family": "jaina",
+      "within": "digambara",
+      "when": "Founded in the 1660s near Jaipur, out of the Adhyātma circles of the generation before.",
+      "from": 1664,
+      "where": "Sāṅgāner, Āmer and Jaipur, and from there much of northern India. It is not found in the south.",
+      "line": "Leave the flowers on the branch, and the priest at the gate.",
+      "account": [
+        "In 17th-century Rajasthan many Digambaras lived under bhaṭṭārakas, clothed heads of monasteries who held land and managed the community. A leading citizen of Sāṅgāner, Amrā Bhauṃsā Godīkā, and his son Jodhrāj led a revolt against them and set up a temple of their own.",
+        "They also cleared the ritual. No flowers, cooked food or lamps, since all of these cost lives; no worship of guardian deities. Those who kept the old ways came to be called Bīsapanthīs, the path of twenty.",
+        "The name has been explained by thirteen founders and by thirteen points of difference. In the 18th century Paṇḍit Ṭoḍarmal of Jaipur was its great scholar."
+      ],
+      "practice": "Worship of the Jinas’ images, standing, with dry and lifeless offerings. No flowers, no waving of lamps, no worship at night or seated.",
+      "dispute": "The accounts of its founding that we read come from writers of a century later, and they do not agree on the name. It is a different body from the Śvetāmbara Terāpanth.",
+      "answers": {
+        "real": {
+          "text": "As for all Digambaras: selves, matter and the rest.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A self that is pure knowing in its own nature, as Kundakunda taught.",
+          "sources": [1, 2]
+        },
+        "divine": {
+          "text": "No creator, and no guardian gods or goddesses in worship either. Only the Jinas are to be worshipped.",
+          "sources": [0, 2]
+        },
+        "trouble": {
+          "text": "Karma, and with it religion that does harm in the name of worship and hands itself over to landed clerics.",
+          "sources": [0, 2]
+        },
+        "freedom": {
+          "text": "The release of the self from karma, as in Digambara teaching at large.",
+          "sources": [0, 3]
+        },
+        "path": {
+          "text": "Right view, knowledge and conduct, with a ritual stripped of anything that takes life.",
+          "sources": [0, 3, 2]
+        },
+        "authority": {
+          "text": "The Digambara books, read by learned laymen. The bhaṭṭārakas’ authority is refused.",
+          "sources": [3, 2]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Amrā Bhauṃsā Godīkā",
+          "when": "17th century"
+        },
+        {
+          "name": "Jodhrāj Godīkā",
+          "when": "17th century"
+        },
+        {
+          "name": "Ṭoḍarmal",
+          "when": "18th century"
+        },
+        {
+          "name": "Daulatrām Kāslīvāl",
+          "when": "18th century"
+        }
+      ],
+      "texts": [],
+      "entries": ["jainism", "ahimsa"],
+      "sources": [
+        {
+          "label": "Jaina philosophy, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+        },
+        {
+          "label": "Kundakunda, Jainpedia",
+          "url": "https://jainpedia.org/article/themes/principles/sects/digambara/kundakunda/"
+        },
+        {
+          "label": "Digambara Terapanth, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Digambara_Terapanth"
+        },
+        {
+          "label": "Digambara, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects/digambara"
+        },
+        {
+          "label": "Banārasīdās, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects/digambara/banarasidas"
+        }
+      ]
+    },
+    {
+      "id": "adhyatma",
+      "name": "Adhyātma, from Kundakunda to Banārasīdās",
+      "native": "अध्यात्म",
+      "family": "jaina",
+      "within": "digambara",
+      "when": "Kundakunda is dated by tradition to the 2nd or 3rd century CE, by recent scholars to the 4th or 5th; some see in his works the growth of several centuries. The lay circles that took the name flourished in the 17th and early 18th.",
+      "from": 300,
+      "where": "Southern India for Kundakunda; Agra, Lahore, Multan and Jaipur for the later circles.",
+      "line": "A gold chain is still a chain.",
+      "account": [
+        "This is a way of reading Jain teaching from the inside. Kundakunda, the most revered of Digambara teachers, sets two viewpoints side by side. In the ordinary view the self acts, is bound, and must follow the rules. In the absolute view karma has never truly mixed with it, and it has only ever been itself. Amṛtacandra’s commentary in the 10th century made the Samayasāra a book for mystics as well as scholars.",
+        "In the 17th century Banārasīdās, a jeweller’s son and merchant of Agra, born a Śvetāmbara, read it and was shaken. He lost faith in ritual altogether, then found his balance in a book on the fourteen stages of the soul. He put the Samayasāra into Hindi verse and wrote A Half Story, often called the first Indian autobiography.",
+        "Around him laymen met in Agra and other cities to read and talk about the self, without monks. The Digambara Terāpanth grew out of these circles, and Rājacandra in the 19th century drew on the same source."
+      ],
+      "practice": "Reading, discussion and meditation on the self, among householders who go on with their trade. Outward rites are set aside or held lightly.",
+      "dispute": "The movement was lay, mixed in membership and only partly tied to an order; we place it with the Digambaras because of the books it read. Kundakunda’s dates, and whether one author wrote all that bears his name, are open.",
+      "answers": {
+        "real": {
+          "text": "In the absolute view, the pure self, which is conscious and acts only within its own domain. Matter is real too, but it never becomes part of the self.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "Consciousness itself. There is an outer self that takes itself for the body, an inner self that has turned from this, and a supreme self that is pure.",
+          "sources": [1]
+        },
+        "divine": {
+          "text": "No creator. The highest thing to seek is the supreme self, and it is one’s own.",
+          "sources": [0, 2]
+        },
+        "trouble": {
+          "text": "Not knowing oneself. Merit binds as demerit does: a chain of gold holds as well as a chain of iron.",
+          "sources": [1]
+        },
+        "freedom": {
+          "text": "Pure consciousness, untouched by passion, which opens into knowing everything.",
+          "sources": [1]
+        },
+        "path": {
+          "text": "Know the self from the absolute view, and use the ordinary view, with its rules, as one uses a translation to reach what it says. Banārasīdās found that a householder at business can climb the stages.",
+          "sources": [1, 2]
+        },
+        "authority": {
+          "text": "Kundakunda’s Samayasāra above all, with Amṛtacandra’s commentary. Banārasīdās, a layman, was never treated by Jains at large as an authority.",
+          "sources": [1, 2]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Kundakunda",
+          "when": "date disputed"
+        },
+        {
+          "name": "Amṛtacandra",
+          "when": "10th century"
+        },
+        {
+          "name": "Banārasīdās",
+          "when": "1586–1643"
+        },
+        {
+          "name": "Rājacandra",
+          "when": "19th century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Samayasāra"
+        },
+        {
+          "name": "Pravacanasāra"
+        },
+        {
+          "name": "Samayasāra Nāṭaka",
+          "when": "17th century"
+        },
+        {
+          "name": "Ardhakathānaka",
+          "when": "1641"
+        }
+      ],
+      "entries": ["jainism"],
+      "sources": [
+        {
+          "label": "Jaina philosophy, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+        },
+        {
+          "label": "Kundakunda, Jainpedia",
+          "url": "https://jainpedia.org/article/themes/principles/sects/digambara/kundakunda/"
+        },
+        {
+          "label": "Banārasīdās, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects/digambara/banarasidas"
+        },
+        {
+          "label": "Digambara Terapanth, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Digambara_Terapanth"
+        }
+      ]
+    },
+    {
+      "id": "lokayata",
+      "name": "Lokāyata, or Cārvāka",
+      "native": "लोकायत",
+      "family": "other",
+      "when": "Views of this kind are reported from about the 5th century BCE. A named school with its own sūtra, now lost, is quoted in the first millennium CE, and summed up by an opponent in the 14th century.",
+      "from": -500,
+      "until": 1400,
+      "where": "India; no centre or community is known.",
+      "line": "The fire goes out, and no one asks where it went.",
+      "account": [
+        "Lokāyata is what is found among people, or in this world. Its followers were also called Cārvākas, and Bārhaspatyas after Bṛhaspati, their founder in legend. They held that a human being is made of the elements, that awareness arises from these when they are rightly combined, and that nothing survives death.",
+        "Almost everything we know comes from people who disagreed with them. Their basic text, the Bṛhaspati Sūtra, exists only in quotations. The best-known summary, Mādhava’s in the 14th century, opens a book that means to climb past them to better systems. The gluttonous Cārvāka who borrows money for ghee is his portrait, and may be unfair.",
+        "One work from near the school survives. Jayarāśi’s Lion Destroying the Delusion of Categories, of about the 9th century, turns on every means of knowledge, perception included, and leaves ordinary life to go on without philosophy."
+      ],
+      "practice": "None is recorded that we can trust. Opponents say they lived for pleasure.",
+      "dispute": "Whether there was one school, how early it began, and whether Jayarāśi belongs to it are all argued. It rejected the Veda; it is part of Indian thought and not of Hindu religion.",
+      "answers": {
+        "real": {
+          "text": "Earth, water, fire and air, and what is made of them. What can’t be perceived is not to be believed in.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "The body, alive and aware. Awareness comes from the elements as the power to intoxicate comes from ingredients that singly do not have it.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "The elements and their combinations. They come together by their own nature. No one made them, and there is no purpose in it.",
+          "sources": [1, 0]
+        },
+        "divine": {
+          "text": "No. Nor is there any heaven, hell, karma or next life. The only supreme lord, says Mādhava’s Cārvāka, is the king, whom everyone can see.",
+          "sources": [1, 0, 2]
+        },
+        "trouble": {
+          "text": "Fear of things nobody has seen, and priests who live by it. The Vedas, in the verse put in their mouths, are the work of buffoons, knaves and demons.",
+          "sources": [1, 0]
+        },
+        "freedom": {
+          "text": "To live well while life lasts. If you want to speak of liberation, it is the death of the body.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Take pleasure and put up with the pain mixed in it, as one who wants fish takes them with scales and bones. This is the opponent’s summary.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "Perception. Mādhava says they rejected inference altogether; others report that they allowed everyday inference, as from smoke to fire, and refused it for God and the afterlife. Jayarāśi doubted perception too.",
+          "sources": [0, 1, 2]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Bṛhaspati",
+          "when": "legendary"
+        },
+        {
+          "name": "Ajita Kesakambala",
+          "when": "a contemporary of the Buddha; a materialist, linked to the school by later writers"
+        },
+        {
+          "name": "Jayarāśi",
+          "when": "about 800–840",
+          "entry": "jayarashi"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Bṛhaspati Sūtra",
+          "when": "lost; known from quotations"
+        },
+        {
+          "name": "Tattvopaplavasiṃha",
+          "when": "about the 9th century",
+          "entry": "jayarashi"
+        }
+      ],
+      "entries": ["lokayata", "jayarashi", "pramana"],
+      "sources": [
+        {
+          "label": "Sarvadarśanasaṃgraha, chapter 1, tr. Cowell and Gough",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-sarva-dar%C5%9Bana-sa%E1%B9%83graha/d/doc79745.html"
+        },
+        {
+          "label": "Lokāyata/Cārvāka, Internet Encyclopedia of Philosophy",
+          "url": "https://iep.utm.edu/indmat/"
+        },
+        {
+          "label": "Jayarāśi, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/jayaraasi/"
+        },
+        {
+          "label": "Dīgha Nikāya 2, Sāmaññaphala Sutta, tr. Thanissaro",
+          "url": "https://dhammatalks.org/suttas/DN/DN02.html"
+        },
+        {
+          "label": "Sūtrakṛtāṅga 2.1, tr. Jacobi, 1895",
+          "url": "https://sacred-texts.com/book/jaina-sutras-part-ii/book-2-lecture-1-the-lotus"
+        },
+        {
+          "label": "Ājīvika, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C4%80j%C4%ABvika"
+        }
+      ]
+    },
+    {
+      "id": "ajivika",
+      "name": "Ājīvika",
+      "native": "आजीविक",
+      "family": "other",
+      "when": "From about the 5th century BCE. Aśoka gave them caves in the 3rd. In the south, inscriptions taken to be theirs run to 1346 CE.",
+      "from": -480,
+      "until": 1346,
+      "where": "Magadha and the middle Ganges; the Barābar hills in Bihar; later Karnataka and the Tamil country.",
+      "line": "The thread is already on the ball. Throw it, and it comes to its end.",
+      "account": [
+        "The Ājīvikas were naked ascetics who followed Makkhali Gosāla, a contemporary of the Buddha and Mahāvīra. They taught niyati, that all is fixed. Their books are lost. What we have is the reports of Buddhists and Jains, who competed with them for the same alms, and some later Tamil texts.",
+        "In the Buddhist account Gosāla compares life to a ball of string: thrown, it runs until it is unwound. Fool and sage alike pass through their allotted births, and then suffering ends. Jain sources say that he was Mahāvīra’s disciple for six years before they fell out.",
+        "One kind of evidence is not hostile. Aśoka had caves cut for them in the Barābar hills and recorded the gift in the rock. In some of the inscriptions someone later chiselled out the name."
+      ],
+      "practice": "Severe asceticism, often naked, living on alms. Tamil sources suggest that they harmed no living thing. Their books are said to have dealt with astrology too.",
+      "dispute": "Paul Dundas suspects that Jains and Buddhists deliberately distorted their teaching. Johannes Bronkhorst thinks that Gosāla taught only that new karma can be stopped. Some scholars take the southern “Ājīvika” inscriptions to mean Jains.",
+      "answers": {
+        "real": {
+          "text": "Fate, which governs everything. Later Tamil accounts add seven things of which the world is made: earth, water, fire, air, joy, sorrow and life.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "A soul, which the later sources say has a material form. It passes through a fixed course of births.",
+          "sources": [0, 2]
+        },
+        "world": {
+          "text": "Atoms, gathered and parted according to fixed law. The Tamil texts report this; nothing shows how early it was taught.",
+          "sources": [0]
+        },
+        "trouble": {
+          "text": "Beings are defiled without cause and purified without cause. In the opponents’ report, there is nobody to blame and nothing to mend.",
+          "sources": [2]
+        },
+        "freedom": {
+          "text": "The end of suffering, which comes to everyone when the course has run.",
+          "sources": [2, 0]
+        },
+        "path": {
+          "text": "It is not reached, it arrives. Effort and energy change nothing. Yet they practised hard austerities, and no surviving text of theirs explains why.",
+          "sources": [2, 0, 1]
+        },
+        "authority": {
+          "text": "Gosāla and scriptures of their own, now lost. We can’t say how they argued for them.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Makkhali Gosāla",
+          "when": "a contemporary of the Buddha"
+        }
+      ],
+      "texts": [],
+      "entries": ["ajivikas", "ashoka", "ashoka-edicts", "karma-rebirth"],
+      "sources": [
+        {
+          "label": "Ājīvika, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C4%80j%C4%ABvika"
+        },
+        {
+          "label": "Sūtrakṛtāṅga 2.1, tr. Jacobi, 1895",
+          "url": "https://sacred-texts.com/book/jaina-sutras-part-ii/book-2-lecture-1-the-lotus"
+        },
+        {
+          "label": "Dīgha Nikāya 2, Sāmaññaphala Sutta, tr. Thanissaro",
+          "url": "https://dhammatalks.org/suttas/DN/DN02.html"
+        }
+      ]
+    },
+    {
+      "id": "ajnana",
+      "name": "Ajñāna, the sceptics",
+      "native": "अज्ञानवाद",
+      "family": "other",
+      "when": "From about the 5th century BCE. When it ended is not known; a Jain commentator was still reporting its sayings in the 9th century CE, and we place its end there only for want of better.",
+      "from": -480,
+      "until": 850,
+      "where": "Magadha and the middle Ganges plain, by the Buddhist accounts.",
+      "line": "I do not say it is so. I do not say it is not. Leave me my quiet.",
+      "account": [
+        "In the time of the Buddha some wandering teachers held that nobody can know the answers to the great questions, and that claiming to know does harm. The best known was Sañjaya Belaṭṭhiputta. Asked whether there is another world, he would not say yes, no, both or neither.",
+        "No line of theirs survives in their own books. Buddhists called them eel-wrigglers, since they could not be held. The Jains called them ajñānavādins, those who speak for not knowing. The insults are the opponents’: “dull and exceedingly stupid” is the Buddhist discourse’s phrase for the fourth kind.",
+        "The same discourse gives better reasons for the other three. They feared to speak falsely, to become attached to a view, and to be cross-examined on what they did not know. By tradition the Buddha’s two chief disciples, Sāriputta and Moggallāna, had first been pupils of Sañjaya."
+      ],
+      "practice": "Homeless wandering, conduct and austerity in place of doctrine, so far as the reports go.",
+      "dispute": "The Jain count of sixty-seven kinds of sceptic was worked out by multiplication, not by meeting them. Some scholars hear an echo of these teachers in Nāgārjuna’s four-cornered argument and in the Greek sceptic Pyrrho, who is said to have visited India; this is conjecture.",
+      "answers": {
+        "real": {
+          "text": "It can’t be known. Teachers contradict each other, no one can check a claim to know everything, and we see only part of any object. This is how a 9th-century Jain reports their case.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "They wouldn’t say. Philosophers disagree on the soul’s size, place and form, so none of them can be relied on.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Asked whether there is another world, Sañjaya answers that he does not think so, or otherwise, or not so, or not not so.",
+          "sources": [1]
+        },
+        "trouble": {
+          "text": "Claims to knowledge. To declare a view is to risk speaking falsely, to cling, and to be drawn into quarrels, and all of these disturb the mind.",
+          "sources": [2, 0]
+        },
+        "freedom": {
+          "text": "The Sūtrakṛtāṅga is reported to say that they too taught a final deliverance. For most of them, K. N. Jayatilleke suggests, what mattered was a mind at rest.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Not by knowledge, which is useless for it and has many drawbacks. Perhaps by right conduct and austerity.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "No one. The Jains replied that a man who knows nothing can’t know that ignorance is best.",
+          "sources": [0, 3, 4]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Sañjaya Belaṭṭhiputta",
+          "when": "a contemporary of the Buddha"
+        }
+      ],
+      "texts": [],
+      "entries": ["nasadiya-sukta", "jayarashi"],
+      "sources": [
+        {
+          "label": "Ajñāna, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aj%C3%B1ana"
+        },
+        {
+          "label": "Dīgha Nikāya 2, Sāmaññaphala Sutta, tr. Thanissaro",
+          "url": "https://dhammatalks.org/suttas/DN/DN02.html"
+        },
+        {
+          "label": "Dīgha Nikāya 1, Brahmajāla Sutta, tr. Thanissaro",
+          "url": "https://www.dhammatalks.org/suttas/DN/DN01.html"
+        },
+        {
+          "label": "Sūtrakṛtāṅga 1.12, tr. Jacobi, 1895",
+          "url": "https://sacred-texts.com/book/jaina-sutras-part-ii/book-1-lecture-12-the-creed"
+        },
+        {
+          "label": "Sūtrakṛtāṅga 1.1.2, tr. Jacobi, 1895",
+          "url": "https://sacred-texts.com/book/jaina-sutras-part-ii/book-1-lecture-1-chapter-2"
+        }
+      ]
+    }
+  ],
+  "ties": [
+    {
+      "from": "shvetambara",
+      "to": "digambara",
+      "type": "argues-with",
+      "note": "They differ on whether a monk must go naked, whether a woman can be freed, whether the omniscient eat, and whether the old canon survives.",
+      "sources": [
+        {
+          "label": "Digambara attitudes to the Śvetāmbara canon, SOAS (PDF)",
+          "url": "https://www.soas.ac.uk/sites/default/files/2022-06/Digambara%20Attitudes%20to%20the%20Svetambara%20Canon%20file40438.pdf"
+        },
+        {
+          "label": "P. S. Jaini, Gender and Salvation, University of California Press",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/gender-and-salvation-jaina-debates-on-the-spiritual-liberation-of-women.html"
+        }
+      ]
+    },
+    {
+      "from": "digambara",
+      "to": "shvetambara",
+      "type": "shares",
+      "note": "One line of Jinas, one account of self and karma, and the Tattvārthasūtra in common.",
+      "sources": [
+        {
+          "label": "Jaina philosophy, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+        },
+        {
+          "label": "Sects, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects"
+        }
+      ]
+    },
+    {
+      "from": "yapaniya",
+      "to": "digambara",
+      "type": "shares",
+      "note": "Its monks went naked, and it seems to have ended by merging with the Digambaras.",
+      "sources": [
+        {
+          "label": "P. S. Jaini, Gender and Salvation, University of California Press",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/gender-and-salvation-jaina-debates-on-the-spiritual-liberation-of-women.html"
+        },
+        {
+          "label": "Sects, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects"
+        }
+      ]
+    },
+    {
+      "from": "yapaniya",
+      "to": "shvetambara",
+      "type": "shares",
+      "note": "It accepted the Śvetāmbara canon and the liberation of women.",
+      "sources": [
+        {
+          "label": "P. S. Jaini, Gender and Salvation, University of California Press",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/gender-and-salvation-jaina-debates-on-the-spiritual-liberation-of-women.html"
+        }
+      ]
+    },
+    {
+      "from": "yapaniya",
+      "to": "digambara",
+      "type": "argues-with",
+      "note": "Śākaṭāyana wrote to prove, against the Digambaras, that nuns can attain liberation.",
+      "sources": [
+        {
+          "label": "P. S. Jaini, Gender and Salvation, University of California Press",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/gender-and-salvation-jaina-debates-on-the-spiritual-liberation-of-women.html"
+        }
+      ]
+    },
+    {
+      "from": "sthanakavasi",
+      "to": "murtipujaka",
+      "type": "argues-with",
+      "note": "It holds temples and images to be against the oldest scriptures; Yaśovijaya wrote against its founders’ party.",
+      "sources": [
+        {
+          "label": "Śvetāmbara Sthānaka-vāsin, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects/svetambara-stanaka-vasin"
+        },
+        {
+          "label": "In defence of icons: Yaśovijaya’s writings, SOAS (PDF)",
+          "url": "https://www.soas.ac.uk/sites/default/files/2022-06/In%20Defence%20of%20Icons%20in%20Three%20Languages%20-%20The%20Iconophilic%20Writings%20of%20Ya%C5%9Bovijaya%20file58528.pdf"
+        }
+      ]
+    },
+    {
+      "from": "terapanthi",
+      "to": "sthanakavasi",
+      "type": "grew-from",
+      "note": "Bhikṣu left a Sthānakavāsī order with twelve companions.",
+      "sources": [
+        {
+          "label": "Śvetāmbara Terāpanthin, Jainpedia",
+          "url": "https://jainpedia.org/article/themes/principles/sects/svetambara-terapanthin/"
+        },
+        {
+          "label": "Śvetāmbara, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects/svetambara"
+        }
+      ]
+    },
+    {
+      "from": "digambara-terapanth",
+      "to": "adhyatma",
+      "type": "grew-from",
+      "note": "It came out of the lay reading circles of Agra and claims Banārasīdās as a guide.",
+      "sources": [
+        {
+          "label": "Digambara Terapanth, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Digambara_Terapanth"
+        },
+        {
+          "label": "Banārasīdās, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects/digambara/banarasidas"
+        }
+      ]
+    },
+    {
+      "from": "adhyatma",
+      "to": "digambara",
+      "type": "reworks",
+      "note": "It reads Digambara teaching from Kundakunda’s absolute view, in which rules and rites are only a language.",
+      "sources": [
+        {
+          "label": "Kundakunda, Jainpedia",
+          "url": "https://jainpedia.org/article/themes/principles/sects/digambara/kundakunda/"
+        },
+        {
+          "label": "Banārasīdās, Jainpedia",
+          "url": "https://jainpedia.org/themes/principles/sects/digambara/banarasidas"
+        }
+      ]
+    },
+    {
+      "from": "digambara",
+      "to": "nyaya",
+      "type": "argues-with",
+      "note": "Jain authors reject the creator God whom Nyāya sets out to prove, since a maker would undo our own responsibility.",
+      "sources": [
+        {
+          "label": "Jaina philosophy, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+        }
+      ]
+    },
+    {
+      "from": "shvetambara",
+      "to": "early-buddhism",
+      "type": "shares",
+      "note": "Mahāvīra and the Buddha were near contemporaries; both orders deny a creator and seek release from rebirth.",
+      "sources": [
+        {
+          "label": "Jain philosophy, Internet Encyclopedia of Philosophy",
+          "url": "https://iep.utm.edu/jain/"
+        },
+        {
+          "label": "Buddha, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/buddha/"
+        }
+      ]
+    },
+    {
+      "from": "lokayata",
+      "to": "shrauta",
+      "type": "argues-with",
+      "note": "It mocks the sacrifice and calls the Veda’s authors buffoons, knaves and demons, in the verse Mādhava quotes.",
+      "sources": [
+        {
+          "label": "Sarvadarśanasaṃgraha, chapter 1, tr. Cowell and Gough",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-sarva-dar%C5%9Bana-sa%E1%B9%83graha/d/doc79745.html"
+        }
+      ]
+    },
+    {
+      "from": "lokayata",
+      "to": "nyaya",
+      "type": "argues-with",
+      "note": "It refuses inference to unseen things; Jayarāśi attacks the Nyāya means of knowledge one by one.",
+      "sources": [
+        {
+          "label": "Lokāyata/Cārvāka, Internet Encyclopedia of Philosophy",
+          "url": "https://iep.utm.edu/indmat/"
+        },
+        {
+          "label": "Jayarāśi, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/jayaraasi/"
+        }
+      ]
+    },
+    {
+      "from": "early-buddhism",
+      "to": "lokayata",
+      "type": "argues-with",
+      "note": "The Buddhist discourses set out the materialism of Ajita, and count the view that a being is wholly cut off at death among the wrong ones.",
+      "sources": [
+        {
+          "label": "Dīgha Nikāya 2, Sāmaññaphala Sutta, tr. Thanissaro",
+          "url": "https://dhammatalks.org/suttas/DN/DN02.html"
+        },
+        {
+          "label": "Dīgha Nikāya 1, Brahmajāla Sutta, tr. Thanissaro",
+          "url": "https://www.dhammatalks.org/suttas/DN/DN01.html"
+        }
+      ]
+    },
+    {
+      "from": "shvetambara",
+      "to": "lokayata",
+      "type": "argues-with",
+      "note": "The Sūtrakṛtāṅga puts the case that body and soul are one in order to reject it.",
+      "sources": [
+        {
+          "label": "Sūtrakṛtāṅga 2.1, tr. Jacobi, 1895",
+          "url": "https://sacred-texts.com/book/jaina-sutras-part-ii/book-2-lecture-1-the-lotus"
+        }
+      ]
+    },
+    {
+      "from": "shvetambara",
+      "to": "ajivika",
+      "type": "argues-with",
+      "note": "Jain texts make Gosāla a runaway disciple of Mahāvīra; the Sūtrakṛtāṅga answers that things depend partly on fate and partly on effort.",
+      "sources": [
+        {
+          "label": "Ājīvika, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C4%80j%C4%ABvika"
+        },
+        {
+          "label": "Sūtrakṛtāṅga 1.1.2, tr. Jacobi, 1895",
+          "url": "https://sacred-texts.com/book/jaina-sutras-part-ii/book-1-lecture-1-chapter-2"
+        }
+      ]
+    },
+    {
+      "from": "early-buddhism",
+      "to": "ajivika",
+      "type": "argues-with",
+      "note": "The Buddhist discourse presents Gosāla’s fatalism as an answer that misses the question.",
+      "sources": [
+        {
+          "label": "Dīgha Nikāya 2, Sāmaññaphala Sutta, tr. Thanissaro",
+          "url": "https://dhammatalks.org/suttas/DN/DN02.html"
+        }
+      ]
+    },
+    {
+      "from": "ajivika",
+      "to": "vaisheshika",
+      "type": "shares",
+      "note": "Both speak of atoms; the likeness has been noted, and no line of descent is known.",
+      "sources": [
+        {
+          "label": "Ājīvika, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C4%80j%C4%ABvika"
+        }
+      ]
+    },
+    {
+      "from": "early-buddhism",
+      "to": "ajnana",
+      "type": "argues-with",
+      "note": "The Brahmajāla lists the eel-wrigglers’ four grounds for refusing to answer.",
+      "sources": [
+        {
+          "label": "Dīgha Nikāya 1, Brahmajāla Sutta, tr. Thanissaro",
+          "url": "https://www.dhammatalks.org/suttas/DN/DN01.html"
+        }
+      ]
+    },
+    {
+      "from": "ajnana",
+      "to": "madhyamaka",
+      "type": "shares",
+      "note": "Both work through is, is not, both and neither. Some scholars suspect an influence; it is not shown.",
+      "sources": [
+        {
+          "label": "Ajñāna, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aj%C3%B1ana"
+        },
+        {
+          "label": "Madhyamaka, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/madhyamaka/"
+        }
+      ]
+    },
+    {
+      "from": "shvetambara",
+      "to": "ajnana",
+      "type": "argues-with",
+      "note": "The Sūtrakṛtāṅga says that the agnostics can’t reach the truth, much less teach it.",
+      "sources": [
+        {
+          "label": "Sūtrakṛtāṅga 1.1.2, tr. Jacobi, 1895",
+          "url": "https://sacred-texts.com/book/jaina-sutras-part-ii/book-1-lecture-1-chapter-2"
+        },
+        {
+          "label": "Sūtrakṛtāṅga 1.12, tr. Jacobi, 1895",
+          "url": "https://sacred-texts.com/book/jaina-sutras-part-ii/book-1-lecture-12-the-creed"
+        }
+      ]
+    }
+  ]
+}
