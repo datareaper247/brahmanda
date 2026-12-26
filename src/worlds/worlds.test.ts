@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { stops } from '../journey/stops';
-import { worlds } from '.';
+import { worldGroups, worlds } from '.';
 
 describe.each(worlds.map((w) => [w.id, w] as const))('%s', (_, world) => {
   const ids = world.sources.map((s) => s.id);
@@ -40,4 +40,9 @@ it('gives journey stops valid worlds and settings', () => {
       }
     }
   }
+});
+
+it('lists every world once in the menu, but for the net, which is in the bar', () => {
+  const listed = [...worldGroups.flatMap((g) => g.worlds.map((w) => w.id)), 'net'];
+  expect(listed.sort()).toEqual(worlds.map((w) => w.id).sort());
 });

@@ -1,0 +1,2661 @@
+{
+  "traditions": [
+    {
+      "id": "kaula",
+      "name": "Kaula",
+      "native": "कौल",
+      "family": "shakta",
+      "also": ["shaiva"],
+      "when": "In texts by the 9th century; its beginnings are earlier and undated. Living, mostly within Śrīvidyā and other lineages.",
+      "from": 850,
+      "where": "Kashmir, the Deccan, Nepal, eastern and southern India",
+      "line": "What the ascetic carried to the cremation ground, the householder finds in his own body.",
+      "account": [
+        "Kula means family: at first the families of goddesses and yoginīs, then the body in which they live, then the lineage of guru and disciple. Kaulas worship Śakti as one with Śiva. The worshipper is the temple, and the powers of the senses are its deities.",
+        "Alexis Sanderson traces the tradition to the yoginī cults of skull-bearing Kāpālika ascetics, carried into the life of married householders. Its scriptures sort themselves into four transmissions: an eastern one of the Trika goddesses, a northern one of Kālī, a western one of Kubjikā, and a southern one of Kāmeśvarī, from which the worship of Tripurasundarī came.",
+        "The lineages name Matsyendranātha as the one who first taught the Kaula way. In Kashmir its exegesis was written mostly between the ninth and eleventh centuries, and Abhinavagupta placed it at the heart of all the tantras."
+      ],
+      "practice": "Initiation by a guru, mantra, worship in the body and in the mind, and for some initiates rites with wine, meat and sexual union. Texts and lineages differ on whether these are done outwardly, with substitutes, or only within.",
+      "dispute": "Orthodox writers condemned it: in 959 the Jain author Somadeva attacked Kaula teachers for claiming freedom through indulgence. Shaman Hatley argues that the “Yoginī Kaula”, often listed as a sect, is a misreading of a text.",
+      "teachers": [
+        {
+          "name": "Matsyendranātha",
+          "when": "semi-legendary; honoured as first teacher"
+        },
+        {
+          "name": "Abhinavagupta",
+          "when": "c. 975–1025",
+          "entry": "abhinavagupta"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Kaulajñānanirṇaya"
+        },
+        {
+          "name": "Kubjikāmata"
+        },
+        {
+          "name": "Kulārṇava Tantra"
+        },
+        {
+          "name": "Tantrāloka, chapter 29",
+          "when": "early 11th century"
+        }
+      ],
+      "entries": ["abhinavagupta", "kashmir-shaivism", "shiva", "devi", "hatha-yoga"],
+      "answers": {
+        "real": {
+          "text": "One reality called Akula, “beyond the family”, in which Śiva and Śakti are not two. Everything that has form is kula, the family that comes out of it.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "You are a small kula: the five senses, ego, mind and intellect, with awareness at the heart. At root that awareness is Śiva’s own. The body is a temple whose powers are goddesses.",
+          "sources": [0, 2]
+        },
+        "world": {
+          "text": "A real display of Śiva’s free will, his play. In the Kashmiri Kaula reading it is not an illusion.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "Yes: the Goddess with Śiva, in many forms. Each transmission has its own ruling goddess, among them Kuleśvarī, Kālī, Kubjikā and Tripurasundarī. The divide between worshipper and worshipped is not final.",
+          "sources": [0, 3]
+        },
+        "trouble": {
+          "text": "Not knowing. Ignorance is the only impurity. Things are not unclean in themselves, and the notions of pure and impure that the mind lays on them are part of what binds.",
+          "sources": [0, 3]
+        },
+        "freedom": {
+          "text": "Freedom while still living in the world: enjoyment and release together, and being taken back into one’s own Self, which is Śiva.",
+          "sources": [3, 0]
+        },
+        "path": {
+          "text": "Through a guru’s initiation, in which signs of the deity’s entry into the disciple are looked for, and then mantra, worship and inner discipline. A strong descent of grace can make the ritual unnecessary.",
+          "sources": [4, 2]
+        },
+        "authority": {
+          "text": "Kaula tantras, held to be spoken between Śiva and the Goddess, and above all the living guru, in whom the divine is present. Without the lineage the books are closed.",
+          "sources": [3, 0]
+        }
+      },
+      "sources": [
+        {
+          "label": "Wikipedia: Kaula (Hinduism), citing Muller-Ortega, Dupuche and Silburn",
+          "url": "https://en.wikipedia.org/wiki/Kaula_(Hinduism)"
+        },
+        {
+          "label": "Encyclopedia of Religion: Hindu Tantric Literature",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hindu-tantric-literature"
+        },
+        {
+          "label": "Alexis Sanderson, Śaivism and the Tantric Traditions (online copy)",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        },
+        {
+          "label": "Woodroffe’s introduction to the Kaulāvalīnirṇaya (Shiva Shakti Mandalam)",
+          "url": "https://shivashakti.com/kaulav"
+        },
+        {
+          "label": "Christopher Wallis, dissertation on samāveśa, UC Berkeley 2014",
+          "url": "https://escholarship.org/content/qt4p0666qj/qt4p0666qj.pdf?t=ny5v04"
+        },
+        {
+          "label": "Early Śākta traditions in regions other than Kashmir (lecture notes, saktatraditions.org)",
+          "url": "https://saktatraditions.org/wp-content/uploads/2020/11/OCHS-3-Early-Sakta-Traditions-in-Regions-Other-than-Kashmir.pdf"
+        },
+        {
+          "label": "The Kaula traditions, on Hatley and other scholars (enfolding.org)",
+          "url": "https://enfolding.org/the-kaula-traditions-i/"
+        }
+      ]
+    },
+    {
+      "id": "srividya",
+      "name": "Śrīvidyā",
+      "native": "श्रीविद्या",
+      "family": "shakta",
+      "within": "kaula",
+      "when": "Its goddess and scriptures reached Kashmir between about 900 and 1100. The earlier history is still being pieced together. Living, strongest in the south.",
+      "from": 1000,
+      "where": "Southern India above all; once also Kashmir",
+      "line": "Nine triangles cross around a point, and the point is the Mother looking at herself.",
+      "account": [
+        "Śrīvidyā is the worship of Lalitā Tripurasundarī, the Beautiful One of the Three Cities, through her mantra and through the śrīcakra, a figure of nine interlocking triangles closing on a single point. The whole diagram is read as the world coming out of her and going back.",
+        "It belongs to the southern transmission of the Kaula, though it called itself the highest transmission and claimed to contain the rest. The Nityāṣoḍaśikārṇava gives the outer rite and the Yoginīhṛdaya its inner meaning.",
+        "In the south it found a home with Smārta Brahmins and with the monasteries of Śaṅkara’s line. In the 16th century Lakṣmīdhara set out a Samaya school that worships within and refuses the Kaula offerings. In the 18th Bhāskararāya (1690–1785) defended a reformed Kaula way, and most southern practice today follows him."
+      ],
+      "practice": "Initiated repetition of the goddess’s mantra, worship of the śrīcakra, and recitation of the Lalitā Sahasranāma.",
+      "dispute": "Tradition gives the Saundaryalaharī to Śaṅkara, but only his commentaries and the Upadeśasāhasrī are undisputed. Elaine Fisher argues that the Samaya school was a construction of the 16th and 17th centuries, which let a community be wholly Vedic and wholly Śākta at once.",
+      "teachers": [
+        {
+          "name": "Lakṣmīdhara",
+          "when": "16th century"
+        },
+        {
+          "name": "Bhāskararāya",
+          "when": "1690–1785"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Nityāṣoḍaśikārṇava"
+        },
+        {
+          "name": "Yoginīhṛdaya"
+        },
+        {
+          "name": "Lalitā Sahasranāma"
+        },
+        {
+          "name": "Saundaryalaharī"
+        },
+        {
+          "name": "Paraśurāma Kalpasūtra"
+        }
+      ],
+      "entries": ["devi", "shankara", "devi-mahatmya"],
+      "answers": {
+        "real": {
+          "text": "Tripurā herself, the power of supreme consciousness. Śiva is the light of awareness, and she is that light knowing itself.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "The śrīcakra is also within you. Your own awareness is not other than hers, though karma can disturb the inner figure.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Her own unfolding. She goes beyond the cosmos, and the cosmos is still a manifestation of her. The śrīcakra maps the coming out and the return.",
+          "sources": [1, 0]
+        },
+        "divine": {
+          "text": "The Goddess is supreme, as Lalitā Tripurasundarī. Other deities, such as Gaṇapati, Bālā and Vārāhī, are worshipped around her.",
+          "sources": [1]
+        },
+        "trouble": {
+          "text": "Misreading reality as two: a self here and a world over there. Suffering follows from that.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "To know the oneness of all things and be united with her, without despising well-being in this life.",
+          "sources": [0, 1]
+        },
+        "path": {
+          "text": "Initiation, then mantra, śrīcakra worship and meditation that moves from the outer figure to the inner. Kaula and Samaya lines disagree over outward rites and the five offerings.",
+          "sources": [2, 0]
+        },
+        "authority": {
+          "text": "Tantras such as the Nityāṣoḍaśikārṇava and Yoginīhṛdaya, the Lalitā Sahasranāma with Bhāskararāya’s commentary, and the guru, whose lineage is identified with the Goddess.",
+          "sources": [0, 1, 3]
+        }
+      },
+      "sources": [
+        {
+          "label": "Maciej Karasinski, on Samayācāra Śrīvidyā at Coimbatore, Religions 15 (2024)",
+          "url": "https://www.mdpi.com/2077-1444/15/8/900/html"
+        },
+        {
+          "label": "Wikipedia: Shri Vidya, citing Flood and Brooks",
+          "url": "https://en.wikipedia.org/wiki/Shri_Vidya"
+        },
+        {
+          "label": "Elaine M. Fisher, Hindu Pluralism (2017), on Samaya Śrīvidyā",
+          "url": "https://www.wisdomlib.org/hinduism/essay/hindu-pluralism/d/doc1084972.html"
+        },
+        {
+          "label": "Early Śākta traditions in regions other than Kashmir (lecture notes, saktatraditions.org)",
+          "url": "https://saktatraditions.org/wp-content/uploads/2020/11/OCHS-3-Early-Sakta-Traditions-in-Regions-Other-than-Kashmir.pdf"
+        },
+        {
+          "label": "Alexis Sanderson, Śaivism and the Tantric Traditions (online copy)",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy: Śaṅkara",
+          "url": "https://plato.stanford.edu/entries/shankara/"
+        }
+      ]
+    },
+    {
+      "id": "kalikula",
+      "name": "Kālīkula",
+      "native": "कालीकुल",
+      "family": "shakta",
+      "within": "kaula",
+      "also": ["shaiva"],
+      "when": "Its Kashmiri lineage begins in the early 9th century. Its Nepalese and Bengali forms are later, and living.",
+      "from": 850,
+      "where": "Kashmir, the Kathmandu Valley, the Deccan and Bengal",
+      "line": "When Time itself is over, the dark that remains is she.",
+      "account": [
+        "Kālīkula, the family of Kālī, is the stream of the Kaula in which she is supreme. It is paired with Śrīkula, the family of the gentle goddess Śrī. The two names are a way of sorting many lineages, not the names of two churches.",
+        "The older layer is the Jayadrathayāmala and the Krama, or Sequence, of Kashmir. There Kālī is worshipped in phases of emission, maintenance, withdrawal and the Nameless, which are also the phases of every act of knowing. In Nepal she was worshipped as Guhyakālī at the Malla court.",
+        "In the east the best-known form is Dakṣiṇakālī, dark, garlanded with heads, standing on Śiva. The Karpūrādi-stotra and its commentary read each terrible feature as teaching: her darkness as the sky of consciousness, the severed heads as the letters of speech, the sword as what cuts illusion."
+      ],
+      "practice": "Mantra, image and yantra worship, often at night, and for some practitioners solitary discipline at cremation grounds. Householders worship her with flowers, lamps and, in some temples, animal offerings.",
+      "dispute": "How far the Krama of Kashmir and the Kālī worship of Bengal are one tradition is a question for historians: texts and goddess overlap, but lineages and rites differ. Kṛṣṇānanda’s dates are given a century apart.",
+      "teachers": [
+        {
+          "name": "Jñānanetra (Śivānanda)",
+          "when": "early 9th century, first teacher of the Kashmiri Krama"
+        },
+        {
+          "name": "Kṛṣṇānanda Āgamavāgīśa",
+          "when": "16th or 17th century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Jayadrathayāmala"
+        },
+        {
+          "name": "Kālīkulapañcaśataka"
+        },
+        {
+          "name": "Karpūrādi-stotra"
+        },
+        {
+          "name": "Mahānirvāṇa Tantra"
+        }
+      ],
+      "entries": ["devi", "kala", "shiva", "pralaya"],
+      "answers": {
+        "real": {
+          "text": "Kālī herself is the supreme brahman, one without a second, neither male nor female. In the void at the end of all things, she is what remains.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "Your own Self is to be thought of as Kālī. She is present in each being as its living self.",
+          "sources": [2, 0]
+        },
+        "world": {
+          "text": "It springs from her and returns to her. Time, Mahākāla, devours all beings; she devours Time, and so is called Kālī.",
+          "sources": [1]
+        },
+        "divine": {
+          "text": "The Goddess, before all other gods. She has a form and is formless. Śiva without her power does nothing.",
+          "sources": [1, 0]
+        },
+        "trouble": {
+          "text": "Bondage to illusion and to the wish for results. Those who come to her full of desire receive enjoyment; those free of it receive release.",
+          "sources": [0, 2]
+        },
+        "freedom": {
+          "text": "Release in this life through knowledge of the real. The Mahānirvāṇa says that one who has the Kaula knowledge is free while still living.",
+          "sources": [1, 0]
+        },
+        "path": {
+          "text": "Through her mantra, meditation on her form and its meaning, worship under a guru, and the knowledge to which these lead.",
+          "sources": [2, 0]
+        },
+        "authority": {
+          "text": "The tantras of her own family, held as revelation, with a guru’s initiation. The Mahānirvāṇa sets one who has this knowledge, even a Caṇḍāla, above a Brahmin without it.",
+          "sources": [1, 3]
+        }
+      },
+      "sources": [
+        {
+          "label": "Hymn to Kālī (Karpūrādi-stotra), introduction and prayer, tr. Woodroffe",
+          "url": "https://sacred-texts.com/tantra/htk/htk04.htm"
+        },
+        {
+          "label": "Mahānirvāṇa Tantra, chapter 4, tr. Woodroffe",
+          "url": "https://sacred-texts.com/book/mahanirvana-tantra-tantra-of-the-great-liberation/chapter-4-introduction-of-the-worship-of-the-supreme-prakriti"
+        },
+        {
+          "label": "Hymn to Kālī (Karpūrādi-stotra), verse 1 with commentary, tr. Woodroffe",
+          "url": "https://sacred-texts.com/tantra/htk/htk05.htm"
+        },
+        {
+          "label": "Encyclopedia of Religion: Hindu Tantric Literature",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hindu-tantric-literature"
+        },
+        {
+          "label": "Alexis Sanderson, Śaivism and the Tantric Traditions (online copy)",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        },
+        {
+          "label": "Early Śākta traditions in regions other than Kashmir (lecture notes, saktatraditions.org)",
+          "url": "https://saktatraditions.org/wp-content/uploads/2020/11/OCHS-3-Early-Sakta-Traditions-in-Regions-Other-than-Kashmir.pdf"
+        },
+        {
+          "label": "Countries and Their Cultures: Bengali Shakta",
+          "url": "https://www.everyculture.com/South-Asia/Bengali-Shakta.html"
+        }
+      ]
+    },
+    {
+      "id": "bengal-shakta",
+      "name": "Bengali Śākta devotion",
+      "native": "শাক্ত পদাবলী",
+      "lang": "bn",
+      "family": "shakta",
+      "when": "Tantric worship of Kālī is older; the devotional songs begin in the 18th century. Living.",
+      "from": 1700,
+      "where": "Bengal: West Bengal and Bangladesh",
+      "line": "The child complains that the Mother does not look, and will not let go of her cloth.",
+      "account": [
+        "Until the 18th century, Śākta religion in Bengal was mostly the practice of tantric initiates. Then poets brought the dark goddess into the house as Mā. Rāmprasād Sen (c. 1718–1775) complains to her, sulks, and trusts her anyway. Kamalākānta Bhaṭṭācārya followed, and later many others.",
+        "Landed patrons spread her public worship, Raja Kṛṣṇacandra of Nadia among them. Kālī Pūjā and the autumn festival of Durgā are now great events of the Bengali year. At Kalighat, Tarapith and Dakshineswar the outwardly fearsome goddess is approached as a loving mother.",
+        "The songs are not only tender. Many carry the yoga of the inner centres in plain village images: an ox walking blindfold round an oil press, a field of the mind left unploughed."
+      ],
+      "practice": "Singing Śyāmā-saṅgīt, home worship before the image, Kālī and Durgā Pūjā, and pilgrimage to the goddess’s seats. Animal sacrifice continues in some temples and is refused by others, as Rāmprasād himself refused it in song.",
+      "dispute": "Little of Rāmprasād’s life is certain, and legend fills it. After the partition of Bengal in 1905 nationalists took Kālī as the image of the motherland; Rabindranath Tagore, among others, did not follow.",
+      "teachers": [
+        {
+          "name": "Kṛṣṇānanda Āgamavāgīśa",
+          "when": "16th or 17th century; tradition credits him with Kālī’s household image"
+        },
+        {
+          "name": "Rāmprasād Sen",
+          "when": "c. 1718–1775"
+        },
+        {
+          "name": "Kamalākānta Bhaṭṭācārya",
+          "when": "18th–19th century"
+        },
+        {
+          "name": "Rāmakṛṣṇa",
+          "when": "1836–1886"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Bṛhat Tantrasāra",
+          "when": "Kṛṣṇānanda’s digest"
+        },
+        {
+          "name": "Songs of Rāmprasād"
+        },
+        {
+          "name": "Songs of Kamalākānta"
+        }
+      ],
+      "entries": ["devi", "devi-mahatmya", "bhakti", "shiva"],
+      "answers": {
+        "real": {
+          "text": "The Mother. Bengali Śāktas have often taken Kālī to be brahman itself, but the songs speak to her, not about her.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "Her child, neglected and stubborn. For Rāmprasād the mind is also a field, which will bear if it is tilled.",
+          "sources": [1, 0]
+        },
+        "divine": {
+          "text": "The Goddess is supreme and all goddesses are aspects of her power. Śiva without her is a corpse. She is frightening outside and loving within.",
+          "sources": [2, 0]
+        },
+        "trouble": {
+          "text": "Being turned round and round through births like a blindfolded ox at an oil press, working all day for wages that others take.",
+          "sources": [1]
+        },
+        "freedom": {
+          "text": "To be with the Mother. Rāmprasād says he likes eating sugar and has no wish to become sugar. For many worshippers the hope is her heaven; for ascetics, liberation.",
+          "sources": [1, 2]
+        },
+        "path": {
+          "text": "Love and trust, calling her name, and worship in the heart. Rāmprasād mocks pilgrimage and offers up the six passions in place of animals. Tantric adepts add mantra and the yoga of the inner centres.",
+          "sources": [1, 0, 2]
+        },
+        "authority": {
+          "text": "Tantras and gurus for the initiate. For everyone else the songs, and the poets’ own quarrel with her.",
+          "sources": [0, 2]
+        }
+      },
+      "sources": [
+        {
+          "label": "Mahavidya: Ramprasad Sen and Bengali Saktism (student essay citing McDermott, McDaniel, Kinsley)",
+          "url": "https://mahavidya.ca/2019/12/29/ramprasad-sen-and-bengali-saktism/"
+        },
+        {
+          "label": "Thompson and Spencer, Bengali Religious Lyrics, Śākta (1923)",
+          "url": "https://dn760105.eu.archive.org/0/items/bengalireligious00thom/bengalireligious00thom.pdf"
+        },
+        {
+          "label": "Countries and Their Cultures: Bengali Shakta",
+          "url": "https://www.everyculture.com/South-Asia/Bengali-Shakta.html"
+        },
+        {
+          "label": "Singing to Kali: a conversation with Rachel F. McDermott",
+          "url": "https://dagworld.com/singing-to-kali-a-conversation-with-rachel-f-mcdermott.html"
+        },
+        {
+          "label": "Wikipedia: Krishnananda Agamavagisha",
+          "url": "https://en.wikipedia.org/wiki/Krishnananda_Agamavagisha"
+        }
+      ]
+    },
+    {
+      "id": "devi-village",
+      "name": "Goddesses of village and region",
+      "native": "ग्रामदेवता",
+      "family": "shakta",
+      "when": "No one can date it. Purāṇas from about the 5th century onward show local goddesses being drawn into the wider pantheon. Living.",
+      "from": 500,
+      "where": "Villages and towns across India, each with its own: the examples here are from Tamil Nadu, Karnataka, Andhra, Telangana and Bengal",
+      "line": "She has no far country: her body is this village, and its boundary stone is her edge.",
+      "account": [
+        "This is not one tradition. It is thousands of local ones, each about a particular goddess and a particular place, with its own stories, priests and days. They have no common book, founder or creed. They are gathered here only so that they are not left out.",
+        "In Tamil country Māriyammaṉ brings rain and rules smallpox and the fevers of summer. Whitehead, writing in 1916, recorded Poleramma who keeps the boundary and Aṅkamma of cholera in the Telugu country, and shrines that were a stone under a tree or a pot dressed with margosa leaves. At Saundatti in Karnataka great crowds come to Yellamma. In one telling her head was cut off and she was revived with the head of a woman of the Mātaṅgī caste.",
+        "In Bengal Śītalā, the Cool One, comes in the pox itself, so that the sick person is treated as touched by her favour. Manasā rules snakes. The long Manasāmaṅgal poems, from the 15th century on, tell how the merchant Cānd refused to worship her, lost his ships and sons, and how his daughter-in-law Behulā won them back."
+      ],
+      "practice": "Vows, cooked rice and cooling foods, fire-walking, processions, possession in which the goddess speaks, and in many places animal sacrifice. The priests are usually not Brahmins: potters, washermen and Dalit communities each have their own part in the festival.",
+      "dispute": "Whether these goddesses are all forms of one Great Goddess is the view of Śākta theology and of many worshippers, but not a description of how the cults began; the link to the Indus cities is only a hypothesis. Festivals also mark caste rank, and Dalits have carried its most stigmatised duties. The dedication of girls, mostly Dalit, to Yellamma led to sexual exploitation and is banned by law, in Karnataka since 1982.",
+      "teachers": [],
+      "texts": [
+        {
+          "name": "Manasāmaṅgal of Bijay Gupta",
+          "when": "1484–85"
+        },
+        {
+          "name": "Śītalāmaṅgal poems",
+          "when": "17th century onward"
+        }
+      ],
+      "entries": ["devi", "devi-mahatmya", "exclusion", "cilappatikaram"],
+      "answers": {
+        "world": {
+          "text": "The question is usually nearer to hand: this village, its fields and its rain. Whitehead wrote that Śiva and Viṣṇu stand for forces of the whole world, while the goddess stands for the facts of village life. In some places the village is her body.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "She is here, with a name and a boundary. Many worshippers and all Śākta theologians also hold that Māriyammaṉ, Śītalā, Yellamma and the rest are forms of one Great Goddess. The male gods are honoured, but she is the one who answers.",
+          "sources": [2, 1, 0]
+        },
+        "trouble": {
+          "text": "Smallpox, cholera, failed rain, snakebite, barren fields. She sends the affliction and she takes it away. In Bengal pox was called her mercy showing on the body.",
+          "sources": [2, 0, 3]
+        },
+        "freedom": {
+          "text": "Mostly rain, health, children and a village that holds together. Māriyammaṉ guards those who live within her bounds. Release from rebirth is seldom what is asked of her.",
+          "sources": [0, 4]
+        },
+        "path": {
+          "text": "Keep her festival and your vow. Cool her with water, turmeric and neem; carry her pot, walk the fire, offer what your family has always offered.",
+          "sources": [4, 0, 3]
+        },
+        "authority": {
+          "text": "No scripture. Authority lies in the story told here, in hereditary priests of many castes, and in the goddess herself when she possesses someone and is asked questions. Bengal’s maṅgal poems are sung, not consulted as law.",
+          "sources": [1, 0, 5]
+        }
+      },
+      "sources": [
+        {
+          "label": "Henry Whitehead, The Village Gods of South India (1916)",
+          "url": "https://archive.org/stream/thevillagegodsof00whituoft/thevillagegodsof00whituoft_djvu.txt"
+        },
+        {
+          "label": "Wikipedia: Village deities of South India, citing Mines, Padma and others",
+          "url": "https://en.wikipedia.org/wiki/Village_deities_of_South_India"
+        },
+        {
+          "label": "Encyclopedia of Religion: Goddess Worship, the Hindu Goddess",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/goddess-worship-hindu-goddess"
+        },
+        {
+          "label": "Asia Research Institute, Singapore: Sitala in Bengal during COVID-19",
+          "url": "https://ari.nus.edu.sg/20331-75"
+        },
+        {
+          "label": "Wikipedia: Mariamman",
+          "url": "https://en.wikipedia.org/wiki/Mariamman"
+        },
+        {
+          "label": "Wikipedia: Manasamangal Kāvya",
+          "url": "https://en.wikipedia.org/wiki/Manasamangal_K%C4%81vya"
+        },
+        {
+          "label": "INFLIBNET: The Women Worshippers of Goddess Yellamma",
+          "url": "https://ebooks.inflibnet.ac.in/wsp15/chapter/the-women-worshippers-of-goddess-yellamma/"
+        },
+        {
+          "label": "Wikipedia: Renuka (Yellamma)",
+          "url": "https://en.wikipedia.org/wiki/Renuka"
+        }
+      ]
+    },
+    {
+      "id": "smarta",
+      "name": "Smārta",
+      "native": "स्मार्त",
+      "family": "many",
+      "also": ["darshana"],
+      "when": "Scholars place its formation anywhere from the last centuries BCE to the Gupta age. Living.",
+      "from": 400,
+      "where": "All India; strongest in Karnataka, Tamil Nadu, Kerala, Andhra and Maharashtra",
+      "line": "Five stones on one plate: put yours in the middle, and turn none away.",
+      "account": [
+        "Smārtas are those who live by smṛti, the remembered texts of household rite and duty, alongside the Veda. They do not give themselves to one god against the others. The household shrine holds five: Śiva, Viṣṇu, the Goddess, the Sun and Gaṇeśa. The family’s own chosen deity sits in the middle and the other four at the corners.",
+        "The tradition honours Śaṅkara as its great teacher and credits him with joining the five-fold worship to the teaching of non-duality. The worship itself is older. Gupta temples have the five-shrine plan, and a set of five from Nand near Ajmer is dated before 300 CE.",
+        "In the south the name also means a group of Brahmin communities, as distinct from Śrīvaiṣṇavas and Mādhvas, who honour the monasteries of Śaṅkara’s line."
+      ],
+      "practice": "Daily twilight prayers, household rites and ancestral offerings by the Gṛhya texts, and pañcāyatana pūjā, sometimes with Skanda as a sixth.",
+      "dispute": "Its thinkers call it non-sectarian. Its rivals called it a sect: Vedānta Deśika and Vallabha both argued against it. It accepts the order of castes and life-stages.",
+      "teachers": [
+        {
+          "name": "Śaṅkara",
+          "when": "probably 8th century",
+          "entry": "shankara"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Upaniṣads",
+          "entry": "upanishads"
+        },
+        {
+          "name": "Bhagavad Gītā",
+          "entry": "bhagavad-gita"
+        },
+        {
+          "name": "Brahmasūtra",
+          "entry": "brahmasutra"
+        },
+        {
+          "name": "Smṛtis of Āpastamba, Baudhāyana and Manu",
+          "entry": "dharmasutras"
+        }
+      ],
+      "entries": [
+        "shankara",
+        "advaita",
+        "vedanta",
+        "upanishads",
+        "dharmasutras",
+        "puranas",
+        "atman-brahman"
+      ],
+      "worlds": ["mandukya"],
+      "answers": {
+        "real": {
+          "text": "Brahman without qualities. It is also met with qualities, as the Lord.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "The Self within you, pure awareness, is not other than brahman.",
+          "sources": [0, 1]
+        },
+        "world": {
+          "text": "It depends on brahman and is less real than brahman, though not nothing. The Lord is both its maker and the stuff it is made of.",
+          "sources": [1]
+        },
+        "divine": {
+          "text": "One God with many faces. The five are forms of a single personal God, and you may love whichever you choose.",
+          "sources": [2, 0]
+        },
+        "trouble": {
+          "text": "Ignorance, which takes the body and mind to be the Self, and the Self to be the body and mind.",
+          "sources": [1]
+        },
+        "freedom": {
+          "text": "To know what has always been so. Nothing new is gained.",
+          "sources": [1]
+        },
+        "path": {
+          "text": "Duty, household rite and worship of a chosen form, which steady and purify; and then knowledge, which alone frees.",
+          "sources": [0, 1, 2]
+        },
+        "authority": {
+          "text": "The Veda first, above all the Upaniṣads; then the smṛtis, epics and Purāṇas; and teachers in Śaṅkara’s line.",
+          "sources": [0]
+        }
+      },
+      "sources": [
+        {
+          "label": "Wikipedia: Smarta tradition, citing Flood, Hiltebeitel and Milner",
+          "url": "https://en.wikipedia.org/wiki/Smarta_tradition"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy: Śaṅkara",
+          "url": "https://plato.stanford.edu/entries/shankara/"
+        },
+        {
+          "label": "Wikipedia: Panchayatana puja, citing Bühnemann, Harle and Flood",
+          "url": "https://en.wikipedia.org/wiki/Panchayatana_puja"
+        }
+      ]
+    },
+    {
+      "id": "ganapatya",
+      "name": "Gāṇapatya",
+      "native": "गाणपत्य",
+      "family": "many",
+      "when": "A distinct group appears between about the 6th and 9th centuries; the Maharashtrian movement flourished in the 17th to 19th. Living.",
+      "from": 800,
+      "where": "Maharashtra, above all Morgaon and Chinchwad near Pune; also Tamil Nadu",
+      "line": "Others ask him to clear the road; these say he is where the road goes.",
+      "account": [
+        "Almost every Hindu rite begins with Gaṇeśa. Gāṇapatyas go further: he is not the first to be greeted but the last thing there is, the absolute from whom Śiva, Viṣṇu and the rest arise.",
+        "Ānandagiri’s life of Śaṅkara speaks of six groups of his worshippers. In Maharashtra the tradition gathers around Moryā Gosāvī, who found the god at Morgaon and entered his tomb alive at Chinchwad. Pilgrims at his shrine are said to have been the first to cry “Gaṇapati Bappā Moryā”, in his honour. A yearly pilgrimage still joins the two towns.",
+        "Its two Purāṇas are its great books. The Gaṇeśa Purāṇa contains a Gaṇeśa Gītā in which he teaches King Varenya much as Kṛṣṇa teaches Arjuna. The Mudgala Purāṇa tells of eight descents, each of which subdues a demon with the name of a human failing."
+      ],
+      "practice": "Worship of his image, the thousand names, the Atharvaśīrṣa, and pilgrimage to Morgaon. Older accounts mention a red circle on the brow.",
+      "dispute": "Moryā Gosāvī is placed anywhere between the 13th and the 17th century. The two Purāṇas are dated anywhere from the 12th century to the 17th, and scholars disagree about which came first. Most people who love Gaṇeśa are not Gāṇapatyas in this sense.",
+      "teachers": [
+        {
+          "name": "Moryā Gosāvī",
+          "when": "dates disputed, 13th to 17th century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Gaṇeśa Purāṇa",
+          "when": "core perhaps 12th–14th century"
+        },
+        {
+          "name": "Mudgala Purāṇa",
+          "when": "dates disputed"
+        },
+        {
+          "name": "Gaṇapati Atharvaśīrṣa",
+          "when": "perhaps 16th–17th century"
+        }
+      ],
+      "entries": ["puranas", "bhagavad-gita", "atman-brahman"],
+      "answers": {
+        "real": {
+          "text": "Gaṇeśa as brahman itself: without form first, and then with the form everyone knows.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "The same Self that he is. The Atharvaśīrṣa addresses him as the eternal Self in bodily form, one in every living being.",
+          "sources": [2]
+        },
+        "world": {
+          "text": "He produces it, holds it and draws it back in. In the Mudgala Purāṇa his eight descents are stages by which the absolute becomes a world.",
+          "sources": [2, 3]
+        },
+        "divine": {
+          "text": "One God, and he is Gaṇeśa. The powers of Śiva, Viṣṇu, the Sun and the Goddess appear as stages of his unfolding.",
+          "sources": [3, 0]
+        },
+        "trouble": {
+          "text": "Envy, arrogance, delusion, greed, anger, lust, possessiveness and pride. The Mudgala Purāṇa makes each a demon, and a form of Gaṇeśa overcomes it.",
+          "sources": [3]
+        },
+        "freedom": {
+          "text": "To know and rest in one’s own Self, which is that imperishable brahman.",
+          "sources": [1]
+        },
+        "path": {
+          "text": "Worship of his image, moving to meditation on him without form; and the disciplines of action, knowledge and devotion taught in the Gaṇeśa Gītā.",
+          "sources": [1]
+        },
+        "authority": {
+          "text": "The Gaṇeśa and Mudgala Purāṇas and the Atharvaśīrṣa, with the line of saints from Moryā Gosāvī.",
+          "sources": [0]
+        }
+      },
+      "sources": [
+        {
+          "label": "Wikipedia: Ganapatya, citing Thapan, Courtright and Krishan",
+          "url": "https://en.wikipedia.org/wiki/Ganapatya"
+        },
+        {
+          "label": "Wikipedia: Ganesha Purana, citing Bailey, Krishan and Thapan",
+          "url": "https://en.wikipedia.org/wiki/Ganesha_Purana"
+        },
+        {
+          "label": "Wikipedia: Gaṇapati Atharvaśīrṣa, with translated passages",
+          "url": "https://en.wikipedia.org/wiki/Ganapati_Atharva%C5%9B%C4%ABr%E1%B9%A3a"
+        },
+        {
+          "label": "Wikipedia: Mudgala Purana, citing Granoff",
+          "url": "https://en.wikipedia.org/wiki/Mudgala_Purana"
+        },
+        {
+          "label": "Live History India: Morya Gosavi",
+          "url": "https://www.livehistoryindia.com/story/people/morya-gosavi"
+        }
+      ]
+    },
+    {
+      "id": "saura",
+      "name": "Saura",
+      "native": "सौर",
+      "family": "many",
+      "when": "Sun worship is as old as the Ṛgveda. A distinct sect grew in the north after the 1st century CE and faded between about the 12th and 16th.",
+      "from": 100,
+      "until": 1500,
+      "where": "Multan, Mathura, Kashmir, Gujarat and Odisha",
+      "line": "Of all the gods, only this one can be seen by anyone who looks up.",
+      "account": [
+        "The Veda prays to the sun every morning. Sauras were those for whom he was the only God who mattered. They wore a red disc on the brow and worshipped at dawn, noon and sunset.",
+        "Their own story is of Sāmba, a son of Kṛṣṇa, cursed with leprosy and healed by the Sun. He built a temple, and when no Brahmin would serve there he brought priests called Magas from Śākadvīpa. Historians see in this a memory of Iranian priests, and point out that northern images of Sūrya wear the boots and tunic of a Kushan king.",
+        "The great temple at Multan, which Xuanzang described in 641, is gone. Mārtāṇḍ in Kashmir, Modhera in Gujarat and Konark in Odisha still stand. King Dharapaṭṭa in the 6th century, the forefathers of Harṣa, and some Pratihāra and Sena kings were called devotees of the Sun."
+      ],
+      "practice": "Water and prayer offered to the rising, noon and setting sun, solar vows, his names, and images served by Maga or Bhojaka priests.",
+      "dispute": "How far there was ever one organised Saura sect is hard to know, since most of its books are lost. Its decline is put in the 12th and 13th centuries by some and after the 15th by others. The Vedic prayer to the sun, the Gāyatrī, belongs to all Vedic recitation and did not depend on the sect.",
+      "teachers": [
+        {
+          "name": "Sāmba",
+          "when": "legendary"
+        },
+        {
+          "name": "Mayūra",
+          "when": "7th century, poet of the Sūryaśataka"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Sāmba Purāṇa",
+          "when": "c. 6th–9th century"
+        },
+        {
+          "name": "Saura Saṃhitā",
+          "when": "manuscript of 941 CE"
+        },
+        {
+          "name": "Sūryaśataka",
+          "when": "7th century"
+        },
+        {
+          "name": "Sūrya Upaniṣad",
+          "when": "undated"
+        }
+      ],
+      "entries": ["rigveda", "surya-siddhanta", "varahamihira", "xuanzang"],
+      "worlds": ["sky"],
+      "answers": {
+        "real": {
+          "text": "The Sun as brahman, one without beginning. The visible disc is its face.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "“What the Sun is, that I am,” says the Sūrya Upaniṣad. He is the self of all that moves and all that stands still.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Beings arise from the Sun, are kept by him, and vanish into him.",
+          "sources": [0, 2]
+        },
+        "divine": {
+          "text": "One God worth devotion, the Sun. In the Sāmba Purāṇa Brahmā, Viṣṇu and Rudra attend on him.",
+          "sources": [2]
+        },
+        "trouble": {
+          "text": "Sickness, poverty and wrongdoing. Sāmba’s leprosy is the pattern: the curse falls, and the Sun lifts it.",
+          "sources": [2, 3, 0]
+        },
+        "freedom": {
+          "text": "Health and plenty here, the Sun’s own world after, and at last release from birth.",
+          "sources": [2, 0]
+        },
+        "path": {
+          "text": "Worship at dawn, noon and sunset, with water, mantra and vows. The Magas sought release through the discipline of action.",
+          "sources": [2, 1]
+        },
+        "authority": {
+          "text": "The Veda’s hymns to the sun, the Sāmba Purāṇa, and the Maga priests, whose right to serve the image the Purāṇa sets out to establish.",
+          "sources": [3, 4]
+        }
+      },
+      "sources": [
+        {
+          "label": "Wikipedia: Surya Upanishad, with translated passages",
+          "url": "https://en.wikipedia.org/wiki/Surya_Upanishad"
+        },
+        {
+          "label": "Wikipedia: Saura (Hinduism)",
+          "url": "https://en.wikipedia.org/wiki/Saura_(Hinduism)"
+        },
+        {
+          "label": "Thesis on sun worship in the epics and Purāṇas, University of North Bengal",
+          "url": "https://ir.nbu.ac.in/bitstreams/a474262b-d3f7-4309-95dc-afc7f257c2ed/download"
+        },
+        {
+          "label": "Wikipedia: Samba Purana, citing Hazra",
+          "url": "https://en.wikipedia.org/wiki/Samba_Purana"
+        },
+        {
+          "label": "Encyclopedia of Religion: Saura Hinduism (Thomas J. Hopkins)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saura-hinduism"
+        },
+        {
+          "label": "Wikipedia: Harsha, on his family’s seals",
+          "url": "https://en.wikipedia.org/wiki/Harsha"
+        }
+      ]
+    },
+    {
+      "id": "kaumara",
+      "name": "Kaumāra",
+      "native": "கௌமாரம்",
+      "lang": "ta",
+      "family": "many",
+      "also": ["shaiva"],
+      "when": "Murukaṉ was worshipped in the Tamil hills by the 3rd or 2nd century BCE. Living.",
+      "from": -200,
+      "where": "Tamil Nadu, Sri Lanka, Karnataka, Malaysia and the Tamil world overseas",
+      "line": "Red god of the blue hills, whose spear is said to be nothing but knowing.",
+      "account": [
+        "In the oldest Tamil poems Murukaṉ is the young god of the hill country, a hunter and lover, whose touch can seize a girl like a fever. In the north Skanda or Kārttikeya was a war god, born of Śiva’s fire and nursed by the Pleiades, honoured by Śakas, Ikṣvākus and Guptas. By the 8th century the two were one god, son of Śiva.",
+        "Nakkīrar’s Tirumurukāṟṟuppaṭai sends the devotee to him at six places, still the six great shrines. In the 15th century Aruṇakirinātar sang him in the racing metres of the Tiruppukaḻ. In his Kandar Anubhūti the god comes as guru and says little.",
+        "In the south his bride is Vaḷḷi, a girl of the hunting people, as well as Devasenā, daughter of the gods. Tamils call him the god of Tamil itself."
+      ],
+      "practice": "Pilgrimage on foot to Palani and the other shrines, carrying the kāvaṭi, vows of piercing at Tai Pūcam, and the six-day fast of Skanda Ṣaṣṭi, which ends with the defeat of the demon Cūrapadmaṉ.",
+      "dispute": "Murukaṉ is loved as the Tamils’ own god, while scholars describe a joining of two gods, a southern and a northern. Whether Kaumāras are a denomination or a devotion within Śaiva religion is a matter of naming: Aruṇakirinātar himself is counted a Śaiva saint.",
+      "teachers": [
+        {
+          "name": "Nakkīrar"
+        },
+        {
+          "name": "Aruṇakirinātar",
+          "when": "c. 1370–1450"
+        },
+        {
+          "name": "Kacciyappa Civācāriyar",
+          "when": "author of the Kanda Purāṇam"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Tirumurukāṟṟuppaṭai",
+          "when": "2nd–4th century, or some centuries later"
+        },
+        {
+          "name": "Tiruppukaḻ",
+          "when": "15th century"
+        },
+        {
+          "name": "Kandar Anubhūti",
+          "when": "15th century"
+        },
+        {
+          "name": "Kumārasambhava",
+          "when": "c. 4th–5th century",
+          "entry": "kalidasa"
+        }
+      ],
+      "entries": ["sangam", "tinai", "kalidasa", "shiva", "bhakti"],
+      "answers": {
+        "real": {
+          "text": "Murukaṉ, who has form and has none. Aruṇakirinātar says it is neither being nor non-being, neither darkness nor light, and is known only by grace.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "At first a servant and a pupil. A modern commentator on the Anubhūti says that the seeker finds in the end that the Lord is his own Self, hidden in the heart’s cave.",
+          "sources": [1]
+        },
+        "divine": {
+          "text": "Yes: Murukaṉ, son of Śiva, commander of the gods, husband of Vaḷḷi and Devasenā. He taught his own father the meaning of Om.",
+          "sources": [2, 3]
+        },
+        "trouble": {
+          "text": "Being caught in the net of passion and sunk in the illusion of household life, asks the Anubhūti. In the older poems it was the malign spirits of the hills, which he hunts.",
+          "sources": [0, 2]
+        },
+        "freedom": {
+          "text": "The cutting of attachment and the silence that follows, with Murukaṉ as both the refuge and the road to it.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Grace, which cannot be forced, and the god coming as guru. For most people it is pilgrimage, vows, song, dance and the carrying of the kāvaṭi.",
+          "sources": [1, 2, 3]
+        },
+        "authority": {
+          "text": "The Tamil poems, the Skanda Purāṇa in its Sanskrit and Tamil forms, the Śaiva Āgamas for temple rite, and the god’s own appearance to his poets.",
+          "sources": [3, 2, 4]
+        }
+      },
+      "sources": [
+        {
+          "label": "Kandar Anubhūti, tr. P. R. Ramachander",
+          "url": "https://hindupedia.com/en/Kandhar_Anubhuthi"
+        },
+        {
+          "label": "N. V. Karthikeyan on Kandar Anubhūti 13",
+          "url": "https://kaumaram.com/articles/esoteric_anubhuti/esoteric_kandar_anubhuti13.html"
+        },
+        {
+          "label": "Encyclopedia of Religion: Murukaṉ",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/murukan"
+        },
+        {
+          "label": "Wikipedia: Kaumaram",
+          "url": "https://en.wikipedia.org/wiki/Kaumaram"
+        },
+        {
+          "label": "Wikipedia: Tirumurukāṟṟuppaṭai, citing Zvelebil",
+          "url": "https://en.wikipedia.org/wiki/Tirumuruk%C4%81%E1%B9%9F%E1%B9%9Fuppa%E1%B9%ADai"
+        },
+        {
+          "label": "Wikipedia: Arunagirinathar, citing Zvelebil",
+          "url": "https://en.wikipedia.org/wiki/Arunagirinathar"
+        }
+      ]
+    },
+    {
+      "id": "dattatreya",
+      "name": "Dattātreya Sampradāya",
+      "native": "दत्त संप्रदाय",
+      "lang": "mr",
+      "family": "many",
+      "also": ["vaishnava"],
+      "when": "The god is known from the epics; the Marathi tradition from the 14th–15th century. Living.",
+      "from": 1400,
+      "where": "Maharashtra, northern Karnataka, Telangana and Gujarat",
+      "line": "He had twenty-four teachers, and one of them was a woman waiting at a door.",
+      "account": [
+        "Dattātreya is the son of the sage Atri and Anasūyā. In the older stories he is a dangerous sort of holy man, who drinks wine among women to drive off those who judge by looks. In the Bhāgavata he tells King Yadu of the twenty-four teachers he learned from, among them the earth, a python and the courtesan Piṅgalā. Later he became the three-headed form of Brahmā, Viṣṇu and Śiva, with dogs and a cow at his side.",
+        "The Datta Sampradāya of Maharashtra holds that he came again as Śrīpād Śrīvallabha (c. 1323–1353) and Nṛsiṃha Sarasvatī (c. 1378–1458), who settled at Gāṇagāpūr. Their lives are told in the Gurucaritra of Sarasvatī Gaṅgādhar, a 16th-century Marathi work of more than seven thousand verses.",
+        "Gods of the threshold gather many people. Dattātreya is claimed by Nāths, Mahānubhāvas and tantric lines, and Sufis took him up too. Mahīpati tells how he came to Eknāth as a Muslim soldier."
+      ],
+      "practice": "Reading the whole Gurucaritra in seven days, especially before Datta Jayantī, worship of the guru’s sandals, and pilgrimage to Gāṇagāpūr, Audumbar and Narsobāchī Vāḍī.",
+      "dispute": "The Gurucaritra upholds Brahmin orthodoxy, partly in answer to Muslim rule and tantric excess, while the Avadhūta Gītā throws all rule and rank away. Both are his. Some shrines keep women out of the sanctum. The shrine of Bābā Budhan in Karnataka has been fought over by Hindus and Muslims.",
+      "teachers": [
+        {
+          "name": "Śrīpād Śrīvallabha",
+          "when": "c. 1323–1353"
+        },
+        {
+          "name": "Nṛsiṃha Sarasvatī",
+          "when": "c. 1378–1458"
+        },
+        {
+          "name": "Sarasvatī Gaṅgādhar",
+          "when": "16th century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Gurucaritra",
+          "when": "16th century"
+        },
+        {
+          "name": "Avadhūta Gītā",
+          "when": "undated, of Nāth inspiration"
+        },
+        {
+          "name": "Bhāgavata Purāṇa, book 11",
+          "entry": "bhagavata-purana"
+        }
+      ],
+      "entries": ["bhagavata-purana", "puranas", "advaita", "jnaneshvar"],
+      "answers": {
+        "real": {
+          "text": "The Self alone, formless and like the sky. So the Avadhūta Gītā; the Gurucaritra speaks more often of the Guru, who is God.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "That same formless, all-pervading Self. No caste, no stage of life, no family and no birth belongs to it.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Water in a mirage, says the Avadhūta Gītā. Yet the earth, the sea and the creatures are also Datta’s teachers.",
+          "sources": [0, 2]
+        },
+        "divine": {
+          "text": "Brahmā, Viṣṇu and Śiva in one body, and that body a guru. He goes on taking human birth to help those who call.",
+          "sources": [2, 1]
+        },
+        "trouble": {
+          "text": "For the Gītā, the notion that one is bound. For readers of the Gurucaritra, the troubles of life met without a guru.",
+          "sources": [0, 1]
+        },
+        "freedom": {
+          "text": "To see that one was neither bound nor freed; to live as the avadhūta does, past rule and reputation.",
+          "sources": [0, 2]
+        },
+        "path": {
+          "text": "The guru’s grace and the disciple’s service: reading his life, honouring his sandals, keeping vows. The Avadhūta Gītā itself says that the wish for non-duality comes by the Lord’s grace.",
+          "sources": [1, 0, 2]
+        },
+        "authority": {
+          "text": "The living or remembered guru. The Gurucaritra is treated as his body in the form of a book.",
+          "sources": [1]
+        }
+      },
+      "sources": [
+        {
+          "label": "Avadhūta Gītā, chapter 1 (Wikisource translation)",
+          "url": "https://en.wikisource.org/wiki/Translation:Avadhuta_Gita/Chapter_1"
+        },
+        {
+          "label": "Yeolekar, dissertation on readers of the Gurucaritra, Arizona State University",
+          "url": "https://keep.lib.asu.edu/system/files/c7/121298/Yeolekar_asu_0010E_14282.pdf"
+        },
+        {
+          "label": "Entry on Dattātreya, IRIS repository, Ca’ Foscari University of Venice",
+          "url": "https://iris.unive.it/retrieve/e4239ddb-327f-7180-e053-3705fe0a3322/Dattatreya%20-%20Abilitazione%20Nazionale.pdf"
+        },
+        {
+          "label": "The twenty-four gurus of Dattātreya (aghori.it)",
+          "url": "https://www.aghori.it/datta_24_guru.htm"
+        }
+      ]
+    },
+    {
+      "id": "sant",
+      "name": "Sants of the formless",
+      "native": "निर्गुण संत",
+      "lang": "hi",
+      "family": "many",
+      "when": "From the 13th or 14th century in Maharashtra and the 15th around Benares. Living in many later lineages.",
+      "from": 1300,
+      "where": "Benares and the Gangetic plain, Rajasthan, Punjab, Maharashtra",
+      "line": "Say the Name of the one who has none, and look for him where you are standing.",
+      "account": [
+        "A sant is one who has found the real, or is looking for it. The word gathers poets who shared a temper more than a doctrine. They sang in the speech of the street, to a God without form or birth, and had little patience with priests, images and pedigrees.",
+        "Two circles bear the name. One is the poets of Viṭhobā at Pandharpur, Nāmdev and Tukārām among them, who loved an image. The other is the northern poets: Kabīr the weaver, Ravidās the leather-worker, Dādū the cotton-carder. This page is chiefly about the second.",
+        "They wrote little down. The songs were kept by singers and then by communities, each with its own collection: the Dādūpanthīs’ books in Rajasthan, the Bījak in the east, and the scripture of the Sikhs. Kabīr’s teaching can only be inferred by comparing them."
+      ],
+      "practice": "Singing together in good company, and remembrance of the Name.",
+      "dispute": "Were they Hindu, Muslim, or neither? Kabīr has been claimed as a Sufi, a Vaiṣṇava and an apostle of unity, and his songs refuse the labels. David Lorenzen and others stress their protest against caste; Lochtefeld warns that protest alone misses the search for God that moved them.",
+      "teachers": [
+        {
+          "name": "Nāmdev",
+          "when": "d. c. 1350"
+        },
+        {
+          "name": "Kabīr",
+          "when": "15th century",
+          "entry": "kabir"
+        },
+        {
+          "name": "Ravidās",
+          "when": "c. 1500"
+        },
+        {
+          "name": "Dādū Dayāl",
+          "when": "1544–1603"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Bījak"
+        },
+        {
+          "name": "Kabīr Granthāvalī"
+        },
+        {
+          "name": "Pañcvāṇī collections",
+          "when": "from c. 1600"
+        }
+      ],
+      "entries": ["kabir", "bhakti", "chokhamela", "jnaneshvar", "lal-ded"],
+      "worlds": ["heart"],
+      "answers": {
+        "real": {
+          "text": "One without form, mark or quality, whom the sants call Rām, Hari or Satnām, knowing that no name fits.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "A traveller for a moment between two deaths, and yet the diamond is hidden inside. Kabīr says to search the heart and look there.",
+          "sources": [0, 1]
+        },
+        "world": {
+          "text": "A brief market in which kin are kin for their own interest. The One is present in all that is made, but the world itself is death’s grain, half chewed.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "One God, not born. Kabīr’s Rām is not the son of Daśaratha, and the tales of descents are vain tales.",
+          "sources": [2, 0]
+        },
+        "trouble": {
+          "text": "Death, and the pride that hides it: pride of caste, of learning, of ritual, of being Hindu or Turk.",
+          "sources": [0, 1]
+        },
+        "freedom": {
+          "text": "Sahaj, the easy natural state, in which the self and God are no longer two. Many songs call it melting into God.",
+          "sources": [0, 1]
+        },
+        "path": {
+          "text": "The Name, held inwardly, with good company and a true guru. Ritual, pilgrimage and images do not help.",
+          "sources": [3, 0]
+        },
+        "authority": {
+          "text": "No scripture binds. Kabīr denied the authority of holy books and spoke of a true guru who speaks within the soul. What counts is what one has seen.",
+          "sources": [0, 2]
+        }
+      },
+      "sources": [
+        {
+          "label": "Encyclopedia of Religion: Kabīr",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/kabir"
+        },
+        {
+          "label": "Article on nirguṇa bhakti among the sādhus of Rajasthan, Religions 9 (2018)",
+          "url": "https://dx.doi.org/10.3390%2Frel9120408"
+        },
+        {
+          "label": "Conflict and Assimilation in Medieval North Indian Bhakti, Jamia Millia Islamia",
+          "url": "https://www.jmi.ac.in/upload/departments/history/drs/Conflict%20And%20Assimilation%20In%20Medieval%20North%20Indian%20Bhakti.pdf"
+        },
+        {
+          "label": "Lochtefeld, Illustrated Encyclopedia of Hinduism: Sant (online copy)",
+          "url": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/S/Sant"
+        },
+        {
+          "label": "Wikipedia: Sant Mat",
+          "url": "https://en.wikipedia.org/wiki/Sant_Mat"
+        },
+        {
+          "label": "David N. Lorenzen, Kabir and the Avatars, Kervan 25 (2021)",
+          "url": "https://ojs.unito.it/index.php/kervan/article/download/5783/5217"
+        }
+      ]
+    },
+    {
+      "id": "kabirpanth",
+      "name": "Kabīr Panth",
+      "native": "कबीर पंथ",
+      "lang": "hi",
+      "family": "many",
+      "within": "sant",
+      "when": "Little clear evidence of an organised panth before the late 17th century. Living.",
+      "from": 1680,
+      "where": "Uttar Pradesh, Bihar, Chhattisgarh, Madhya Pradesh and Gujarat; Trinidad, Fiji, Mauritius",
+      "line": "He founded nothing, and four hundred years of people keep his house swept.",
+      "account": [
+        "Kabīr did not found a sect. The panth traces itself to his disciples. The Kabīr Chaurā house in Benares goes back to Surat Gopāl. The Chhattisgarh line goes back to Dharamdās, a rich man turned disciple, from whom a line of forty-two gurus is counted. The two are called the father and the mother.",
+        "The houses differ over who Kabīr was. The eastern Bījak keeps a hard, questioning voice. The Dharamdāsī books, such as the Anurāg Sāgar, tell a great story of Satya Puruṣ in his deathless world, of Kāl who rules this one by deceit, and of Kabīr sent down age after age to lead souls home.",
+        "Its people have mostly been from the lower castes. It has monks and householders, men and women, and mahants who may marry."
+      ],
+      "practice": "Initiation with a bead necklace, the greeting bandagī, vegetarian food, no drink, singing, and the chaukā rite, performed over a square drawn in wheat flour.",
+      "dispute": "The earliest known Bījak manuscripts are from the early 19th century, and the Anurāg Sāgar is dated to the late 18th, so how much goes back to Kabīr is debated. Some scholars class the panth as Vaiṣṇava with Sufi leanings. Members may be Hindu or Muslim by birth.",
+      "teachers": [
+        {
+          "name": "Kabīr",
+          "when": "15th century",
+          "entry": "kabir"
+        },
+        {
+          "name": "Surat Gopāl"
+        },
+        {
+          "name": "Dharamdās"
+        },
+        {
+          "name": "Abhilāṣ Dās",
+          "when": "founded the Pārakh Saṃsthān, 1978"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Bījak"
+        },
+        {
+          "name": "Anurāg Sāgar",
+          "when": "late 18th century"
+        }
+      ],
+      "entries": ["kabir", "bhakti"],
+      "answers": {
+        "real": {
+          "text": "In the Bījak, one supreme being without qualities. In the Dharamdāsī books, Satya Puruṣ, the True Person, whose realm lies beyond this world and death.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "A jīva, which belongs with the True One. A verse of the Bījak has it say that when it was, there was nothing else, and all were within it. In the Anurāg Sāgar souls are parts of Satya Puruṣ’s own being, bound here and forgetful.",
+          "sources": [2, 3]
+        },
+        "world": {
+          "text": "The opening Ramainī tells of one form at the beginning, and of Brahmā, Viṣṇu and Maheśa, who are sons and husbands of Māyā. The Anurāg Sāgar says that Kāl, a fallen son of Satya Puruṣ, made and rules these three worlds.",
+          "sources": [2, 3]
+        },
+        "divine": {
+          "text": "One God. Images and many gods are refused. Kabīr Sāhib himself is honoured as guru, and in the Dharamdāsī line as the True One’s own messenger.",
+          "sources": [1]
+        },
+        "trouble": {
+          "text": "Kāl, death, who in the Dharamdāsī books is a god with a will of his own; and Māyā, in whom even the great gods are caught.",
+          "sources": [0, 2]
+        },
+        "freedom": {
+          "text": "Satlok, the true world, beyond Kāl’s reach, to which a true guru leads the soul home.",
+          "sources": [1, 3]
+        },
+        "path": {
+          "text": "Take the true guru, hold the essential word, sing, eat clean food, and harm nothing. The panth’s own rules say that no one is saved without the guru.",
+          "sources": [2, 1]
+        },
+        "authority": {
+          "text": "Kabīr’s words, in the Bījak or the Anurāg Sāgar according to the house, and the mahants in succession from his disciples.",
+          "sources": [1, 4, 3]
+        }
+      },
+      "sources": [
+        {
+          "label": "David N. Lorenzen, Kabir and the Avatars, Kervan 25 (2021)",
+          "url": "https://ojs.unito.it/index.php/kervan/article/download/5783/5217"
+        },
+        {
+          "label": "Wikipedia (Wikiwand copy): Kabir panth",
+          "url": "https://www.wikiwand.com/en/Kabir_panth"
+        },
+        {
+          "label": "The Bījak of Kabir, translated into English (early printed edition)",
+          "url": "https://ia800508.us.archive.org/34/items/bijakofkabirtran00kabiuoft/bijakofkabirtran00kabiuoft.pdf"
+        },
+        {
+          "label": "Anurāg Sāgar, English translation",
+          "url": "https://dn760002.eu.archive.org/0/items/AnuragSagarOfKabir/Anurag-Sagar-Complete.pdf"
+        },
+        {
+          "label": "Conflict and Assimilation in Medieval North Indian Bhakti, Jamia Millia Islamia",
+          "url": "https://www.jmi.ac.in/upload/departments/history/drs/Conflict%20And%20Assimilation%20In%20Medieval%20North%20Indian%20Bhakti.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dadupanth",
+      "name": "Dādū Panth",
+      "native": "दादूपंथ",
+      "lang": "hi",
+      "family": "many",
+      "within": "sant",
+      "when": "From Dādū (1544–1603); a settled institution by about 1700. Living.",
+      "from": 1600,
+      "where": "Rajasthan: Naraina, Amer, Sambhar, Bhairana, Kardala",
+      "line": "Belong to no side, and the cotton you card will still come out white.",
+      "account": [
+        "Dādū Dayāl was a cotton-carder of a Muslim family who taught in Sambhar and Amer. The panth’s own accounts tell of his meeting with Akbar at Fatehpur Sikri in 1585. He asked his hearers to be nipakh, without a side, neither of the Hindus nor of the Turks. When he died near Naraina his body was left in the open, neither burned nor buried.",
+        "His disciples were a remarkable company of writers. Rajjab gathered his master’s words. Sundardās (1596–1689), trained in Benares, put Vedānta into Hindi verse. The panth’s manuscripts of the poet-saints are among the oldest sources we have for Kabīr and Ravidās.",
+        "It changed as it grew. In the 18th century it raised armed Nāgā regiments that served the Jaipur state. In the 19th Niścaldās wrote the Vicār Sāgar, a Vedānta handbook that Vivekananda praised."
+      ],
+      "practice": "Reciting and honouring the Dādū Vāṇī, which stands where an image might, and gathering at Naraina each spring for the anniversary of his birth.",
+      "dispute": "Later hagiographers gave Dādū a Brahmin birth. In the 18th century one of its abbots fled Naraina to escape the pressure of the Jaipur king’s policies. How the panth’s turn to Vedānta fits with Dādū’s refusal of sides is still being studied. Writers disagree on whether the early circle should be called a sect at all.",
+      "teachers": [
+        {
+          "name": "Dādū Dayāl",
+          "when": "1544–1603"
+        },
+        {
+          "name": "Rajjab"
+        },
+        {
+          "name": "Sundardās",
+          "when": "1596–1689"
+        },
+        {
+          "name": "Niścaldās",
+          "when": "d. 1863"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Dādū Vāṇī",
+          "when": "about 5,000 verses"
+        },
+        {
+          "name": "Dādū Janma Līlā of Jangopāl",
+          "when": "c. 1610–20"
+        },
+        {
+          "name": "Jñāna Samudra",
+          "when": "1653"
+        },
+        {
+          "name": "Vicār Sāgar",
+          "when": "19th century"
+        }
+      ],
+      "entries": ["kabir", "bhakti", "advaita", "yoga-vasishtha"],
+      "answers": {
+        "real": {
+          "text": "One without form, Rām without qualities, stainless and dwelling within the body.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "In every being he lives, says Dādū, and hardly anyone knows it. Sundardās later put it in the words of Vedānta: the self and brahman are not two.",
+          "sources": [1, 0]
+        },
+        "divine": {
+          "text": "One God, without image, the same for Hindu and Turk.",
+          "sources": [0, 2]
+        },
+        "trouble": {
+          "text": "A precious human birth wasted in looking outside, in rites and in quarrels between sides.",
+          "sources": [1, 2]
+        },
+        "freedom": {
+          "text": "Sahaj, spontaneous bliss, found while still alive. For Sundardās the highest devotion is one in which God and devotee are no longer two.",
+          "sources": [2, 1, 0]
+        },
+        "path": {
+          "text": "Repeat the Name, turn inward, master the senses, and take a side with no one. A true master shows the place.",
+          "sources": [0, 1, 2]
+        },
+        "authority": {
+          "text": "The Dādū Vāṇī, and the line of abbots at Naraina. Later scholars of the panth also used the Upaniṣads and the Gītā.",
+          "sources": [3, 0]
+        }
+      },
+      "sources": [
+        {
+          "label": "Sulh-i kull to Vedānta: the Dādū Panth, Modern Asian Studies",
+          "url": "https://www.cambridge.org/core/product/D5F725AF8C2F8AD460CBFA4895B15D62/core-reader"
+        },
+        {
+          "label": "Dādū Dayāl, “So priceless is the birth, O brother”, tr. K. N. Upadhyaya",
+          "url": "https://poetry-chaikhana.com/Poets/D/DaduDayal/Sopricelessi/index.html"
+        },
+        {
+          "label": "Wikipedia: Dadu Dayal, citing Callewaert and Horstmann",
+          "url": "https://en.wikipedia.org/wiki/Dadu_Dayal"
+        },
+        {
+          "label": "Sahapedia: Sustaining Faith, Text and Tradition in the Dadu Panth",
+          "url": "https://sahapedia.org/sustaining-faith-text-and-tradition-dadu-panth"
+        },
+        {
+          "label": "Conflict and Assimilation in Medieval North Indian Bhakti, Jamia Millia Islamia",
+          "url": "https://www.jmi.ac.in/upload/departments/history/drs/Conflict%20And%20Assimilation%20In%20Medieval%20North%20Indian%20Bhakti.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ravidasi",
+      "name": "Ravidāsī",
+      "native": "ਰਵਿਦਾਸੀਆ",
+      "lang": "pa",
+      "family": "many",
+      "within": "sant",
+      "when": "Ravidās lived around 1500. Organised deras date from the early 20th century; some declared a separate religion in 2010.",
+      "from": 1900,
+      "where": "Punjab, Uttar Pradesh, Haryana; Britain, Canada, Italy and the United States",
+      "line": "He worked with hides and thread, and sang a city where no one asks another’s birth.",
+      "account": [
+        "Ravidās of Benares worked leather, a trade that made his caste untouchable, and said so in his songs without shame. He tells God that they are as gold and the bracelet, water and the wave. He describes Begampurā, the city without sorrow, where no one pays tax, no one is second or third, and all walk where they like.",
+        "Forty of his hymns stand in the scripture of the Sikhs, and others in the Dādūpanthī collections. His followers, most of them from Chamar communities, built their own places of worship in the 20th century, when others would not have them as equals. Dera Sachkhand at Ballan in Punjab was founded by Sant Pipal Das at the beginning of that century.",
+        "In May 2009 attackers entered a Ravidāsī temple in Vienna and killed Sant Ramanand. The next January the Ballan dera announced a Ravidassia religion with its own scripture, the Amritbani Guru Ravidass Ji."
+      ],
+      "practice": "Singing his bāṇī, pilgrimage to his birthplace at Seer Govardhanpur in Benares on his birthday, the sign Har, and the greeting “Jai Gurudev”.",
+      "dispute": "Followers are divided. Some are Ravidassias and not Sikhs or Hindus; some keep the Guru Granth Sahib and count themselves Sikh; some count themselves Hindu. Sikh bodies hold that Ravidās is a bhagat and not a Guru, and object to reverence for living sants beside the scripture. How far the poems call for social change or for transcendence is argued too.",
+      "teachers": [
+        {
+          "name": "Ravidās",
+          "when": "c. 1500"
+        },
+        {
+          "name": "Sant Pipal Das",
+          "when": "early 20th century"
+        },
+        {
+          "name": "Sant Sarwan Das",
+          "when": "20th century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Hymns of Ravidās in the Ādi Granth",
+          "when": "compiled 1604"
+        },
+        {
+          "name": "Amritbani Guru Ravidass Ji",
+          "when": "2010"
+        }
+      ],
+      "entries": ["kabir", "bhakti", "exclusion", "annihilation-of-caste"],
+      "answers": {
+        "real": {
+          "text": "One God beyond thought and words, whose glory even the Vedas do not know.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "Small and in need of refuge, and yet no more separate from God than a bracelet from gold. In Ravidassia teaching the soul is a particle of God.",
+          "sources": [0, 1]
+        },
+        "world": {
+          "text": "Not one’s true home. Ravidās is a stranger here, like a wife parted from her husband.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "One God, present everywhere, called Har and by other names of Viṣṇu. He is fearless and does not ask one’s birth.",
+          "sources": [1, 2, 0]
+        },
+        "trouble": {
+          "text": "Delusion, and the pride that ranks people by birth. Without devotion a man of high family is no better than one called untouchable.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "To pass beyond death’s reach into Begampurā. Many followers also hear in it a city to be built here.",
+          "sources": [0, 2]
+        },
+        "path": {
+          "text": "Devotion, the Name, honest work and the guru’s touch, which changes a person as the philosopher’s stone changes iron.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "The words of Guru Ravidās. For the Ballan movement that means the Amritbani and the dera’s sants; for others the Guru Granth Sahib.",
+          "sources": [1, 2]
+        }
+      },
+      "sources": [
+        {
+          "label": "Article on the theology of Ravidas’s poems, Arc, McGill University",
+          "url": "https://arcjournal.library.mcgill.ca/article/download/853/872/4752"
+        },
+        {
+          "label": "Wikipedia: Ravidassia",
+          "url": "https://en.wikipedia.org/wiki/Ravidassia"
+        },
+        {
+          "label": "Ronki Ram on Ravidass deras, Journal of Punjab Studies 16.1",
+          "url": "https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume16/no1/1-Ronki%20Ram16.1.pdf"
+        },
+        {
+          "label": "Lochtefeld, Illustrated Encyclopedia of Hinduism: Ravidas (online copy)",
+          "url": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/R/Ravidas"
+        }
+      ]
+    },
+    {
+      "id": "baul",
+      "name": "Baul",
+      "native": "বাউল",
+      "lang": "bn",
+      "family": "many",
+      "when": "The word is in Bengali texts by the 15th or 16th century; the songs we have are mostly of the 19th and after. Living.",
+      "from": 1800,
+      "where": "Bangladesh, especially Kushtia, and West Bengal, especially Birbhum",
+      "line": "He has walked every road looking for the one who lodges in his own ribs.",
+      "account": [
+        "Bauls are singers and practitioners of Bengal, some from Hindu families, some from Muslim ones, where they are more often called Fakirs. The name may come from a word for mad, though that is debated. They have no founder and no creed. What they have is songs, a guru, and the body.",
+        "Lālan Fakir of Kushtia, who died in 1890, is the greatest of the poets. Asked his caste, he asks what it looks like: a man may be known by circumcision or a thread, but how then is a woman to be known? His songs speak of the man of the heart and of a strange bird in a cage with nine doors.",
+        "Educated Bengalis made the wandering Baul a figure of the free spirit. Jeanne Openshaw has shown how far that image, made by the gentry, reduced the people it described. UNESCO listed the songs of Bangladesh as heritage in 2005."
+      ],
+      "practice": "Singing with the one-stringed ektārā, living by alms or by ordinary work, gatherings at Kenduli and Kushtia, and a private yoga of the body, sexual rites included, learned only from a guru.",
+      "dispute": "Scholars place them variously with the Vaiṣṇava Sahajiyās, the Sufis, the Nāths and Buddhist tantra. Many of those called Baul did not use the name; Lālan did not. Muslim reformers issued rulings against them in the 19th century, and they have been attacked in Bangladesh in recent years.",
+      "teachers": [
+        {
+          "name": "Sirāj Sā̃i",
+          "when": "Lālan’s guru, by his own songs"
+        },
+        {
+          "name": "Lālan Fakir",
+          "when": "d. 1890"
+        },
+        {
+          "name": "Rāj Khyāpā"
+        },
+        {
+          "name": "Shah Abdul Karim",
+          "when": "1916–2009"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Songs of Lālan",
+          "when": "19th century, oral"
+        }
+      ],
+      "entries": ["bhakti", "kabir", "hatha-yoga"],
+      "worlds": ["heart"],
+      "answers": {
+        "real": {
+          "text": "The man of the heart, maner mānuṣ, who lives in the body and cannot be caught.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A body that holds the whole universe, and in it an unknown bird that comes and goes.",
+          "sources": [0, 1, 2]
+        },
+        "world": {
+          "text": "Look for it here. The rivers, the heavens, the gods and the stations of the Sufi path are all mapped within the body.",
+          "sources": [1, 2]
+        },
+        "divine": {
+          "text": "God is in the human being. Allah, Niranjan, Kṛṣṇa and the gods are named freely in the songs, and none of them is to be looked for in a building.",
+          "sources": [2, 1, 3]
+        },
+        "trouble": {
+          "text": "Temple and mosque standing across the road; caste; and a life that leaks away unexamined.",
+          "sources": [3, 0]
+        },
+        "freedom": {
+          "text": "Union with the one within, and to be dead while living, so that death finds nothing to take.",
+          "sources": [2, 0]
+        },
+        "path": {
+          "text": "The body’s own discipline, under a guru, who is the helmsman. It is not told to outsiders, and songs only hint at it.",
+          "sources": [2, 1]
+        },
+        "authority": {
+          "text": "No scripture. The guru, the songs, and what one has tested in one’s own body.",
+          "sources": [0, 1, 2]
+        }
+      },
+      "sources": [
+        {
+          "label": "Md. Intaj Ali, “Everyone wonders, What’s Lalon’s faith”, Sahapedia",
+          "url": "https://sahapedia.org/everyone-wonders-whats-lalons-faith"
+        },
+        {
+          "label": "Harvard Center for the Study of World Religions: Baul songs by Lalon on dehatattva",
+          "url": "https://cswr.hds.harvard.edu/publications/transcendence-transformation/archive/baul-songs-lalon-dehatattva-principles-body"
+        },
+        {
+          "label": "Keith Cantú, thesis on Lālan Fakir’s songs, University of Washington 2015",
+          "url": "https://digital.lib.washington.edu/server/api/core/bitstreams/7c58110a-32af-4ada-bce6-4de6488c8ba0/content"
+        },
+        {
+          "label": "Wikipedia: Baul, citing Openshaw, Dimock and Lorea",
+          "url": "https://en.wikipedia.org/wiki/Baul"
+        },
+        {
+          "label": "Two songs of Lalon Fakir, Washington State University",
+          "url": "https://brians.wsu.edu/2016/11/04/lalon-fakir-songs-19th-century/"
+        },
+        {
+          "label": "Folk Tradition of Bengal: chapter on the Bauls",
+          "url": "https://www.wisdomlib.org/history/essay/folk-tradition-of-bengal/d/doc826660.html"
+        },
+        {
+          "label": "Review of Openshaw, Seeking Bauls of Bengal (enfolding.org)",
+          "url": "https://enfolding.org/review-two-books-on-bauls/"
+        }
+      ]
+    },
+    {
+      "id": "dashanami",
+      "name": "Daśanāmī",
+      "native": "दशनामी",
+      "family": "many",
+      "also": ["shaiva", "darshana"],
+      "when": "By its own account from Śaṅkara. Matthew Clark dates the order as such to the late 16th or 17th century, from older lineages. Living.",
+      "from": 1600,
+      "where": "All India: monasteries at Śṛṅgeri, Dvārakā, Purī and Jyotirmaṭh, and the akhāṛās of the north",
+      "line": "Ten names to be called by, for people who have put down their own.",
+      "account": [
+        "A Daśanāmī is a renouncer who has taken one of ten names: Giri, Purī, Bhāratī, Vana, Araṇya, Sāgara, Āśrama, Sarasvatī, Tīrtha or Parvata. The order holds that Śaṅkara arranged its lineages under four monasteries, one for each quarter of India, each with its own Veda and its own great saying.",
+        "Historians find a slower growth. Clark argues that two streams were joined: Brahmin monks of Advaita, favoured by the Vijayanagara kings in the 14th century, and fighting Nāgā ascetics of a half-tantric background. The texts that bind them into one order seem to be of the late 16th or 17th century.",
+        "The two still look different. The daṇḍī carries a staff and studies. The Nāgā goes naked and ash-covered, belongs to an akhāṛā, and leads the bathing at the Kumbh Melā. In the 18th century Nāgās fought in north Indian armies."
+      ],
+      "practice": "Formal renunciation and a new name, usually ending in -ānanda; then wandering or monastic life, study, worship and teaching.",
+      "dispute": "Whether Śaṅkara founded any monastery is doubted, and accounts differ on whether there were four or five. In principle a renouncer has no caste; in practice daṇḍīs have come from the high castes and Nāgās from lower ones.",
+      "teachers": [
+        {
+          "name": "Śaṅkara",
+          "when": "probably 8th century",
+          "entry": "shankara"
+        },
+        {
+          "name": "Sureśvara",
+          "when": "8th century"
+        },
+        {
+          "name": "Madhusūdana Sarasvatī",
+          "when": "16th century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Upaniṣads with Śaṅkara’s commentaries",
+          "entry": "upanishads"
+        },
+        {
+          "name": "Maṭhāmnāyas",
+          "when": "late 16th–17th century"
+        }
+      ],
+      "entries": ["shankara", "advaita", "gaudapada", "atman-brahman", "mandukya-upanishad"],
+      "worlds": ["mandukya"],
+      "answers": {
+        "real": {
+          "text": "Brahman, one without a second.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "That brahman. Many Daśanāmīs say simply that they are Śiva.",
+          "sources": [2, 0]
+        },
+        "world": {
+          "text": "An appearance that rests on brahman: good enough to act in, but not finally real.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "The Lord is brahman seen with qualities. Śiva is dearest to the order, and the monasteries keep the worship of Viṣṇu, the Goddess and Gaṇapati as well.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Ignorance, the mixing up of self and not-self.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Knowing oneself as brahman, and living on, free, until the body falls.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Renounce, hear the Upaniṣads from a teacher, think them through, and dwell on them. Action prepares the mind but cannot free it.",
+          "sources": [0, 2]
+        },
+        "authority": {
+          "text": "The Upaniṣads, the Gītā and the Brahmasūtra as Śaṅkara read them; the line of teachers; and, in matters of discipline, the Śaṅkarācāryas and the akhāṛās.",
+          "sources": [0, 1, 2]
+        }
+      },
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy: Śaṅkara",
+          "url": "https://plato.stanford.edu/entries/shankara/"
+        },
+        {
+          "label": "Wikipedia: Daśanāmi Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Da%C5%9Ban%C4%81mi_Sampradaya"
+        },
+        {
+          "label": "Mahavidya: Dasanami Samnyasins (student essay)",
+          "url": "https://mahavidya.ca/?p=3153"
+        },
+        {
+          "label": "Matthew Clark, The Daśanāmī-Saṃnyāsīs, abstract (SOAS)",
+          "url": "https://soas-repository.worktribe.com/output/408635/the-dasanami-samnyasis-the-integration-of-ascetic-lineages-into-an-order"
+        }
+      ]
+    },
+    {
+      "id": "mahima-dharma",
+      "name": "Mahimā Dharma",
+      "native": "ମହିମା ଧର୍ମ",
+      "lang": "or",
+      "family": "many",
+      "when": "Preached in Odisha in the 1860s and 1870s. Living.",
+      "from": 1862,
+      "where": "Odisha, above all Joranda in Dhenkanal, and some places beyond",
+      "line": "He cannot be written, so they bow to the open air, three times a day.",
+      "account": [
+        "Mahimā Svāmī appeared in the hills of Odisha in the 19th century and taught the worship of Alekha, the one who cannot be written or described. He left no book and no image. He died at Joranda in 1876; his followers say that he merged into the void, and that place is the heart of the movement.",
+        "His voice was Bhīma Bhoi (c. 1850–1895), a poet of the Khond hill people, poor and with damaged sight. He made songs that others wrote down. The best known line of his Stuti Cintāmaṇi offers to let his own life rot in hell if the world can be saved.",
+        "In 1881 a group of followers went to Puri, seized images of Jagannāth and, it was reported, burned three of them on the great road. There were arrests. Bhīma Bhoi himself did not deny that Jagannāth is real, and some followers take Mahimā Svāmī to be his incarnation."
+      ],
+      "practice": "Bowing to Alekha in the open before sunrise and before sunset, no food after sunset, and feeding the hungry. The ascetics are celibate and do not sleep two nights running in one place.",
+      "dispute": "Writers have called it hidden Buddhism because it speaks of the void, or a branch of Vedānta, or a protest of low castes and hill peoples. The founder’s early life and dates are uncertain.",
+      "teachers": [
+        {
+          "name": "Mahimā Svāmī",
+          "when": "d. 1876"
+        },
+        {
+          "name": "Bhīma Bhoi",
+          "when": "c. 1850–1895"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Stuti Cintāmaṇi of Bhīma Bhoi",
+          "when": "19th century"
+        },
+        {
+          "name": "Nirveda Sādhana"
+        }
+      ],
+      "entries": ["bhakti", "exclusion"],
+      "answers": {
+        "real": {
+          "text": "Alekha, who has no form, mark or name. He is spoken of as the void, which here means fullness that cannot be described, not nothing.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "A person with divinity inborn, covered by ignorance. The tradition says little more about a separate soul.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "A real creation of the One, made by him and through him. Its sorrow is real too.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "One God only, without image. The gods of the temples are not to be worshipped.",
+          "sources": [1, 2]
+        },
+        "trouble": {
+          "text": "The misery of the poor and the shunned, and the ignorance that keeps people apart. Bhīma Bhoi starts from his own childhood.",
+          "sources": [2, 0]
+        },
+        "freedom": {
+          "text": "A life made perfect, with the divine in oneself uncovered; and for Bhīma Bhoi the saving of the whole world before one’s own.",
+          "sources": [0, 2]
+        },
+        "path": {
+          "text": "Surrender to Alekha three times a day, truth, no violence, no drink, no theft, no caste, and devotion before learning.",
+          "sources": [1, 2]
+        },
+        "authority": {
+          "text": "Mahimā Svāmī’s word, kept by the ascetics of Joranda, and Bhīma Bhoi’s songs. The founder left no scripture.",
+          "sources": [0, 1]
+        }
+      },
+      "sources": [
+        {
+          "label": "Jhadeswar Ghosh, essay on Mahima Dharma, University of North Bengal",
+          "url": "https://ir.nbu.ac.in/server/api/core/bitstreams/6ad713a6-b55b-43e1-a961-35202adc0a1c/content"
+        },
+        {
+          "label": "Wikipedia: Mahima Dharma, citing Eschmann and Banerjee-Dube",
+          "url": "https://en.wikipedia.org/wiki/Mahima_Dharma"
+        },
+        {
+          "label": "Wikipedia: Bhima Bhoi",
+          "url": "https://en.wikipedia.org/wiki/Bhima_Bhoi"
+        }
+      ]
+    },
+    {
+      "id": "satnami",
+      "name": "Satnāmī of Chhattisgarh",
+      "native": "सतनामी",
+      "lang": "hi",
+      "family": "many",
+      "when": "Founded by Ghāsīdās in the 1820s or 1830s. Living.",
+      "from": 1820,
+      "where": "Chhattisgarh",
+      "line": "One true Name, no image, and no one born beneath another.",
+      "account": [
+        "Ghāsīdās, a farm servant of the Chamar caste, went into the Sonakhan forest and after six months came back with a message from Satnām, the True Name. His people tell that he took the gods and goddesses of the village and threw them on the rubbish heap. There were to be no images and no temples.",
+        "Those who joined gave up meat and the leather work that others held against them. They wore a necklace of tulsī beads. By his death in 1850 there were said to be a quarter of a million. His son Bālakdās, who succeeded him, gave them the sacred thread.",
+        "Two older movements in the north have the same name, one at Narnaul, whose people rose against Aurangzeb in 1672, and one begun by Jagjīvandās. Whether the three are linked is not settled."
+      ],
+      "practice": "Repeating the True Name, the jaitkhamb or victory pole, vegetarian food, pilgrimage to Girod and Bhandar, and the chaukā rite, taken over from the Kabīr Panth and given new meaning.",
+      "dispute": "Saurabh Dube describes a people who set themselves apart from Hindu caste order and also took up signs of Hindu purity. In the 20th century reformers rewrote the history in more orthodox terms. Many Satnāmīs today see themselves as within the Hindu fold and still refuse its ranking.",
+      "teachers": [
+        {
+          "name": "Ghāsīdās",
+          "when": "c. 1770–1850"
+        },
+        {
+          "name": "Bālakdās",
+          "when": "19th century"
+        }
+      ],
+      "texts": [],
+      "entries": ["exclusion", "kabir", "bhakti"],
+      "answers": {
+        "real": {
+          "text": "Satnām, the True Name, one and without form.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "One God, Satnāmpuruṣ. Images are refused. In practice Rāma and Hanumān are honoured by many as well.",
+          "sources": [1, 0]
+        },
+        "trouble": {
+          "text": "The stigma of untouchability, and the gods, priests and habits that hold it in place.",
+          "sources": [1]
+        },
+        "freedom": {
+          "text": "Purity and equal standing recovered here, as one people under Satnām. Sources say more of this than of any life to come.",
+          "sources": [1]
+        },
+        "path": {
+          "text": "Hold the True Name, give up meat and leather work, and keep the company of others who have done so, whatever caste they came from.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "Ghāsīdās and the gurus of his family. The Satnāmpanth of Chhattisgarh rested on them and not on a book.",
+          "sources": [1]
+        }
+      },
+      "sources": [
+        {
+          "label": "Wikipedia: Satnampanth",
+          "url": "https://en.wikipedia.org/wiki/Satnampanth"
+        },
+        {
+          "label": "Saurabh Dube, Formaciones de la fe, Estudios de Asia y África 37 (2002), in Spanish",
+          "url": "https://www.redalyc.org/pdf/586/58637102.pdf"
+        },
+        {
+          "label": "Singh, on Satnami self-assertion, LSE Research Online",
+          "url": "https://researchonline.lse.ac.uk/id/eprint/131711/1/Singh_Satnami_self-assertion.pdf"
+        }
+      ]
+    },
+    {
+      "id": "brahmo-samaj",
+      "name": "Brāhmo Samāj",
+      "native": "ব্রাহ্ম সমাজ",
+      "lang": "bn",
+      "family": "many",
+      "when": "Founded in Calcutta in 1828. Living, though small.",
+      "from": 1828,
+      "where": "Bengal, with branches across India and Bangladesh",
+      "line": "An empty hall, a hymn, and no one standing between.",
+      "account": [
+        "Rāmmohun Roy (1772–1833) read the Upaniṣads as teaching one maker and keeper of the world, to be worshipped without images. In 1828 he opened a meeting in Calcutta to which anyone could come. There was Vedic reading, explanation in Bengali, and song.",
+        "Debendranath Tagore gave it members, a creed and a book, the Brāhma Dharma. He also concluded that the Vedas were not infallible, and that the last judge was a clear heart. Keshab Chandra Sen carried it across India and pressed for reform of caste and marriage.",
+        "It divided twice, in 1866 over Keshab and Debendranath’s differences, and in 1878 over Keshab’s ways and the marriage of his under-age daughter. It has always been small. It condemned widow-burning, discouraged child marriage and polygamy, and supported the remarriage of widows."
+      ],
+      "practice": "Congregational worship with prayer, reading, sermon and song, and the festivals of Māghotsab and Bhādrotsab. No images, no sacrifice, no priestly caste.",
+      "dispute": "Is it Hindu? The Marriage Act of 1872 required those using it to declare that they were not Hindu. The Privy Council later held that a Hindu or Sikh who became a Brāhmo did not, by that alone, leave the community of his birth. Many Brāhmos have thought of themselves as Hindus restoring something old. Rāmmohun also worked for a time with Unitarian Christians, and took the ethics of Jesus as true for everyone.",
+      "teachers": [
+        {
+          "name": "Rāmmohun Roy",
+          "when": "1772–1833"
+        },
+        {
+          "name": "Debendranath Tagore",
+          "when": "1817–1905"
+        },
+        {
+          "name": "Keshab Chandra Sen",
+          "when": "1838–1884"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Brāhma Dharma",
+          "when": "c. 1850"
+        },
+        {
+          "name": "Upaniṣads",
+          "entry": "upanishads"
+        }
+      ],
+      "entries": ["upanishads", "vedanta", "brahmasutra"],
+      "answers": {
+        "real": {
+          "text": "One infinite God, conscious and loving, the author and preserver of all that is.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "An immortal soul, able to know right from wrong. Brāhmos differ on what becomes of it: some say it returns into God, others that it goes on growing toward him.",
+          "sources": [2]
+        },
+        "world": {
+          "text": "Made and sustained by the one God.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "One God only. He has no image, no partner and no incarnation. All beings are to be respected, and none of them worshipped.",
+          "sources": [0, 2]
+        },
+        "trouble": {
+          "text": "Idolatry, priestcraft, superstition and caste, which put something between the soul and God and between one person and another.",
+          "sources": [0, 2]
+        },
+        "path": {
+          "text": "Worship him in spirit and do what conscience and love require. That includes the reform of society.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "Reason and conscience. Scripture may help and is not binding, and no guru, prophet or avatāra has authority.",
+          "sources": [2, 0]
+        }
+      },
+      "sources": [
+        {
+          "label": "Wikipedia: Brahmoism",
+          "url": "https://en.wikipedia.org/wiki/Brahmoism"
+        },
+        {
+          "label": "Encyclopedia of Religion: Brāhmo Samāj",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/brahmo-samaj"
+        },
+        {
+          "label": "Wikipedia: Brahmo Samaj",
+          "url": "https://en.wikipedia.org/wiki/Brahmo_Samaj"
+        },
+        {
+          "label": "In re Jnanendra Nath Roy, Calcutta High Court 1922, quoting the Privy Council in Bhagwan Koer v. Bose",
+          "url": "https://courtkutchehry.com/judgments/in-re-jnanendra-nath-roy-deaceased"
+        }
+      ]
+    },
+    {
+      "id": "arya-samaj",
+      "name": "Ārya Samāj",
+      "native": "आर्य समाज",
+      "family": "many",
+      "when": "Founded in Bombay in 1875. Living.",
+      "from": 1875,
+      "where": "Punjab, Haryana, Uttar Pradesh, Rajasthan; South Africa, Fiji, Mauritius, Guyana, Surinam and Trinidad",
+      "line": "Back to the Veda, and let the fire be worship enough.",
+      "account": [
+        "Dayānanda Sarasvatī (1824–1883) held that the four Vedas are the word of God, free from error, and that nearly everything Hindus had added since was a mistake: images, the Purāṇas, pilgrimage, avatāras, caste by birth, child marriage. He founded the Ārya Samāj in 1875. Its ten principles took their final form at Lahore in 1877.",
+        "It opened schools for boys and girls, supported the remarriage of widows, and performed śuddhi, a rite to receive converts or bring people back. In 1893 its Punjab members split over the eating of meat.",
+        "It runs hundreds of Dayanand Anglo-Vedic schools, and has temples from Guyana and Trinidad to Fiji, Mauritius, Kenya and South Africa. In the 20th century it, and groups it inspired, campaigned against caste."
+      ],
+      "practice": "Havan, the fire offering, with the Gāyatrī; and sandhyā meditation. Dīvālī is kept with special care, as the day Dayānanda died. Image worship is forbidden.",
+      "dispute": "A letter of 1939 from a Śaṅkarācārya of Badrīnāth is reported to have called its members un-Hindu, though it is generally described as a Hindu reform movement. Dayānanda wrote harshly of Islam, Christianity, Sikhs, Jains and Buddhists, and gave lasting offence. Some historians link the Samāj’s campaigns to growing hostility between Hindus and Muslims.",
+      "teachers": [
+        {
+          "name": "Dayānanda Sarasvatī",
+          "when": "1824–1883"
+        },
+        {
+          "name": "Paṇḍit Lekh Rām",
+          "when": "19th century"
+        },
+        {
+          "name": "Svāmī Śraddhānanda",
+          "when": "led the śuddhi movement"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Vedas",
+          "entry": "rigveda"
+        },
+        {
+          "name": "Satyārth Prakāś",
+          "when": "1875; second edition written 1882–83"
+        }
+      ],
+      "entries": ["rigveda", "yajurveda", "samaveda", "atharvaveda", "yajna", "varna"],
+      "worlds": ["altar"],
+      "answers": {
+        "real": {
+          "text": "Three things without beginning: God, souls, and matter.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A soul, eternal, conscious and small in knowledge. It is close to God as the pervaded is to the pervader, and never the same as God.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Real. God puts it together from eternal matter by design, and in time takes it apart again.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "One God, without form, never born. He has no image and no avatāra. The “gods” to be honoured are parents, teachers, the wise and the just.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Ignorance, which leads people to worship what is not God and to do wrong.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Freedom from pain, living at large in God. It lasts for a fixed age, and then the soul returns to birth.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Worship of God, yoga, right action, chastity in youth, good company, true knowledge, and work for the good of all.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "The four Vedas alone are beyond error. Later books count so far as they agree with them. A person’s class should follow merit, not birth.",
+          "sources": [0]
+        }
+      },
+      "sources": [
+        {
+          "label": "Dayānanda Sarasvatī, My Beliefs",
+          "url": "https://www.esamskriti.com/e/History/Great-Indian-Leaders/My-Beliefs-By-Swami-Dayanand-Saraswati-1.aspx"
+        },
+        {
+          "label": "Wikipedia: Arya Samaj",
+          "url": "https://en.wikipedia.org/wiki/Arya_samaj"
+        },
+        {
+          "label": "Wikipedia: Dayananda Saraswati",
+          "url": "https://en.wikipedia.org/wiki/Dayananda_Saraswati"
+        }
+      ]
+    },
+    {
+      "id": "ramakrishna-mission",
+      "name": "Ramakrishna Math and Mission",
+      "native": "রামকৃষ্ণ মিশন",
+      "lang": "bn",
+      "family": "many",
+      "also": ["darshana"],
+      "when": "Monastic brotherhood from 1886; Mission founded 1897. Living.",
+      "from": 1886,
+      "where": "Belur near Kolkata, with centres across India, Bangladesh and the world",
+      "line": "Wash the sick man’s feet: that is the worship, and he is the god.",
+      "account": [
+        "Rāmakṛṣṇa (1836–1886) was a priest of Kālī at Dakshineswar. His disciples say that he reached God through the Mother, through Vaiṣṇava love, through formless Vedānta, and by way of Islam and Christianity, and that he found one goal. After his death a few young men took vows together at Baranagar.",
+        "The best known of them, Vivekananda (1863–1902), spoke at the Parliament of Religions in Chicago in 1893. In 1897 he founded the Mission. The Math is the monastic order. The Mission is the work of monks and lay people in hospitals, schools and relief. Both are run from Belur, and have one motto: for one’s own liberation, and for the good of the world.",
+        "Sāradā Devī, Rāmakṛṣṇa’s wife, guided the young order until 1920 and is revered as the Holy Mother. A sister order for women, the Sarada Math, bears her name."
+      ],
+      "practice": "Meditation, worship, study, and service without regard to caste or creed.",
+      "dispute": "In 1980 the Mission asked the courts to recognise it as a non-Hindu minority religion. The Supreme Court refused in 1995, and it now describes itself as Hindu and open to all faiths. The claim was widely questioned among its own members.",
+      "teachers": [
+        {
+          "name": "Rāmakṛṣṇa",
+          "when": "1836–1886"
+        },
+        {
+          "name": "Sāradā Devī",
+          "when": "1853–1920"
+        },
+        {
+          "name": "Vivekananda",
+          "when": "1863–1902"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Upaniṣads",
+          "entry": "upanishads"
+        }
+      ],
+      "entries": ["advaita", "vedanta", "devi", "atman-brahman", "upanishads", "yogasutra"],
+      "worlds": ["heart"],
+      "answers": {
+        "real": {
+          "text": "Brahman, infinite consciousness. It has an impersonal and a personal aspect.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "Each soul is divine underneath. Religion is the bringing out of what is already there.",
+          "sources": [0, 1]
+        },
+        "world": {
+          "text": "God’s own manifestation, his cosmic body. So all work is sacred, and to serve a person is to serve God.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "One reality called by many names: Īśvara, the Mother, Jehovah. He comes as an avatāra in each age, and Rāmakṛṣṇa is revered as the one for this age.",
+          "sources": [0, 1]
+        },
+        "trouble": {
+          "text": "Ignorance of the Self. People take themselves for body and mind, and wrong and suffering follow.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "To realise God in this life, for oneself and for the world’s good together.",
+          "sources": [1, 0, 2]
+        },
+        "path": {
+          "text": "Four yogas, of knowledge, love, meditation and work, best practised in combination. Service is a discipline and not only charity.",
+          "sources": [1, 0]
+        },
+        "authority": {
+          "text": "Vedānta, put into modern speech, and the life and words of Rāmakṛṣṇa and Vivekananda. Other religions are taken as true paths to the same goal.",
+          "sources": [3, 1, 0]
+        }
+      },
+      "sources": [
+        {
+          "label": "Ramakrishna Mission, Narainpur: Ideology",
+          "url": "https://narainpur.rkmm.org/ideology"
+        },
+        {
+          "label": "Belur Math: the motto and ideology of the Ramakrishna Math and Mission",
+          "url": "https://belurmath.org/?p=5340"
+        },
+        {
+          "label": "Belur Math: About Ramakrishna Math and Mission",
+          "url": "https://vivekananda150.belurmath.org/about-us/about-ramakrishna-math-and-mission/"
+        },
+        {
+          "label": "Belur Math: Ideology",
+          "url": "https://www.belurmath.org/Ideology.htm"
+        },
+        {
+          "label": "Wikipedia: Ramakrishna Mission",
+          "url": "https://en.wikipedia.org/wiki/Ramakrishna_Mission"
+        },
+        {
+          "label": "Encyclopedia of Religion: Śāradā Devī",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sarada-devi"
+        }
+      ]
+    },
+    {
+      "id": "narayana-guru",
+      "name": "Nārāyaṇa Guru’s movement",
+      "native": "ശ്രീനാരായണ ധർമ്മം",
+      "lang": "ml",
+      "family": "many",
+      "also": ["darshana"],
+      "when": "From the Aruvippuram consecration of 1888; the SNDP Yogam from 1903. Living.",
+      "from": 1888,
+      "where": "Kerala: Aruvippuram, Aluva and Sivagiri",
+      "line": "He set up a stone and called it Śiva, and the wall between people came into question.",
+      "account": [
+        "Nārāyaṇa Guru (c. 1855–1928) was born among the Īḻavas of Kerala, a caste ranked low by others. In 1888 (some say 1887) at Aruvippuram he consecrated a rock as Śiva. Asked by Brahmins on what authority, he is said to have answered that it was an Īḻava Śiva.",
+        "He was also a philosopher and poet, in Malayalam, Sanskrit and Tamil. His Ātmopadeśa Śatakam teaches non-duality in a hundred verses, and he draws from it a plain rule: whatever one does for one’s own happiness should bring happiness to others too. If the Self is one, caste is a mistake of fact.",
+        "Padmanabhan Palpu founded the SNDP Yogam in 1903 with him as its president. At Sivagiri he opened a school for lower-caste children. He met Tagore in 1922 and Gandhi in 1925."
+      ],
+      "practice": "Prayer with his Daiva Daśakam, study, schooling and trade, marriage across caste, and the yearly pilgrimage to Sivagiri, begun in 1932.",
+      "dispute": "Readers have taken him as a teacher of Advaita, a social reformer, or both at once. Ayyappan, a radical follower, turned the motto round: no caste, no religion, no God for man. In 2016 the Kerala High Court observed that his statue is not that of a Hindu deity.",
+      "teachers": [
+        {
+          "name": "Nārāyaṇa Guru",
+          "when": "c. 1855–1928"
+        },
+        {
+          "name": "Padmanabhan Palpu",
+          "when": "organiser of the SNDP Yogam"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Ātmopadeśa Śatakam"
+        },
+        {
+          "name": "Darśanamālā"
+        },
+        {
+          "name": "Daiva Daśakam"
+        },
+        {
+          "name": "Jāti Mīmāṃsā"
+        }
+      ],
+      "entries": ["advaita", "exclusion", "annihilation-of-caste", "tirukkural", "isha-upanishad"],
+      "answers": {
+        "real": {
+          "text": "The one Self, being, knowledge and bliss, which underlies every mind and body.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "Not the body but knowing itself. It is the same in everyone.",
+          "sources": [1, 0]
+        },
+        "world": {
+          "text": "Not apart from the Self, as waves are not apart from the sea. Māyā makes it look like an inside and an outside.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "One God for everyone. He set up Śiva, and also said that Śiva is brahman without qualities.",
+          "sources": [1, 0]
+        },
+        "trouble": {
+          "text": "Ignorance, which hides the one Self. Caste is ignorance at work in society.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "To know “that thou art” and merge in it, and to live by it among others.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Turn inward and tell the real from the unreal; act with compassion; and gain strength by education, cleanliness and organisation.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "The Upaniṣads and Advaita, the Tirukkuṟaḷ and Īśā Upaniṣad, which he translated, and his own verses. He said that meetings between faiths were to know and be known, not to win.",
+          "sources": [1, 0]
+        }
+      },
+      "sources": [
+        {
+          "label": "INFLIBNET: Narayana Guru’s philosophy",
+          "url": "https://ebooks.inflibnet.ac.in/icp03/chapter/indian-religion-and-philosophy-3/"
+        },
+        {
+          "label": "Wikipedia: Narayana Guru",
+          "url": "https://en.wikipedia.org/wiki/Narayana_Guru"
+        }
+      ]
+    }
+  ],
+  "ties": [
+    {
+      "from": "kaula",
+      "to": "kapalika",
+      "type": "grew-from",
+      "note": "Sanderson traces the Kaula to the yoginī cults of the skull-bearing Kāpālikas, carried into household life.",
+      "sources": [
+        {
+          "label": "Alexis Sanderson, Śaivism and the Tantric Traditions (online copy)",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        },
+        {
+          "label": "Encyclopedia of Religion: Hindu Tantric Literature",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hindu-tantric-literature"
+        }
+      ]
+    },
+    {
+      "from": "kaula",
+      "to": "trika",
+      "type": "shares",
+      "note": "The Trika is the eastern of the four Kaula transmissions, and Abhinavagupta set the Kaula at its heart.",
+      "sources": [
+        {
+          "label": "Alexis Sanderson, Śaivism and the Tantric Traditions (online copy)",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        },
+        {
+          "label": "Wikipedia: Kaula (Hinduism), citing Muller-Ortega, Dupuche and Silburn",
+          "url": "https://en.wikipedia.org/wiki/Kaula_(Hinduism)"
+        }
+      ]
+    },
+    {
+      "from": "kalikula",
+      "to": "kaula",
+      "type": "grew-from",
+      "note": "Kālīkula is one of the two streams into which the Kaula is commonly divided.",
+      "sources": [
+        {
+          "label": "Encyclopedia of Religion: Hindu Tantric Literature",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hindu-tantric-literature"
+        }
+      ]
+    },
+    {
+      "from": "kalikula",
+      "to": "krama",
+      "type": "shares",
+      "note": "The Krama of Kashmir worships Kālī through the phases of cognition, ending in the Nameless.",
+      "sources": [
+        {
+          "label": "Alexis Sanderson, Śaivism and the Tantric Traditions (online copy)",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        }
+      ]
+    },
+    {
+      "from": "srividya",
+      "to": "kaula",
+      "type": "grew-from",
+      "note": "The worship of Tripurasundarī came out of the southern Kaula transmission of Kāmeśvarī.",
+      "sources": [
+        {
+          "label": "Alexis Sanderson, Śaivism and the Tantric Traditions (online copy)",
+          "url": "https://vishvasa.github.io/AgamaH_shaivaH/meta/articles/sanderson/tAntric-traditions"
+        },
+        {
+          "label": "Maciej Karasinski, on Samayācāra Śrīvidyā at Coimbatore, Religions 15 (2024)",
+          "url": "https://www.mdpi.com/2077-1444/15/8/900/html"
+        }
+      ]
+    },
+    {
+      "from": "srividya",
+      "to": "kaula",
+      "type": "argues-with",
+      "note": "Lakṣmīdhara’s Samaya school worships within and rejects the five Kaula offerings; Bhāskararāya answered for a reformed Kaula.",
+      "sources": [
+        {
+          "label": "Elaine M. Fisher, Hindu Pluralism (2017), on Samaya Śrīvidyā",
+          "url": "https://www.wisdomlib.org/hinduism/essay/hindu-pluralism/d/doc1084972.html"
+        }
+      ]
+    },
+    {
+      "from": "srividya",
+      "to": "smarta",
+      "type": "shares",
+      "note": "In the south many Smārta Brahmins and Śaṅkara’s monasteries took up Śrīvidyā and read it through Vedānta.",
+      "sources": [
+        {
+          "label": "Elaine M. Fisher, Hindu Pluralism (2017), on Samaya Śrīvidyā",
+          "url": "https://www.wisdomlib.org/hinduism/essay/hindu-pluralism/d/doc1084972.html"
+        },
+        {
+          "label": "Maciej Karasinski, on Samayācāra Śrīvidyā at Coimbatore, Religions 15 (2024)",
+          "url": "https://www.mdpi.com/2077-1444/15/8/900/html"
+        }
+      ]
+    },
+    {
+      "from": "bengal-shakta",
+      "to": "kalikula",
+      "type": "reworks",
+      "note": "Rāmprasād and those after him turned the initiates’ Kālī into the Mother of the household, keeping the inner yoga in the songs.",
+      "sources": [
+        {
+          "label": "Mahavidya: Ramprasad Sen and Bengali Saktism (student essay citing McDermott, McDaniel, Kinsley)",
+          "url": "https://mahavidya.ca/2019/12/29/ramprasad-sen-and-bengali-saktism/"
+        },
+        {
+          "label": "Countries and Their Cultures: Bengali Shakta",
+          "url": "https://www.everyculture.com/South-Asia/Bengali-Shakta.html"
+        }
+      ]
+    },
+    {
+      "from": "devi-village",
+      "to": "bengal-shakta",
+      "type": "shares",
+      "note": "Śītalā and Manasā, goddesses of pox and snakes, entered Bengal’s maṅgal poems among the popular mother goddesses.",
+      "sources": [
+        {
+          "label": "Asia Research Institute, Singapore: Sitala in Bengal during COVID-19",
+          "url": "https://ari.nus.edu.sg/20331-75"
+        },
+        {
+          "label": "Wikipedia: Manasamangal Kāvya",
+          "url": "https://en.wikipedia.org/wiki/Manasamangal_K%C4%81vya"
+        }
+      ]
+    },
+    {
+      "from": "smarta",
+      "to": "advaita",
+      "type": "shares",
+      "note": "Smārta worship of five gods as one is explained by Śaṅkara’s teaching of brahman with and without qualities.",
+      "sources": [
+        {
+          "label": "Wikipedia: Smarta tradition, citing Flood, Hiltebeitel and Milner",
+          "url": "https://en.wikipedia.org/wiki/Smarta_tradition"
+        },
+        {
+          "label": "Wikipedia: Panchayatana puja, citing Bühnemann, Harle and Flood",
+          "url": "https://en.wikipedia.org/wiki/Panchayatana_puja"
+        }
+      ]
+    },
+    {
+      "from": "ganapatya",
+      "to": "smarta",
+      "type": "argues-with",
+      "note": "Smārtas honour Gaṇeśa as one of five equal forms; Gāṇapatyas hold him to be the one from whom the others come.",
+      "sources": [
+        {
+          "label": "Wikipedia: Ganapatya, citing Thapan, Courtright and Krishan",
+          "url": "https://en.wikipedia.org/wiki/Ganapatya"
+        },
+        {
+          "label": "Wikipedia: Mudgala Purana, citing Granoff",
+          "url": "https://en.wikipedia.org/wiki/Mudgala_Purana"
+        }
+      ]
+    },
+    {
+      "from": "smarta",
+      "to": "saura",
+      "type": "shares",
+      "note": "The Sun, supreme for the Sauras, keeps a place among the five gods of the Smārta shrine.",
+      "sources": [
+        {
+          "label": "Wikipedia: Panchayatana puja, citing Bühnemann, Harle and Flood",
+          "url": "https://en.wikipedia.org/wiki/Panchayatana_puja"
+        },
+        {
+          "label": "Wikipedia: Saura (Hinduism)",
+          "url": "https://en.wikipedia.org/wiki/Saura_(Hinduism)"
+        }
+      ]
+    },
+    {
+      "from": "kaumara",
+      "to": "shaiva-siddhanta",
+      "type": "shares",
+      "note": "Murukaṉ is worshipped as Śiva’s son, with temple rites prescribed in the Śaiva Āgamas.",
+      "sources": [
+        {
+          "label": "Encyclopedia of Religion: Murukaṉ",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/murukan"
+        },
+        {
+          "label": "Wikipedia: Kaumaram",
+          "url": "https://en.wikipedia.org/wiki/Kaumaram"
+        }
+      ]
+    },
+    {
+      "from": "dattatreya",
+      "to": "mahanubhava",
+      "type": "shares",
+      "note": "Mahānubhāvas count Dattātreya among their five Kṛṣṇas, and their writings are the earliest datable Marathi source for him.",
+      "sources": [
+        {
+          "label": "Entry on Dattātreya, IRIS repository, Ca’ Foscari University of Venice",
+          "url": "https://iris.unive.it/retrieve/e4239ddb-327f-7180-e053-3705fe0a3322/Dattatreya%20-%20Abilitazione%20Nazionale.pdf"
+        },
+        {
+          "label": "Yeolekar, dissertation on readers of the Gurucaritra, Arizona State University",
+          "url": "https://keep.lib.asu.edu/system/files/c7/121298/Yeolekar_asu_0010E_14282.pdf"
+        }
+      ]
+    },
+    {
+      "from": "dattatreya",
+      "to": "natha",
+      "type": "reworks",
+      "note": "The Avadhūta Gītā, given to Dattātreya, is a non-dual work of Nāth inspiration.",
+      "sources": [
+        {
+          "label": "Entry on Dattātreya, IRIS repository, Ca’ Foscari University of Venice",
+          "url": "https://iris.unive.it/retrieve/e4239ddb-327f-7180-e053-3705fe0a3322/Dattatreya%20-%20Abilitazione%20Nazionale.pdf"
+        }
+      ]
+    },
+    {
+      "from": "dattatreya",
+      "to": "dashanami",
+      "type": "shares",
+      "note": "Nṛsiṃha Sarasvatī, from whom the Datta Sampradāya descends, was a Daśanāmī renouncer.",
+      "sources": [
+        {
+          "label": "Entry on Dattātreya, IRIS repository, Ca’ Foscari University of Venice",
+          "url": "https://iris.unive.it/retrieve/e4239ddb-327f-7180-e053-3705fe0a3322/Dattatreya%20-%20Abilitazione%20Nazionale.pdf"
+        }
+      ]
+    },
+    {
+      "from": "sant",
+      "to": "warkari",
+      "type": "shares",
+      "note": "The word sant names both the poets of Viṭhobā at Pandharpur and the northern poets of the formless.",
+      "sources": [
+        {
+          "label": "Lochtefeld, Illustrated Encyclopedia of Hinduism: Sant (online copy)",
+          "url": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/S/Sant"
+        }
+      ]
+    },
+    {
+      "from": "sant",
+      "to": "ramanandi",
+      "type": "argues-with",
+      "note": "Hagiography makes Kabīr a pupil of Rāmānanda, but his Rām was never born in Daśaratha’s house.",
+      "sources": [
+        {
+          "label": "Conflict and Assimilation in Medieval North Indian Bhakti, Jamia Millia Islamia",
+          "url": "https://www.jmi.ac.in/upload/departments/history/drs/Conflict%20And%20Assimilation%20In%20Medieval%20North%20Indian%20Bhakti.pdf"
+        },
+        {
+          "label": "David N. Lorenzen, Kabir and the Avatars, Kervan 25 (2021)",
+          "url": "https://ojs.unito.it/index.php/kervan/article/download/5783/5217"
+        }
+      ]
+    },
+    {
+      "from": "kabirpanth",
+      "to": "sant",
+      "type": "grew-from",
+      "note": "The panth formed around Kabīr’s words some generations after him; he founded no sect.",
+      "sources": [
+        {
+          "label": "Encyclopedia of Religion: Kabīr",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/kabir"
+        },
+        {
+          "label": "Conflict and Assimilation in Medieval North Indian Bhakti, Jamia Millia Islamia",
+          "url": "https://www.jmi.ac.in/upload/departments/history/drs/Conflict%20And%20Assimilation%20In%20Medieval%20North%20Indian%20Bhakti.pdf"
+        }
+      ]
+    },
+    {
+      "from": "dadupanth",
+      "to": "sant",
+      "type": "grew-from",
+      "note": "Dādū stands in the line of Kabīr, and his followers’ manuscripts preserve the northern sants.",
+      "sources": [
+        {
+          "label": "Wikipedia: Dadu Dayal, citing Callewaert and Horstmann",
+          "url": "https://en.wikipedia.org/wiki/Dadu_Dayal"
+        },
+        {
+          "label": "Encyclopedia of Religion: Kabīr",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/kabir"
+        }
+      ]
+    },
+    {
+      "from": "dadupanth",
+      "to": "advaita",
+      "type": "reworks",
+      "note": "From Sundardās to Niścaldās, Dādūpanthīs wrote Advaita Vedānta in Hindi.",
+      "sources": [
+        {
+          "label": "Sulh-i kull to Vedānta: the Dādū Panth, Modern Asian Studies",
+          "url": "https://www.cambridge.org/core/product/D5F725AF8C2F8AD460CBFA4895B15D62/core-reader"
+        }
+      ]
+    },
+    {
+      "from": "ravidasi",
+      "to": "sant",
+      "type": "grew-from",
+      "note": "Ravidās is one of the northern sants; his followers later formed a community, and in part a religion, around him.",
+      "sources": [
+        {
+          "label": "Lochtefeld, Illustrated Encyclopedia of Hinduism: Sant (online copy)",
+          "url": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/S/Sant"
+        },
+        {
+          "label": "Wikipedia: Ravidassia",
+          "url": "https://en.wikipedia.org/wiki/Ravidassia"
+        }
+      ]
+    },
+    {
+      "from": "baul",
+      "to": "vaishnava-sahajiya",
+      "type": "shares",
+      "note": "Both seek the divine in the human body and through the natural state; many scholars trace Baul practice partly to the Sahajiyās.",
+      "sources": [
+        {
+          "label": "Wikipedia: Baul, citing Openshaw, Dimock and Lorea",
+          "url": "https://en.wikipedia.org/wiki/Baul"
+        },
+        {
+          "label": "Keith Cantú, thesis on Lālan Fakir’s songs, University of Washington 2015",
+          "url": "https://digital.lib.washington.edu/server/api/core/bitstreams/7c58110a-32af-4ada-bce6-4de6488c8ba0/content"
+        }
+      ]
+    },
+    {
+      "from": "dashanami",
+      "to": "advaita",
+      "type": "shares",
+      "note": "The order teaches Advaita and gives each of its four monasteries an Upaniṣadic great saying.",
+      "sources": [
+        {
+          "label": "Wikipedia: Daśanāmi Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Da%C5%9Ban%C4%81mi_Sampradaya"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy: Śaṅkara",
+          "url": "https://plato.stanford.edu/entries/shankara/"
+        }
+      ]
+    },
+    {
+      "from": "dashanami",
+      "to": "smarta",
+      "type": "shares",
+      "note": "Smārtas look to the monasteries of the order that holds Śaṅkara as its founder.",
+      "sources": [
+        {
+          "label": "Wikipedia: Smarta tradition, citing Flood, Hiltebeitel and Milner",
+          "url": "https://en.wikipedia.org/wiki/Smarta_tradition"
+        },
+        {
+          "label": "Wikipedia: Daśanāmi Sampradaya",
+          "url": "https://en.wikipedia.org/wiki/Da%C5%9Ban%C4%81mi_Sampradaya"
+        }
+      ]
+    },
+    {
+      "from": "mahima-dharma",
+      "to": "sant",
+      "type": "shares",
+      "note": "Both sing to one God without form and refuse images and caste, though no line of descent is established.",
+      "sources": [
+        {
+          "label": "Wikipedia: Mahima Dharma, citing Eschmann and Banerjee-Dube",
+          "url": "https://en.wikipedia.org/wiki/Mahima_Dharma"
+        },
+        {
+          "label": "Lochtefeld, Illustrated Encyclopedia of Hinduism: Sant (online copy)",
+          "url": "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/S/Sant"
+        }
+      ]
+    },
+    {
+      "from": "satnami",
+      "to": "kabirpanth",
+      "type": "reworks",
+      "note": "Ghāsīdās’s followers took over the Kabīrpanthī chaukā rite and gave it new meaning.",
+      "sources": [
+        {
+          "label": "Saurabh Dube, Formaciones de la fe, Estudios de Asia y África 37 (2002), in Spanish",
+          "url": "https://www.redalyc.org/pdf/586/58637102.pdf"
+        }
+      ]
+    },
+    {
+      "from": "brahmo-samaj",
+      "to": "advaita",
+      "type": "reworks",
+      "note": "Rāmmohun Roy took the Upaniṣads and Brahmasūtra as teaching the worship of one creator.",
+      "sources": [
+        {
+          "label": "Encyclopedia of Religion: Brāhmo Samāj",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/brahmo-samaj"
+        }
+      ]
+    },
+    {
+      "from": "arya-samaj",
+      "to": "brahmo-samaj",
+      "type": "argues-with",
+      "note": "Both refuse images, but Dayānanda rests everything on an infallible Veda and the Brāhmos on reason and conscience.",
+      "sources": [
+        {
+          "label": "Dayānanda Sarasvatī, My Beliefs",
+          "url": "https://www.esamskriti.com/e/History/Great-Indian-Leaders/My-Beliefs-By-Swami-Dayanand-Saraswati-1.aspx"
+        },
+        {
+          "label": "Wikipedia: Brahmo Samaj",
+          "url": "https://en.wikipedia.org/wiki/Brahmo_Samaj"
+        },
+        {
+          "label": "Encyclopedia of Religion: Brāhmo Samāj",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/brahmo-samaj"
+        }
+      ]
+    },
+    {
+      "from": "arya-samaj",
+      "to": "advaita",
+      "type": "argues-with",
+      "note": "Dayānanda holds God, souls and matter to be three eternal things, never one.",
+      "sources": [
+        {
+          "label": "Dayānanda Sarasvatī, My Beliefs",
+          "url": "https://www.esamskriti.com/e/History/Great-Indian-Leaders/My-Beliefs-By-Swami-Dayanand-Saraswati-1.aspx"
+        }
+      ]
+    },
+    {
+      "from": "ramakrishna-mission",
+      "to": "bengal-shakta",
+      "type": "grew-from",
+      "note": "Rāmakṛṣṇa was a priest of Kālī at Dakshineswar, and shaped modern Bengali Śākta religion.",
+      "sources": [
+        {
+          "label": "Countries and Their Cultures: Bengali Shakta",
+          "url": "https://www.everyculture.com/South-Asia/Bengali-Shakta.html"
+        }
+      ]
+    },
+    {
+      "from": "ramakrishna-mission",
+      "to": "advaita",
+      "type": "reworks",
+      "note": "Vivekananda joined non-dual Vedānta to service: if each being is God, work for them is worship.",
+      "sources": [
+        {
+          "label": "Ramakrishna Mission, Narainpur: Ideology",
+          "url": "https://narainpur.rkmm.org/ideology"
+        },
+        {
+          "label": "Wikipedia: Ramakrishna Mission",
+          "url": "https://en.wikipedia.org/wiki/Ramakrishna_Mission"
+        }
+      ]
+    },
+    {
+      "from": "narayana-guru",
+      "to": "advaita",
+      "type": "reworks",
+      "note": "Nārāyaṇa Guru drew from the oneness of the Self the conclusion that caste is false.",
+      "sources": [
+        {
+          "label": "INFLIBNET: Narayana Guru’s philosophy",
+          "url": "https://ebooks.inflibnet.ac.in/icp03/chapter/indian-religion-and-philosophy-3/"
+        }
+      ]
+    }
+  ]
+}

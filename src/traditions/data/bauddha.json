@@ -1,0 +1,1535 @@
+{
+  "traditions": [
+    {
+      "id": "early-buddhism",
+      "name": "Early Buddhism",
+      "native": "बुद्धवचन",
+      "family": "bauddha",
+      "when": "The Buddha taught around the 5th century BCE. Older reckonings put him at about 560–480 BCE; many scholars now place his death near 405. His community divided around the start of the 3rd century BCE. The teaching did not end there: it went on in the schools that came out of that division, and one of them, the Theravāda, is living.",
+      "from": -450,
+      "where": "The middle Ganges plain, by its own account: the first discourse is set in the deer park near Vārāṇasī.",
+      "line": "Seen closely, nothing says “I”. Let go of the craving, and the burning stops.",
+      "account": [
+        "The early discourses tell of a man who left home, tried both comfort and self-torment, and gave up both for a middle way. To five companions he set out four truths: that there is suffering, that craving brings it about, that it can cease, and that an eightfold path leads to its ceasing.",
+        "He declined to answer certain questions, such as whether one who is freed exists after death. A man shot with an arrow, he said, does not refuse treatment until he learns who shot him.",
+        "What we have is the memory of communities. The teachings were carried by voice and written down centuries after his death, and the later schools did not all agree on which words were his. This page describes what is commonly drawn from the oldest layer; the schools that keep it have pages of their own."
+      ],
+      "practice": "Monks and nuns lived by alms under a common rule. The path joins conduct, meditation and insight.",
+      "dispute": "How much can be traced to the Buddha himself is argued over; the twelve-linked chain, for one, is thought by scholars to be a later compilation. Buddhism does not rest on the Veda, and Buddhists do not generally count themselves Hindu, though some Hindu texts count the Buddha among Viṣṇu’s descents.",
+      "answers": {
+        "real": {
+          "text": "The Buddha is shown setting this kind of question aside where it doesn’t help end suffering. What he teaches is that everything put together from causes is impermanent and painful to cling to, and that suffering can cease.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "The question goes wrong if it expects a self for an answer. Body, feeling, perception, formations and consciousness each prove not to be self, and of each one should see: this is not mine, this is not what I am. “Person” is a useful name for the five together.",
+          "sources": [2, 0]
+        },
+        "world": {
+          "text": "Whether the world is eternal or finite is left unanswered, as no help to a wounded man. What is taught is how suffering arises: dependent on ignorance and craving, one thing conditioning the next, through birth after birth.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "There are gods, but they too are born and die. The Brahmajāla tells of a first-born Brahmā, lonely in an empty palace, who takes the beings that appear after him for his own creation. They believe him, because he was there first.",
+          "sources": [3, 0]
+        },
+        "trouble": {
+          "text": "Birth, ageing and death are painful, and so is clinging to body and mind. The cause is craving, fed by ignorance of how things are.",
+          "sources": [1, 0]
+        },
+        "freedom": {
+          "text": "Nibbāna: the complete fading and ceasing of that craving, and with it the end of rebirth and suffering.",
+          "sources": [1, 0]
+        },
+        "path": {
+          "text": "The middle way between indulgence and self-torment: right view, resolve, speech, action, livelihood, effort, mindfulness and concentration.",
+          "sources": [1]
+        },
+        "authority": {
+          "text": "The Kālāmas are told not to go by report, tradition, scripture, inference or respect for a teacher alone. They should see for themselves which qualities, when taken up, lead to harm or to welfare, and heed what the wise praise.",
+          "sources": [4]
+        }
+      },
+      "teachers": [
+        {
+          "name": "The Buddha",
+          "when": "around the 5th century BCE",
+          "entry": "buddha"
+        }
+      ],
+      "texts": [
+        {
+          "name": "The discourses of the Pali canon",
+          "entry": "pali-canon"
+        },
+        {
+          "name": "Verses of the elder nuns",
+          "entry": "therigatha"
+        }
+      ],
+      "entries": [
+        "buddha",
+        "buddhist-dharma",
+        "anatman",
+        "dependent-origination",
+        "pali-canon",
+        "satipatthana",
+        "therigatha",
+        "karma-rebirth"
+      ],
+      "sources": [
+        {
+          "label": "Buddha, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/buddha/"
+        },
+        {
+          "label": "Saṃyutta Nikāya 56.11, first discourse, tr. Thanissaro",
+          "url": "https://www.dhammatalks.org/suttas/SN/SN56_11.html"
+        },
+        {
+          "label": "Saṃyutta Nikāya 22.59, on not-self, tr. Thanissaro",
+          "url": "https://dhammatalks.org/suttas/SN/SN22_59.html"
+        },
+        {
+          "label": "Dīgha Nikāya 1, Brahmajāla Sutta, tr. Thanissaro",
+          "url": "https://www.dhammatalks.org/suttas/DN/DN01.html"
+        },
+        {
+          "label": "Aṅguttara Nikāya 3.66, to the Kālāmas, tr. Thanissaro",
+          "url": "https://dhammatalks.org/suttas/AN/AN3_66.html"
+        }
+      ]
+    },
+    {
+      "id": "mahasamghika",
+      "name": "Mahāsāṃghika",
+      "native": "महासांघिक",
+      "family": "bauddha",
+      "when": "Formed at the first division of the Buddhist order, dated by most between the mid-4th and early 3rd centuries BCE. In the 7th century CE Chinese pilgrims found its schools nearly gone from India.",
+      "from": -300,
+      "until": 700,
+      "where": "Magadha first, then Mathurā, Kārlī in the west, the Andhra coast (Amarāvatī, Nāgārjunakoṇḍā) and, for the Lokottaravāda branch, Bāmiyān in Afghanistan.",
+      "line": "The Buddha only seemed to tire; the mind only seems to be stained.",
+      "account": [
+        "The name means those of the great assembly, the larger party when the order first split. Their rivals, the Sthaviras, are the ancestors of the Theravāda and the Sarvāstivāda. Some accounts blame loose discipline on the Mahāsāṃghika side. Their own account says that a small group of elders wanted to add rules and the majority refused.",
+        "Its branches raised the figure of the Buddha very high. The Lokottaravādins, “those who say he is beyond the world”, held that his body, his meals and his weariness were a show put on for the sake of others.",
+        "Most of its library is lost. A monastic code survives in a Chinese translation of 416 CE, the long and story-filled Mahāvastu survives in Sanskrit, and fragments have come from Bāmiyān."
+      ],
+      "practice": "Monastic life under their own code, which scholars find conservative rather than lax; the great cave halls and stūpas of the Deccan and Andhra are linked with them.",
+      "dispute": "The cause of the split is still argued: discipline, or five points attributed to one Mahādeva about the limits of an arhat. Many scholars once derived the Mahāyāna from this school; most now see several schools contributing.",
+      "answers": {
+        "real": {
+          "text": "Vasumitra’s old list of the schools reports them as denying real existence to the past and the future. One branch, the Prajñaptivāda, held that the terms of doctrine are themselves only provisional.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "Not a lasting self. The mind is by its own nature luminous, and the defilements that cloud it come from outside and do not belong to it.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "The surviving reports speak of no creator. The Buddha is more than human: free of every stain, without measure in lifespan and power, knowing all things in a single moment. There are many Buddhas, in every direction.",
+          "sources": [0, 1]
+        },
+        "freedom": {
+          "text": "Awakening. They did not rank the arhat, the one freed by the Buddha’s teaching, as high as others did: some arhats, they said, still lack knowledge, still doubt, and are helped by others.",
+          "sources": [1, 0]
+        },
+        "path": {
+          "text": "By wisdom, which alone sets free. Bodhisattvas vow to stay among the living for their sake, and may choose even to be born in hell.",
+          "sources": [1]
+        },
+        "authority": {
+          "text": "The word of the Buddha, which needs no reinterpreting: all of it says plainly what it means. Their canon seems to have begun with three baskets and grown to five.",
+          "sources": [1]
+        }
+      },
+      "teachers": [],
+      "texts": [
+        {
+          "name": "Mahāvastu"
+        },
+        {
+          "name": "Mahāsāṃghika Vinaya (Chinese, 416 CE)"
+        },
+        {
+          "name": "Lokānuvartanā Sūtra"
+        }
+      ],
+      "entries": ["ajanta", "buddhist-dharma"],
+      "sources": [
+        {
+          "label": "Mahāsāṃghika, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mah%C4%81s%C4%81%E1%B9%83ghika"
+        },
+        {
+          "label": "Mahāsāṃghika School, Encyclopedia of Buddhism (encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/mahasamghika"
+        }
+      ]
+    },
+    {
+      "id": "sarvastivada",
+      "name": "Sarvāstivāda",
+      "native": "सर्वास्तिवाद",
+      "family": "bauddha",
+      "when": "A school of its own by some point between the 3rd and the 1st century BCE; favoured by the Kushan king Kaniṣka in the 2nd century CE; strong until about the 7th.",
+      "from": -250,
+      "until": 700,
+      "where": "Mathurā, Gandhāra and above all Kashmir, and from there Central Asia, where Xuanzang counted about a hundred of its monasteries at Kucha.",
+      "line": "What was, is; what will be, is. Only its work is done in the present.",
+      "account": [
+        "The name is the doctrine: sarvam asti, all exists. The basic constituents of experience, the dharmas, are real whether past, present or future. What marks the present is that a dharma does its work there. Past and future dharmas keep a power to act without acting.",
+        "The school sorted all experience into seventy-five kinds of dharma and worked out how each causes another. Its great commentary, the Mahāvibhāṣā, made Kashmir a centre of learning, and its defenders are called Vaibhāṣikas after it.",
+        "In the 5th century Vasubandhu set the system out in verse, then criticised it in his own commentary. Saṅghabhadra wrote a long reply. The verses became the school’s most lasting book, and are still studied in the Tibetan and East Asian traditions."
+      ],
+      "practice": "Monastic life, study and the meditative sorting of experience into its elements. Monks of the Tibetan tradition still live by the rule of the closely related Mūlasarvāstivāda.",
+      "dispute": "Whether the Mūlasarvāstivāda was a separate school, the same one, or a later name for the Sautrāntikas is unsettled.",
+      "answers": {
+        "real": {
+          "text": "The dharmas, seventy-five kinds of them. Each exists as a real thing in past, present and future, and each is active only for a moment.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "A stream of momentary dharmas. The analysis of dharmas is meant to show that no self is to be found in any of them.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Matter comes down to momentary atoms, each with its own character and work. Things arise from causes, which the school sorts into six kinds of cause and four conditions.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Cessation, in which the path is completed. The school counts it among the unconditioned dharmas, together with space.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "By discerning the dharmas one by one. The catalogue is a practice of meditation as much as a theory: it maps the ordinary mind and marks off the awakened one.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "The Buddha’s discourses, the monastic rule and seven Abhidharma books of their own, with the Mahāvibhāṣā as guide. The Sautrāntikas parted from them on whether such commentaries bind.",
+          "sources": [0, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Vasumitra",
+          "when": "one of the four masters of the Vibhāṣā"
+        },
+        {
+          "name": "Vasubandhu",
+          "when": "4th to 5th century",
+          "entry": "vasubandhu"
+        },
+        {
+          "name": "Saṅghabhadra",
+          "when": "5th century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Jñānaprasthāna"
+        },
+        {
+          "name": "Mahāvibhāṣā"
+        },
+        {
+          "name": "Abhidharmakośa",
+          "when": "5th century",
+          "entry": "abhidharma"
+        },
+        {
+          "name": "Nyāyānusāra"
+        }
+      ],
+      "entries": ["abhidharma", "vasubandhu", "kshana", "karma-rebirth"],
+      "sources": [
+        {
+          "label": "Abhidharma, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/abhidharma/"
+        },
+        {
+          "label": "Sarvāstivāda, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarvastivada"
+        }
+      ]
+    },
+    {
+      "id": "sautrantika",
+      "name": "Sautrāntika",
+      "native": "सौत्रान्तिक",
+      "family": "bauddha",
+      "within": "sarvastivada",
+      "when": "Named from about the 2nd or 3rd century CE; known mainly from works of the 5th. As a label for a philosophical position it was used long after.",
+      "from": 200,
+      "until": 600,
+      "where": "The north-west, probably Gandhāra, among monks ordained in the Sarvāstivāda line.",
+      "line": "Only this instant is real. What carries a deed forward is a seed.",
+      "account": [
+        "The Sautrāntikas are “those who go by the sūtras”. They took the discourses of the Buddha as authority and refused it to the Abhidharma treatises. They had no monastic code of their own, so they were probably a party within the Sarvāstivāda and not a separate order.",
+        "Their quarrel was with the claim that past and future things exist. A thing lasts an instant and is gone, and only the present is real. A deed works on after it has passed because it leaves a seed in the stream of mind, and the seed ripens.",
+        "We know them best through Vasubandhu, whose commentary on the Abhidharmakośa often lets them win the argument."
+      ],
+      "practice": "The practice of the Sarvāstivāda monks among whom they lived; what set them apart was study and debate.",
+      "dispute": "Whether there ever was a Sautrāntika school is debated; one scholar calls its identity one of the biggest problems in the study of Buddhism. Later writers class part of Dignāga’s and Dharmakīrti’s thought with it.",
+      "answers": {
+        "real": {
+          "text": "Dharmas, and only in the present moment. To say that past and future ones exist as well is to go against impermanence.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "No person stands over the stream of momentary events. The “person” is a construct, as “milk” is a name for a colour, taste and touch found together. Vasubandhu argues this at length against the Personalists.",
+          "sources": [2]
+        },
+        "world": {
+          "text": "Outer things exist, but we do not meet them directly. By the time we know them they are gone, and what the mind has before it is an image they caused.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "No maker. In the commentary that speaks most for this side, Vasubandhu argues that an unchanging single cause would have to produce everything at once, and that a God who needs other causes is not the cause.",
+          "sources": [2]
+        },
+        "trouble": {
+          "text": "Deeds and defilements leave seeds in the stream of mind, and these go on producing further life.",
+          "sources": [0, 1]
+        },
+        "authority": {
+          "text": "The Buddha’s sūtras, read as meaning what they say. The Abhidharma books are the work of later hands and do not bind.",
+          "sources": [1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Kumāralāta",
+          "when": "about the 3rd century, by tradition the founder"
+        },
+        {
+          "name": "Śrīlāta"
+        },
+        {
+          "name": "Vasubandhu",
+          "when": "4th to 5th century",
+          "entry": "vasubandhu"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Abhidharmakośabhāṣya",
+          "when": "5th century",
+          "entry": "abhidharma"
+        }
+      ],
+      "entries": ["abhidharma", "vasubandhu", "kshana"],
+      "sources": [
+        {
+          "label": "Abhidharma, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/abhidharma/"
+        },
+        {
+          "label": "Sautrāntika, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sautr%C4%81ntika"
+        },
+        {
+          "label": "Vasubandhu, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/vasubandhu/"
+        }
+      ]
+    },
+    {
+      "id": "pudgalavada",
+      "name": "Pudgalavāda, the Personalists",
+      "native": "पुद्गलवाद",
+      "family": "bauddha",
+      "when": "Arose about two centuries after the Buddha, in the 3rd or 2nd century BCE. In the 7th century CE one branch was the largest of the early schools in India. Last traces in the 10th.",
+      "from": -250,
+      "until": 1000,
+      "where": "The Indian subcontinent; it never spread far beyond it.",
+      "line": "Someone did the deed, and someone must meet it. Do not ask me to say what he is.",
+      "account": [
+        "The Vātsīputrīyas, and the Sāmmitīyas who came from them, were Buddhists who said that the person is real. The other schools never forgave them for it, and most of what we know comes from their opponents.",
+        "They did not mean the eternal self of the Upaniṣads. The person, they said, is neither the same as body and mind nor different from them, as fire is neither the same as its fuel nor something apart from it. It cannot be put in either box, and so they called it inexpressible.",
+        "Their reasons were moral as well as scriptural. Someone must do the deed and meet its result. Goodwill is felt toward a person, and not toward a heap of passing events. Though the school was once large, only two of its texts that speak of the person survive, in poor Chinese translations."
+      ],
+      "practice": "Buddhist monastic life, by all signs like that of the neighbouring schools.",
+      "dispute": "Theravāda, Sarvāstivāda and Vasubandhu all wrote refutations of them. They held that they alone had understood what the Buddha denied.",
+      "answers": {
+        "real": {
+          "text": "The passing elements of experience, and nirvana, which is uncaused and eternal. The person too is real, in a class of its own, belonging neither to past, present or future things nor to nirvana.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "A person, truly, but one that can’t be defined as the same as the body and mind or as different from them. The Buddha’s teaching of non-self denies only that I am identical with any of these.",
+          "sources": [0]
+        },
+        "trouble": {
+          "text": "Misunderstanding and craving, as for other Buddhists. They answered the charge that belief in a person feeds self-love: a self seen to be indeterminate gives craving nothing to hold.",
+          "sources": [0]
+        },
+        "freedom": {
+          "text": "Nirvana, an unshakeable happiness. Of the one who has reached it we cannot say that he does not exist.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "The Buddhist path that ends suffering, walked with goodwill toward beings. Such goodwill makes sense, they said, only if there are persons to receive it.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "The Buddha’s discourses, above all the one on the burden and its bearer, together with argument from karma and rebirth.",
+          "sources": [0]
+        }
+      },
+      "teachers": [],
+      "texts": [],
+      "entries": ["anatman", "karma-rebirth", "buddhist-dharma"],
+      "sources": [
+        {
+          "label": "Pudgalavāda, Internet Encyclopedia of Philosophy",
+          "url": "https://iep.utm.edu/pudgalavada-buddhist-philosophy/"
+        },
+        {
+          "label": "Vasubandhu, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/vasubandhu/"
+        }
+      ]
+    },
+    {
+      "id": "theravada",
+      "name": "Theravāda",
+      "native": "थेरवाद",
+      "lang": "pi",
+      "family": "bauddha",
+      "when": "By its own account the unbroken teaching of the first elders, brought to Sri Lanka in Aśoka’s time, the 3rd century BCE. Its commentaries took their present form in the 5th century CE.",
+      "from": -250,
+      "where": "Sri Lanka, and for centuries Andhra and the Tamil country; today Sri Lanka, Burma, Thailand, Cambodia and Laos.",
+      "line": "Watch what arises and passes, and see that no one is there to be harmed.",
+      "account": [
+        "Theravāda, the way of the elders, is the one early school that still lives as an order. Its chronicles say that Aśoka’s mission carried the teaching to Sri Lanka, where the king founded the Great Monastery at Anurādhapura. Historians can confirm those missions only in part. The same chronicles say the canon was written down late in the 1st century BCE, when monks feared that the memory of it would be lost.",
+        "In the 5th century Buddhaghosa, probably a north Indian, turned the Sinhala commentaries into Pali and wrote The Path of Purification. Buddhadatta and Dhammapāla, both southerners, worked in the same line. The Tamil country and Andhra had Theravāda centres until Buddhism faded there.",
+        "The order of nuns died out about a thousand years ago. It has lately been revived, with help from Taiwan, but most Theravāda monks and lay people do not accept the revival."
+      ],
+      "practice": "Monks live by alms and the monastic rule; lay people support them, keep precepts and make merit. Some monks give themselves to study, some to the forest and meditation.",
+      "dispute": "The Sthavira name is older than the school we can trace, and the Great Monastery had rivals on the island. The early mission is known mostly from its own chronicles.",
+      "answers": {
+        "real": {
+          "text": "Dhammas, the ultimate constituents of experience: consciousness, mental factors, matter and nibbāna. Eighty-two kinds are listed. They exist only in the present.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "There is no being, man or person apart from the dhammas. What we call a person is mind and matter rising and passing in order.",
+          "sources": [0, 1]
+        },
+        "world": {
+          "text": "Arising by conditions, not made. The last Abhidhamma book works out twenty-four ways in which one thing conditions another.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "Gods are part of the world and subject to death. The one who thinks himself the maker is, in the Brahmajāla, mistaken about it. Many modernists have doubted gods and spirits altogether.",
+          "sources": [2, 3]
+        },
+        "trouble": {
+          "text": "Life clung to is suffering, and craving is its source.",
+          "sources": [4]
+        },
+        "freedom": {
+          "text": "Nibbāna, the one thing unconditioned. The arahant, perfected and free, is the aim.",
+          "sources": [0, 3]
+        },
+        "path": {
+          "text": "The eightfold path, laid out by Buddhaghosa as a path of purification, with the close watching of dhammas as they come and go.",
+          "sources": [0, 4]
+        },
+        "authority": {
+          "text": "The Pali canon in three baskets, with the commentaries of the Great Monastery. Seven Abhidhamma books are held by this school alone.",
+          "sources": [3, 0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Buddhaghosa",
+          "when": "5th century"
+        },
+        {
+          "name": "Buddhadatta",
+          "when": "5th century"
+        },
+        {
+          "name": "Dhammapāla"
+        },
+        {
+          "name": "Anuruddha",
+          "when": "between the 10th and 12th centuries"
+        }
+      ],
+      "texts": [
+        {
+          "name": "The Pali canon",
+          "entry": "pali-canon"
+        },
+        {
+          "name": "Kathāvatthu"
+        },
+        {
+          "name": "Visuddhimagga",
+          "when": "5th century"
+        }
+      ],
+      "entries": [
+        "pali-canon",
+        "abhidharma",
+        "buddhist-dharma",
+        "satipatthana",
+        "jatakas",
+        "therigatha",
+        "buddhist-worlds",
+        "kappa-similes",
+        "ashoka"
+      ],
+      "sources": [
+        {
+          "label": "Abhidharma, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/abhidharma/"
+        },
+        {
+          "label": "Saṃyutta Nikāya 22.59, on not-self, tr. Thanissaro",
+          "url": "https://dhammatalks.org/suttas/SN/SN22_59.html"
+        },
+        {
+          "label": "Dīgha Nikāya 1, Brahmajāla Sutta, tr. Thanissaro",
+          "url": "https://www.dhammatalks.org/suttas/DN/DN01.html"
+        },
+        {
+          "label": "Theravāda, Encyclopedia of Buddhism (encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/theravada-0"
+        },
+        {
+          "label": "Saṃyutta Nikāya 56.11, first discourse, tr. Thanissaro",
+          "url": "https://www.dhammatalks.org/suttas/SN/SN56_11.html"
+        }
+      ]
+    },
+    {
+      "id": "mahayana",
+      "name": "Mahāyāna",
+      "native": "महायान",
+      "family": "bauddha",
+      "when": "Its sūtras were being translated into Chinese by the late 2nd century CE and are somewhat older. The name does not appear in Indian inscriptions until the 5th or 6th century.",
+      "from": 150,
+      "where": "India, perhaps inside the monasteries of the older schools; then Central Asia, China, Korea, Japan, Vietnam, Tibet, Nepal.",
+      "line": "Do not cross alone. Turn back for the others, however many they are.",
+      "account": [
+        "The great vehicle is the path of those who aim to become Buddhas for the sake of all beings. Its sūtras present themselves as the Buddha’s own words, long kept from those not ready to hear them. Other Buddhists did not accept them, and Vasubandhu wrote in their defence.",
+        "Historians no longer picture a popular lay revolt that swept the older schools away. The older schools went on flourishing, the sūtras often prize study above stūpa worship and giving, and no Indian inscription names a Mahāyāna group before the 5th century. It may have begun as small circles inside the older monasteries; we do not know.",
+        "The sūtras differ greatly among themselves. The Perfection of Wisdom takes every category of doctrine and calls it empty. The Vimalakīrti has a layman out-argue the monks. The Avataṃsaka opens on worlds within worlds. Madhyamaka and Yogācāra gave the great vehicle its philosophy."
+      ],
+      "practice": "The vow to seek awakening for all, and six perfections: giving, moral discipline, patience, effort, meditation and wisdom. Copying, reciting and teaching the sūtras; in later centuries devotion to Avalokiteśvara and Mañjuśrī.",
+      "dispute": "Where it began is unsettled. Theories of an origin in the stūpa cult, or in the Mahāsāṃghika school, or among the laity have each been given up or cut down.",
+      "answers": {
+        "real": {
+          "text": "All things lack a nature of their own. The Diamond Sūtra compares everything conditioned to a dream, an illusion, a bubble and a shadow.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "No self, and no things that stand on their own either. The bodhisattva who thinks “a being”, “a self” is not yet a bodhisattva.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "No creator is worshipped. There are many Buddhas, and great bodhisattvas who come to the aid of beings; from about the 5th century Avalokiteśvara is prayed to as a saviour.",
+          "sources": [2]
+        },
+        "trouble": {
+          "text": "Suffering, which belongs to no one in particular and so is everyone’s to remove. Those who suffer, says Śāntideva, suffer from seeking their own happiness.",
+          "sources": [1]
+        },
+        "freedom": {
+          "text": "Not one’s own release alone but full Buddhahood, for the good of all beings. The bodhisattva returns to the round of birth by choice.",
+          "sources": [1, 3]
+        },
+        "path": {
+          "text": "Arouse the mind of awakening, then practise the six perfections through many lives.",
+          "sources": [1]
+        },
+        "authority": {
+          "text": "The older discourses and the great vehicle’s own sūtras. Its authors knew that other Buddhists rejected these; Vasubandhu wrote a treatise in their defence.",
+          "sources": [2, 4]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Nāgārjuna",
+          "when": "about 150–250 CE",
+          "entry": "nagarjuna"
+        },
+        {
+          "name": "Asaṅga",
+          "when": "4th to 5th century"
+        },
+        {
+          "name": "Śāntideva",
+          "when": "late 7th to mid 8th century",
+          "entry": "shantideva"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Perfection of Wisdom sūtras"
+        },
+        {
+          "name": "Vimalakīrtinirdeśa",
+          "entry": "vimalakirti"
+        },
+        {
+          "name": "Avataṃsaka Sūtra",
+          "entry": "avatamsaka"
+        },
+        {
+          "name": "Bodhicaryāvatāra",
+          "when": "8th century",
+          "entry": "shantideva"
+        }
+      ],
+      "entries": [
+        "vimalakirti",
+        "avatamsaka",
+        "indras-net",
+        "shantideva",
+        "nalanda",
+        "xuanzang",
+        "ajanta"
+      ],
+      "worlds": ["net"],
+      "sources": [
+        {
+          "label": "Diamond Sutra, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Diamond_Sutra"
+        },
+        {
+          "label": "Śāntideva, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/shantideva/"
+        },
+        {
+          "label": "Mahāyāna, encyclopedia.com",
+          "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mahayana-0"
+        },
+        {
+          "label": "The Teaching of Vimalakīrti, 84000 (Toh 176)",
+          "url": "https://84000.co/translation/toh176/UT22084-060-005-chapter-8"
+        },
+        {
+          "label": "Vasubandhu, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/vasubandhu/"
+        }
+      ]
+    },
+    {
+      "id": "madhyamaka",
+      "name": "Madhyamaka",
+      "native": "मध्यमक",
+      "family": "bauddha",
+      "within": "mahayana",
+      "when": "From Nāgārjuna, about 150–250 CE; flourishing in India until about the 8th century and later, and still studied in Tibetan Buddhism.",
+      "from": 200,
+      "where": "Southern India at first, by most accounts, then Nālandā and the great monasteries; Tibet from the 8th century.",
+      "line": "What leans on another has no ground of its own, and that includes this sentence.",
+      "account": [
+        "Nāgārjuna took the Buddha’s teaching that things arise in dependence and pressed it. If a thing depends on causes, parts and names, it has no nature that is simply its own. It is empty. Emptiness is not a hidden stuff behind things, and it too is empty.",
+        "His method is to take an opponent’s position and show that each way of holding it fails. A thing does not arise from itself, from another, from both, or from nothing. Āryadeva, Buddhapālita, Candrakīrti and Śāntideva carried this on.",
+        "They differed on how to argue. Bhāvaviveka wanted formal proofs of his own. Candrakīrti held that a Mādhyamika has no thesis and need only draw out the unwelcome consequences of what others say. Tibetan scholars later named two schools after this quarrel; the Indians had not."
+      ],
+      "practice": "Reasoning used as a contemplative tool, within the bodhisattva’s path of the perfections.",
+      "dispute": "Critics from the 1st millennium on have called it nihilism; its followers deny this. How to read “no thesis” divides modern scholars as it divided the Indians.",
+      "answers": {
+        "real": {
+          "text": "Nothing has a nature of its own, and there is no exception. In ordinary terms, things are as people agree they are. The ultimate is beyond words and concepts.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "A stretch of bodily and mental events that takes itself for a substance. Nāgārjuna likens the doer to a figure made by magic: it appears and acts, and no solid self is found in it.",
+          "sources": [0]
+        },
+        "world": {
+          "text": "Things arise in dependence, by ordinary convention. Look for the arising itself, from self, other, both or neither, and it can’t be found.",
+          "sources": [1, 0]
+        },
+        "divine": {
+          "text": "No creator. Jñānagarbha argued that so varied a world can’t come from one cause, call it God or Brahman or consciousness. Śāntarakṣita wrote against the Nyāya doctrine of God.",
+          "sources": [1]
+        },
+        "trouble": {
+          "text": "Taking things to exist by their own nature. We grasp at what we have ourselves made solid.",
+          "sources": [0, 1]
+        },
+        "freedom": {
+          "text": "Stillness of the mind that no longer grasps at concepts. When neither being nor non-being stands before it, says Śāntideva, the mind is at peace.",
+          "sources": [1, 2]
+        },
+        "path": {
+          "text": "Understand emptiness by reasoning, then make it a way of seeing, along the ten stages of the bodhisattva. Words are a ladder, says Bhāvaviveka.",
+          "sources": [1, 0]
+        },
+        "authority": {
+          "text": "The Buddha’s word, and reasoning that has to answer the opponent in front of it. Nāgārjuna is the first master. Whether one may offer proofs of one’s own is the school’s old quarrel.",
+          "sources": [1, 0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Nāgārjuna",
+          "when": "about 150–250",
+          "entry": "nagarjuna"
+        },
+        {
+          "name": "Āryadeva",
+          "when": "about 225–250"
+        },
+        {
+          "name": "Bhāvaviveka",
+          "when": "6th century"
+        },
+        {
+          "name": "Candrakīrti",
+          "when": "7th century"
+        },
+        {
+          "name": "Śāntideva",
+          "when": "late 7th to mid 8th century",
+          "entry": "shantideva"
+        },
+        {
+          "name": "Śāntarakṣita",
+          "when": "died 788"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Mūlamadhyamakakārikā",
+          "entry": "mulamadhyamakakarika"
+        },
+        {
+          "name": "Vigrahavyāvartanī"
+        },
+        {
+          "name": "Madhyamakāvatāra",
+          "when": "7th century"
+        },
+        {
+          "name": "Bodhicaryāvatāra",
+          "entry": "shantideva"
+        }
+      ],
+      "entries": [
+        "madhyamaka",
+        "nagarjuna",
+        "mulamadhyamakakarika",
+        "two-truths",
+        "shantideva",
+        "dependent-origination"
+      ],
+      "worlds": ["net"],
+      "sources": [
+        {
+          "label": "Nāgārjuna, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/nagarjuna/"
+        },
+        {
+          "label": "Madhyamaka, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/madhyamaka/"
+        },
+        {
+          "label": "Śāntideva, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/shantideva/"
+        }
+      ]
+    },
+    {
+      "id": "yogacara",
+      "name": "Yogācāra",
+      "native": "योगाचार",
+      "family": "bauddha",
+      "within": "mahayana",
+      "when": "From Asaṅga and Vasubandhu, 4th to 5th century CE. It shaped East Asian and Tibetan Buddhism and is studied there still.",
+      "from": 350,
+      "where": "The north-west, then Nālandā and the Gangetic plain.",
+      "line": "The dreamer meets others, crosses rivers, and has not left the bed.",
+      "account": [
+        "Yogācāra means the practice of yoga, here meaning meditation. The school is also called Mind-Only or Cognition-Only. Tradition says that Asaṅga received its first books from Maitreya, whom most Buddhists know as the Buddha to come; some scholars have taken Maitreya for a human teacher. Asaṅga is said to have won over his younger half-brother Vasubandhu late in life.",
+        "In a dream we see places and people, act, and are frightened, though nothing outside the mind answers to them. Vasubandhu used this to show that experience does not prove an outside world. Below ordinary awareness the school placed a storehouse consciousness, a river of seeds laid down by past deeds, out of which our shared world keeps appearing.",
+        "Three natures sum it up: the imagined, how things seem; the dependent, the flow of causes in which they seem; and the perfected, that same flow empty of what was imagined onto it."
+      ],
+      "practice": "Long meditative training, set out stage by stage in the Yogācārabhūmi, joined to the bodhisattva’s vow.",
+      "dispute": "Did they deny that anything exists outside mind, or only that we ever reach it? Modern readers are divided among idealist, sceptical and phenomenological readings.",
+      "answers": {
+        "real": {
+          "text": "Suchness: the flow of experience, empty of the split between a grasper and a thing grasped. It is known by the awakened and can’t be put into words.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "A stream of eight kinds of consciousness. One of them, the defiled mind, looks at the storehouse consciousness and mistakes it for a self.",
+          "sources": [1]
+        },
+        "world": {
+          "text": "The three realms are appearance only. Seeds left by deeds ripen into a world, and we share one because our seeds are alike.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "No maker God. Vasubandhu argued that one unchanging cause would have to produce everything at once.",
+          "sources": [0]
+        },
+        "trouble": {
+          "text": "The mind splits each moment into someone who sees and something seen, and then believes in both.",
+          "sources": [1]
+        },
+        "freedom": {
+          "text": "Awakening for the sake of all: the storehouse of seeds comes to its end, and things are known as they are, undivided.",
+          "sources": [1]
+        },
+        "path": {
+          "text": "The stages of yoga, by which the mind is remade and the perfected nature seen in the dependent.",
+          "sources": [1, 0]
+        },
+        "authority": {
+          "text": "The Saṃdhinirmocana and Laṅkāvatāra Sūtras and the treatises of Maitreya, Asaṅga and Vasubandhu. A sūtra that seems to say otherwise is read for its special intention.",
+          "sources": [1, 0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Maitreya",
+          "when": "tradition’s first teacher; status disputed"
+        },
+        {
+          "name": "Asaṅga",
+          "when": "4th to 5th century"
+        },
+        {
+          "name": "Vasubandhu",
+          "when": "4th to 5th century",
+          "entry": "vasubandhu"
+        },
+        {
+          "name": "Sthiramati",
+          "when": "about the 6th century"
+        },
+        {
+          "name": "Dharmapāla",
+          "when": "about the 6th century"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Saṃdhinirmocana Sūtra"
+        },
+        {
+          "name": "Yogācārabhūmi"
+        },
+        {
+          "name": "Viṃśikā and Triṃśikā",
+          "entry": "vasubandhu"
+        },
+        {
+          "name": "Laṅkāvatāra Sūtra"
+        }
+      ],
+      "entries": ["yogacara", "vasubandhu", "nalanda", "xuanzang"],
+      "sources": [
+        {
+          "label": "Vasubandhu, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/vasubandhu/"
+        },
+        {
+          "label": "Yogācāra, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/yogacara/"
+        }
+      ]
+    },
+    {
+      "id": "buddhist-logic",
+      "name": "The school of Dignāga and Dharmakīrti",
+      "native": "बौद्धप्रमाणवाद",
+      "family": "bauddha",
+      "when": "From Dignāga, around 500 CE, and Dharmakīrti, placed anywhere from the mid-6th to the mid-7th century. Taught in India for some five centuries more, and then in Tibet.",
+      "from": 500,
+      "where": "The monastic universities of India, then Tibet.",
+      "line": "The word “cow” points at no cow; it only shuts out all that isn’t one.",
+      "account": [
+        "Dignāga asked how anyone can know anything, in terms that Buddhists and their opponents could both accept. He allowed two sources of knowledge. Perception meets the particular thing, before any word. Inference works with general ideas and depends on good reasons.",
+        "Dharmakīrti rebuilt the system and defended it on every side. To be real is to be able to do something. Only particular, momentary things can, so general natures such as “cowness” are our own convenience. From this he argued against an eternal Veda, against a permanent God, and against caste, which claims to be a natural kind among human beings and is not.",
+        "Brahmin philosophers spent centuries answering him, and Indian logic was sharpened on both sides. In Tibet he is called the lord of reasoning."
+      ],
+      "practice": "Study and public debate, with the writing of commentaries. Reasoning was meant to serve the Buddhist path, and also to clear the ground for it.",
+      "dispute": "Whether Dignāga and Dharmakīrti are Yogācāras, Sautrāntikas, or each by turns is an old question; the Stanford Encyclopedia lists them as a branch of Yogācāra.",
+      "answers": {
+        "real": {
+          "text": "Particulars, each one momentary and each able to have an effect. What can do nothing is not real, and general natures do nothing.",
+          "sources": [0]
+        },
+        "self": {
+          "text": "There is awareness, and it is aware of itself, but this is not awareness of a self. Dharmakīrti’s logic was used to establish the absence of any lasting personal identity.",
+          "sources": [0]
+        },
+        "divine": {
+          "text": "A permanent God could cause nothing. If it were able to act it would do everything at once; if it had to wait for something, it would not be permanent.",
+          "sources": [0]
+        },
+        "path": {
+          "text": "Reason about the four truths, then dwell on what reason has shown until it is seen as directly as a thing before the eyes. That is a yogi’s perception.",
+          "sources": [0]
+        },
+        "authority": {
+          "text": "Perception and inference. Scripture can’t settle what these can reach. For matters wholly out of reach, such as the details of karma, one may rely on it, knowing it to be fallible. The Buddha is trusted because he proved reliable.",
+          "sources": [0]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Dignāga",
+          "when": "around 500",
+          "entry": "dignaga"
+        },
+        {
+          "name": "Dharmakīrti",
+          "when": "6th or 7th century",
+          "entry": "dharmakirti"
+        },
+        {
+          "name": "Dharmottara"
+        },
+        {
+          "name": "Jñānaśrīmitra"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Pramāṇasamuccaya",
+          "entry": "dignaga"
+        },
+        {
+          "name": "Pramāṇavārttika",
+          "entry": "dharmakirti"
+        }
+      ],
+      "entries": ["dignaga", "dharmakirti", "apoha", "pramana", "five-part-argument", "nalanda"],
+      "worlds": ["reason"],
+      "sources": [
+        {
+          "label": "Dharmakīrti, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+        },
+        {
+          "label": "Yogācāra, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/yogacara/"
+        }
+      ]
+    },
+    {
+      "id": "tathagatagarbha",
+      "name": "Tathāgatagarbha, the Buddha-nature teaching",
+      "native": "तथागतगर्भ",
+      "family": "bauddha",
+      "within": "mahayana",
+      "when": "Sūtras from about the 2nd and 3rd centuries CE; the main treatise, the Ratnagotravibhāga, before the mid-5th.",
+      "from": 250,
+      "where": "India; it became central in East Asia and Tibet.",
+      "line": "The gold was in the dirt all along; only the dirt was new.",
+      "account": [
+        "A tathāgata is a Buddha, and garbha is a womb, or what a womb holds. These sūtras say that every living being has a Buddha within. The Tathāgatagarbha Sūtra gives nine pictures of it: Buddhas seated in withered lotuses, honey among bees, a kernel in its husk, gold fallen in filth, treasure under a poor man’s house, a king’s heir in the womb of a destitute woman.",
+        "The Ratnagotravibhāga made this a doctrine. The defilements are visitors. The Buddha-nature is empty of them, since they can be parted from it. It is not empty of a Buddha’s qualities, which cannot.",
+        "This was more a family of texts than a school with monasteries of its own. Yogācāra writers worked the teaching into their system, and in China and Tibet it was read in more than one way."
+      ],
+      "practice": "The bodhisattva’s path, with the trust that what one seeks is already present, and that no one can be written off.",
+      "dispute": "Is it a self by another name? Mahāmati puts that question to the Buddha in the Laṅkāvatāra itself. The Ratnagotravibhāga’s author is also disputed: Sāramati in Chinese sources, Maitreya and Asaṅga in Tibetan.",
+      "answers": {
+        "real": {
+          "text": "The Buddha-nature, which is luminous and does not change when the stains on it come and go.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "A being in whom a Buddha is hidden. Some texts call this a “self”. In the Laṅkāvatāra the Buddha is asked how it differs from the self the brahmins teach, and calls it a way of leading those whom selflessness frightens.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "Not a creator. What is honoured is Buddhahood, and every being has a share in it.",
+          "sources": [1]
+        },
+        "trouble": {
+          "text": "Passions and wrong views cover what we are, like husk over grain. We don’t know what we carry.",
+          "sources": [2]
+        },
+        "freedom": {
+          "text": "To have the coverings removed and appear as the Buddha one is. The texts call the result permanent, blissful, self and pure, turning over the four words that Buddhists deny of the world.",
+          "sources": [2, 0]
+        },
+        "path": {
+          "text": "Wisdom that sees through the false self takes off the covering. Nothing is added to the nature underneath.",
+          "sources": [1, 0]
+        },
+        "authority": {
+          "text": "Certain Mahāyāna sūtras and the Ratnagotravibhāga. Whether they state the final meaning or are a kindness to people afraid of non-self has been argued since the Laṅkāvatāra, which says the latter.",
+          "sources": [1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Sāramati",
+          "when": "3rd or 4th century; authorship disputed"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Tathāgatagarbha Sūtra"
+        },
+        {
+          "name": "Śrīmālādevī Sūtra"
+        },
+        {
+          "name": "Ratnagotravibhāga"
+        }
+      ],
+      "entries": ["yogacara"],
+      "sources": [
+        {
+          "label": "Ratnagotravibhāga, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ratnagotravibh%C4%81ga"
+        },
+        {
+          "label": "Tathāgatagarbha, Encyclopedia of Buddhism (encyclopedia.com)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/tathagata-garbha"
+        },
+        {
+          "label": "Tathāgatagarbha Sūtra, Tsadra Buddha-Nature project",
+          "url": "https://buddhanature.tsadra.org/index.php/Tath%C4%81gatagarbha_S%C5%ABtra"
+        }
+      ]
+    },
+    {
+      "id": "vajrayana",
+      "name": "Vajrayāna",
+      "native": "वज्रयान",
+      "family": "bauddha",
+      "within": "mahayana",
+      "when": "Buddhist tantras appear by the 7th century CE. The Yoginī tantras follow in the 9th and 10th, the Kālacakra in the 10th. In Bengal it had declined by the time of the Sena kings, and more after the later conquests. It lives in Tibetan Buddhism.",
+      "from": 650,
+      "where": "Bengal and Bihar above all, with the monasteries of Nālandā and Vikramaśīla; then Tibet.",
+      "line": "Do not wait to become a Buddha. Begin as one.",
+      "account": [
+        "The diamond vehicle keeps the Mahāyāna’s aim and claims a faster road to it: Buddhahood in this life and not after immeasurable ages. It works through initiation by a teacher, mantras, maṇḍalas and the visualising of oneself as an awakened deity.",
+        "Two kinds of people shaped it. There were the great adepts, the mahāsiddhas, remembered as long-haired wanderers who scorned respectable religion. And there were learned monks, who took the tantras into the monasteries and wrote commentaries on them.",
+        "Some tantras speak of wine, meat, sexual rites and practice in cremation grounds. How far this was done and how far it was meant as a figure has been disputed since the first commentators. In the monasteries such rites were often replaced by visualisation, and some adepts are said to have been expelled for them. Much of the teaching is given only under vow, and this page does not go into it."
+      ],
+      "practice": "Initiation, vows to one’s teacher, mantra, and visualisation of a deity in two stages, called generation and completion.",
+      "dispute": "Alexis Sanderson argues that much in the later tantras was taken from Śaiva scriptures; Ronald Davidson holds that the dates don’t bear this out and that the influence ran both ways.",
+      "answers": {
+        "real": {
+          "text": "Emptiness, joined with compassion and known as great bliss. The Hevajra Tantra calls it the innate, present in every being though it goes unrecognised.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "What you take yourself to be is empty. What you are, innately, is awake, and the practice is to take up the deity’s form as your own.",
+          "sources": [0, 1]
+        },
+        "divine": {
+          "text": "Many deities, peaceful and fierce. They are expressions of awakened mind, found in each being as the innate state, and not makers of the world.",
+          "sources": [0]
+        },
+        "trouble": {
+          "text": "The innate state is not recognised. Conceptual thought covers it.",
+          "sources": [0, 1]
+        },
+        "freedom": {
+          "text": "Buddhahood, for the sake of all beings, and in a single lifetime.",
+          "sources": [1]
+        },
+        "path": {
+          "text": "Through a teacher, by initiation and the two stages of practice: first one builds the vision of the deity, then completes it in the subtle body. Desire itself is turned to the work.",
+          "sources": [1, 0]
+        },
+        "authority": {
+          "text": "The tantras, held to be taught by the Buddha in awakened form: in the Hevajra it is the deity Hevajra who speaks. The living teacher who gives initiation can’t be done without.",
+          "sources": [0, 1]
+        }
+      },
+      "teachers": [
+        {
+          "name": "Virūpa",
+          "when": "a mahāsiddha"
+        },
+        {
+          "name": "Maitrīpa",
+          "when": "a mahāsiddha"
+        }
+      ],
+      "texts": [
+        {
+          "name": "Guhyasamāja Tantra"
+        },
+        {
+          "name": "Hevajra Tantra",
+          "when": "about 900"
+        },
+        {
+          "name": "Kālacakra Tantra",
+          "when": "10th century"
+        }
+      ],
+      "entries": ["nalanda"],
+      "sources": [
+        {
+          "label": "The Hevajra Tantra, 84000 (Toh 417)",
+          "url": "https://www.84000.co/translation/toh417"
+        },
+        {
+          "label": "Vajrayāna, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vajrayana"
+        }
+      ]
+    },
+    {
+      "id": "navayana",
+      "name": "Navayāna, Ambedkarite Buddhism",
+      "native": "नवयान",
+      "family": "bauddha",
+      "when": "Since 14 October 1956, when B. R. Ambedkar took the Buddhist vows at Nagpur with some hundreds of thousands of followers.",
+      "from": 1956,
+      "where": "India, above all Maharashtra, where nearly nine in ten of its people live.",
+      "line": "No one is born below another. Build the world as if you knew it.",
+      "account": [
+        "Ambedkar was born into a caste treated as untouchable, and became a jurist and the chairman of the committee that drafted India’s constitution. In 1935 he announced that he would leave Hinduism, and spent two decades studying the religions of the world.",
+        "On 14 October 1956 he became a Buddhist at Nagpur, and a crowd usually put at about 380,000 followed him over two days. They took twenty-two vows. Among them are to worship no Hindu god, to hold as false the claim that the Buddha is a form of Viṣṇu, to have no rites done by Brahmins, and to treat all people as equal. He died within two months.",
+        "His book The Buddha and His Dhamma came out after his death. It asks whether several accepted teachings can really be the Buddha’s, and answers with a Dhamma of reason, morality and equality. The 2011 census counted 8.4 million Buddhists in India; by one estimate some 87 per cent belong to this movement."
+      ],
+      "practice": "The three refuges, the five precepts and the twenty-two vows. Halls with images of the Buddha and of Ambedkar; 14 October is kept as the day of conversion.",
+      "dispute": "Some Buddhists elsewhere, and some scholars, say that without rebirth, and with the four truths in doubt, this is Ambedkar’s own teaching. He held that he was recovering what the Buddha meant. The nineteenth vow renounces Hinduism in plain words.",
+      "answers": {
+        "real": {
+          "text": "The Buddha declined to build a religion on such questions, Ambedkar says. What he taught is that all things are impermanent, and that one should not be attached to them.",
+          "sources": [0, 1]
+        },
+        "self": {
+          "text": "Not a soul. The soul can’t be shown to exist, and belief in it is no part of Dhamma. At death the elements of the body rejoin the elements of the world; the same person is not born again.",
+          "sources": [1, 2]
+        },
+        "world": {
+          "text": "How it began is no business of religion. Religion sets out to explain the origin of the world, Ambedkar writes, and Dhamma to reconstruct it.",
+          "sources": [3, 1]
+        },
+        "divine": {
+          "text": "No. Belief in God as creator is not Dhamma, since its premises are false. The first vows reject faith in Brahmā, Viṣṇu, Maheśvara, Rāma, Kṛṣṇa and the other Hindu deities.",
+          "sources": [1, 4]
+        },
+        "trouble": {
+          "text": "Injustice between people, caste above all, and the greed and craving that go with it. The four noble truths he doubted: he asked whether they were part of the original teaching.",
+          "sources": [5, 0, 6]
+        },
+        "freedom": {
+          "text": "Nibbāna here and now: freedom from passion, so that one can live rightly, in a society of equals.",
+          "sources": [0, 6]
+        },
+        "path": {
+          "text": "Live by the precepts and the eightfold path, treat every human being as equal, and work to make equality real. Dhamma is morality, he says, and morality is Dhamma.",
+          "sources": [4, 3]
+        },
+        "authority": {
+          "text": "The Buddha, read by reason, and Ambedkar’s The Buddha and His Dhamma. No book is infallible, the Vedas included.",
+          "sources": [1, 6]
+        }
+      },
+      "teachers": [
+        {
+          "name": "B. R. Ambedkar",
+          "when": "1891–1956",
+          "entry": "annihilation-of-caste"
+        }
+      ],
+      "texts": [
+        {
+          "name": "The Buddha and His Dhamma",
+          "when": "published after his death"
+        },
+        {
+          "name": "Annihilation of Caste",
+          "when": "1936",
+          "entry": "annihilation-of-caste"
+        }
+      ],
+      "entries": ["annihilation-of-caste", "buddha", "exclusion"],
+      "sources": [
+        {
+          "label": "Ambedkar, The Buddha and His Dhamma, Book Three, Part III",
+          "url": "https://franpritchett.com/00ambedkar/ambedkar_buddha/03_03.html"
+        },
+        {
+          "label": "Ambedkar, The Buddha and His Dhamma, Book Three, Part IV",
+          "url": "https://franpritchett.com/00ambedkar/ambedkar_buddha/03_04.html"
+        },
+        {
+          "label": "Ambedkar, The Buddha and His Dhamma, Book Four, Part II",
+          "url": "https://franpritchett.com/00ambedkar/ambedkar_buddha/04_02.html"
+        },
+        {
+          "label": "Ambedkar, The Buddha and His Dhamma, Book Four, Part I",
+          "url": "https://franpritchett.com/00ambedkar/ambedkar_buddha/04_01.html"
+        },
+        {
+          "label": "Twenty-two vows of Ambedkar, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Twenty-two_vows_of_Ambedkar"
+        },
+        {
+          "label": "Ambedkar, The Buddha and His Dhamma, introduction",
+          "url": "https://franpritchett.com/00ambedkar/ambedkar_buddha/00_intro.html"
+        },
+        {
+          "label": "Navayāna, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Navayana"
+        }
+      ]
+    }
+  ],
+  "ties": [
+    {
+      "from": "mahasamghika",
+      "to": "early-buddhism",
+      "type": "grew-from",
+      "note": "One of the two parties into which the first community divided.",
+      "sources": [
+        {
+          "label": "Abhidharma, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/abhidharma/"
+        },
+        {
+          "label": "Mahāsāṃghika School, Encyclopedia of Buddhism (encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/mahasamghika"
+        }
+      ]
+    },
+    {
+      "from": "theravada",
+      "to": "early-buddhism",
+      "type": "grew-from",
+      "note": "It descends from the Sthaviras, the elders’ side of the first division, and claims their name.",
+      "sources": [
+        {
+          "label": "Abhidharma, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/abhidharma/"
+        },
+        {
+          "label": "Theravāda, Encyclopedia of Buddhism (encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/theravada-0"
+        }
+      ]
+    },
+    {
+      "from": "sarvastivada",
+      "to": "early-buddhism",
+      "type": "grew-from",
+      "note": "It came out of the Sthavira side in the 2nd or 1st century BCE, or a little earlier on other reckonings.",
+      "sources": [
+        {
+          "label": "Abhidharma, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/abhidharma/"
+        },
+        {
+          "label": "Sarvāstivāda, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarvastivada"
+        }
+      ]
+    },
+    {
+      "from": "pudgalavada",
+      "to": "early-buddhism",
+      "type": "grew-from",
+      "note": "It arose about two centuries after the Buddha’s death and argued from the same discourses.",
+      "sources": [
+        {
+          "label": "Pudgalavāda, Internet Encyclopedia of Philosophy",
+          "url": "https://iep.utm.edu/pudgalavada-buddhist-philosophy/"
+        }
+      ]
+    },
+    {
+      "from": "sautrantika",
+      "to": "sarvastivada",
+      "type": "argues-with",
+      "note": "It denied that past and future things exist, and that treatises bind as sūtras do.",
+      "sources": [
+        {
+          "label": "Abhidharma, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/abhidharma/"
+        },
+        {
+          "label": "Sautrāntika, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sautr%C4%81ntika"
+        }
+      ]
+    },
+    {
+      "from": "theravada",
+      "to": "sarvastivada",
+      "type": "argues-with",
+      "note": "The Theravāda held that dhammas exist only in the present.",
+      "sources": [
+        {
+          "label": "Abhidharma, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/abhidharma/"
+        }
+      ]
+    },
+    {
+      "from": "theravada",
+      "to": "pudgalavada",
+      "type": "argues-with",
+      "note": "Its commentaries refute the claim that the person is real.",
+      "sources": [
+        {
+          "label": "Abhidharma, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/abhidharma/"
+        },
+        {
+          "label": "Pudgalavāda, Internet Encyclopedia of Philosophy",
+          "url": "https://iep.utm.edu/pudgalavada-buddhist-philosophy/"
+        }
+      ]
+    },
+    {
+      "from": "sautrantika",
+      "to": "pudgalavada",
+      "type": "argues-with",
+      "note": "Vasubandhu ends his Abhidharmakośa commentary with a refutation of the person, aimed at the Vātsīputrīyas.",
+      "sources": [
+        {
+          "label": "Vasubandhu, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/vasubandhu/"
+        }
+      ]
+    },
+    {
+      "from": "mahayana",
+      "to": "mahasamghika",
+      "type": "shares",
+      "note": "Many Buddhas, a Buddha beyond the world and the bodhisattva’s vow appear in both; whether one came from the other is disputed.",
+      "sources": [
+        {
+          "label": "Mahāsāṃghika School, Encyclopedia of Buddhism (encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/mahasamghika"
+        },
+        {
+          "label": "Mahāyāna, encyclopedia.com",
+          "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mahayana-0"
+        }
+      ]
+    },
+    {
+      "from": "mahayana",
+      "to": "early-buddhism",
+      "type": "reworks",
+      "note": "It keeps the older discourses and sets the aim of Buddhahood for all above one’s own release.",
+      "sources": [
+        {
+          "label": "Mahāyāna, encyclopedia.com",
+          "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mahayana-0"
+        },
+        {
+          "label": "Śāntideva, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/shantideva/"
+        }
+      ]
+    },
+    {
+      "from": "madhyamaka",
+      "to": "sarvastivada",
+      "type": "argues-with",
+      "note": "Its target is the claim that things have a nature of their own.",
+      "sources": [
+        {
+          "label": "Nāgārjuna, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/nagarjuna/"
+        },
+        {
+          "label": "Abhidharma, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/abhidharma/"
+        }
+      ]
+    },
+    {
+      "from": "madhyamaka",
+      "to": "nyaya",
+      "type": "argues-with",
+      "note": "Śāntarakṣita and others wrote against the Nyāya doctrine of God, and Nyāya is among the opponents the school names.",
+      "sources": [
+        {
+          "label": "Madhyamaka, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/madhyamaka/"
+        }
+      ]
+    },
+    {
+      "from": "madhyamaka",
+      "to": "samkhya",
+      "type": "argues-with",
+      "note": "Sāṃkhya is one of the systems its authors set out to refute.",
+      "sources": [
+        {
+          "label": "Madhyamaka, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/madhyamaka/"
+        }
+      ]
+    },
+    {
+      "from": "yogacara",
+      "to": "madhyamaka",
+      "type": "argues-with",
+      "note": "Yogācāra offered itself as a middle way against what it saw as Madhyamaka’s denial of any ground; early Mādhyamikas attacked it in turn.",
+      "sources": [
+        {
+          "label": "Yogācāra, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/yogacara/"
+        },
+        {
+          "label": "Madhyamaka, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/madhyamaka/"
+        }
+      ]
+    },
+    {
+      "from": "yogacara",
+      "to": "sautrantika",
+      "type": "reworks",
+      "note": "The seeds that carry karma and the image that stands before the mind were taken up into the storehouse consciousness.",
+      "sources": [
+        {
+          "label": "Abhidharma, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/abhidharma/"
+        },
+        {
+          "label": "Yogācāra, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/yogacara/"
+        }
+      ]
+    },
+    {
+      "from": "buddhist-logic",
+      "to": "yogacara",
+      "type": "grew-from",
+      "note": "Dignāga and Dharmakīrti are counted as its logical and epistemological branch.",
+      "sources": [
+        {
+          "label": "Yogācāra, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/yogacara/"
+        }
+      ]
+    },
+    {
+      "from": "buddhist-logic",
+      "to": "bhatta-mimamsa",
+      "type": "argues-with",
+      "note": "Dharmakīrti attacked the eternal, authorless Veda; Kumārila had charged the theory of exclusion with going in a circle.",
+      "sources": [
+        {
+          "label": "Dharmakīrti, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+        }
+      ]
+    },
+    {
+      "from": "buddhist-logic",
+      "to": "nyaya",
+      "type": "argues-with",
+      "note": "They disputed whether general natures are real and whether there is a God; Uddyotakara answered the theory of exclusion.",
+      "sources": [
+        {
+          "label": "Dharmakīrti, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+        }
+      ]
+    },
+    {
+      "from": "buddhist-logic",
+      "to": "shrauta",
+      "type": "argues-with",
+      "note": "Dharmakīrti denied authority to the Veda and to the Brahmins who expound it, and denied that caste is a natural kind.",
+      "sources": [
+        {
+          "label": "Dharmakīrti, Stanford Encyclopedia",
+          "url": "https://plato.stanford.edu/entries/dharmakiirti/"
+        }
+      ]
+    },
+    {
+      "from": "tathagatagarbha",
+      "to": "yogacara",
+      "type": "shares",
+      "note": "The Laṅkāvatāra equates the Buddha-nature with the storehouse consciousness, and Yogācāra masters worked the teaching into a system.",
+      "sources": [
+        {
+          "label": "Tathāgatagarbha, Encyclopedia of Buddhism (encyclopedia.com)",
+          "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/tathagata-garbha"
+        }
+      ]
+    },
+    {
+      "from": "tathagatagarbha",
+      "to": "mahasamghika",
+      "type": "shares",
+      "note": "Both hold the mind luminous by nature and its stains accidental.",
+      "sources": [
+        {
+          "label": "Mahāsāṃghika, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mah%C4%81s%C4%81%E1%B9%83ghika"
+        },
+        {
+          "label": "Ratnagotravibhāga, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ratnagotravibh%C4%81ga"
+        }
+      ]
+    },
+    {
+      "from": "vajrayana",
+      "to": "tathagatagarbha",
+      "type": "reworks",
+      "note": "Awakening is treated as already present in the practitioner, following the Ratnagotravibhāga.",
+      "sources": [
+        {
+          "label": "Vajrayāna, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vajrayana"
+        }
+      ]
+    },
+    {
+      "from": "vajrayana",
+      "to": "natha",
+      "type": "shares",
+      "note": "Two of the great adepts are compared with the Nātha saints Matsyendranāth and Gorakhnāth.",
+      "sources": [
+        {
+          "label": "Vajrayāna, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vajrayana"
+        }
+      ]
+    },
+    {
+      "from": "navayana",
+      "to": "early-buddhism",
+      "type": "reworks",
+      "note": "Ambedkar questions the four truths, rebirth of the same person and the purpose of the monk, and claims to recover the Buddha’s own meaning.",
+      "sources": [
+        {
+          "label": "Ambedkar, The Buddha and His Dhamma, introduction",
+          "url": "https://franpritchett.com/00ambedkar/ambedkar_buddha/00_intro.html"
+        },
+        {
+          "label": "Ambedkar, The Buddha and His Dhamma, Book Four, Part II",
+          "url": "https://franpritchett.com/00ambedkar/ambedkar_buddha/04_02.html"
+        }
+      ]
+    },
+    {
+      "from": "navayana",
+      "to": "smarta",
+      "type": "argues-with",
+      "note": "The vows refuse worship of the Hindu gods, rites performed by Brahmins, and the claim that the Buddha was a form of Viṣṇu.",
+      "sources": [
+        {
+          "label": "Twenty-two vows of Ambedkar, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Twenty-two_vows_of_Ambedkar"
+        }
+      ]
+    }
+  ]
+}

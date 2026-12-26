@@ -1,0 +1,58 @@
+[
+  {
+    "id": "vaishnava",
+    "name": "Vaiṣṇava",
+    "native": "वैष्णव",
+    "about": "Those who turn to Viṣṇu, or to Kṛṣṇa, Rāma or Nārāyaṇa.",
+    "color": "#2f55cc"
+  },
+  {
+    "id": "shaiva",
+    "name": "Śaiva",
+    "native": "शैव",
+    "about": "Those who turn to Śiva.",
+    "color": "#e0602f"
+  },
+  {
+    "id": "shakta",
+    "name": "Śākta",
+    "native": "शाक्त",
+    "about": "Those for whom the Goddess is supreme.",
+    "color": "#b02545"
+  },
+  {
+    "id": "many",
+    "name": "Smārta, sant and other paths",
+    "native": "स्मार्त",
+    "about": "Worship of several gods as one, other chosen gods, poets who wanted no image, and modern movements.",
+    "color": "#c98a1c"
+  },
+  {
+    "id": "darshana",
+    "name": "Vedic ritual and the schools",
+    "native": "दर्शन",
+    "about": "Keepers of the sacrifice, and the schools of reasoning that accept the Veda.",
+    "color": "#7f3fb8"
+  },
+  {
+    "id": "bauddha",
+    "name": "Buddhist",
+    "native": "बौद्ध",
+    "about": "Followers of the Buddha's teaching, in its Indian schools.",
+    "color": "#1f9e8c"
+  },
+  {
+    "id": "jaina",
+    "name": "Jain",
+    "native": "जैन",
+    "about": "Followers of the Jinas.",
+    "color": "#3f9e4d"
+  },
+  {
+    "id": "other",
+    "name": "Materialists, fatalists and sceptics",
+    "native": "नास्तिक",
+    "about": "Those who denied the Veda, the soul, karma, or that such things can be known.",
+    "color": "#8a8f98"
+  }
+]

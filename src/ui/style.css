@@ -469,7 +469,7 @@ input[type='range'] {
 .nav-arrow.spent {
   visibility: hidden;
 }
-.worlds a {
+.nav-item {
   position: relative;
   scroll-margin-inline: 3rem;
   display: grid;
@@ -480,13 +480,18 @@ input[type='range'] {
   white-space: nowrap;
   text-decoration: none;
 }
-.worlds a:hover {
+button.nav-item {
+  flex: none;
+  border: 0;
+  background: none;
+}
+.nav-item:hover {
   color: var(--shell);
 }
-.worlds a[aria-current] {
+.nav-item[aria-current] {
   color: var(--shell);
 }
-.worlds a[aria-current]::before {
+.nav-item[aria-current]::before {
   content: '';
   position: absolute;
   top: 0;
@@ -1259,5 +1264,609 @@ input[type='search']::placeholder {
   }
   .circle h1 {
     font-size: 0.875rem;
+  }
+}
+
+/* The traditions: a list, a page for each, and a page to compare them */
+.finder li small {
+  margin-left: 0.6rem;
+  color: var(--verdigris);
+  font-size: 0.8125rem;
+}
+.plain-list {
+  list-style: none;
+}
+.plain-list a,
+.compare a,
+[data-page='traditions'] .question a,
+.when a {
+  text-decoration-color: rgb(241 233 218 / 0.35);
+  text-underline-offset: 0.25em;
+}
+.of-family::before,
+.family h2::before,
+.cells h3::before {
+  content: '';
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  margin-right: 0.55rem;
+  border-radius: 50%;
+  background: var(--family);
+  box-shadow: 0 0 0 1px rgb(241 233 218 / 0.45);
+}
+.silent,
+.none {
+  color: var(--shell-dim);
+}
+p.silent {
+  font-style: italic;
+}
+section p.silent:has(a) {
+  font-style: normal;
+}
+
+/* These begin right under the header, which must not shade them. */
+:is([data-page='traditions'], [data-page='tradition'], [data-page='compare']) header {
+  padding-bottom: 0.4rem;
+}
+[data-page='traditions'] main {
+  align-items: flex-start;
+  width: min(47rem, 60vw, 100vw - 2 * var(--edge));
+}
+[data-page='tradition'] main {
+  align-items: flex-start;
+  width: min(29rem, 100vw - 2 * var(--edge));
+}
+:is([data-page='traditions'], [data-page='tradition'], [data-page='compare']) .panel {
+  width: 100%;
+  padding-right: 0.9rem;
+  padding-bottom: 1.5rem;
+}
+[data-page='traditions'] .stage::after {
+  background: linear-gradient(
+    90deg,
+    rgb(11 10 16 / 0.93),
+    rgb(11 10 16 / 0.86) min(44rem, 56vw),
+    transparent min(58rem, 74vw)
+  );
+}
+[data-page='tradition'] .stage::after {
+  background: linear-gradient(
+    90deg,
+    rgb(11 10 16 / 0.92),
+    rgb(11 10 16 / 0.84) 29rem,
+    transparent 44rem
+  );
+}
+.list-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.list-head .button {
+  min-height: 44px;
+  white-space: nowrap;
+}
+.panel .filters {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: end;
+  gap: 0.75rem 1.25rem;
+  margin-top: 1rem;
+}
+.filters input[type='search'] {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+.count {
+  margin-top: 1.1rem;
+}
+.era-key {
+  color: var(--shell-dim);
+  font-size: 0.875rem;
+}
+.families h2 span {
+  margin-left: 0.35rem;
+  color: var(--verdigris);
+  font-size: 1.0625rem;
+}
+.families .about {
+  color: var(--shell-dim);
+  font-size: 0.9375rem;
+}
+.rows {
+  columns: 2 17rem;
+  column-gap: 2rem;
+  margin-top: 0.5rem;
+}
+.rows li > a {
+  display: block;
+  break-inside: avoid;
+  padding: 0.65rem 0;
+  text-decoration: none;
+}
+.rows strong {
+  display: block;
+  font: 400 1.125rem/1.3 var(--serif);
+}
+.rows a:hover strong {
+  text-decoration: underline;
+  text-decoration-color: var(--orpiment);
+  text-underline-offset: 0.25em;
+}
+.rows small {
+  color: var(--shell-dim);
+  font-size: 0.8125rem;
+}
+.rows a > span {
+  display: block;
+  color: var(--shell-dim);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+.rows ul {
+  padding-left: 0.9rem;
+  border-left: 1px solid var(--line);
+}
+.era {
+  display: block;
+  position: relative;
+  height: 3px;
+  margin: 0.3rem 0 0.45rem;
+  border-radius: 2px;
+  background: rgb(241 233 218 / 0.13);
+}
+.era::before {
+  content: '';
+  position: absolute;
+  inset: 0 calc(100% - var(--until)) 0 var(--from);
+  border-radius: 2px;
+  background: linear-gradient(90deg, transparent, var(--family) 12% 88%, transparent);
+  filter: brightness(1.35);
+}
+.era-living::before {
+  background: linear-gradient(90deg, transparent, var(--family) 12%);
+}
+
+.eight h3,
+.cards h3 {
+  font: 400 1.125rem/1.35 var(--serif);
+  color: #ffdf9c;
+}
+.eight h3 {
+  margin-top: 1.25rem;
+}
+.eight .answer {
+  margin-top: 0.25rem;
+}
+.cites {
+  white-space: nowrap;
+}
+.panel .cites a {
+  display: inline-block;
+  min-width: 1.5rem;
+  padding: 0.1rem 0.25rem;
+  border-radius: 4px;
+  background: rgb(241 233 218 / 0.09);
+  color: var(--shell-dim);
+  font-size: 0.8125rem;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+}
+.cites a + a {
+  margin-left: 0.25rem;
+}
+.panel .cites a:hover {
+  color: var(--shell);
+  background: rgb(241 233 218 / 0.2);
+}
+.others {
+  display: inline-block;
+  padding: 0.25rem 0;
+  color: var(--shell-dim);
+  font-size: 0.875rem;
+}
+.ties small {
+  display: block;
+  color: var(--shell-dim);
+  font-size: 0.8125rem;
+}
+.refs ol {
+  margin: 0;
+  padding-left: 1.4rem;
+}
+.refs ol li {
+  padding: 0.25rem 0;
+}
+
+[data-page='compare'] main {
+  align-items: flex-start;
+  width: calc(100vw - 2 * var(--edge));
+}
+[data-page='compare'] .labels {
+  display: none;
+}
+[data-page='compare'] .stage {
+  opacity: 0.12;
+}
+.compare {
+  max-width: 88rem;
+}
+.compare .question {
+  max-width: 42rem;
+}
+.starters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
+  gap: 0.25rem 2.5rem;
+  margin-top: 0.4rem;
+}
+.starters a {
+  display: block;
+  padding: 0.7rem 0;
+  text-decoration: none;
+}
+.starters strong {
+  font: 400 1.1875rem/1.35 var(--serif);
+  text-decoration: underline;
+  text-decoration-color: rgb(242 182 50 / 0.6);
+  text-underline-offset: 0.25em;
+}
+.starters a:hover strong {
+  text-decoration-color: var(--orpiment);
+}
+.starters span {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--shell-dim);
+}
+.ask {
+  columns: 2 19rem;
+  column-gap: 2.5rem;
+  margin-top: 0.4rem;
+}
+.ask a {
+  display: block;
+  padding: 0.55rem 0;
+  font: 400 1.125rem/1.35 var(--serif);
+}
+.compare-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem 1rem;
+  margin-top: 1rem;
+}
+.compare-bar .control {
+  flex: 0 1 24rem;
+}
+.compare .heads {
+  display: grid;
+  margin-top: 1rem;
+  list-style: none;
+}
+.heads li {
+  border-top: 3px solid var(--family);
+}
+.heads a {
+  font: 400 1.25rem/1.25 var(--serif);
+}
+
+.heads small {
+  display: block;
+  color: var(--shell-dim);
+  font-size: 0.875rem;
+}
+.head-tools {
+  display: flex;
+  margin: 0 -0.6rem;
+}
+.heads .quiet {
+  padding: 0 0.6rem;
+  font-size: 0.9375rem;
+}
+/* One above another: every answer carries its tradition's name, and the question stays in view. */
+.side > section > h2 {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  margin-top: 1.5rem;
+  padding: 0.6rem 0;
+  background: #0b0a11;
+  color: #ffdf9c;
+}
+.cells > div {
+  position: relative;
+  padding: 0.6rem 0 0.8rem;
+}
+.cells > div + div {
+  border-top: 1px solid var(--line);
+}
+.cells h3 {
+  margin: 0 0 0.15rem;
+}
+.heads li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 0.75rem;
+  padding: 0.35rem 0;
+}
+.between li {
+  max-width: 46rem;
+  padding: 0.6rem 0;
+}
+.between strong {
+  font: 400 1.0625rem/1.4 var(--serif);
+}
+.between small {
+  color: var(--shell-dim);
+}
+.footnote {
+  margin-top: 1.75rem;
+  color: var(--shell-dim);
+  font-size: 0.9375rem;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
+  gap: 1.5rem 2.25rem;
+  margin-top: 1rem;
+}
+.cards li {
+  padding-top: 0.7rem;
+  border-top: 3px solid var(--family);
+}
+.cards h3 {
+  margin: 0;
+}
+.cards small {
+  color: var(--shell-dim);
+}
+.cards p {
+  margin-top: 0.35rem;
+}
+
+.picker-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 0 0.6rem 0.65rem;
+}
+.panel .picker-head h2 {
+  margin: 0;
+}
+.panel .picker h3 {
+  padding: 0 0.65rem;
+}
+.picker ul {
+  columns: 2 14rem;
+  column-gap: 0.5rem;
+}
+.picker li {
+  break-inside: avoid;
+}
+.picker li button {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.45rem 0.65rem;
+  border: 0;
+  border-left: 3px solid var(--family);
+  border-radius: 4px;
+  background: none;
+  text-align: left;
+}
+.picker li button:hover,
+.picker li button:focus-visible {
+  background: rgb(241 233 218 / 0.09);
+}
+.picker .none {
+  padding: 1rem 0.65rem 0.5rem;
+}
+
+/* The menu of worlds */
+.menu {
+  width: min(64rem, 100vw - 2rem);
+  max-height: calc(100dvh - 5.5rem);
+  margin: auto auto 4.5rem;
+  padding: 1.1rem 1.25rem 1.25rem;
+}
+.menu-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.menu h2,
+.menu h3 {
+  font: 400 1.375rem/1.3 var(--serif);
+}
+.menu h3 {
+  padding: 0 0.65rem 0.2rem;
+  color: var(--verdigris);
+  font-size: 1rem;
+}
+.menu-groups {
+  columns: 4 13rem;
+  column-gap: 1rem;
+}
+.menu section {
+  break-inside: avoid;
+  padding-top: 0.75rem;
+}
+.menu li a {
+  padding-block: 0.45rem;
+}
+.menu li span {
+  line-height: 1.35;
+}
+.menu li a[aria-current] strong {
+  color: var(--orpiment);
+}
+
+/* Room for columns: the names go to the top and stay there, and each question runs across. */
+.side[data-count='2'] {
+  --count: 2;
+}
+.side[data-count='3'] {
+  --count: 3;
+}
+.side[data-count='4'] {
+  --count: 4;
+}
+@media (min-width: 46rem) {
+  .side:not([data-count='4']) .heads,
+  .side:not([data-count='4']) .cells {
+    grid-template-columns: repeat(var(--count), minmax(0, 1fr));
+    column-gap: 2rem;
+  }
+  .side:not([data-count='4']) .cells {
+    display: grid;
+  }
+  .side:not([data-count='4']) .heads {
+    position: sticky;
+    z-index: 2;
+    top: 0;
+    padding-bottom: 0.4rem;
+    background: #0b0a11;
+  }
+  .side[data-count='3'] .head-tools {
+    flex-basis: 100%;
+  }
+  .side:not([data-count='4']) .cells h3 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .side:not([data-count='4']) .cells > div,
+  .side:not([data-count='4']) .cells > div + div {
+    padding: 0.2rem 0 0.4rem;
+    border: 0;
+  }
+  .side:not([data-count='4']) > section > h2 {
+    position: static;
+    background: none;
+    padding: 0;
+    border-top: 1px solid var(--line);
+    padding-top: 0.9rem;
+  }
+}
+@media (min-width: 64rem) {
+  .side .heads,
+  .side .cells {
+    grid-template-columns: repeat(var(--count), minmax(0, 1fr));
+    column-gap: 2rem;
+  }
+  .side .cells {
+    display: grid;
+  }
+  .side .heads {
+    position: sticky;
+    z-index: 2;
+    top: 0;
+    padding-bottom: 0.4rem;
+    background: #0b0a11;
+  }
+  .side:not([data-count='2']) .head-tools {
+    flex-basis: 100%;
+  }
+  .side .cells h3 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .side .cells > div,
+  .side .cells > div + div {
+    padding: 0.2rem 0 0.4rem;
+    border: 0;
+  }
+  .side > section > h2 {
+    position: static;
+    background: none;
+    padding: 0;
+    border-top: 1px solid var(--line);
+    padding-top: 0.9rem;
+  }
+}
+@media (min-width: 46rem) and (max-width: 63.99rem) {
+  .side[data-count='4'] .heads,
+  .side[data-count='4'] .cells {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2rem;
+  }
+  .cells > div + div {
+    border: 0;
+  }
+}
+
+@media (max-aspect-ratio: 85/100) {
+  [data-page='traditions'] main,
+  [data-page='tradition'] main,
+  [data-page='compare'] main {
+    width: auto;
+  }
+  [data-page='traditions'] :is(main, .panel) {
+    max-height: 68dvh;
+  }
+  [data-page='tradition'] :is(main, .panel) {
+    max-height: 60dvh;
+  }
+  [data-page='traditions'] .stage::after {
+    background: linear-gradient(transparent 20%, rgb(11 10 16 / 0.85) 34%, rgb(11 10 16 / 0.95));
+  }
+  [data-page='tradition'] .stage::after {
+    background: linear-gradient(transparent 28%, rgb(11 10 16 / 0.8) 42%, rgb(11 10 16 / 0.95));
+  }
+  /* Nothing to look at behind a comparison, so it takes the whole screen. */
+  [data-page='compare'] main {
+    top: 4rem;
+  }
+  [data-page='compare'] :is(main, .panel) {
+    max-height: none;
+  }
+  [data-page='compare'] .panel {
+    max-height: 100%;
+  }
+  [data-page='compare'] .stage {
+    opacity: 0;
+  }
+  [data-page='traditions'] .label-minor {
+    display: none;
+  }
+  [data-page='home'] .button {
+    padding-inline: clamp(0.55rem, 2.6vw, 1.35rem);
+  }
+}
+/* The whole bar fits across a phone. The heading already names the world. */
+@media (max-width: 30rem) {
+  .nav-item {
+    padding-inline: 0.3rem;
+    font-size: clamp(0.8rem, 3.7vw, 1rem);
+  }
+  .worlds {
+    justify-content: space-between;
+  }
+  .nav-item span span {
+    display: none;
+  }
+  .panel .filters {
+    grid-template-columns: 1fr;
+  }
+  .compare-bar .control {
+    flex-basis: 100%;
+  }
+}
+@media (max-height: 480px) and (min-aspect-ratio: 85/100) {
+  .side[data-count] .heads {
+    position: static;
   }
 }

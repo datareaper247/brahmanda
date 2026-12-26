@@ -1,10 +1,11 @@
 import { linksOf, realms } from '../atlas';
 import type { Entry, Passage } from '../atlas/types';
 import { relationWords } from '../atlas/types';
+import type { Tradition } from '../traditions/types';
 import { el, outside } from '../ui/dom';
 import { worlds } from '../worlds';
 
-export function renderEntry(entry: Entry): HTMLElement[] {
+export function renderEntry(entry: Entry, traditions: Tradition[] = []): HTMLElement[] {
   const realm = realms.find((r) => r.id === entry.realm)!;
   const world = worlds.find((w) => w.id === entry.world);
   const parts: HTMLElement[] = [
@@ -27,6 +28,21 @@ export function renderEntry(entry: Entry): HTMLElement[] {
       el('a', { href: `#/${world.id}`, className: 'button' }, `See it in 3D: ${world.short}`),
     );
   parts.push(renderLinks(entry));
+  if (traditions.length)
+    parts.push(
+      el(
+        'section',
+        { className: 'ties' },
+        el('h2', {}, 'Traditions it belongs to'),
+        el(
+          'ul',
+          {},
+          ...traditions.map((t) =>
+            el('li', {}, el('a', { href: `#/tradition/${t.id}` }, t.name), el('span', {}, t.line)),
+          ),
+        ),
+      ),
+    );
   parts.push(
     el(
       'section',
