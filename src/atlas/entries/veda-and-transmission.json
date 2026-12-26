@@ -22,6 +22,10 @@
     },
     "sources": [
       {
+        "label": "Read all 1,028 hymns here",
+        "url": "https://datareaper247.github.io/brahmanda/rigveda/"
+      },
+      {
         "label": "Ṛgveda, Sanskrit e-text (GRETIL)",
         "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"
       },

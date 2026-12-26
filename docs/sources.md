@@ -31,6 +31,21 @@ If a statement could go in two groups, it goes in the weaker one.
 - Traditions known mostly from their opponents, such as the Kāpālikas and Lokāyata, are marked.
 - Many smaller traditions rest on an encyclopaedia. The links show which.
 
+## The Ṛgveda reader
+
+`tools/import-rigveda.py` builds `public/rigveda` from these:
+
+| What                     | From                                                                                | Terms         |
+| ------------------------ | ----------------------------------------------------------------------------------- | ------------- |
+| Devanagari, unaccented   | [Sanskrit Wikisource](https://sa.wikisource.org/wiki/ऋग्वेदः)                         | CC BY-SA 4.0  |
+| Accented transliteration | A. Lubotsky's pāda text in the [Zurich corpus](https://zenodo.org/records/21527084) | CC BY 4.0     |
+| Deity of each hymn       | [VedaWeb](https://zenodo.org/records/4601264)                                       | CC BY 4.0     |
+| English, Griffith 1896   | [Wikisource](https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda)               | Public domain |
+
+The verse counts match in all 1,028 hymns. The Devanagari was compared with the transliteration verse by
+verse by script. Neither has been proofread against print. Griffith left 13 verses out of the running
+English, and translates the half-verses of hymns 1.65 to 1.70 in pairs.
+
 ## Things to keep in mind
 
 - **Vedic hymns.** The hymn entries quote a single verse or line from the GRETIL e-texts of the Ṛgveda and Atharvaveda (without accent marks), Sanskrit Wikisource for the Yajurveda, and give our own translation. They have not been checked against a printed edition or by a Vedic specialist.
