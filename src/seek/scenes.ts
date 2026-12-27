@@ -1,5 +1,7 @@
 /** Everything you see, drawn on one 2D canvas so it runs on an ordinary phone. */
 
+import { nachiketa } from './nachiketa';
+
 export interface Frame {
   g: CanvasRenderingContext2D;
   w: number;
@@ -10,6 +12,8 @@ export interface Frame {
   m: number;
   /** Seconds, frozen in calm mode. */
   t: number;
+  /** Keep interactive illustrations still too. */
+  calm?: boolean;
   /** 0 to 1, rising while pressed. */
   breath: number;
   /** 0 to 1 through the current step. */
@@ -54,68 +58,6 @@ function figure({ g, m }: Frame, x: number, ground: number, size = 1) {
   g.moveTo(x - s, ground);
   g.quadraticCurveTo(x, ground - s * 3, x + s, ground);
   g.fill();
-}
-
-function door(f: Frame) {
-  const { g, x, y, m, k, t, light } = f;
-  const w = m * 0.24;
-  const h = m * 0.48;
-  const y0 = y - h / 2;
-  glow(g, x, y, m * 0.55, light, 0.16 + 0.04 * Math.sin(t));
-  // Three nights pass as three moons.
-  for (let i = 0; i < 3; i++)
-    glow(g, x + (i - 1) * m * 0.2, y0 - m * 0.08, m * 0.035, '220,225,255', k * 3 > i ? 0.9 : 0.15);
-  const q = g.createLinearGradient(0, y0, 0, y0 + h);
-  q.addColorStop(0, `rgb(${light})`);
-  q.addColorStop(1, '#3a1208');
-  g.fillStyle = q;
-  g.beginPath();
-  g.moveTo(x - w / 2, y0 + h);
-  g.lineTo(x - w / 2, y0 + w / 2);
-  g.arc(x, y0 + w / 2, w / 2, Math.PI, 0);
-  g.lineTo(x + w / 2, y0 + h);
-  g.fill();
-  figure(f, x, y0 + h, 1.4);
-}
-
-function chariot({ g, x, y, m, t, breath, k }: Frame) {
-  const s = m * 0.14;
-  const wild = 1 - k;
-  const base = y + s * 0.3;
-  for (let i = 0; i < 5; i++) {
-    const hx = x + (i - 2) * s * 0.62 + Math.sin(t * 3 + i * 2) * wild * (1 - breath) * 16;
-    const hy = y - s * 1.35 + Math.cos(t * 2.3 + i) * wild * (1 - breath) * 16;
-    g.strokeStyle = `rgba(255,213,138,${0.3 + 0.5 * breath})`;
-    g.lineWidth = 1;
-    g.beginPath();
-    g.moveTo(x, base - s * 0.3);
-    g.quadraticCurveTo(x + (i - 2) * s * 0.2, y - s * 0.5, hx, hy);
-    g.stroke();
-    glow(g, hx, hy, 20 + breath * 14, '255,170,90', 0.9);
-  }
-  g.strokeStyle = '#ffd58a';
-  g.lineWidth = 2;
-  for (const dx of [-s, s]) {
-    g.beginPath();
-    g.arc(x + dx, base + s * 0.5, s * 0.55, 0, Math.PI * 2);
-    g.stroke();
-    for (let n = 0; n < 8; n++) {
-      const a = (n / 8) * Math.PI * 2 + t * (0.3 + breath);
-      g.beginPath();
-      g.moveTo(x + dx, base + s * 0.5);
-      g.lineTo(x + dx + Math.cos(a) * s * 0.55, base + s * 0.5 + Math.sin(a) * s * 0.55);
-      g.stroke();
-    }
-  }
-  g.beginPath();
-  g.moveTo(x - s, base + s * 0.5);
-  g.lineTo(x + s, base + s * 0.5);
-  g.moveTo(x - s * 0.6, base + s * 0.5);
-  g.lineTo(x - s * 0.4, base - s * 0.3);
-  g.lineTo(x + s * 0.4, base - s * 0.3);
-  g.lineTo(x + s * 0.6, base + s * 0.5);
-  g.stroke();
-  glow(g, x, base, s * (0.5 + breath * 0.7), '255,250,230', 0.85);
 }
 
 function vessel(f: Frame, salt: number, mist: number) {
@@ -210,44 +152,7 @@ function layers(f: Frame, rise: number) {
 }
 
 export const painters: Record<string, Painter> = {
-  gift(f) {
-    const { g, x, y, m } = f;
-    glow(g, x, y + m * 0.1, m * 0.35, '255,120,50', 0.35);
-    for (let i = 0; i < 60; i++) {
-      const rise = (noise(i) + f.t * (0.08 + noise(i, 1) * 0.1)) % 1;
-      glow(
-        g,
-        x + (noise(i, 2) - 0.5) * m * 0.25 * (1 - rise),
-        y + m * 0.15 - rise * m * 0.4,
-        4,
-        '255,180,80',
-        1 - rise,
-      );
-    }
-    figure(f, x - m * 0.22, y + m * 0.2, 2);
-    figure(f, x + m * 0.22, y + m * 0.2, 1.3);
-  },
-  door,
-  gold(f) {
-    const { g, x, y, m, t, k, breath } = f;
-    for (let i = 0; i < 110; i++) {
-      const a = i * 2.4 + t * (0.1 + (i % 5) * 0.02);
-      const r = m * (0.08 + (i % 17) / 34);
-      glow(
-        g,
-        x + Math.cos(a) * r * 1.3,
-        y + Math.sin(a) * r,
-        (7 + (i % 4) * 5) * (1 + breath),
-        '255,190,60',
-        0.55 * (1 - k),
-      );
-    }
-    glow(g, x, y, m * (0.02 + k * 0.1), '210,225,255', 0.9);
-  },
-  clear({ g, x, y, m, t }) {
-    glow(g, x, y, m * 0.22 + Math.sin(t) * 6, '210,225,255', 0.8);
-  },
-  chariot,
+  ...nachiketa,
   flame({ g, x, y, m, t, light }) {
     glow(g, x, y, m * 0.45, light, 0.2);
     for (let i = 0; i < 3; i++) {

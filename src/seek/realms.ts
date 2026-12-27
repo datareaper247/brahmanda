@@ -9,6 +9,7 @@ export interface Source {
   url: string;
   /** The words in their own script or transliteration, where we checked them. */
   original?: string;
+  lang?: string;
   /** What the passage says: a quotation where `quoted` names the translator, else our paraphrase. */
   words: string;
   quoted?: string;
@@ -38,6 +39,7 @@ export interface Realm {
   /** "r,g,b" of the realm's light. */
   light: string;
   beats: Beat[];
+  staging: string;
   sources: Source[];
   review: { status: ReviewStatus; readers: number; date?: string };
 }
@@ -56,7 +58,7 @@ export const realms: Realm[] = [
     beats: [
       {
         scene: 'gift',
-        text: 'A man is giving away old, dry cows and calling it sacrifice. His son Nachiketa asks, again and again, “And to whom will you give me?” His father snaps: “I give you to Death.”',
+        text: 'At a sacrifice, Nachiketa watches his father give away cows that have given their last milk. Three times he asks who will receive him. His father, angry, gives him to Death.',
         act: next(),
       },
       {
@@ -66,45 +68,62 @@ export const realms: Realm[] = [
         act: { kind: 'still', seconds: 6 },
       },
       {
-        scene: 'door',
-        text: 'Death returns, ashamed to have left a guest hungry, and offers three wishes. Peace for your father? Granted. The secret of a sacred fire? Granted.',
+        scene: 'wishes',
+        text: 'One wish for each night. First, Nachiketa asks to come home to a father whose anger has cooled. Then he asks Death to teach him the fire sacrifice that leads to heaven.',
         act: next('Ask the third'),
       },
       {
-        scene: 'door',
-        text: '“When a person dies, some say they still exist and some say they do not. Teach me which.” Death says that even the gods have doubted this. Ask something else.',
+        scene: 'question',
+        text: 'Does a person still exist after death? This is his third question. Death tells him even the gods have doubted it and urges him to choose another wish.',
         act: next(),
       },
       {
         scene: 'gold',
-        text: '“Take sons, cattle, elephants, gold, land, and as many years as you like.”',
+        text: 'Death offers gold, elephants, horses. A kingdom. As many harvests as the boy could wish to see.',
         hint: 'Do not reach for any of it. Take your hands away.',
         act: { kind: 'still', seconds: 7 },
       },
       {
         scene: 'clear',
-        text: '“All of that lasts only until tomorrow,” the boy says. “Keep your horses and your songs.” And Death is pleased.',
+        text: 'Even a whole lifetime is short. Nachiketa gives up the horses, the dancing and the songs. He asks once more what lies beyond death.',
         act: next('Hear the answer'),
       },
       {
         scene: 'chariot',
-        text: '“Know the self as the rider and the body as the chariot. The intellect is the charioteer, the mind is the reins, the senses are the horses.”',
-        hint: 'Hold as you breathe in, let go as you breathe out. Watch the horses settle.',
+        text: 'Death asks him to picture a chariot. The body is the chariot. The self rides in it. The intellect drives, the mind is the reins and the senses are the horses.',
+        hint: 'With each release, the horses settle.',
         act: { kind: 'breathe', cycles: 3 },
       },
       {
-        scene: 'flame',
-        text: '“The knowing self is not born and does not die. It is not slain when the body is slain.”',
+        scene: 'lamp',
+        text: 'And the one who rides? In this teaching, the knowing self was never born. Even when the body is killed, the self does not die.',
         act: next('Open the net'),
       },
     ],
+    staging:
+      'Waiting, breathing and the lamp are our staging. We return to an earlier verse about the self after the chariot scene.',
     sources: [
       {
         work: 'Kaṭha Upaniṣad',
-        locus: '1.1.1–29 (the story and the offers), 1.2.18, 1.3.3–4',
-        url: 'https://vedantaloka.com/texts/upanishads/katha-upanishad/',
-        original: 'ātmānaṁ rathinaṁ viddhi śarīraṁ ratham eva ca',
-        words: 'Know the self as the rider of the chariot and the body as the chariot.',
+        locus: '1.1.1–29 · F. Max Müller',
+        url: 'https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_15/Katha-upanishad',
+        words:
+          'Three nights without food earn Nachiketa three wishes. In 1.1.26–29 he refuses passing pleasures and asks again about death.',
+      },
+      {
+        work: 'Kaṭha Upaniṣad',
+        locus: '1.3.3–6 · Sanskrit',
+        url: 'https://sanskritdocuments.org/doc_upanishhat/katha.html',
+        original: 'ātmānaṃ rathinaṃ viddhi śarīraṃ ratham eva tu',
+        lang: 'sa-Latn',
+        words:
+          'The self rides in the body as in a chariot. With understanding and a steady mind, the senses respond like well-trained horses.',
+      },
+      {
+        work: 'Kaṭha Upaniṣad',
+        locus: '1.2.18 · F. Max Müller',
+        url: 'https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_15/Katha-upanishad',
+        words: 'The death of the body does not destroy the self.',
       },
     ],
   },
@@ -118,17 +137,17 @@ export const realms: Realm[] = [
     beats: [
       {
         scene: 'vessel',
-        text: 'Śvetaketu has come home from twelve years of study, proud of all he knows. His father Uddālaka asks whether he ever learned that by which the unheard becomes heard.',
+        text: 'After twelve years of study, Śvetaketu comes home proud. His father asks if he sought the teaching by which even the unheard becomes heard.',
         act: next(),
       },
       {
         scene: 'salt',
-        text: '“Put this salt in water, and come to me in the morning.”',
+        text: 'His father asks him to leave a lump of salt in water overnight.',
         act: { kind: 'hold', seconds: 5, label: 'Hold to let the night pass' },
       },
       {
         scene: 'dissolved',
-        text: '“Bring me the salt.” He looks, and cannot find it.',
+        text: 'In the morning his father asks for the salt. Śvetaketu reaches in. His hand comes up empty.',
         act: {
           kind: 'tap',
           label: 'Taste the water',
@@ -137,29 +156,43 @@ export const realms: Realm[] = [
       },
       {
         scene: 'dissolved',
-        text: '“So it is here too. You do not see what is real, yet it is here. That subtle essence is the self of all this.”',
+        text: 'Where is the salt? In every drop, though he cannot see it. His father says the self is here in just this way.',
         act: next(),
       },
       {
         scene: 'mirror',
-        text: '“That is the truth. That is the self. You are that, Śvetaketu.”',
-        hint: 'Breathe with the sentence: tat … tvam … asi.',
+        text: 'His father names that subtle essence the self of all things. You are that, Śvetaketu.',
+        hint: 'Our way of lingering over the words · tat … tvam … asi.',
         act: { kind: 'breathe', cycles: 3 },
       },
       {
         scene: 'flame',
-        text: 'Other paths hear this and disagree. The Buddhists ask you to look for that self, part by part, and see what you find.',
+        text: 'Śvetaketu asks his father to explain it again. His father agrees.',
         act: next('Open the net'),
       },
     ],
+    staging:
+      'We made the night a timed hold and paired the words with breathing. The passage gives no breathing exercise.',
     sources: [
       {
         work: 'Chāndogya Upaniṣad',
-        locus: '6.1 and 6.13.1–3',
+        locus: '6.1.1–3',
+        url: 'https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-shankara-bhashya/d/doc1145304.html',
+        words: 'Śvetaketu returns at twenty-four. His father questions him about his education.',
+      },
+      {
+        work: 'Chāndogya Upaniṣad',
+        locus: '6.13.1–2',
         url: 'https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-english/d/doc239320.html',
+        words: 'The salt is invisible, yet the water tastes salty at the top, middle and bottom.',
+      },
+      {
+        work: 'Chāndogya Upaniṣad',
+        locus: '6.13.3',
+        url: 'https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-english/d/doc239321.html',
         original: 'tat tvam asi',
-        words:
-          'Salt dissolved in water cannot be seen, yet every part of the water tastes of it. So the self is present though unseen. You are that.',
+        lang: 'sa-Latn',
+        words: 'You are that. Śvetaketu asks to hear the teaching again.',
       },
     ],
   },
@@ -173,27 +206,25 @@ export const realms: Realm[] = [
     beats: [
       {
         scene: 'city',
-        text: 'Kisā Gotamī’s little son has died. She carries him from door to door in Sāvatthī, begging for medicine.',
+        text: 'Kisā Gotamī’s little son has died. She carries him from door to door, begging for medicine.',
         act: next(),
       },
       {
         scene: 'city',
-        text: 'The Buddha says: bring me a mustard seed, from any house where no one has ever died.',
+        text: 'The Buddha sends her for a mustard seed. It must come from a house where no one has ever died.',
         act: {
           kind: 'tap',
           label: 'Knock at a door',
           answers: [
-            '“We have mustard seed. My husband died this spring.”',
-            '“Take some. We buried our daughter here.”',
-            '“My mother died in that room.”',
-            '“More have died in this house than are living.”',
-            '“Every house, child. Every house.”',
+            'The first household has lost more people than anyone can count.',
+            'She carries her question to a second house.',
+            'At the third, she knows how it will be throughout the city.',
           ],
         },
       },
       {
         scene: 'lamps',
-        text: 'At evening the lamps come on across the whole city, and she sees it: this did not happen only to her. She lays her son to rest.',
+        text: 'She finds no such house. She carries her son to the charnel ground and covers him. No family is spared this loss.',
         hint: 'Breathe with her.',
         act: { kind: 'breathe', cycles: 3 },
       },
@@ -203,10 +234,12 @@ export const realms: Realm[] = [
         act: next('Open the net'),
       },
     ],
+    staging:
+      'The three doors follow the commentary. We added the lamps and breathing. The seed story is in the commentary, separate from the verses themselves.',
     sources: [
       {
         work: 'Commentary on the Therīgāthā',
-        locus: '10.1, retold by Andrew Olendzki',
+        locus: '10.1 · translated by Andrew Olendzki',
         url: 'https://accesstoinsight.org/noncanon/comy/thiga-10-01-ao0.html',
         words:
           'Sent to fetch a mustard seed from a house that had never known death, she found none, and her grief gave way to understanding.',
@@ -223,18 +256,18 @@ export const realms: Realm[] = [
     beats: [
       {
         scene: 'path',
-        text: 'Look down. The path you are about to walk is alive: in the soil, the water, the air, more beings than you can count.',
+        text: 'Look down. A seed, a blade of grass, a small creature crossing the path. Where will you put your foot?',
         act: next(),
       },
       {
         scene: 'step',
-        text: 'Each of them wants to go on living, as you do. Walk without crushing what you cannot see.',
+        text: 'A traveller sees living things in the road ahead. There is a clear path to one side.',
         hint: 'Hold gently and keep holding. Let go and you stop.',
         act: { kind: 'hold', seconds: 9, label: 'Hold to walk with care' },
       },
       {
         scene: 'bloom',
-        text: 'The Jain teachers put it without exceptions: no living being is to be slain, treated with violence, abused, tormented or driven away.',
+        text: 'The Ācārāṅga asks us to consider how we feel about pain. Other beings fear it too. Spare them harm.',
         act: next(),
       },
       {
@@ -245,18 +278,32 @@ export const realms: Realm[] = [
       },
       {
         scene: 'flame',
-        text: 'For a Jain, this care is also how a soul sheds the weight that holds it down.',
+        text: 'The next lesson connects the choice to turn away from cruelty with letting go of karma.',
         act: next('Open the net'),
       },
     ],
+    staging:
+      'The walking instructions address monks and nuns. We added the press to walk and the weekly reflection.',
     sources: [
       {
         work: 'Ācārāṅga Sūtra',
-        locus: '1.4.2',
-        url: 'https://www.wisdomlib.org/jainism/book/acaranga-sutra/d/doc424418.html',
+        locus: '2.3.1 §§6–7',
+        url: 'https://sacred-texts.com/book/jaina-sutras-part-i/book-ii-lecture-3-lesson-1',
+        words: 'Look ahead and take a clear side path around living beings when one is available.',
+      },
+      {
+        work: 'Ācārāṅga Sūtra',
+        locus: '1.4.2 §§5–6 · excerpt from §5',
+        url: 'https://sacred-texts.com/book/jaina-sutras-part-i/book-i-lecture-4-lesson-2',
         words:
           'All sorts of living beings should not be slain, nor treated with violence, nor abused, nor tormented, nor driven away.',
         quoted: 'Hermann Jacobi, 1884',
+      },
+      {
+        work: 'Ācārāṅga Sūtra',
+        locus: '1.4.3 §1',
+        url: 'https://sacred-texts.com/book/jaina-sutras-part-i/book-i-lecture-4-lesson-3',
+        words: 'Abstaining from cruelty helps one relinquish karma.',
       },
     ],
   },
@@ -275,26 +322,29 @@ export const realms: Realm[] = [
       },
       {
         scene: 'skies',
-        text: 'Those who went looking for the edge grew weary. The books count thousands of worlds; the source of them is one.',
+        text: 'The verse recalls the Vedas. Those who search for the farthest edge grow weary.',
         act: { kind: 'hold', seconds: 6, label: 'Hold to rise further' },
       },
       {
         scene: 'endless',
-        text: 'If it could be counted it would be written down. The counting runs out first.',
+        text: 'Who could write the whole account? A lifetime would run out before the count was done.',
         hint: 'Stop climbing. Be still.',
         act: { kind: 'still', seconds: 7 },
       },
       {
         scene: 'endless',
-        text: 'Nānak says: call it great. It alone knows itself.',
+        text: 'Guru Nānak turns from counting to praise. The One alone knows the One.',
         act: next('Open the net'),
       },
     ],
+    staging:
+      'The rising rings and the pause are a way to picture scale. The stanza is about the limits of counting. No Guru is pictured here.',
     sources: [
       {
         work: 'Japjī Sāhib, Guru Granth Sāhib',
-        locus: 'pauṛī 22, aṅg 5',
-        url: 'https://www.igurbani.com/shabad/agyu',
+        locus: 'pauṛī 22, aṅg 5 · opening line',
+        url: 'https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=5',
+        lang: 'pa-Guru',
         original: 'ਪਾਤਾਲਾ ਪਾਤਾਲ ਲਖ ਆਗਾਸਾ ਆਗਾਸ ॥',
         words:
           'There are netherworlds beneath netherworlds and hundreds of thousands of skies above skies.',
@@ -303,14 +353,12 @@ export const realms: Realm[] = [
   },
 ];
 
-/** The jewel that doubts them all. No realm yet. */
-export const doubter = {
-  path: 'Cārvāka',
-  words: 'Awareness belongs to the body and ends with it. Show me what you can see.',
-  note: 'The Cārvāka books are lost. We know the school mostly from its opponents.',
+export const doubter: Source = {
+  work: 'Cārvāka',
+  locus: 'Monima Chadha, Personhood in Classical Indian Philosophy §2.3',
+  url: 'https://plato.stanford.edu/entries/personhood-india/',
+  words: 'Consciousness arises in the living body. When that body dies, the person ends.',
 };
 
-/** Ṛgveda 10.129, Griffith 1896, as in this site's reader. */
-export const opening =
-  'Darkness there was: at first concealed in darkness this All was indiscriminate chaos.';
-export const closing = 'He verily knows it, or perhaps he knows not.';
+export const opening = 'Darkness there was: at first concealed in darkness …';
+export const closing = '… he verily knows it, or perhaps he knows not.';

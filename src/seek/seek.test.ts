@@ -3,6 +3,7 @@ import { BREATH, done, start, tap, tick } from './act';
 import { realms } from './realms';
 import type { Act } from './realms';
 import { painters } from './scenes';
+import { Sound } from './sound';
 
 describe('realms', () => {
   test('there is one realm for each question, each with a source and steps', () => {
@@ -14,6 +15,33 @@ describe('realms', () => {
       for (const s of r.sources) expect(s.url).toMatch(/^https:\/\//);
       for (const b of r.beats) expect(painters[b.scene], b.scene).toBeDefined();
     }
+  });
+
+  test('each journey distinguishes staging and quotations from the retelling', () => {
+    for (const r of realms) {
+      expect(r.staging.trim()).not.toBe('');
+      for (const source of r.sources) {
+        expect(source.locus.trim()).not.toBe('');
+        if (source.original) expect(source.lang).toBeTruthy();
+      }
+      for (const beat of r.beats) {
+        expect(beat.text).not.toMatch(/[“”"]/);
+        if (beat.act.kind === 'tap') {
+          for (const answer of beat.act.answers) expect(answer).not.toMatch(/[“”"]/);
+        }
+      }
+    }
+  });
+
+  test('each Nachiketa cue has its own caption even without Web Audio', () => {
+    const sound = new Sound();
+    const story = realms.find((r) => r.id === 'death')!;
+    const cues = story.beats.map((_, i) => {
+      sound.scene(story.id, i);
+      return sound.caption;
+    });
+    expect(new Set(cues).size).toBe(story.beats.length);
+    expect(sound.on).toBe(false);
   });
 
   test('nothing claims a review that has not happened', () => {
