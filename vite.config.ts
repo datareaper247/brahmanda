@@ -8,7 +8,7 @@ export default defineConfig({
   build: {
     target: 'es2022',
     chunkSizeWarningLimit: 700,
-    rolldownOptions: { input: ['index.html', 'rigveda/index.html'] },
+    rolldownOptions: { input: ['index.html', 'rigveda/index.html', 'seek/index.html'] },
   },
   test: { include: ['src/**/*.test.ts'] },
 });

@@ -1,0 +1,160 @@
+:root {
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: #05040b;
+  color: #efe6d4;
+  font:
+    17px/1.5 Mukta,
+    system-ui,
+    sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+header {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding: calc(10px + env(safe-area-inset-top)) 14px 0;
+}
+#tools {
+  display: flex;
+  gap: 8px;
+}
+main {
+  position: relative;
+  box-sizing: border-box;
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 50vh 20px calc(32px + env(safe-area-inset-bottom));
+  text-align: center;
+  text-shadow:
+    0 0 12px #000,
+    0 0 4px #000;
+  pointer-events: none;
+}
+main a,
+main button {
+  pointer-events: auto;
+}
+a {
+  color: #ffd58a;
+}
+h1 {
+  font-weight: 400;
+  font-size: 1.6rem;
+}
+button {
+  font: inherit;
+  font-size: 15px;
+  color: inherit;
+  background: rgba(20, 16, 36, 0.8);
+  border: 1px solid #6c5e45;
+  border-radius: 99px;
+  padding: 6px 16px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+button:hover,
+button:focus-visible,
+.questions a:hover,
+.questions a:focus-visible {
+  border-color: #ffd58a;
+  outline: none;
+}
+.primary {
+  font-size: 17px;
+  padding: 10px 24px;
+  border-color: #ffd58a;
+}
+.press {
+  touch-action: none;
+}
+.quiet {
+  opacity: 0.6;
+  font-size: 13px;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+.where,
+.hint,
+cite {
+  font-size: 13px;
+  opacity: 0.75;
+}
+.text {
+  font-size: 1.15rem;
+}
+.said {
+  min-height: 1.5em;
+  color: #ffd58a;
+}
+.verse {
+  font-style: italic;
+  opacity: 0.85;
+}
+cite {
+  display: block;
+  font-style: normal;
+}
+meter {
+  width: 12rem;
+  height: 6px;
+  margin-top: 14px;
+}
+meter[hidden] {
+  display: none;
+}
+.questions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.questions a,
+.questions button {
+  display: block;
+  min-width: 14rem;
+  box-sizing: border-box;
+  padding: 8px 18px;
+  color: #efe6d4;
+  text-decoration: none;
+  background: rgba(20, 16, 36, 0.8);
+  border: 1px solid #6c5e45;
+  border-radius: 14px;
+}
+.questions small {
+  display: block;
+  opacity: 0.65;
+}
+.questions .visited {
+  border-color: #b89a5e;
+}
+dialog {
+  max-width: min(34rem, 90vw);
+  background: #120e20;
+  color: inherit;
+  border: 1px solid #6c5e45;
+  border-radius: 14px;
+}
+.original {
+  font-family: 'Tiro Devanagari Sanskrit', serif;
+  color: #ffd58a;
+}
