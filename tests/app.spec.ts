@@ -28,7 +28,7 @@ test('the first screen keeps the atlas, journeys and texts in reach', async ({ p
     ['Seek · Five questions', './seek/'],
     ['The traditions', '#/traditions'],
     ['The whole Ṛgveda', './rigveda/'],
-    ['22 Vedic hymns', './read/index.html#vedic-hymns'],
+    ['Vedic hymns & passages', './read/index.html#vedic-hymns'],
     ['Compare traditions', '#/compare'],
     ['The grove', '#/grove'],
     ['Take the journey', '#/journey/1'],
@@ -42,7 +42,7 @@ test('the first screen keeps the atlas, journeys and texts in reach', async ({ p
   await expect(page.getByRole('dialog', { name: 'Worlds in 3D' })).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(worlds).toBeFocused();
-  await page.getByRole('link', { name: '22 Vedic hymns' }).click();
+  await page.getByRole('link', { name: 'Vedic hymns & passages' }).click();
   await expect(page.getByRole('heading', { name: '22 Vedic hymns and passages' })).toBeInViewport();
   await expect(page.locator('#vedic-hymns + ul a')).toHaveCount(22);
 });

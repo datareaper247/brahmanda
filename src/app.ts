@@ -519,7 +519,7 @@ export class App {
         el('a', { href: '#/grove' }, 'The grove'),
         el('a', { href: '#/traditions' }, 'The traditions'),
         el('a', { href: '#/compare' }, 'Compare traditions'),
-        el('a', { href: './read/index.html#vedic-hymns' }, '22 Vedic hymns'),
+        el('a', { href: './read/index.html#vedic-hymns' }, 'Vedic hymns & passages'),
         el('a', { href: './rigveda/' }, 'The whole Ṛgveda'),
         el('a', { href: '#/journey/1' }, 'Take the journey'),
         el('a', { href: '#/net' }, 'Enter the net'),
