@@ -193,7 +193,7 @@ export function createCircle(host: Host) {
     const step = steps[at]!;
     tell(step);
     const hash = at ? `#/circle/${at + 1}` : '#/circle';
-    review.replaceChildren(reviewNote(hash, undefined, true));
+    review.replaceChildren(reviewNote(hash));
     history.replaceState(null, '', hash);
     const stage = host.stage;
     if (!stage) return;

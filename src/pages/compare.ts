@@ -214,9 +214,10 @@ export function renderCompare(start: State, host: PageHost): HTMLElement[] {
       swap.addEventListener('click', () => choose(t));
       const remove = el('button', { type: 'button', className: 'quiet' }, 'Remove');
       remove.setAttribute('aria-label', `Remove ${t.name}`);
-      remove.addEventListener('click', () =>
-        change({ ids: state.ids.filter((id) => id !== t.id), q: state.q }, true, 'h1'),
-      );
+      remove.addEventListener('click', () => {
+        const ids = state.ids.filter((id) => id !== t.id);
+        change({ ids, q: ids.length ? state.q : undefined }, true, 'h1');
+      });
       return tinted(
         el(
           'li',

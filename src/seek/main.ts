@@ -115,19 +115,8 @@ function showSources() {
   about.replaceChildren(
     el('h2', { id: 'source-title' }, realm ? 'Story and source' : 'Sources'),
     ...notes,
-    el(
-      'p',
-      {},
-      el('strong', {}, label),
-      '. Corrections are public and require a GitHub account.',
-    ),
-    el(
-      'p',
-      {},
-      outside(report, 'Something wrong? Tell us'),
-      ' · ',
-      outside(log, 'Public log'),
-    ),
+    el('p', {}, el('strong', {}, label), '. Corrections are public and require a GitHub account.'),
+    el('p', {}, outside(report, 'Something wrong? Tell us'), ' · ', outside(log, 'Public log')),
     button('Close', () => about.close(), 'primary'),
   );
   about.showModal();

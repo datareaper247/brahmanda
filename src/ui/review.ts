@@ -17,6 +17,6 @@ export function reviewNote(path: string, context?: string, compact = false) {
     link,
     !compact && !decision && ' · ',
     !compact && !decision && outside(log, 'Public log'),
-    compact ? ' (GitHub)' : ' · Reports are public and require a GitHub account.',
+    compact ? ' (public on GitHub)' : ' · Reports are public and require a GitHub account.',
   );
 }
