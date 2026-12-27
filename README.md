@@ -7,7 +7,13 @@ A 3D atlas of ancient Indian thought. It runs in the browser at
 
 ![A lotus with one petal for each subject, set with jewels and joined by threads](docs/images/net.jpg)
 
-There are three ways in.
+There are four ways in.
+
+**[Seek](https://datareaper247.github.io/brahmanda/seek/)** opens with five questions. Walk with
+Nachiketa to Death’s door, taste the salt in Śvetaketu’s water or follow a search for a mustard
+seed. A Jain lesson asks where to place your foot. A Sikh stanza asks how far you could count.
+Each retelling links to the passage behind it. The score, local read-aloud voice and gestures
+are optional. [See how the scenes were made](docs/production/world-bible.md).
 
 **The net** joins 279 short entries by 481 connections: texts, people, ideas, schools and practices, from
 the Vedas to the Tamil and Kannada poets, with Buddhist, Jain and materialist thinkers beside the

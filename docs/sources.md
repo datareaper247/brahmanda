@@ -31,6 +31,36 @@ If a statement could go in two groups, it goes in the weaker one.
 - Traditions known mostly from their opponents, such as the Kāpālikas and Lokāyata, are marked.
 - Many smaller traditions rest on an encyclopaedia. The links show which.
 
+## Seek
+
+**Source** opens the passages for the current journey and describes how we staged it.
+The [world bible](production/world-bible.md) maps the script to individual verses. The
+narration is a retelling. The source panel distinguishes our paraphrases from quotations.
+
+- **Three nights at Death’s door** follows [Müller’s Kaṭha Upaniṣad](https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_15/Katha-upanishad),
+  first adhyāya. The boy refuses the gifts in 1.1.26–29. The story ends by returning from
+  1.3.3–6 to 1.2.18. We checked the [Sanskrit](https://sanskritdocuments.org/doc_upanishhat/katha.html)
+  of the chariot image and transliterated the first half of 1.3.3.
+- **Salt in the water** follows the Chāndogya Upaniṣad. Read [6.1.1–3](https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-shankara-bhashya/d/doc1145304.html)
+  for Śvetaketu’s return, [6.13.1–2](https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-english/d/doc239320.html)
+  for the salt and [6.13.3](https://www.wisdomlib.org/hinduism/book/chandogya-upanishad-english/d/doc239321.html)
+  for _tat tvam asi_. The three presses are our pacing device.
+- **The mustard seed** comes from [Andrew Olendzki’s translation of ThigA 10.1](https://accesstoinsight.org/noncanon/comy/thiga-10-01-ao0.html).
+  This is the commentary on the Therīgāthā. We follow its three houses and add the lamps.
+- **The careful step** quotes Hermann Jacobi’s 1884 translation of the Ācārāṅga Sūtra,
+  [1.4.2 §5](https://sacred-texts.com/book/jaina-sutras-part-i/book-i-lecture-4-lesson-2).
+  [2.3.1 §§6–7](https://sacred-texts.com/book/jaina-sutras-part-i/book-ii-lecture-3-lesson-1)
+  addresses monks and nuns. Walking through lights and choosing a change for the week are
+  our invitations. [1.4.3 §1](https://sacred-texts.com/book/jaina-sutras-part-i/book-i-lecture-4-lesson-3)
+  connects restraint with letting go of karma.
+- **Skies upon skies** uses [Japjī Sāhib, pauṛī 22, aṅg 5](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=5).
+  The opening line is in Gurmukhi. Our reading of the fourth line follows the translation
+  there. A person’s life runs out before the count is complete.
+- The opening and closing fragments follow [Griffith’s Ṛgveda 10.129.3 and 7](https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_129).
+  The net adapts [a Huayan image](https://plato.stanford.edu/entries/buddhism-huayan/).
+  Its Cārvāka view is a reconstruction. Compare [Chadha, §2.3](https://plato.stanford.edu/entries/personhood-india/)
+  with [a critic’s account, chapter I](https://www.gutenberg.org/files/34125/34125-h/34125-h.htm).
+
 ## The Ṛgveda reader
 
 `tools/import-rigveda.py` builds `public/rigveda` from these:

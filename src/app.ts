@@ -492,6 +492,7 @@ export class App {
         'div',
         { className: 'actions' },
         el('a', { href: '#/circle', className: 'button button-circle' }, 'Enter the Great Circle'),
+        el('a', { href: './seek/', className: 'button button-plain' }, 'Seek · Five questions'),
         el('a', { href: '#/traditions', className: 'button button-plain' }, 'The traditions'),
         el('a', { href: '#/journey/1', className: 'button button-plain' }, 'Take the journey'),
         el('a', { href: '#/net', className: 'button button-plain' }, 'Enter the net'),

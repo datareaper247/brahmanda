@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="theme-color" content="#090819" />
+    <meta
+      name="description"
+      content="Follow five questions through short, illustrated stories from Upaniṣadic, Buddhist, Jain and Sikh sources."
+    />
+    <title>Seek · Brahmāṇḍa</title>
+    <link rel="icon" href="../icon.svg" type="image/svg+xml" />
+    <script type="module" src="/src/seek/main.ts"></script>
+  </head>
+  <body>
+    <header>
+      <a href="../" class="brand">Brahmāṇḍa</a>
+      <div id="tools"></div>
+    </header>
+    <div class="spread">
+      <div class="picture" aria-hidden="true"><canvas></canvas></div>
+      <main id="stage"></main>
+    </div>
+    <dialog id="about" aria-labelledby="source-title"></dialog>
+    <noscript><p>These journeys need JavaScript.</p></noscript>
+  </body>
+</html>
