@@ -34,6 +34,8 @@ let net = false;
 let index = 0;
 let progress = start();
 let held = false;
+let pointer: number | undefined;
+let key: string | undefined;
 let breath = 0;
 let clock = 0;
 let active = '';
@@ -66,8 +68,16 @@ function sourceBlock(s: Source) {
   );
 }
 
-function showSources() {
+// Interrupted presses never count as a deliberate release.
+function cancelPress() {
   held = false;
+  key = undefined;
+  pointer = undefined;
+  progress = { ...progress, held: false, press: 0 };
+}
+
+function showSources() {
+  cancelPress();
   voice?.stop();
   const r = realm?.review;
   const step = realm ? `#${realm.id} · step ${index + 1}` : net ? '#net' : '';
@@ -151,11 +161,8 @@ function advance() {
 
 function complete() {
   const focus = controls.contains(document.activeElement);
-  held = false;
+  cancelPress();
   const next = button('Go on', advance, 'primary');
-  next.onkeydown = (event) => {
-    if (event.repeat) event.preventDefault();
-  };
   controls.replaceChildren(next);
   if (focus) next.focus({ preventScroll: true });
 }
@@ -193,18 +200,17 @@ function story(r: Realm) {
   if (act.kind === 'hold' || act.kind === 'breathe') {
     const label = act.kind === 'hold' ? act.label : 'Hold to breathe in';
     const press = button(label, () => {}, 'primary press');
-    press.onpointerdown = (event) => {
-      if (!event.isPrimary || event.button !== 0) return;
-      press.setPointerCapture(event.pointerId);
-      held = true;
-    };
+    press.onpointerdown = beginPointer;
     press.onkeydown = (event) => {
       if (event.key === ' ' || event.key === 'Enter') {
         event.preventDefault();
-        held = true;
+        if (!event.repeat && !held) {
+          key = event.code;
+          held = true;
+        }
       }
     };
-    press.onkeyup = press.onblur = () => (held = false);
+    press.onblur = cancelPress;
     controls.append(press);
   }
   if (act.kind !== 'next') controls.append(button('Skip this step', advance, 'quiet'));
@@ -302,7 +308,7 @@ function questions() {
 function render() {
   voice?.stop();
   voice = undefined;
-  held = false;
+  cancelPress();
   breath = 0;
   active = '';
   progress = start();
@@ -350,23 +356,47 @@ const calmButton = button(calm ? 'Calm on' : 'Calm off', () => {
 calmButton.setAttribute('aria-pressed', String(calm));
 tools.append(soundButton, calmButton, button('Source', showSources));
 
-canvas.onpointerdown = () => (held = true);
-for (const type of ['pointerup', 'pointercancel', 'blur'])
-  addEventListener(type, () => (held = false));
+function beginPointer(event: PointerEvent) {
+  if (held || !event.isPrimary || event.button !== 0) return;
+  (event.currentTarget as Element).setPointerCapture(event.pointerId);
+  pointer = event.pointerId;
+  held = true;
+}
+
+canvas.onpointerdown = beginPointer;
+addEventListener('pointerup', (event) => {
+  if (event.pointerId === pointer) {
+    pointer = undefined;
+    held = false;
+  }
+});
+addEventListener('pointercancel', (event) => {
+  if (event.pointerId === pointer) cancelPress();
+});
+addEventListener('blur', cancelPress);
+controls.onkeydown = (event) => {
+  if (event.repeat && (event.key === 'Enter' || event.key === ' ')) event.preventDefault();
+};
 addEventListener('keydown', (event) => {
   const target = event.target;
   if (target instanceof HTMLElement && target.closest('button, a, dialog')) return;
   if (event.code === 'Space' && realm && !about.open && !meter.hidden) {
     event.preventDefault();
-    held = true;
+    if (!event.repeat && !held) {
+      key = event.code;
+      held = true;
+    }
   }
 });
 addEventListener('keyup', (event) => {
-  if (event.code === 'Space') held = false;
+  if (event.code === key) {
+    key = undefined;
+    held = false;
+  }
 });
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) {
-    held = false;
+    cancelPress();
     voice?.stop();
   }
   last = performance.now();

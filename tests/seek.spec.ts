@@ -174,6 +174,7 @@ test('Calm follows reduced motion and a keyboard hold waits for Go on', async ({
   await expect(button(page, hold.label)).toBeFocused();
   await page.keyboard.down('Space');
   await elapse(page, hold.seconds + 1);
+  await page.keyboard.down('Space');
   await page.keyboard.up('Space');
   await expect(page.locator('.where')).toContainText('2 of');
   await expect(button(page, 'Skip this step')).toBeHidden();
@@ -191,13 +192,24 @@ test('each knock reveals an answer and the final breath waits for Go on', async 
   const breath = steps.find((a) => a.kind === 'breathe')!;
   await button(page, 'Go on').press('Enter');
   for (const answer of knock.answers) {
-    await button(page, knock.label).press('Enter');
+    await button(page, knock.label).focus();
+    await page.keyboard.down('Enter');
+    await page.keyboard.down('Enter');
+    await page.keyboard.up('Enter');
     await expect(page.getByText(answer, { exact: true })).toBeVisible();
     await fits(page, answer);
   }
   await button(page, 'Go on').click();
 
   const press = button(page, 'Hold to breathe in');
+  await press.focus();
+  await page.keyboard.down('Space');
+  await elapse(page, BREATH + 0.5);
+  await page.keyboard.press('Tab');
+  await page.keyboard.up('Space');
+  await elapse(page, 0.25);
+  await expect(page.getByRole('status')).toHaveText(`0 of ${breath.cycles} complete`);
+
   for (let i = 0; i < breath.cycles; i++) {
     await press.hover();
     await page.mouse.down();
@@ -261,4 +273,47 @@ test('reading uses a local voice and stops for sources or a new step', async ({ 
   await button(page, 'Go on').click();
   expect(await calls()).toEqual([line, 'cancel', line, 'cancel']);
   expect(errors).toEqual([]);
+});
+
+test('denied storage and audio still leave a readable journey', async ({ page }) => {
+  const errors = watch(page);
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'localStorage', {
+      get() {
+        throw new DOMException('Disabled', 'SecurityError');
+      },
+    });
+    Object.defineProperty(window, 'AudioContext', { value: undefined });
+  });
+  await page.goto('./seek/#all');
+  await button(page, 'Sound off').click();
+  await expect(button(page, 'Sound unavailable')).toHaveAttribute('aria-pressed', 'false');
+  for (const act of acts('all')) {
+    await button(page, act.kind === 'next' ? act.label : 'Skip this step').click();
+  }
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('The net of jewels');
+  await expect(page.locator('.questions a.visited')).toHaveCount(1);
+  expect(errors).toEqual([]);
+});
+
+test('capture the illustrated sequence for visual review', async ({ page }, info) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const capture = async (scene: string) => {
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+      await new Promise<void>((resolve) => requestAnimationFrame(() => resolve()));
+    });
+    await page.screenshot({ fullPage: true, path: info.outputPath(`seek-${scene}.png`) });
+  };
+  await page.goto('./seek/');
+  await capture('questions');
+  await page.locator('.questions a[href="#death"]').click();
+  const story = realms.find((r) => r.id === 'death')!;
+  for (const { scene, act, text } of story.beats) {
+    await expect(page.locator('.text')).toHaveText(text);
+    await capture(scene);
+    await button(page, act.kind === 'next' ? act.label : 'Skip this step').click();
+  }
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('The net of jewels');
+  await capture('net');
 });
