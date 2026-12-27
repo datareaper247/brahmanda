@@ -24,9 +24,10 @@ test('atlas reports follow the visible content and omit search strings', async (
   await check(compare, '#/compare/advaita+nyaya?q=self');
   await page.locator('.compare-bar select').first().selectOption('real');
   await check(compare, '#/compare/advaita+nyaya?q=real');
-  await page.getByRole('button', { name: /^Remove / }).last().click();
+  const remove = page.getByRole('button', { name: /^Remove / });
+  await remove.last().click();
   await check(compare, '#/compare/advaita?q=real');
-  await page.getByRole('button', { name: /^Remove / }).click();
+  await remove.click();
   await check(compare, '#/compare');
   await expect(page).toHaveURL(/#\/compare$/);
   await page.reload();
