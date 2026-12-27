@@ -6,6 +6,7 @@ import { questions, tieWords } from '../traditions/types';
 import { el, outside } from '../ui/dom';
 import { walkWithArrows } from '../ui/finder';
 import { renderControl } from '../ui/panel';
+import { reviewNote } from '../ui/review';
 import type { PageHost } from './traditions';
 import {
   cites,
@@ -147,6 +148,7 @@ export function renderCompare(start: State, host: PageHost): HTMLElement[] {
     if (state.family) root.replaceChildren(...drawFamily(state.q!, state.family));
     else if (state.ids.length) root.replaceChildren(...drawSide(known(state.ids)));
     else root.replaceChildren(...drawStart());
+    root.append(reviewNote(hashOf(state)));
   };
 
   function drawStart() {

@@ -2,6 +2,7 @@ import '@fontsource/mukta/400.css';
 import '@fontsource/mukta/600.css';
 import '@fontsource/tiro-devanagari-sanskrit/400.css';
 import './style.css';
+import { reviewFor } from '../review';
 import { el, outside } from '../ui/dom';
 import { BREATH, done, goal, start, tap, tick } from './act';
 import { closing, doubter, opening, realms } from './realms';
@@ -11,8 +12,7 @@ import { constellation } from './sky';
 import { Sound } from './sound';
 import { readAloud } from './voice';
 
-const ISSUES = 'https://github.com/datareaper247/brahmanda/issues';
-const hymn = '../rigveda/#/10/129';
+const hymn = () => `../rigveda/#/10/129/${net ? 7 : 3}`;
 const canvas = document.querySelector('canvas')!;
 const g = canvas.getContext('2d');
 const stage = document.getElementById('stage')!;
@@ -51,13 +51,6 @@ try {
 const button = (label: string, onclick: () => void, className = '') =>
   el('button', { type: 'button', onclick, className }, label);
 
-const labels = {
-  unreviewed: 'Not yet reviewed',
-  'reader-checked': 'Reader checked',
-  disputed: 'Disputed',
-  corrected: 'Corrected',
-};
-
 function sourceBlock(s: Source) {
   return el(
     'div',
@@ -79,17 +72,16 @@ function cancelPress() {
 function showSources() {
   cancelPress();
   voice?.stop();
-  const r = realm?.review;
-  const step = realm ? `#${realm.id} · step ${index + 1}` : net ? '#net' : '';
-  const page = 'https://datareaper247.github.io/brahmanda/seek/' + step;
-  const report = `${ISSUES}/new?template=correction.yml&where=${encodeURIComponent(page)}`;
+  const path = realm ? `seek/#${realm.id}` : net ? 'seek/#net' : 'seek/';
+  const step = realm ? `step ${index + 1}` : undefined;
+  const { label, report, log } = reviewFor(path, step, realm?.review);
   const notes = realm
     ? [el('p', {}, realm.staging), ...realm.sources.map(sourceBlock)]
     : [
         el(
           'p',
           {},
-          el('a', { href: hymn }, `Ṛgveda 10.129.${net ? 7 : 3}`),
+          el('a', { href: hymn() }, `Ṛgveda 10.129.${net ? 7 : 3}`),
           ' · Excerpt from R. T. H. Griffith’s translation, ',
           outside(
             'https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_129',
@@ -126,8 +118,7 @@ function showSources() {
     el(
       'p',
       {},
-      el('strong', {}, labels[r?.status ?? 'unreviewed']),
-      r?.readers ? ` (${r.readers} readers, ${r.date})` : '',
+      el('strong', {}, label),
       '. Corrections are public and require a GitHub account.',
     ),
     el(
@@ -135,7 +126,7 @@ function showSources() {
       {},
       outside(report, 'Something wrong? Tell us'),
       ' · ',
-      outside(`${ISSUES}?q=label%3Acorrection`, 'Public log'),
+      outside(log, 'Public log'),
     ),
     button('Close', () => about.close(), 'primary'),
   );
@@ -270,7 +261,7 @@ function questions() {
     'p',
     { className: 'verse' },
     net ? closing : opening,
-    el('cite', {}, el('a', { href: hymn }, `Ṛgveda 10.129.${net ? 7 : 3}, tr. Griffith`)),
+    el('cite', {}, el('a', { href: hymn() }, `Ṛgveda 10.129.${net ? 7 : 3}, tr. Griffith`)),
   );
   if (net) {
     const doubt = el(

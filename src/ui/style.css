@@ -234,6 +234,31 @@ main {
 .panel details p {
   padding-bottom: 0.75rem;
 }
+.review-note {
+  margin-top: 1rem;
+  padding-block: 0.25rem;
+  color: var(--shell-dim);
+  font-size: 0.875rem;
+  text-wrap: pretty;
+}
+.review-note a {
+  display: inline-block;
+  color: var(--shell);
+  text-decoration-color: var(--orpiment);
+  text-underline-offset: 0.2em;
+}
+.review-note a:hover {
+  text-decoration-color: currentColor;
+}
+.passage .review-note,
+.circle .review-note {
+  margin-top: 0.25rem;
+  font-size: 0.8125rem;
+}
+.circle .review-note {
+  padding: 0;
+  pointer-events: auto;
+}
 .hint {
   position: fixed;
   z-index: 1;

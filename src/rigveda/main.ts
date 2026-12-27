@@ -3,6 +3,7 @@ import '@fontsource/mukta/600.css';
 import '@fontsource/tiro-devanagari-sanskrit/400.css';
 import './style.css';
 import { el, outside } from '../ui/dom';
+import { reviewNote } from '../ui/review';
 import { families, metres, select } from './data';
 import type { Filter, Hymn, Row } from './data';
 
@@ -111,6 +112,7 @@ function list(index: Row[]): HTMLElement[] {
       {},
       'All 1,028 hymns of the Śākala version, the one that has come down complete. Deity names follow a modern index, and metres are those named in each hymn’s traditional heading.',
     ),
+    reviewNote('rigveda/'),
     el('div', { className: 'filters' }, book, deity, metre, find),
     total,
     rows,
@@ -119,12 +121,14 @@ function list(index: Row[]): HTMLElement[] {
 }
 
 function hymnPage(index: Row[], b: number, hymn: Hymn): HTMLElement[] {
+  const path = `/${b}/${hymn.h}`;
   const at = index.findIndex((r) => r[0] === b && r[1] === hymn.h);
   const step = (row: Row | undefined, label: string) =>
     row ? el('a', { href: `#/${row[0]}/${row[1]}` }, `${label} ${row[0]}.${row[1]}`) : el('span');
 
   const verses = hymn.v.map((verse, i) => {
     const n = i + 1;
+    const id = `${path}/${n}`;
     let english: HTMLElement | null = null;
     if (verse.e) {
       const covers = hymn.paired && n < hymn.v.length ? `Verses ${n} and ${n + 1}: ` : '';
@@ -135,6 +139,12 @@ function hymnPage(index: Row[], b: number, hymn: Hymn): HTMLElement[] {
     return el(
       'li',
       {},
+      el(
+        'div',
+        { className: 'verse-head' },
+        el('a', { id, href: `#${id}`, attrs: { 'aria-label': `Verse ${n}` } }, String(n)),
+        reviewNote(`rigveda/#${id}`, undefined, true),
+      ),
       el('p', { className: 'sa', lang: 'sa' }, verse.d),
       el('p', { className: 'iast', lang: 'sa-Latn' }, verse.p.join('\n')),
       english,
@@ -167,6 +177,7 @@ function hymnPage(index: Row[], b: number, hymn: Hymn): HTMLElement[] {
         .join(' · '),
     ),
     el('p', { lang: 'sa', className: 'dim' }, hymn.heading),
+    reviewNote(`rigveda/#${path}`),
     el('div', { className: 'layers' }, ...layers),
     el('ol', { className: 'verses' }, ...verses),
     el(
@@ -210,14 +221,22 @@ let turn = 0;
 
 async function show() {
   const mine = ++turn;
-  const [, b, h] = /^#\/(\d+)\/(\d+)$/.exec(location.hash) ?? [];
+  const [, b, h, v] = /^#\/(\d+)\/(\d+)(?:\/(\d+))?$/.exec(location.hash) ?? [];
   try {
     const index = await load<Row[]>('index.json');
     const hymn = b ? (await load<Hymn[]>(`book-${Number(b)}.json`))[Number(h) - 1] : undefined;
     if (mine !== turn) return;
     app.replaceChildren(...(hymn ? hymnPage(index, Number(b), hymn) : list(index)));
     document.title = `${hymn ? `Ṛgveda ${Number(b)}.${hymn.h}` : 'Ṛgveda'} · Brahmāṇḍa`;
-    scrollTo(0, 0);
+    // The browser may have tried to follow the fragment before the book loaded.
+    const verse = hymn && v && document.getElementById(`/${Number(b)}/${hymn.h}/${Number(v)}`);
+    if (verse) {
+      verse.setAttribute('aria-current', 'location');
+      verse.focus({ preventScroll: true });
+      verse.scrollIntoView();
+    } else {
+      scrollTo(0, 0);
+    }
   } catch {
     if (mine !== turn) return;
     app.replaceChildren(

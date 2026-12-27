@@ -10,6 +10,7 @@ import { el, outside } from './ui/dom';
 import { createFinder } from './ui/finder';
 import { createWorldsMenu } from './ui/menu';
 import { renderControl, renderSources } from './ui/panel';
+import { reviewNote } from './ui/review';
 import { worlds } from './worlds';
 import { grove } from './worlds/grove';
 import { net } from './worlds/net';
@@ -27,6 +28,8 @@ interface Reading {
   /** Which link in the navigation bar to mark. */
   nav: string;
   body: HTMLElement[];
+  /** Override the route when a step was clamped or the address contains a private search. */
+  reviewPath?: string;
   world?: World;
   focus?: string[] | null;
 }
@@ -250,6 +253,7 @@ export class App {
     const { createCircle } = await import('./circle/player');
     if (visit !== this.visit) return;
     document.title = 'The Great Circle · Brahmāṇḍa';
+    this.panel.replaceChildren();
     // Whatever was on stage is the circle's to replace, and must be loaded again afterwards.
     this.world = null;
     this.scene = null;
@@ -275,6 +279,9 @@ export class App {
       location.replace(route.page === 'tradition' ? '#/traditions' : '#/net');
       return;
     }
+    // Comparisons redraw their own report link as the selection changes.
+    if (route.page !== 'compare')
+      content.body.push(reviewNote(content.reviewPath ?? format(route)));
     this.panel.replaceChildren(...content.body);
     this.panel.scrollTop = 0;
     this.mark(content.nav);
@@ -307,6 +314,7 @@ export class App {
           title: thread.title,
           nav: 'thread',
           body: renderStep(thread, at),
+          reviewPath: `#/thread/${thread.id}/${at + 1}`,
           focus: thread.steps.slice(0, at + 1).map((s) => s.entry),
         };
       }
@@ -325,7 +333,13 @@ export class App {
       case 'traditions': {
         const { renderTraditionList } = await import('./pages/traditions');
         const page = renderTraditionList(route.params, this.pageHost());
-        return { title: 'The traditions', nav: 'traditions', world: grove, ...page };
+        return {
+          title: 'The traditions',
+          nav: 'traditions',
+          world: grove,
+          reviewPath: '#/traditions',
+          ...page,
+        };
       }
       case 'tradition': {
         const [{ tradition }, { renderTradition }] = await Promise.all([
@@ -506,6 +520,7 @@ export class App {
         el('a', { href: '#/moments' }, 'Two clocks'),
       ),
       moon,
+      reviewNote('#/'),
     );
     void this.tellMoon(moon);
   }
@@ -538,6 +553,7 @@ export class App {
       el('div', { className: 'controls' }, ...controls),
       this.readout,
       this.renderMore(world),
+      reviewNote(`#/${world.id}`),
       el('div', { className: 'evidence-row' }, guess, sources),
     );
     this.panel.scrollTop = 0;
@@ -599,6 +615,7 @@ export class App {
           : el('a', { href: `#/journey/${index + 2}`, className: 'button' }, 'Next'),
         !last && el('a', { href: worldLink(stop), className: 'link' }, 'Stay and explore'),
       ),
+      reviewNote(`#/journey/${index + 1}`),
     );
   }
 
@@ -671,13 +688,8 @@ export class App {
         {},
         'Many of these are religious and philosophical works, and living ones. The atlas shows what they say. It doesn’t treat them as failed physics or as physics in disguise.',
       ),
-      el(
-        'p',
-        {},
-        'No Sanskritist has reviewed it yet. If you find a mistake, please ',
-        outside(`${REPO}/issues/new/choose`, 'report it'),
-        '.',
-      ),
+      el('p', {}, 'No Sanskritist has reviewed it yet.'),
+      reviewNote('#/', 'About'),
       el(
         'p',
         {},

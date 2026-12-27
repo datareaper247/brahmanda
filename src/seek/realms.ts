@@ -3,6 +3,8 @@
  * is staged storytelling built on it, and the page says so.
  */
 
+import type { Review } from '../review';
+
 export interface Source {
   work: string;
   locus: string;
@@ -29,8 +31,6 @@ export interface Beat {
   act: Act;
 }
 
-export type ReviewStatus = 'unreviewed' | 'reader-checked' | 'disputed' | 'corrected';
-
 export interface Realm {
   id: 'death' | 'self' | 'suffering' | 'living' | 'all';
   question: string;
@@ -41,10 +41,10 @@ export interface Realm {
   beats: Beat[];
   staging: string;
   sources: Source[];
-  review: { status: ReviewStatus; readers: number; date?: string };
+  review: Review;
 }
 
-const unreviewed = { status: 'unreviewed' as const, readers: 0 };
+const unreviewed = { status: 'unreviewed' as const };
 const next = (label = 'Go on'): Act => ({ kind: 'next', label });
 
 export const realms: Realm[] = [
