@@ -17,6 +17,36 @@ function collectErrors(page: Page) {
   return errors;
 }
 
+test('the first screen keeps the atlas, journeys and texts in reach', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('heading', { name: 'Brahmāṇḍa' }).waitFor();
+  await page.evaluate(() => document.fonts.ready);
+  const worlds = page.getByRole('button', { name: '3D worlds' });
+  await expect(worlds).toBeInViewport({ ratio: 1 });
+  for (const [name, href] of [
+    ['Enter the Great Circle', '#/circle'],
+    ['Seek · Five questions', './seek/'],
+    ['The traditions', '#/traditions'],
+    ['The whole Ṛgveda', './rigveda/'],
+    ['Vedic hymns & passages', './read/index.html#vedic-hymns'],
+    ['Compare traditions', '#/compare'],
+    ['The grove', '#/grove'],
+    ['Take the journey', '#/journey/1'],
+    ['Enter the net', '#/net'],
+  ] as const) {
+    const link = page.getByRole('link', { name, exact: true });
+    await expect(link).toHaveAttribute('href', href);
+    await expect(link).toBeInViewport({ ratio: 1 });
+  }
+  await worlds.click();
+  await expect(page.getByRole('dialog', { name: 'Worlds in 3D' })).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(worlds).toBeFocused();
+  await page.getByRole('link', { name: 'Vedic hymns & passages' }).click();
+  await expect(page.getByRole('heading', { name: '22 Vedic hymns and passages' })).toBeInViewport();
+  await expect(page.locator('#vedic-hymns + ul a')).toHaveCount(22);
+});
+
 test('home leads to the journey and to the worlds', async ({ page }) => {
   await page.goto('./');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Brahmāṇḍa');

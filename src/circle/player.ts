@@ -1,5 +1,6 @@
 import type { Stage } from '../stage/stage';
 import { el } from '../ui/dom';
+import { reviewNote } from '../ui/review';
 import { worlds } from '../worlds';
 import type { Shot, World, WorldScene } from '../worlds/types';
 import { steps } from './steps';
@@ -98,6 +99,9 @@ export function createCircle(host: Host) {
   const leave = button('Leave the circle', 'Leave', () => host.leave());
   leave.classList.add('circle-leave');
   const progress = el('span', { className: 'circle-progress' });
+  // Keep the report out of the live narration and its target still while a reader uses it.
+  const review = el('div', {});
+  review.addEventListener('focusin', () => setPlaying(false));
 
   const root = el(
     'section',
@@ -113,6 +117,7 @@ export function createCircle(host: Host) {
       forward,
       el('label', { className: 'switch' }, guess, 'Hide the guesswork'),
     ),
+    review,
     progress,
   );
 
@@ -187,7 +192,9 @@ export function createCircle(host: Host) {
     progress.style.transform = 'scaleX(0)';
     const step = steps[at]!;
     tell(step);
-    history.replaceState(null, '', at ? `#/circle/${at + 1}` : '#/circle');
+    const hash = at ? `#/circle/${at + 1}` : '#/circle';
+    review.replaceChildren(reviewNote(hash));
+    history.replaceState(null, '', hash);
     const stage = host.stage;
     if (!stage) return;
     const next = worlds.find((w) => w.id === step.world)!;

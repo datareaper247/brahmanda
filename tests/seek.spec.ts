@@ -39,7 +39,8 @@ async function checkSources(page: Page, realm?: Realm) {
   if (realm) await expect(dialog).toContainText(realm.staging);
   else {
     const name = `Ṛgveda 10.129.${net ? 7 : 3}`;
-    await expect(dialog.getByRole('link', { name })).toHaveAttribute('href', '../rigveda/#/10/129');
+    const verse = `../rigveda/#/10/129/${net ? 7 : 3}`;
+    await expect(dialog.getByRole('link', { name })).toHaveAttribute('href', verse);
   }
   for (const source of realm?.sources ?? (net ? [doubter] : [])) {
     const name = `${source.work} ${source.locus}`;

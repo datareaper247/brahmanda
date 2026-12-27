@@ -109,3 +109,26 @@ English, and translates the half-verses of hymns 1.65 to 1.70 in pairs.
   else isn't: Telugu, Malayalam, Bengali, Assamese and Odia literature, and oral and Adivasi
   traditions.
 - It's a selection. Leaving something out isn't a judgement on it.
+
+## Public review
+
+**Something wrong?** opens a public GitHub correction form with a link to the page, step,
+passage or verse. You need a GitHub account to submit it. The form leaves out search terms.
+Describe what seems wrong and, if possible, give the work, edition and passage. The
+[correction log](https://github.com/datareaper247/brahmanda/issues?q=label%3Acorrection)
+includes open and closed reports.
+
+- **Not yet reviewed** is the starting label, even when we checked a source ourselves.
+- **Reader checked** means at least three readers compared this version with the source.
+  The label gives the count and date. It makes no claim of specialist review.
+- **Disputed** links to the issue recording the different readings.
+- **Corrected** links to the decision and the evidence behind the change.
+
+A maintainer compares the report with a source and records the decision in the issue.
+A report without a citation can still identify a real problem. Repeated reports do not
+settle a reading. Concerns about a portrayal can lead to changes to the scene itself.
+
+Keep the supporting issue and status in [the review records](../src/review.ts) or the
+[Seek journey](../src/seek/realms.ts). Use the same entry or tradition ID for both editions.
+The plain and interactive pages share a record, while a passage has its own record. Reset
+the affected review after a material change to the text or portrayal.

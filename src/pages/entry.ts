@@ -3,6 +3,7 @@ import type { Entry, Passage } from '../atlas/types';
 import { relationWords } from '../atlas/types';
 import type { Tradition } from '../traditions/types';
 import { el, outside } from '../ui/dom';
+import { reviewNote } from '../ui/review';
 import { worlds } from '../worlds';
 
 export function renderEntry(entry: Entry, traditions: Tradition[] = []): HTMLElement[] {
@@ -22,7 +23,7 @@ export function renderEntry(entry: Entry, traditions: Tradition[] = []): HTMLEle
   parts.push(...entry.gloss.map((text) => el('p', { className: 'gloss' }, text)));
   if (entry.dispute)
     parts.push(el('p', { className: 'dispute' }, el('strong', {}, 'In dispute. '), entry.dispute));
-  if (entry.passage) parts.push(renderPassage(entry.passage));
+  if (entry.passage) parts.push(renderPassage(entry.passage, entry.id));
   if (world)
     parts.push(
       el('a', { href: `#/${world.id}`, className: 'button' }, `See it in 3D: ${world.short}`),
@@ -57,7 +58,7 @@ export function renderEntry(entry: Entry, traditions: Tradition[] = []): HTMLEle
 const sentence = (text: string) =>
   `${text.charAt(0).toUpperCase()}${text.slice(1).replace(/\.$/, '')}.`;
 
-function renderPassage(p: Passage) {
+function renderPassage(p: Passage, entryId: string) {
   return el(
     'figure',
     { className: 'passage' },
@@ -69,6 +70,7 @@ function renderPassage(p: Passage) {
       {},
       outside(p.url, p.locus),
       p.translator === 'ours' ? '. Our translation.' : `. Translated by ${p.translator}.`,
+      reviewNote(`#/e/${entryId}`, 'passage', true),
     ),
   );
 }
