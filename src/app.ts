@@ -500,16 +500,29 @@ export class App {
       el(
         'p',
         { className: 'lede' },
-        'What ancient India thought about the sky, the self, sound, number and proof. Walk through it in 3D, then read where each idea is written down.',
+        'A 3D atlas of ancient Indian ideas about the sky, the self, sound, number and proof.',
       ),
       el(
         'div',
         { className: 'actions' },
         el('a', { href: '#/circle', className: 'button button-circle' }, 'Enter the Great Circle'),
         el('a', { href: './seek/', className: 'button button-plain' }, 'Seek · Five questions'),
-        el('a', { href: '#/traditions', className: 'button button-plain' }, 'The traditions'),
-        el('a', { href: '#/journey/1', className: 'button button-plain' }, 'Take the journey'),
-        el('a', { href: '#/net', className: 'button button-plain' }, 'Enter the net'),
+      ),
+      el(
+        'nav',
+        { className: 'home-links', attrs: { 'aria-label': 'Explore the atlas' } },
+        el(
+          'button',
+          { type: 'button', onclick: this.menu.open, attrs: { 'aria-haspopup': 'dialog' } },
+          '3D worlds',
+        ),
+        el('a', { href: '#/grove' }, 'The grove'),
+        el('a', { href: '#/traditions' }, 'The traditions'),
+        el('a', { href: '#/compare' }, 'Compare traditions'),
+        el('a', { href: './read/index.html#vedic-hymns' }, '22 Vedic hymns'),
+        el('a', { href: './rigveda/' }, 'The whole Ṛgveda'),
+        el('a', { href: '#/journey/1' }, 'Take the journey'),
+        el('a', { href: '#/net' }, 'Enter the net'),
       ),
       el(
         'p',
@@ -522,6 +535,7 @@ export class App {
       moon,
       reviewNote('#/'),
     );
+    this.panel.scrollTop = 0;
     void this.tellMoon(moon);
   }
 

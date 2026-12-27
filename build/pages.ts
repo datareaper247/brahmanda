@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Plugin } from 'vite';
+import hymns from '../src/atlas/entries/vedic-hymns.json' with { type: 'json' };
 import type { Entry, Realm, Relation } from '../src/atlas/types';
 import { relationWords } from '../src/atlas/types';
 import { reviewFor } from '../src/review';
@@ -111,10 +112,15 @@ ${holders.length ? `<h2>Traditions it belongs to</h2><ul>${holders.map((t) => `<
 }
 
 function indexPage(atlas: Atlas) {
-  const body = atlas.realms
+  const hymnIds = new Set(hymns.map((e) => e.id));
+  const list = (entries: Entry[]) =>
+    `<ul>${entries.map((e) => `<li><a href="./${e.id}.html">${escape(e.name)}</a>. ${escape(e.sutra)}</li>`).join('')}</ul>`;
+  const selected = atlas.entries.filter((e) => hymnIds.has(e.id));
+  const heading = `<h2 id="vedic-hymns">${selected.length} Vedic hymns and passages</h2>`;
+  const realms = atlas.realms
     .map((r) => {
-      const here = atlas.entries.filter((e) => e.realm === r.id);
-      return `<h2>${escape(r.name)}</h2><p class="dim">${escape(r.about)}</p><ul>${here.map((e) => `<li><a href="./${e.id}.html">${escape(e.name)}</a>. ${escape(e.sutra)}</li>`).join('')}</ul>`;
+      const here = atlas.entries.filter((e) => e.realm === r.id && !hymnIds.has(e.id));
+      return `<h2>${escape(r.name)}</h2><p class="dim">${escape(r.about)}</p>${list(here)}`;
     })
     .join('\n');
   return page(
@@ -122,7 +128,7 @@ function indexPage(atlas: Atlas) {
     'Every entry in the atlas, as plain pages.',
     'read/index.html',
     `<p class="dim"><a href="../">Brahmāṇḍa, the 3D atlas</a> · <a href="./traditions/index.html">All traditions</a></p><h1>All entries</h1>`,
-    body,
+    `${heading}${list(selected)}\n${realms}`,
   );
 }
 

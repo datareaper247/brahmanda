@@ -39,10 +39,11 @@ export function createWorldsMenu() {
       ),
     ),
   );
-  button.addEventListener('click', () => {
+  const open = () => {
     dialog.showModal();
     dialog.querySelector<HTMLElement>('[aria-current]')?.focus();
-  });
+  };
+  button.addEventListener('click', open);
   close.addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', (e) => {
     const link = (e.target as Element).closest('a');
@@ -54,6 +55,7 @@ export function createWorldsMenu() {
   return {
     button,
     dialog,
+    open,
     /** Say which world is open, in the bar and in the list. */
     mark(id: string | null) {
       let name = '';
